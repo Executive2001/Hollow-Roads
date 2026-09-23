@@ -1,0 +1,98 @@
+---
+type: categorie_bestiaire
+status: canon
+developpement: draft
+revision_bestiaire: 2026-09-22
+direction_horrifique: true
+couche_realiste: true
+tags:
+  - hollow-roads
+  - bestiaire
+---
+
+# CÉLESTES
+
+## Définition
+
+Les Célestes sont les êtres issus du Paradis et de l'ordre créé par [[Theon — Le Créateur]]. Ils ne possèdent **aucun Alpha** : leur structure repose sur des rangs ontologiques et des fonctions.
+
+## Hiérarchie
+
+Du rang le plus modeste au plus élevé :
+
+1. [[Messagers]]
+2. [[Lieurs]]
+3. [[Scribes]]
+4. [[Gardiens mineurs]]
+5. [[Veilleurs]]
+6. [[Miséricordieux]]
+7. [[Puissances]]
+8. [[Vertus]]
+9. [[Principats]]
+10. [[Dominations]]
+11. [[Chérubins du Seuil]]
+12. [[Trônes Vivants]]
+13. [[Ardents]]
+14. [[Porteurs du Trône]]
+15. [[Archontes]]
+16. [[Princes Archontes]] — huit individus à l'origine ; sept restent actifs après la chute d'Aurelian, très supérieurs aux Archontes ordinaires
+
+## Les Sept Princes Archontes actifs
+
+- [[Solvaris — Loi]] — le plus puissant
+- [[Seraphyna — Feu sacré]]
+- [[Maroviel — Guerre]]
+- [[Elyndra — Mémoire]]
+- [[Oryndel — Verbe]]
+- [[Caladrya — Seuils]]
+- [[Judraël — Jugement]]
+
+## Aurelian, huitième Prince originel
+
+[[Aurelian — Gardien des Enfers]] était le huitième Prince Archonte originel et le Porteur de Lumière.
+
+Theon lui accorda un libre arbitre exceptionnel.
+
+Après sa chute et son bannissement, le Paradis ne compte plus que sept Princes Archontes actifs.
+
+## Absence de Theon
+
+Après la résurrection d'[[Eliam — Théandrin|Eliam]], Theon et Eliam quittent secrètement le Paradis accessible. Pour les Célestes, Theon disparaît. Les Célestes doivent alors maintenir l'ordre sans leur Créateur, ce qui crée des tensions doctrinales, politiques et métaphysiques durables.
+
+## Néphilim
+
+Une union entre un Céleste et un humain produit un [[Néphilim]]. Le rang du parent céleste détermine le potentiel maximal de l'enfant, sans fixer sa moralité ni sa puissance finale.
+
+## Libre arbitre
+
+Être Céleste n'implique pas automatiquement bonté ou obéissance. Ils peuvent interpréter les ordres, se tromper, aimer, mentir ou désobéir selon leur nature et leur expérience.
+
+
+<!-- REVISION-HORREUR-REALISME-V2 -->
+## Guide d’écriture de la catégorie
+
+### Principe de réalisme
+
+Cette catégorie doit rester compatible avec un monde matériel crédible : ressources, distances, témoins, blessures, institutions et conséquences continuent d'exister autour du surnaturel.
+
+### Règle d’horreur
+
+La peur doit venir de la **nature propre** des êtres de cette catégorie. Éviter d'utiliser la même transformation pour tout le bestiaire. Une présence lente, une voix, une modification du lieu, une masse ou une règle surnaturelle peuvent être plus efficaces qu'une anatomie constamment agressive.
+
+### Moralité
+
+La classification ne constitue jamais un alignement moral. Une créature peut être prédatrice, défensive, neutre, civilisée, criminelle ou alliée selon l'individu et les circonstances.
+
+### Continuité
+
+Toute nouvelle fiche de cette catégorie doit préciser :
+- sa relation à l'Alpha si la catégorie en possède un ;
+- son mode d'apparition ou de reproduction ;
+- son apparence passive et sa manifestation active si ces notions existent ;
+- ses besoins matériels ;
+- ce qu'un témoin ordinaire pourrait réellement observer ;
+- ce qu'un Chasseur doit confirmer avant d'agir.
+
+## État exceptionnel
+
+- [[Célestes infernaux]] — Célestes bannis et transformés par une exposition prolongée au Royaume démoniaque.

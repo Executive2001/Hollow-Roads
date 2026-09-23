@@ -1,0 +1,23 @@
+---
+type: index
+status: draft
+tags:
+  - hollow-roads
+  - projet-principal
+---
+
+# Gameplay
+
+## Direction
+Action-RPG narratif et horreur d’enquête.
+
+### Piliers
+- investigation ;
+- préparation ;
+- chasse ;
+- relations ;
+- magie / reliques ;
+- conséquences.
+
+### Philosophie
+Le meilleur équipement ne remplace jamais la connaissance d’une créature.

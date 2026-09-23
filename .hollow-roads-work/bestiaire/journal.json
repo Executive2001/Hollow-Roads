@@ -1,0 +1,2426 @@
+{
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires.md": {
+    "sha256": "d41b9c06da22f387e9fd6ac35231107615acb9b10ac2405d27ec78601153769e",
+    "beforeBytes": 2100,
+    "afterBytes": 4771,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/02 — Loups-garous/Loups-garous.md": {
+    "sha256": "7f08f742ac62d84344a1a0c5aa34a03eebe1ef3e0d34b9efd5b6f6019c92e286",
+    "beforeBytes": 1872,
+    "afterBytes": 4463,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/03 — Ours-garous/Ours-garous.md": {
+    "sha256": "9d99e8bc6513360d04d0c5ed2e2718dc3fd7f6a803cd454fd1aa371574362ea3",
+    "beforeBytes": 1605,
+    "afterBytes": 3983,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/04 — Hyènes-garous/Hyènes-garous.md": {
+    "sha256": "efb11238f0bae94637e4e2747adc604256ba44602f752793af384ef00311f7a0",
+    "beforeBytes": 1646,
+    "afterBytes": 4013,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/05 — Jaguars-garous/Jaguars-garous.md": {
+    "sha256": "04aaff56f20b4d1d416dfe63fae838529a8e94ab8d2fdae188f663be2ddf3fb6",
+    "beforeBytes": 1593,
+    "afterBytes": 3773,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/06 — Lions-garous/Lions-garous.md": {
+    "sha256": "a8d8d6e5a38d9941d467ee096074cdb5c0f621eed9c207b9a07323227b2d7e3c",
+    "beforeBytes": 1520,
+    "afterBytes": 3700,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/07 — Coyotes-garous/Coyotes-garous.md": {
+    "sha256": "7d0a633aed8ef093ce9c4305f9f54193af1060b71cd3cf5b1e36df39387a8eae",
+    "beforeBytes": 1684,
+    "afterBytes": 3818,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/08 — Tigres-garous/Tigres-garous.md": {
+    "sha256": "171357268488b10d9db007e1b1ca0a04cf1915a65998191b2f3bd26ab854c06f",
+    "beforeBytes": 1475,
+    "afterBytes": 3671,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/09 — Sangliers-garous/Sangliers-garous.md": {
+    "sha256": "9b9e3a3121516b219fd2fbdaa915464042732fa44998c35c0dd49de28af931fe",
+    "beforeBytes": 1443,
+    "afterBytes": 3543,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/10 — Crocodiles-garous/Crocodiles-garous.md": {
+    "sha256": "1163125b72d3a18c2c3bccef6a4a4572a3c6756022b12f46be0cefb2ee5d20c2",
+    "beforeBytes": 1492,
+    "afterBytes": 3541,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/11 — Goules/Goules.md": {
+    "sha256": "ebcaba39aa3dd45daca3ba007a7e560319e7f93244106322492677a04980f9a3",
+    "beforeBytes": 1599,
+    "afterBytes": 3819,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/12 — Wendigos/Wendigos.md": {
+    "sha256": "f0c86d612bfefad3259bac0cacaae7eb94efe816001b37b053fd69a06471cadd",
+    "beforeBytes": 1760,
+    "afterBytes": 4107,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/13 — Métamorphes/Métamorphes.md": {
+    "sha256": "0a1219279491f8ec85f7b74a95c96e924016a64234492f4b36efe77c06a02e14",
+    "beforeBytes": 1631,
+    "afterBytes": 3860,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Kitsunes.md": {
+    "sha256": "457cdd7454f27245aa08c8f8eff34d6e7f5c4c5bd0b71fba9bcf2fb722fdf5cb",
+    "beforeBytes": 1896,
+    "afterBytes": 4113,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/15 — Valkaes/Valkaes.md": {
+    "sha256": "186d3df79f5af826f51cbbd7297a5b39a7622b87b3764a4df09988aff3777ea1",
+    "beforeBytes": 1893,
+    "afterBytes": 4091,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/16 — Kairnides/Kairnides.md": {
+    "sha256": "f13ea9e0b2098f9be3f629b8610b5d45e27eb072a50f9002f66483268260f1bf",
+    "beforeBytes": 1695,
+    "afterBytes": 3897,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/17 — Lamies/Lamies.md": {
+    "sha256": "2be1a65e183e1989e8f4450e800ba10edfac4d9f2bcde27a23aebdb7d4088829",
+    "beforeBytes": 1502,
+    "afterBytes": 3708,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/18 — Sirènes/Sirènes.md": {
+    "sha256": "49691847394e0494469f811c7a6d62b621b78b5c4b037635e0eaf38437f52a4e",
+    "beforeBytes": 1609,
+    "afterBytes": 3903,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/19 — Girtablilus/Girtablilus.md": {
+    "sha256": "b021dfbad18b0ab01c84f4d251a5e4d08c44fb06a6a2c3203192fb42a18bc9ce",
+    "beforeBytes": 1612,
+    "afterBytes": 3811,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/01 — Draconides/01 — Dragons/Dragons.md": {
+    "sha256": "c518745dbcd1a7e28dcea6230f0e5b29d17b4f516dc0e60bd3ded7fc1ff16bf0",
+    "beforeBytes": 1548,
+    "afterBytes": 3419,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/01 — Draconides/02 — Wyvernes/Wyvernes.md": {
+    "sha256": "9ec87576160d93bfb11b130fc1a6bff6ae27fc650b75279e62a6f26d8a528b7f",
+    "beforeBytes": 1418,
+    "afterBytes": 3158,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/01 — Draconides/03 — Wyrms/Wyrms.md": {
+    "sha256": "9217a693d9459989d873c2d5e405a551fd006569d2ff960aaf05a8ca19a97d00",
+    "beforeBytes": 1391,
+    "afterBytes": 3030,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/02 — Basilics/Basilics.md": {
+    "sha256": "f06fd2a6519e860134318f74bae8753b2d7611f4595b111f26052a20070a3ebc",
+    "beforeBytes": 1298,
+    "afterBytes": 2921,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/03 — Cockatrices/Cockatrices.md": {
+    "sha256": "afd2300744407a6df6090bf9cc232e19f26ba93f6adaceacb833878b6c85e47f",
+    "beforeBytes": 1285,
+    "afterBytes": 2873,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/04 — Manticores/Manticores.md": {
+    "sha256": "427a22a5a29f1f237773d9fbeaa45d01d9cd82a3c57fe8e45f29390d3e389e1c",
+    "beforeBytes": 1279,
+    "afterBytes": 2875,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/05 — Griffons/Griffons.md": {
+    "sha256": "9d719b3ffdb79ee6d83d758206760898ff1abd1c58b849dda84d9a95d7d2d2c5",
+    "beforeBytes": 1243,
+    "afterBytes": 2921,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/06 — Chimères/Chimères.md": {
+    "sha256": "6f4ea196a7ad3bf851b2f5b70748fe584b29e85cc61cb50cf89a8d6276da072d",
+    "beforeBytes": 1282,
+    "afterBytes": 2961,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/07 — Hydres/Hydres.md": {
+    "sha256": "13baa41d37011eaaf9df3ddb9efd763d3faa3d95cc91b24cda04b7407c3f3f20",
+    "beforeBytes": 1208,
+    "afterBytes": 2870,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/08 — Garudas/Garudas.md": {
+    "sha256": "61f12db96a3c5076ec1f46f85ad2cfa4bc7af40404a46a6d6929ed7669f8252f",
+    "beforeBytes": 1214,
+    "afterBytes": 2879,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/09 — Rocs/Rocs.md": {
+    "sha256": "44f82e2a78998ff6f6c5423f684e82179727166890d52bdabdab83c45cc483c5",
+    "beforeBytes": 1128,
+    "afterBytes": 2773,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/10 — Serpents géants/Serpents géants.md": {
+    "sha256": "63bc6c48da69d245ba1dc03c87a8ffe132784439e78bcf5963bf416540ac88c3",
+    "beforeBytes": 1253,
+    "afterBytes": 2820,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/11 — Serpents marins/Serpents marins.md": {
+    "sha256": "fd866a561202601a2a1a7ebc5652999944f0d7780f9de70426b46af98ceb71b4",
+    "beforeBytes": 1226,
+    "afterBytes": 2898,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/12 — Kelpies/Kelpies.md": {
+    "sha256": "bade7c845a01783fed01a82ae674a96668e14b275ed994b7a57b5193c00caf03",
+    "beforeBytes": 1228,
+    "afterBytes": 2990,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/13 — Arachnides anciennes/Arachnides anciennes.md": {
+    "sha256": "acd4cff651cc3786003eb820b3c7554125176a3693cac9ac9e5198ab325b45ee",
+    "beforeBytes": 1193,
+    "afterBytes": 2806,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/14 — Scorpions géants/Scorpions géants.md": {
+    "sha256": "2cbd454370871e3556b3697338a1c0ff6257e1546783037ff19b15cb7e0064a0",
+    "beforeBytes": 1108,
+    "afterBytes": 2667,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/15 — Gargouilles/Gargouilles.md": {
+    "sha256": "d278156563c0b9a80225ec23249060075a4bae5056bd834d4bb7d544f8e044d5",
+    "beforeBytes": 1164,
+    "afterBytes": 2773,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/16 — Corbeaux noirs géants/Corbeaux noirs géants.md": {
+    "sha256": "fe6b358f850cb6a80c18a5435b9547996ce99c4ba8c25fe9c319b8f39f59703d",
+    "beforeBytes": 1259,
+    "afterBytes": 2913,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/17 — Cerfs funèbres/Cerfs funèbres.md": {
+    "sha256": "9e5d0c2a031509d9772f1aeeb70ca445d88ca01456f0535fe2d826e6bb3a2dad",
+    "beforeBytes": 1263,
+    "afterBytes": 2954,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/18 — Molosses surnaturels/Molosses surnaturels.md": {
+    "sha256": "f4233ba03f667cc93f6ecb470e0fa1d0b318fbef8e426c4017a1e9374f466add",
+    "beforeBytes": 1259,
+    "afterBytes": 2971,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/19 — Bêtes abyssales/Bêtes abyssales.md": {
+    "sha256": "61cc2e49019573a91720671df496883741357915827df450a1d78aeb7ba386d0",
+    "beforeBytes": 1281,
+    "afterBytes": 2939,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/20 — Crocottes/Crocottes.md": {
+    "sha256": "e7a89ae42ff37e8b8ccfae386f25267828fad2a2c7cb2a1f5ebc8376b85ab2eb",
+    "beforeBytes": 1337,
+    "afterBytes": 2951,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/21 — Kraken/Kraken.md": {
+    "sha256": "50f36b5abce6305fa215f7157d82fb7d09f86c09ff89f9592fc66637ed41c691",
+    "beforeBytes": 1539,
+    "afterBytes": 3265,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/22 — Léviathan/Léviathan.md": {
+    "sha256": "ae1ec3cb1140c1fc6d285806dffd7a6bcf094a1e9981a40d5e0818e4c8bd505b",
+    "beforeBytes": 1421,
+    "afterBytes": 3106,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Âmes liées.md": {
+    "sha256": "a08f12e42f3eae9133401d2a562f5a158bd9e1748a062fdc22de7e4e367d9b18",
+    "beforeBytes": 1023,
+    "afterBytes": 1866,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Dames blanches.md": {
+    "sha256": "16e6f13b467a935d9dc1d323fc0f492053f7ade2bd62504e4f2b5676baf3792f",
+    "beforeBytes": 1097,
+    "afterBytes": 1878,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Écorchés du souvenir.md": {
+    "sha256": "095208c592cc5eaa956c4ee93328672c86b9cd0690f43c13885d9f41326076df",
+    "beforeBytes": 1051,
+    "afterBytes": 1843,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Égarés de brouillard.md": {
+    "sha256": "b68c5d732abe0c61eb0d4013659a87c70f9f46cfe5777afebf32a005680ff660",
+    "beforeBytes": 1090,
+    "afterBytes": 1783,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Enfants spectres.md": {
+    "sha256": "7daf0b2322623a827dcfb261d89aa71acee2535ef1b723d8a4c0dbfecf03d085",
+    "beforeBytes": 1091,
+    "afterBytes": 1850,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Esprits vengeurs.md": {
+    "sha256": "bb20ec3229152c76c5782c84baa7ec9e6e252f1a77b1b55100fc32e6e753ec31",
+    "beforeBytes": 1058,
+    "afterBytes": 1796,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Fantômes simples.md": {
+    "sha256": "4edc0d15751296d861947e6a5faac76f584b489bee814eb95f70a1209694a687",
+    "beforeBytes": 1041,
+    "afterBytes": 1816,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Fantômes.md": {
+    "sha256": "21d9131c25a63ebe4c591548319fdb1c2cc9d4d3670a29bf016c74fe7b9eab06",
+    "beforeBytes": 1989,
+    "afterBytes": 4067,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Mort lié.md": {
+    "sha256": "6db97afbc79932b65af8323fd74a6ba9d5acaf478d974cb957a0d7f5905a41f1",
+    "beforeBytes": 1082,
+    "afterBytes": 1896,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Morts répétitifs.md": {
+    "sha256": "a576f7fbe54bb132363d66b19390c5b1072a31beaca9334ad43f026be971ae39",
+    "beforeBytes": 1037,
+    "afterBytes": 1759,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Murmureurs.md": {
+    "sha256": "7db8d2b03d51cb696dde37793303a8e6cff8a92aaae695e310bb984c3bc943b9",
+    "beforeBytes": 1055,
+    "afterBytes": 1731,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Ombres errantes.md": {
+    "sha256": "1b80c26971f55c110534c7ac8e134fe28aea21bcc31e2c6565541475bdeedf5f",
+    "beforeBytes": 1040,
+    "afterBytes": 1719,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Poltergeist.md": {
+    "sha256": "ff4d84d0036961917537c312502fb2bf76cf6a1dc0e804cbdf5059bb9376ee39",
+    "beforeBytes": 1103,
+    "afterBytes": 1886,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Porte-voix.md": {
+    "sha256": "c902e905e712dac695d81c199b69d084795a4b7a2db1c29d3eca6a6ee41b37b6",
+    "beforeBytes": 1025,
+    "afterBytes": 1734,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Spectres de guerre.md": {
+    "sha256": "89e83da8b97fbedfbedc5f92725d66aad41c7fbb1e80f4133f0d80de7766496e",
+    "beforeBytes": 1103,
+    "afterBytes": 1869,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Spectres domestiques.md": {
+    "sha256": "f8c82fe71120889514c1de8d1df6e25238fd12244cdc3fb61f0123dfb46b49b4",
+    "beforeBytes": 1067,
+    "afterBytes": 1809,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Spectres errants.md": {
+    "sha256": "747b458a508be111608253f1aa94edf7875251bb1c6ae59762dca0259c84f7ab",
+    "beforeBytes": 1022,
+    "afterBytes": 1716,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Veilleurs de tombe.md": {
+    "sha256": "ffb713ef0a80e97e91859bddb8d86afac96e736ec7648b98c0edd791281b142e",
+    "beforeBytes": 1042,
+    "afterBytes": 1724,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Veuves de sel.md": {
+    "sha256": "4d36727f13fda1c4631d2e9612a0ceb8b9698a15d616c404cc7065d447afed44",
+    "beforeBytes": 1045,
+    "afterBytes": 1744,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Noyé.md": {
+    "sha256": "9d89c05e29008e338e399c43c52d75bfc92c1b92412eacffc2cfaddd55e2ae94",
+    "beforeBytes": 1212,
+    "afterBytes": 2000,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants conscients.md": {
+    "sha256": "ba954d78a22b5a97ce99732390d89b2fad8c95b55b3c0fa7d32342132e6b38b9",
+    "beforeBytes": 967,
+    "afterBytes": 1696,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants cousus.md": {
+    "sha256": "18458d6df47b1f8f13d0fc5572e8bcb548f00bd61d381382f6e0c89b0ebf06e4",
+    "beforeBytes": 937,
+    "afterBytes": 1647,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants d’exécution.md": {
+    "sha256": "d9c4a724f2154802cad1e8e0952ed97f458a97282cc96d6f3b6b9339fd44e27d",
+    "beforeBytes": 951,
+    "afterBytes": 1645,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants de fosse.md": {
+    "sha256": "4f5625c8dddded0d87257524a82b4a189fdd1072b83fdfe1f7add89ba9d1c601",
+    "beforeBytes": 941,
+    "afterBytes": 1633,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants de promesse.md": {
+    "sha256": "7cdbdba8aaaaa3e090d38d8bef638f7eaf3fafb065357f3bcf00c09117d438e3",
+    "beforeBytes": 912,
+    "afterBytes": 1611,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants familiaux.md": {
+    "sha256": "c158461ecf49b6ec671705bbdf78322898fa02eb01674aa1d978a3a55b497c35",
+    "beforeBytes": 907,
+    "afterBytes": 1603,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants gardiens.md": {
+    "sha256": "1d3fc7228068113ce1bb975e15285baf1a4acc2dfd3fab75e39ea8fd79d6aefd",
+    "beforeBytes": 922,
+    "afterBytes": 1606,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants légionnaires.md": {
+    "sha256": "8a0ed88a49ad762312c23df21e26ea41934bb28516915b0a3a49ae6c35743737",
+    "beforeBytes": 955,
+    "afterBytes": 1670,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants nécromantiques.md": {
+    "sha256": "91888efefac34409015ffd8889111aeac6fc8abc135245640ab225b3ca177f6c",
+    "beforeBytes": 936,
+    "afterBytes": 1634,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants sacrifiés.md": {
+    "sha256": "a3550c8c99f4233ecd34a418a98c5e03fb50c8d4f596e07601aa641e9b852bb3",
+    "beforeBytes": 923,
+    "afterBytes": 1574,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants sans visage.md": {
+    "sha256": "f69e17be2431c59a5c61439609985d652733b5dc9b9abc4586453ffb0ea7fee9",
+    "beforeBytes": 931,
+    "afterBytes": 1651,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants traqueurs.md": {
+    "sha256": "c1fd477a6ae4e57be156543327a6ad5c3f2d0403427176ff179cd9a6036b8dec",
+    "beforeBytes": 925,
+    "afterBytes": 1593,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants.md": {
+    "sha256": "949515611ae0decbabc7cca81ae56c1bdb344bdcad77fa7fca7550884ea3d5f9",
+    "beforeBytes": 1605,
+    "afterBytes": 3766,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/03 — Feux-follets/Feux-follets ordinaires.md": {
+    "sha256": "719ce90c4af7c21a1f49c975b495eb4678eda7a574729cbae0d9c6af3c8155b1",
+    "beforeBytes": 813,
+    "afterBytes": 1514,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/03 — Feux-follets/Feux-follets.md": {
+    "sha256": "36e5bd2bb3502d80c3b222dd373b4336a50762917c01c59c884bce676c7ac058",
+    "beforeBytes": 984,
+    "afterBytes": 2903,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/03 — Feux-follets/Guides funéraires.md": {
+    "sha256": "4e6660af32a4f464b3042d14b08e68f0d940864e1c395b8e3d402c22e2975d81",
+    "beforeBytes": 830,
+    "afterBytes": 1473,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/03 — Feux-follets/Lanternes des marais.md": {
+    "sha256": "8d4faf84dd9adca265595de9592a98416ce962693941d50e27fb6e39377ae342",
+    "beforeBytes": 838,
+    "afterBytes": 1509,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/03 — Feux-follets/Lueurs trompeuses.md": {
+    "sha256": "88802d82c14f5807537a65f022c081c4e3a117dab3af7b295279d1685bc56ea0",
+    "beforeBytes": 847,
+    "afterBytes": 1492,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/03 — Feux-follets/Mange-lumière.md": {
+    "sha256": "1c5b965fd6177676d098e923c6fbafd84f33cbf351962834054006dc1d051916",
+    "beforeBytes": 841,
+    "afterBytes": 1510,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Sangs-vides — Vampires ratés.md": {
+    "sha256": "6ece840a88178ea8dde57d0ea5797c8653e07a427da6df77b61451b44c887c49",
+    "beforeBytes": 1372,
+    "afterBytes": 2194,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Striges — Vampires d’énergie vitale.md": {
+    "sha256": "b93c157bab130a036c78179066d2fdaf0f9a4e5c567b2a0d512715b6a6c5e16c",
+    "beforeBytes": 1385,
+    "afterBytes": 2242,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires abstinents.md": {
+    "sha256": "71c98ab5ab42d8bb562afeab49fa566302c67c6115cdcef9a8c9ddebff53d29e",
+    "beforeBytes": 1371,
+    "afterBytes": 2142,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires anciens.md": {
+    "sha256": "6047db72622783d8d162b75a530c2046b58bbca2caefdb11c87e021bdd9e0835",
+    "beforeBytes": 1370,
+    "afterBytes": 2181,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires cendrés.md": {
+    "sha256": "f3c6ceb3159cca00fd9860eed24d38e32864073a813a070456a8091482c3c8dd",
+    "beforeBytes": 1345,
+    "afterBytes": 2132,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires de fosse.md": {
+    "sha256": "5e7252209661c367e71c350f0fd3bccc14247b2da892e0726eb651bd8f66e0dd",
+    "beforeBytes": 1331,
+    "afterBytes": 2116,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires de nuit blanche.md": {
+    "sha256": "595786f97d0dd09b3d92ddd1ba48e7e2ff5cd38f18130fdabdd8f54c971f38e7",
+    "beforeBytes": 1342,
+    "afterBytes": 2102,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires de peste.md": {
+    "sha256": "3f21118c0224bf7938c3b81b07a6c011d4a3015631fb87747c8cab3f17dd00ef",
+    "beforeBytes": 1337,
+    "afterBytes": 2132,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires de ruche.md": {
+    "sha256": "eb89158be9bf1b4cc79704d80bfe29d07f11f3080fda601e1a02b83e51032e8a",
+    "beforeBytes": 1335,
+    "afterBytes": 2101,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires de sang rouge.md": {
+    "sha256": "ade87db6d3d67477bdc232fe273051e647ad08e9ecbe8b8b1ca763c5a0237a0f",
+    "beforeBytes": 1330,
+    "afterBytes": 2149,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires nobles.md": {
+    "sha256": "25fc2f70a3dc90e354fd3124329a907f83c5e103fcf628140b9c2348467eeff7",
+    "beforeBytes": 1367,
+    "afterBytes": 2205,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires solitaires.md": {
+    "sha256": "ce29897e4477396e494499b03c35b17d9af27f1cbaef0d56bb45154ebd755307",
+    "beforeBytes": 1363,
+    "afterBytes": 2141,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/02 — Loups-garous/Loups-garous blancs.md": {
+    "sha256": "fcf4f53e46b5e28675a524becd44a3666618e897c129dc63d161e78f2ac5edc6",
+    "beforeBytes": 1334,
+    "afterBytes": 2113,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/02 — Loups-garous/Loups-garous de guerre.md": {
+    "sha256": "f3a59b070a619233392405edbe360cbc22498938abe544aee846cb9b1a234418",
+    "beforeBytes": 1366,
+    "afterBytes": 2217,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/02 — Loups-garous/Loups-garous héréditaires.md": {
+    "sha256": "0e2809deb81c7ba9fc4e5e3f9d58a778e2eebb16a4df6491ac97f1d36cbf602b",
+    "beforeBytes": 1368,
+    "afterBytes": 2190,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/02 — Loups-garous/Loups-garous lunaires.md": {
+    "sha256": "1f29242edb9c90b2cc958c0915b1d70d59f15b95ba2a90a7944a5f88cb8d3bc7",
+    "beforeBytes": 1388,
+    "afterBytes": 2178,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/02 — Loups-garous/Loups-garous mordus.md": {
+    "sha256": "c035071c389b76a9be1459e2abdf542d71df63c9a814d67d318d81415b61a43a",
+    "beforeBytes": 1372,
+    "afterBytes": 2193,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/02 — Loups-garous/Loups-garous noirs.md": {
+    "sha256": "97a47483059b00389bd680e69224344f116d4a853b6b9fca25e26402e10753f0",
+    "beforeBytes": 1347,
+    "afterBytes": 2146,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/02 — Loups-garous/Loups-garous royaux.md": {
+    "sha256": "75cb4e633949ea0c034ea2798916e4b009297adae80566623c82390725d1e9e8",
+    "beforeBytes": 1387,
+    "afterBytes": 2139,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/02 — Loups-garous/Rugarus.md": {
+    "sha256": "29a8fb78bee6ecc32ad3bf10b0ca5496afa61f53766fbd3a351beaf982b517ee",
+    "beforeBytes": 1400,
+    "afterBytes": 2207,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/03 — Ours-garous/Ours-garous berserkers.md": {
+    "sha256": "110f8d4083745ffe32d92cf1dbe1f11c65c5740d88ff8709732ebe650d51f23f",
+    "beforeBytes": 1334,
+    "afterBytes": 2109,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/03 — Ours-garous/Ours-garous blancs.md": {
+    "sha256": "9c63c806c6088177c26f872b33c927ae55e8cff7d551415839d0f40a879cd7ca",
+    "beforeBytes": 1316,
+    "afterBytes": 2098,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/03 — Ours-garous/Ours-garous bruns.md": {
+    "sha256": "4eefe8c9c7359c322c0f2386d5a049939e57dd5086a5ee5b34a6303ad93d8cdb",
+    "beforeBytes": 1268,
+    "afterBytes": 2036,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/03 — Ours-garous/Ours-garous gardiens.md": {
+    "sha256": "9977cf3e5dae1679f31088d07b445fa44790c5ce31b0022350bd2b9e88ebc203",
+    "beforeBytes": 1336,
+    "afterBytes": 2069,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/03 — Ours-garous/Ours-garous montagnards.md": {
+    "sha256": "1328418d39f2601ae4c9b0b23f146b4c0df1fc00ebd536cd8c6792ec45e3a8bd",
+    "beforeBytes": 1309,
+    "afterBytes": 2058,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/04 — Hyènes-garous/Hyènes-garous charognardes.md": {
+    "sha256": "4af8f88a055b0554299ef28bddd65e7ab0a72bed9597f1f53e09f769c82f6947",
+    "beforeBytes": 1296,
+    "afterBytes": 2115,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/04 — Hyènes-garous/Hyènes-garous de charnier.md": {
+    "sha256": "b25b73cef7aa227a64905030476081a562434cd242840c15083c5e283ec82477",
+    "beforeBytes": 1306,
+    "afterBytes": 2082,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/04 — Hyènes-garous/Hyènes-garous de meute.md": {
+    "sha256": "a5b7a819b4793163ff82749d87dd71629f844886feb68913f3afbc514c877312",
+    "beforeBytes": 1280,
+    "afterBytes": 2029,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/04 — Hyènes-garous/Hyènes-garous rieuses.md": {
+    "sha256": "47a6820719f60667ad07bc50e938afc68dba49f61c28cca462bde07b87404181",
+    "beforeBytes": 1295,
+    "afterBytes": 2025,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/04 — Hyènes-garous/Hyènes-garous tachetées.md": {
+    "sha256": "120a67f1e86e689418cc17528c502d058cfbc1acc604c39e4270d8de2c52d5b2",
+    "beforeBytes": 1240,
+    "afterBytes": 1976,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/05 — Jaguars-garous/Jaguars-garous de ruine.md": {
+    "sha256": "49803945fc66d53b1b609b620cd25626a4cf2a7d07adf6de294feeb0dd9b7c1f",
+    "beforeBytes": 1303,
+    "afterBytes": 2041,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/05 — Jaguars-garous/Jaguars-garous forestiers.md": {
+    "sha256": "7d0a5cd646031309fcb625157f2c62e67677e6458750733ddd1a4259f630ab60",
+    "beforeBytes": 1263,
+    "afterBytes": 2024,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/05 — Jaguars-garous/Jaguars-garous nocturnes.md": {
+    "sha256": "f19f891571206f43120c43e40fd35846ac076b34b4d4cc84c72ac74ba14ad7a9",
+    "beforeBytes": 1250,
+    "afterBytes": 1988,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/05 — Jaguars-garous/Jaguars-garous noirs.md": {
+    "sha256": "469d46b323dc48e2e4ee7445140c14b8c94b0f4d33af5e415b4b872f45303db9",
+    "beforeBytes": 1305,
+    "afterBytes": 2058,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/05 — Jaguars-garous/Jaguars-garous royaux.md": {
+    "sha256": "f3f3fccc2673f7f4d97e26e31085c7cc4568181bdbfe5db426e9369bfbb10b3c",
+    "beforeBytes": 1288,
+    "afterBytes": 2023,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/06 — Lions-garous/Lions-garous crépusculaires.md": {
+    "sha256": "2359b785468a6bc91df48750c7ca63a2f812ad4b311140f897270126ded0f5eb",
+    "beforeBytes": 1235,
+    "afterBytes": 1980,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/06 — Lions-garous/Lions-garous de guerre.md": {
+    "sha256": "891a856663bca4914b3aa4826a55b948337e09578a7961662ab410ba64db963c",
+    "beforeBytes": 1206,
+    "afterBytes": 1928,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/06 — Lions-garous/Lions-garous des steppes.md": {
+    "sha256": "300c89948f8e0ad1d75311e834954a0bc9857e811f9e69ce99f32180e6fe990e",
+    "beforeBytes": 1223,
+    "afterBytes": 2001,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/06 — Lions-garous/Lions-garous royaux.md": {
+    "sha256": "fef148d0720c80ff879cce3619d87fd4736cca69c9796f4bd7065eda46009f2b",
+    "beforeBytes": 1211,
+    "afterBytes": 1976,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/07 — Coyotes-garous/Coyotes-garous des canyons.md": {
+    "sha256": "c5cccf62b526924e760973f0b590a19b13190d62f583136f679d4a5d81ff634f",
+    "beforeBytes": 1250,
+    "afterBytes": 1990,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/07 — Coyotes-garous/Coyotes-garous errants.md": {
+    "sha256": "365203de562a636ab80a2b536c1c5d0824ff4fbcec0c116361ee3f8ed0e5113f",
+    "beforeBytes": 1258,
+    "afterBytes": 1988,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/07 — Coyotes-garous/Coyotes-garous nocturnes.md": {
+    "sha256": "607a53a695d4a1f806c94da55cef938284e56f689bea864ea0588f8549975ddc",
+    "beforeBytes": 1305,
+    "afterBytes": 2007,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/07 — Coyotes-garous/Coyotes-garous solitaires.md": {
+    "sha256": "164aea4fc3ae95fbd172a3f4b96201d4a5c1c306fe5fadb8b8c6cce8719725c9",
+    "beforeBytes": 1307,
+    "afterBytes": 2028,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/08 — Tigres-garous/Tigres-garous blancs.md": {
+    "sha256": "c2ac8f4776713058963e5533dec25b17784cadd83c1dbf64918b6baf8046bc55",
+    "beforeBytes": 1251,
+    "afterBytes": 1997,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/08 — Tigres-garous/Tigres-garous des jungles.md": {
+    "sha256": "39d4574874dfd41b5f19b2eab52fe30ac1bb4aa43afcfe6b577ba6d4f15714ab",
+    "beforeBytes": 1228,
+    "afterBytes": 1917,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/08 — Tigres-garous/Tigres-garous impériaux.md": {
+    "sha256": "4219c8f4eff82b78a5292a711f1b3c8c91e193f36a0af359e0cbc86ee447792b",
+    "beforeBytes": 1235,
+    "afterBytes": 1988,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/08 — Tigres-garous/Tigres-garous rayés.md": {
+    "sha256": "aeb93d919d6154bd33b371c32a0aa1504833c1f8863fb656fa3d426188a1fd1e",
+    "beforeBytes": 1221,
+    "afterBytes": 1942,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/09 — Sangliers-garous/Sangliers-garous cuirassés.md": {
+    "sha256": "b5f324804ddf09fd70161c1b1370c9e7db5b1d09a1b64362e66356b0c0088f31",
+    "beforeBytes": 1242,
+    "afterBytes": 1967,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/09 — Sangliers-garous/Sangliers-garous de charge.md": {
+    "sha256": "d08a113b543f94bdf13bcbc911190bcf1bd9cb0c4b8e77c09f0caa65d871768c",
+    "beforeBytes": 1223,
+    "afterBytes": 1929,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/09 — Sangliers-garous/Sangliers-garous forestiers.md": {
+    "sha256": "d16b883406b823dbe35268e4f7698a8c59bf423ab496e8ca615d8afb428fc57f",
+    "beforeBytes": 1219,
+    "afterBytes": 1912,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/09 — Sangliers-garous/Sangliers-garous fouisseurs.md": {
+    "sha256": "db135413823fbbc236a261a1666bf3b8cf0327584d30192a80798fe0c3d3647a",
+    "beforeBytes": 1280,
+    "afterBytes": 2006,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/10 — Crocodiles-garous/Crocodiles-garous albinos.md": {
+    "sha256": "d5dc7d717e5693ceb653cbeac2bc377122971b85b638a2a3b3081468ea16038f",
+    "beforeBytes": 1288,
+    "afterBytes": 2045,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/10 — Crocodiles-garous/Crocodiles-garous anciens.md": {
+    "sha256": "5bda0056de016e78ee350e6a90965f34488bba7fa9bbb04ff81179abadfd5378",
+    "beforeBytes": 1255,
+    "afterBytes": 2015,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/10 — Crocodiles-garous/Crocodiles-garous des fleuves.md": {
+    "sha256": "0542efb2d5f7dda7d473f690efcb6bfc5004bb1ca43b97c0227e7fe004b64888",
+    "beforeBytes": 1256,
+    "afterBytes": 2003,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/10 — Crocodiles-garous/Crocodiles-garous des marais.md": {
+    "sha256": "1c43d04e8af7820dbefdc3d00ab8999da631ab977fa7b36e49275f84f8530684",
+    "beforeBytes": 1260,
+    "afterBytes": 1973,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/11 — Goules/Goules blafardes.md": {
+    "sha256": "7482588e8bd5b9cc037a5d5347c48b410f287b0660049115c99d986e334e4f74",
+    "beforeBytes": 1236,
+    "afterBytes": 1954,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/11 — Goules/Goules de charnier.md": {
+    "sha256": "af2ff9047959eb3713f7c6f22d3b77a5b1a45746edbff3a0a161872b6a3d3bb5",
+    "beforeBytes": 1276,
+    "afterBytes": 1965,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/11 — Goules/Goules de cimetière.md": {
+    "sha256": "7113a40416ff22227cb7c5ded438b1307f510c205a8d749bd5d0d2a3e2d8cf13",
+    "beforeBytes": 1276,
+    "afterBytes": 2009,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/11 — Goules/Goules de crypte.md": {
+    "sha256": "adf5e572bff9b8172a5765556def2fb2056b6c676c6b11fae44624fb56af704b",
+    "beforeBytes": 1246,
+    "afterBytes": 1980,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/11 — Goules/Goules fouisseuses.md": {
+    "sha256": "8fce5f2725e567b9109716dd26fbcb156e8b6e8d9df26fdc4da49eaafca4bb20",
+    "beforeBytes": 1250,
+    "afterBytes": 1995,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/11 — Goules/Goules nobles.md": {
+    "sha256": "0d282f5ca6d990f6db7756c45449342684d2b541cf06854acdc0c42ff54e7552",
+    "beforeBytes": 1278,
+    "afterBytes": 2031,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/12 — Wendigos/Dévoreurs des Pins.md": {
+    "sha256": "9c40aa032b06d3533db6fd00e9b689331c5f2e151215c425b7f9111436454428",
+    "beforeBytes": 1225,
+    "afterBytes": 1943,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/12 — Wendigos/Wendigos anciens.md": {
+    "sha256": "50e44594a6ff8f2e22139a75f53c407cbef541838140d3ea74b7f1547ed5529d",
+    "beforeBytes": 1253,
+    "afterBytes": 1973,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/12 — Wendigos/Wendigos blancs.md": {
+    "sha256": "7f55255772b54948841ef0bffb6cd5eb979f1a53626123172d1943e1ea2f1cbe",
+    "beforeBytes": 1195,
+    "afterBytes": 1928,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/12 — Wendigos/Wendigos faméliques.md": {
+    "sha256": "7bdde2cf3490ce4b1d7cedef77bca5c79a34622c00de54931d9981aeedd33bd8",
+    "beforeBytes": 1229,
+    "afterBytes": 1958,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/12 — Wendigos/Wendigos géants.md": {
+    "sha256": "44523e1b407b1be91e152a69b64d58b8323193b4d204d5a6c9c506959c0ca944",
+    "beforeBytes": 1247,
+    "afterBytes": 2026,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/13 — Métamorphes/Change-peaux.md": {
+    "sha256": "9809d251f95c303490c8d34529a41fca79441c87542e630dfaaacea9b1ba5d00",
+    "beforeBytes": 1276,
+    "afterBytes": 2037,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/13 — Métamorphes/Imitateurs.md": {
+    "sha256": "1da8bc47d790ad43ffe49a6e1bdb19cd47098e7c2dfef2a041e8c6a78fe14496",
+    "beforeBytes": 1292,
+    "afterBytes": 2037,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/13 — Métamorphes/Métamorphes parfaits.md": {
+    "sha256": "d16a4a6dfbf79f07b0fdd2865b85461aa06314788e504b07d15212da4591aa4d",
+    "beforeBytes": 1340,
+    "afterBytes": 2106,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/13 — Métamorphes/Miroirs de chair.md": {
+    "sha256": "e60b4e42e117bbea71bd3938ddb6a1895324feea1ec8772ca22ad4d1bbac9814",
+    "beforeBytes": 1304,
+    "afterBytes": 2040,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/13 — Métamorphes/Sans-visage.md": {
+    "sha256": "9d069a7b25e1fdb920db9dd446f79c8a184479cf335acd2869f101078ff886b7",
+    "beforeBytes": 1294,
+    "afterBytes": 2021,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/13 — Métamorphes/Voleurs d’identité.md": {
+    "sha256": "888dfee75ef8133cfe3a6875b4874ba8bc3a7e9902459984be575e2f50cb373d",
+    "beforeBytes": 1327,
+    "afterBytes": 2115,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Réceptacles d’esprits ancestraux.md": {
+    "sha256": "2e3c907d751106a7bc6fd35719e0a2f5c45206ab9de9d18b9ee64a7594f8ad6c",
+    "beforeBytes": 1277,
+    "afterBytes": 2003,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Réceptacles d’esprits animaux.md": {
+    "sha256": "48e6fe1a371a2b01a84a826a476ca57bf90076694574241c85020573298606e1",
+    "beforeBytes": 1284,
+    "afterBytes": 2028,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Réceptacles d’esprits de feu.md": {
+    "sha256": "7c06ca6735b711eef2bc2af3707556be339bff01a69ae5fca61219a56814560f",
+    "beforeBytes": 1287,
+    "afterBytes": 2040,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Réceptacles d’esprits de tempête.md": {
+    "sha256": "e24dbecea20c9368cc866e049546a46798b170ab60a2eae3104f67d7ae4ee8e7",
+    "beforeBytes": 1263,
+    "afterBytes": 1989,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Réceptacles d’esprits protecteurs.md": {
+    "sha256": "8b778ea0526cf3b3b0b403cbdd459ae461807d56b1c5cae853c41023ec98eb78",
+    "beforeBytes": 1262,
+    "afterBytes": 1991,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Réceptacles d’esprits trompeurs.md": {
+    "sha256": "d8449bfd5a3f1664443b2294a58e918ea69b849829333b6e8c7320ae2e2aab42",
+    "beforeBytes": 1281,
+    "afterBytes": 2015,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/17 — Lamies/Lamies des ruines.md": {
+    "sha256": "658b0f18fc2e8e9e469c896da083652c54e14eb923bf5eec859c42c5a5cf1504",
+    "beforeBytes": 1153,
+    "afterBytes": 1857,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/17 — Lamies/Lamies du désert.md": {
+    "sha256": "10ac1bf1e180f33f167414799a73781bb46c4ef93d749a52659781ce8129ac21",
+    "beforeBytes": 1121,
+    "afterBytes": 1858,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/17 — Lamies/Lamies ophidiennes.md": {
+    "sha256": "62aac04a6fd7b398cd89d56b70d1c8fe6303d51d350b2e5be9a7f32b7266c95a",
+    "beforeBytes": 1139,
+    "afterBytes": 1882,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/17 — Lamies/Lamies royales.md": {
+    "sha256": "473595d38d432b599795b1d0b150eb24b0d99bb55e86279552ee2161b767c932",
+    "beforeBytes": 1136,
+    "afterBytes": 1850,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/18 — Sirènes/Sirènes abyssales.md": {
+    "sha256": "ef3ae6662a9e95698fc05fbafd5fbdf22e22b6c032bcb1e513bae51aef68d4e6",
+    "beforeBytes": 1191,
+    "afterBytes": 1897,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/18 — Sirènes/Sirènes de tempête.md": {
+    "sha256": "1d3ccaa82f866361a847b042f53f40d534bc01d7a8cbb5743670ae93e6621c91",
+    "beforeBytes": 1224,
+    "afterBytes": 1951,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/18 — Sirènes/Sirènes fluviales.md": {
+    "sha256": "fcf95142925e084d4d54c8358bc81b7ee8294c95fbf4835bdace0f4cf1b64fa7",
+    "beforeBytes": 1182,
+    "afterBytes": 1916,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/18 — Sirènes/Sirènes marines.md": {
+    "sha256": "6b3d1536f8d02ac7c02d0fdad8ca6a078cd4f5e3c7e7b64b7573d4411b67febc",
+    "beforeBytes": 1198,
+    "afterBytes": 1918,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/18 — Sirènes/Sirènes noires.md": {
+    "sha256": "4f64333ba47c1b19e4be236f0b376772bfd6ef410e362af492b4a1d7ed476394",
+    "beforeBytes": 1201,
+    "afterBytes": 1950,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/19 — Girtablilus/Girtablilus de porte.md": {
+    "sha256": "f7a00eaff1c63adf2844bd9deb7878b8774d95e98d0c88a666a41e41745c165d",
+    "beforeBytes": 1207,
+    "afterBytes": 1931,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/19 — Girtablilus/Girtablilus du désert.md": {
+    "sha256": "1324f91ed3bcfa36deb6b7ce4745324a8e3b80de38ae25c171276a6881ec88db",
+    "beforeBytes": 1166,
+    "afterBytes": 1906,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/19 — Girtablilus/Girtablilus noirs.md": {
+    "sha256": "877d21dd8a4758df6de8edbab3e19c2c543e38bb70418f407af31ae49d510048",
+    "beforeBytes": 1165,
+    "afterBytes": 1906,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/19 — Girtablilus/Girtablilus royaux.md": {
+    "sha256": "4798603214e0ef044779ea3edc9642a0a84eb607c5e783491545bc44484b0fc7",
+    "beforeBytes": 1170,
+    "afterBytes": 1926,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/19 — Girtablilus/Girtablilus sentinelles.md": {
+    "sha256": "8bfe6513589c5249f50a9ca1ef9bd1d6ef41496f3ee1306e525c8b4cb4b9ee0e",
+    "beforeBytes": 1166,
+    "afterBytes": 1904,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/02 — Archidémons/Archidémons.md": {
+    "sha256": "d5eace453a340dc93f5d0fa5a3d244f55a3a58f4555d409d2d1e68c724ef55f9",
+    "beforeBytes": 924,
+    "afterBytes": 1871,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/03 — Démons majeurs/Démons majeurs.md": {
+    "sha256": "132d337fd37026ae78996abb7821f3036053a0bd9b7d447d7705ad9fd7bbb98f",
+    "beforeBytes": 878,
+    "afterBytes": 1880,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/04 — Tentateurs/Tentateurs.md": {
+    "sha256": "a7c0cf9c3862ae1f020097464c6b23e1dc65b2196e3cceec19f08ba09ec8c939",
+    "beforeBytes": 926,
+    "afterBytes": 1875,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/05 — Possesseurs/Possesseurs.md": {
+    "sha256": "d68b91df417cc8fdc43c56330c4c74664bf542a203952ac2fd1af6c56e625bd2",
+    "beforeBytes": 877,
+    "afterBytes": 1888,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/06 — Dévoreurs d’âmes/Dévoreurs d’âmes.md": {
+    "sha256": "cc67ac3f33ff21d527817671b1d901c5a021e415a34f8a75e1e230a1ffae9341",
+    "beforeBytes": 909,
+    "afterBytes": 1861,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/07 — Bouchers infernaux/Bouchers infernaux.md": {
+    "sha256": "3020766b8936e55f599566bdd16659d298c2768299247d39a84b904c4f8c8b92",
+    "beforeBytes": 874,
+    "afterBytes": 1846,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/08 — Incubes et Succubes/Incubes et Succubes.md": {
+    "sha256": "a062dfae67a44da3cd8ff58b7b8a0e130b5e7e9755fe71b4b80a3ac62d9b747d",
+    "beforeBytes": 980,
+    "afterBytes": 1969,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/09 — Démons guerriers/Démons guerriers.md": {
+    "sha256": "60614775a68ebf3d66c53032bab6e392ddc8d9e6d9481763a0a871a703f5cf92",
+    "beforeBytes": 817,
+    "afterBytes": 1739,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/10 — Démons mineurs/Démons mineurs.md": {
+    "sha256": "09857b526d48cc57d41ac4c1230585c0a3af460d2312093e59c083aa385c9c2a",
+    "beforeBytes": 842,
+    "afterBytes": 1761,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/11 — Larves infernales/Larves infernales.md": {
+    "sha256": "effa369293e3d40ff79660b4cc36bb79e0eff6dfa1ae5a510abec63fe9ad2491",
+    "beforeBytes": 860,
+    "afterBytes": 1850,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/01 — Messagers/Messagers.md": {
+    "sha256": "8ade625b94112a2bc5f818d211bb522b9ebb85bff7d501b7812f49d73159ce10",
+    "beforeBytes": 921,
+    "afterBytes": 1905,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/02 — Lieurs/Lieurs.md": {
+    "sha256": "cdfcae882541d6374e35a99f43b6e21b0e1145b2e176ae11775fdbffff344e15",
+    "beforeBytes": 905,
+    "afterBytes": 1898,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/03 — Scribes/Scribes.md": {
+    "sha256": "439526a69ff16ff49b6a6d59d9f3248416c167d514df45cacbc5eca558e8d9b3",
+    "beforeBytes": 874,
+    "afterBytes": 1886,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/04 — Gardiens mineurs/Gardiens mineurs.md": {
+    "sha256": "6efdc438d8126ebe9d9a554f706940402fb95aab776d4abf2b25eee37cb0327c",
+    "beforeBytes": 874,
+    "afterBytes": 1852,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/05 — Veilleurs/Veilleurs.md": {
+    "sha256": "a1c942348bed180c4761dc0d3bc99393530a91979be894b87a4b0aafddb7e6f1",
+    "beforeBytes": 893,
+    "afterBytes": 1782,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/06 — Miséricordieux/Miséricordieux.md": {
+    "sha256": "4f13718961a7eddd4e8a2eb6a1ba3878687f350b45ced47641c8fc3cd5e312e1",
+    "beforeBytes": 896,
+    "afterBytes": 1830,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/07 — Puissances/Puissances.md": {
+    "sha256": "63be53fba1e19b2fd710ece06ed396b05e908152e848aa5b8a7abf6bc8a0b3d4",
+    "beforeBytes": 878,
+    "afterBytes": 1882,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/08 — Vertus/Vertus.md": {
+    "sha256": "d90262b3e2650869f28f4d6659a34e58c8071fa2ec6d571d8e8181c2ab4e8e37",
+    "beforeBytes": 902,
+    "afterBytes": 1781,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/09 — Principats/Principats.md": {
+    "sha256": "b324fb1607e78db54542cb7059e08bac66611498e207a015a98fbb7f660290b6",
+    "beforeBytes": 889,
+    "afterBytes": 1816,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/10 — Dominations/Dominations.md": {
+    "sha256": "569e4f74e6b0af875a50e1627e43222dc03b576fdc8b09d02fdada76f4545724",
+    "beforeBytes": 898,
+    "afterBytes": 1723,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/11 — Chérubins du Seuil/Chérubins du Seuil.md": {
+    "sha256": "5335ad0fc8097426f412890b0116b99be59a802c0d03ac08e0353c4191e2e8cb",
+    "beforeBytes": 913,
+    "afterBytes": 1826,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/12 — Trônes Vivants/Trônes Vivants.md": {
+    "sha256": "9641d93c5776ea214e3ff8f41d60bf9f9b3a44d8a240348b26d2f8239a7eb482",
+    "beforeBytes": 941,
+    "afterBytes": 1928,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/13 — Ardents/Ardents.md": {
+    "sha256": "e63a3341b128983336248a295f934b8c65de4821ab8195acd26e748c511c5c13",
+    "beforeBytes": 879,
+    "afterBytes": 1831,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/14 — Porteurs du Trône/Porteurs du Trône.md": {
+    "sha256": "9a32c342fe45e21e087ae045a7e214a762483dfa9eb9f615ed540acce1868224",
+    "beforeBytes": 934,
+    "afterBytes": 1827,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/15 — Archontes/Archontes.md": {
+    "sha256": "53653600320ce5a3055c28be4c339f1ac7822edb6f599b7993dfe8cfd6a8add1",
+    "beforeBytes": 926,
+    "afterBytes": 1907,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Damaros.md": {
+    "sha256": "7f60c9afce41082ec303f1f09d5a122a86e6d65aa3a98e8f99333f9ac628161f",
+    "beforeBytes": 2282,
+    "afterBytes": 3578,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Elyssia.md": {
+    "sha256": "8fd231b5a84cb0d8a1a7d4c7a0614b08668ac44a5c455d33cc249c56ae715cfc",
+    "beforeBytes": 2299,
+    "afterBytes": 3611,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Gaelia.md": {
+    "sha256": "e5874861a2d121110f3a4f8a4b9cf9c7abc806ada391fbcd988efe337b580b9c",
+    "beforeBytes": 2297,
+    "afterBytes": 3628,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Helior.md": {
+    "sha256": "51cbb12f6aaecb4bde0fec4d9e0dcb924bb91a3fd0cf6714eac9aa73a59b817a",
+    "beforeBytes": 2315,
+    "afterBytes": 3627,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Ilyros.md": {
+    "sha256": "deb7ebddf522a190dd602b8915ae6b74b5e8c7d058c0717c1b963900ee4598ff",
+    "beforeBytes": 2304,
+    "afterBytes": 3613,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Kasmera.md": {
+    "sha256": "b2256a85278723a0da5910bf775e411bd047e9ce8d089cd8ad36cbbf7fe6d144",
+    "beforeBytes": 2298,
+    "afterBytes": 3591,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Myriana.md": {
+    "sha256": "1b8f9f2875a18324ed49989d648f4699f8c93c4c248db67738a9a32933f03aa7",
+    "beforeBytes": 2289,
+    "afterBytes": 3616,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Nymera.md": {
+    "sha256": "b325da9c5529d9111cbf431d3e602bace491c6e66f7c3634df5cf05e4511d643",
+    "beforeBytes": 2312,
+    "afterBytes": 3598,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Oryon.md": {
+    "sha256": "8ba6d184f0197accc6762c461d93496f8ad97c8055afa798dbc12f1bced87723",
+    "beforeBytes": 2359,
+    "afterBytes": 3704,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Phaeron.md": {
+    "sha256": "e6857643748ae82a27e08365ed0d4aa7d824be751c9f54d0603f7df52f0118fd",
+    "beforeBytes": 2324,
+    "afterBytes": 3621,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Thalerya.md": {
+    "sha256": "44526f32f4d15e142a60c444ede86b5506d319e607e93a5d010a03c41ee9292e",
+    "beforeBytes": 2318,
+    "afterBytes": 3648,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Therak.md": {
+    "sha256": "e9bf458a4ecdc14787aea028125747df2f411d81e162d30d906c823a058fa579",
+    "beforeBytes": 2309,
+    "afterBytes": 3609,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Varkéon.md": {
+    "sha256": "56d9cb4dc16dd3d6c70051c3afe1ce7e2ea1589cb5ba1fc38d6880ca48e7d670",
+    "beforeBytes": 2311,
+    "afterBytes": 3601,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Astridra.md": {
+    "sha256": "0ae36ee1b2978750931e71d1144074518936cdbe228e4fa132b0182ba4e0bd0e",
+    "beforeBytes": 2309,
+    "afterBytes": 3609,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Brannar.md": {
+    "sha256": "121eff6c6b6a14828aa3952fbefa5fb7ebce69bc0e4d89823a21f0287ff61228",
+    "beforeBytes": 2294,
+    "afterBytes": 3590,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Eydra.md": {
+    "sha256": "39e94773634b1345e25251c8d43ee4e0d7962a7d7347289df5f68b8649ec83ac",
+    "beforeBytes": 2310,
+    "afterBytes": 3579,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Fjornar.md": {
+    "sha256": "557c67b9c7fd8f1c69364cc7150cd209fe60a33f0d955d03d8002b439febe129",
+    "beforeBytes": 2307,
+    "afterBytes": 3617,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Hroldar.md": {
+    "sha256": "e9012a583ce4bae249ca9fd94ed8a581eb0ecc4b43b721bca1da83f13e288a4b",
+    "beforeBytes": 2300,
+    "afterBytes": 3575,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Kaelna.md": {
+    "sha256": "f39cb585474912444da1b7831d7f0174a0c820dafdf6c9c04bb635a7d69b6cb4",
+    "beforeBytes": 2285,
+    "afterBytes": 3555,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Keldrun.md": {
+    "sha256": "a554c2770134fd3d5f2bf45495b9cdc441cce3abe78a83132511b0dd5e5b9f98",
+    "beforeBytes": 2314,
+    "afterBytes": 3575,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Mordren.md": {
+    "sha256": "25684d7c4f198820b688708ccaecc35a8c44687ad05a07a52326a1219f503a42",
+    "beforeBytes": 2294,
+    "afterBytes": 3578,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Nyr.md": {
+    "sha256": "580aed54ab7c39e153230e06dba8f39487d4b2430b41afb18cb28effb2df0d17",
+    "beforeBytes": 2267,
+    "afterBytes": 3541,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Solveigra.md": {
+    "sha256": "784b7b009a509a3cc3b1361ea666883fb91633622820babbdfb66e30a1c2b8a0",
+    "beforeBytes": 2346,
+    "afterBytes": 3645,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Svara.md": {
+    "sha256": "355fe0ac2dd6749a255191c8831ff4c3f4058d32af6540a46147a49bda154a01",
+    "beforeBytes": 2294,
+    "afterBytes": 3548,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Vargan.md": {
+    "sha256": "60deca9b3ee55e9d9075c03530b04b6efe125f35e56d320c47c466d13803653a",
+    "beforeBytes": 2392,
+    "afterBytes": 3710,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Yrsa.md": {
+    "sha256": "05dec2873ace58c34e917b1044c9ece529ce7d67e8b1eb969076db50e35e5bc8",
+    "beforeBytes": 2289,
+    "afterBytes": 3566,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Akar-Re.md": {
+    "sha256": "2287cba4f48f242d11b621ff55b9a5982e9dfec30ee1b54fe66ac0d8e81ce94f",
+    "beforeBytes": 2372,
+    "afterBytes": 3654,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Anukar.md": {
+    "sha256": "3a8bf137de321467132d2858a49a4442197a54d0e036b9fab0e42b5002abef29",
+    "beforeBytes": 2316,
+    "afterBytes": 3611,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Bastira.md": {
+    "sha256": "41d0cfaeefe21deb588b88dfe4469fb1f3c4ecf7ebe9e498c75e40080c5ae8b4",
+    "beforeBytes": 2295,
+    "afterBytes": 3572,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Horan.md": {
+    "sha256": "aacae745c2fdbb157748e1174a740c73f8d75cd79ebbe371bd51ba43928c6916",
+    "beforeBytes": 2302,
+    "afterBytes": 3578,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Ishara.md": {
+    "sha256": "0e65d8e835a1eae2c166fc4451661f82be8c52accaf0528be1b102bbd43d1f1b",
+    "beforeBytes": 2287,
+    "afterBytes": 3548,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Khepra.md": {
+    "sha256": "807f8cad1fcc4bed1f0abb972b9120eeb0424cd14a4e675fe3a8505aa9d2684d",
+    "beforeBytes": 2325,
+    "afterBytes": 3616,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Menara.md": {
+    "sha256": "53efa4df68b0403b52b54d76d10fec6c20953f89e6f757f6dca0f8692d7eded0",
+    "beforeBytes": 2311,
+    "afterBytes": 3618,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Meryon.md": {
+    "sha256": "433c802532c3700e0a16b15c4814ee412b9e220eeaf56f94c26d1d3203fa1025",
+    "beforeBytes": 2296,
+    "afterBytes": 3584,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Nefara.md": {
+    "sha256": "cd31fa94a10661ee484c6bc0615497fe447c17f89049b7afa3ba0b7a1a1e7270",
+    "beforeBytes": 2274,
+    "afterBytes": 3532,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Sahmetra.md": {
+    "sha256": "89c88dff2505a851a539bd910421620d39e2cda783c64e7840b16536e28df3ed",
+    "beforeBytes": 2310,
+    "afterBytes": 3603,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Seshara.md": {
+    "sha256": "4578d174e100b152bfcb746c36f24edab6e5a2ff74db10e8eb1029ba4a9cb6f4",
+    "beforeBytes": 2295,
+    "afterBytes": 3579,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Sobekar.md": {
+    "sha256": "66dbb6063c1666c3228732740cab7f985cc699ea04aa0bbde927cb8c171a4d98",
+    "beforeBytes": 2348,
+    "afterBytes": 3638,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Tashara.md": {
+    "sha256": "986ed3eff6dbd8244d3e2dbc06700b6ce563808acae382f54fc475f6e586aac4",
+    "beforeBytes": 2305,
+    "afterBytes": 3596,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Ashkar.md": {
+    "sha256": "ab86810ef40d8ac5bb7fc051b77d44bed2c55342e502b7853153f3f0a27c016d",
+    "beforeBytes": 2400,
+    "afterBytes": 3697,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Belara.md": {
+    "sha256": "4d2f092452107dd1f05318e0813816cf262d4ba5b8d9af2ab47de82aab069445",
+    "beforeBytes": 2313,
+    "afterBytes": 3600,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Eresh.md": {
+    "sha256": "fe2bfc8d988e5efd097084bc5d53611b0e88c7acdcc41689bb705e90b4fa398f",
+    "beforeBytes": 2305,
+    "afterBytes": 3575,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Innara.md": {
+    "sha256": "cd422659aff6a8cdcdc35bf695324d2a185397b385344706d87da944e8c85231",
+    "beforeBytes": 2296,
+    "afterBytes": 3562,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Kadar.md": {
+    "sha256": "b0c28afa35fcc4aa3146f74c709274ff3dbb8fe7cb538c2c9b15c646b4694de0",
+    "beforeBytes": 2330,
+    "afterBytes": 3593,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Mardekh.md": {
+    "sha256": "6ec4aea03867b3136318d3791c0cdd2c1e4e69189d4a6641d99747c63f047266",
+    "beforeBytes": 2336,
+    "afterBytes": 3607,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Namar.md": {
+    "sha256": "bfc0aa7fa9c5649e42a5815117bea6fd262d7548fc906fbe8c96c34883b99b73",
+    "beforeBytes": 2291,
+    "afterBytes": 3541,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Sinnara.md": {
+    "sha256": "96ca84d6f3a3895a640d0cedeb536cdeacb0373e7fdef8a8a928d35461b41c2d",
+    "beforeBytes": 2306,
+    "afterBytes": 3542,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Teshur.md": {
+    "sha256": "bda832697c8ebcbf6b5047054c0c9cd6c229cff4b4af07b2cac5033050e48a82",
+    "beforeBytes": 2285,
+    "afterBytes": 3513,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Ulmar.md": {
+    "sha256": "7ed3398aab52a301f0f58a010b877129d07fc051922a51d92576ec4e4f1e630a",
+    "beforeBytes": 2305,
+    "afterBytes": 3578,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Zarik.md": {
+    "sha256": "b2cd6ac1d475e43f65018fc7196d5ce7a37a971f265ff15611017994674a0e5d",
+    "beforeBytes": 2283,
+    "afterBytes": 3579,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Arawneth.md": {
+    "sha256": "54e5c24596cde66e4459322e9bb7140a894fbd1a250f1bbc978cca0172c13ab9",
+    "beforeBytes": 2307,
+    "afterBytes": 3575,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Brennos.md": {
+    "sha256": "c779009a66a384040274011cf9ac512759ce49c48bf0c7df185d19fbe17c23ec",
+    "beforeBytes": 2296,
+    "afterBytes": 3554,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Brigara.md": {
+    "sha256": "f935f172627ff3bf3b17242dfe341ddaa39bd2ed5132561bec37bf59d6e8b87a",
+    "beforeBytes": 2314,
+    "afterBytes": 3613,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Cernovar.md": {
+    "sha256": "e4cc3ecafe124bb1b77e99d27c6ad95daeec2df077d0030ee4a4472ca2c373c6",
+    "beforeBytes": 2442,
+    "afterBytes": 3736,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Elenya.md": {
+    "sha256": "73db78bb3200064b879bd2b6373749c91496b2e5ccb3554bcfe402725ffe4e80",
+    "beforeBytes": 2304,
+    "afterBytes": 3583,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Eponael.md": {
+    "sha256": "889afe88e502a07aacfc142836e40d3b2ecf321449c3655e061d8b152b9b8411",
+    "beforeBytes": 2296,
+    "afterBytes": 3550,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Llyara.md": {
+    "sha256": "fd61f8e69558b89e3513e0b5a0d1fd97dba17b83f232c7873efa363f360ca1f5",
+    "beforeBytes": 2311,
+    "afterBytes": 3579,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Lughar.md": {
+    "sha256": "19ceaad2e2e3447c3bf5c138d0a943cf7626105f1a2070ca56f4b570b1b7f2af",
+    "beforeBytes": 2317,
+    "afterBytes": 3598,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Morriganor.md": {
+    "sha256": "ec8ca0423c00c18b6ba6f0a8eb8b89bcc78971b388d35c381e0e27bcf0993535",
+    "beforeBytes": 2329,
+    "afterBytes": 3617,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Nimara.md": {
+    "sha256": "721b4bf1f6b03aa325cacc9d098695f44a2e71141b17631523e120ba61abe722",
+    "beforeBytes": 2299,
+    "afterBytes": 3559,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Dieux/Taranor.md": {
+    "sha256": "b6daaaec7ebd1387f1e97bb7041834e33d1ff9135f1587efa6b0ae61cf6a8efd",
+    "beforeBytes": 2294,
+    "afterBytes": 3540,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Drazha.md": {
+    "sha256": "11dd829d408d99f69d68840ced9ffd3022b90aabac9c271ddd8136f20c76b358",
+    "beforeBytes": 2292,
+    "afterBytes": 3565,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Jarovan.md": {
+    "sha256": "48327d0db909c60022afdf96bae2a03f0d3d4920d7d4c93c189c9f2eea95ed37",
+    "beforeBytes": 2326,
+    "afterBytes": 3583,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Lunara.md": {
+    "sha256": "00840d7b6857bee7ea2464c00c2f53c85ed6cd74e9f019ff2a31d76761f7b285",
+    "beforeBytes": 2303,
+    "afterBytes": 3571,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Morodar.md": {
+    "sha256": "eebee201b22170b63b2f7aec8fc4824908ff87f88d8e49354c2cfc3f013d8bcc",
+    "beforeBytes": 2297,
+    "afterBytes": 3589,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Perovar.md": {
+    "sha256": "d08631fdf1cf3b95070fc803222b8aa217332c940acbbc57d686bd998303d966",
+    "beforeBytes": 2404,
+    "afterBytes": 3624,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Radomir.md": {
+    "sha256": "931e770a419430c35e1f41e635c386dc52b0a5d73a03e8de503d56c61629bde7",
+    "beforeBytes": 2309,
+    "afterBytes": 3581,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Solvena.md": {
+    "sha256": "a910828c12531d30e55ec9f9bcc3d5aeb0b1b48ccad36519dab574ab66d4ab7b",
+    "beforeBytes": 2301,
+    "afterBytes": 3529,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Svarun.md": {
+    "sha256": "b97accdac1f027ad449f478dc5cedf63a724d93f8de35988309847513a165112",
+    "beforeBytes": 2278,
+    "afterBytes": 3546,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Velena.md": {
+    "sha256": "177cb72740b465b8b2ff2ac071c6ebed495502b72ce548fad1816804fdda2cfc",
+    "beforeBytes": 2291,
+    "afterBytes": 3550,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Velesa.md": {
+    "sha256": "042bd5294a0853d7377a3bd2b5073c1d3be774a7ac3e1122d11944f2aacafc23",
+    "beforeBytes": 2297,
+    "afterBytes": 3554,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Dieux/Zymara.md": {
+    "sha256": "f50502d1b3f903ee63a818b15b34bbd16f9b1c3b49d5826ce45b7f33b951a191",
+    "beforeBytes": 2284,
+    "afterBytes": 3522,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Cozala.md": {
+    "sha256": "359ed6d59ba725791cca30bcdcc899d3d3345abbee1817987ff497b447b19599",
+    "beforeBytes": 2301,
+    "afterBytes": 3525,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Itzakar.md": {
+    "sha256": "eb8c9e48f6c52f4880654a60b4fee15b718c0fbe5c6dd2a19fc80fc9bc29750c",
+    "beforeBytes": 2328,
+    "afterBytes": 3618,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Ketzar.md": {
+    "sha256": "5c238f9556360a87c64c7e93661dd44e1848f9a31a95d101542a23ad997a3a57",
+    "beforeBytes": 2299,
+    "afterBytes": 3569,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Mazkor.md": {
+    "sha256": "501a3fff48cf7bb32ae59057d62a7440ced0acb43ebf0471d09ea7f5441a2f3f",
+    "beforeBytes": 2316,
+    "afterBytes": 3574,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Mictara.md": {
+    "sha256": "c73adf3ad9e593cada57e04b75d475d11ed201d02aaa971b5e5570936e5935be",
+    "beforeBytes": 2297,
+    "afterBytes": 3528,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Ocelan.md": {
+    "sha256": "ff465da76a515b1c61ff33964ac7b7a6e4b7cc2d417817339e944f92584773b7",
+    "beforeBytes": 2280,
+    "afterBytes": 3543,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Teyar.md": {
+    "sha256": "760769ead085d9419f4f5aaaba4d86d649beb99e3e1ac979cfe565b719da099e",
+    "beforeBytes": 2284,
+    "afterBytes": 3533,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Tlalek.md": {
+    "sha256": "9bc832200ee9a901c0b94f7139b841a3e42381a9ad0468113ad256d597e9f310",
+    "beforeBytes": 2289,
+    "afterBytes": 3538,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Xalara.md": {
+    "sha256": "7587343f992ebaf18a84413598d46a33ecb9871313b4f857f1b5a37c63a8d500",
+    "beforeBytes": 2377,
+    "afterBytes": 3623,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Yamara.md": {
+    "sha256": "d4c77fc66222a5f32a586a13ae8ffb6d83b0988db97744ce17e29ba34cb2a103",
+    "beforeBytes": 2291,
+    "afterBytes": 3564,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Dieux/Zinara.md": {
+    "sha256": "b22903169357554c117d5f1d3b4021c8e98e1544b0a8917184fa913bbd5e9e2f",
+    "beforeBytes": 2311,
+    "afterBytes": 3621,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Amateran.md": {
+    "sha256": "ca60c2b8c2830316d80bd0495ce1a53982041b109f682f44ef01c8b529a45ac5",
+    "beforeBytes": 2387,
+    "afterBytes": 3656,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Hachiro.md": {
+    "sha256": "526d8966371ee1aa43f57837ec5ffc685626d3d856ae9c60e3d08c6afed3bfb6",
+    "beforeBytes": 2299,
+    "afterBytes": 3552,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Inarya.md": {
+    "sha256": "e80159d6812a2e052e5f0610dce90443bf5debae078a14177c2d652ef8f76e6a",
+    "beforeBytes": 2307,
+    "afterBytes": 3601,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Izanor.md": {
+    "sha256": "65895ed37f57a01af391682e582cb7bbf1b555b07842017a09f5cc80b4cee0f5",
+    "beforeBytes": 2315,
+    "afterBytes": 3581,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Kagoran.md": {
+    "sha256": "891dd0be9b15cc49646198f66ea2bfcd1c56d89001646825f26c0131772b48e7",
+    "beforeBytes": 2275,
+    "afterBytes": 3508,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Mizuna.md": {
+    "sha256": "c81b0f2720c54a86ffa4f409f800e65ad675b8ffd99e7293b5fd4b990a783917",
+    "beforeBytes": 2284,
+    "afterBytes": 3568,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Ryujinor.md": {
+    "sha256": "0587e59771986517d6574424982869b90d68fccdc7b5121aee0f29abdd65fc56",
+    "beforeBytes": 2321,
+    "afterBytes": 3611,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Susaran.md": {
+    "sha256": "1a6940cc1e262cbac6bf9104dabd7b99d286846f396428f7651395d6eb502ec6",
+    "beforeBytes": 2304,
+    "afterBytes": 3548,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Tenka.md": {
+    "sha256": "c799e935b388081ecfdffb8558bf33566940522e77845f44a370f7c409ea4721",
+    "beforeBytes": 2292,
+    "afterBytes": 3545,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Tsukaro.md": {
+    "sha256": "75e17262996607567e4bfd8717d43d99480c316885b78bf6a1ddb5c41f18c081",
+    "beforeBytes": 2298,
+    "afterBytes": 3538,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Yomira.md": {
+    "sha256": "e8e41b0872fd87f535aa335ee3597c3615497f13de413cc5b9997ad01b52fcd0",
+    "beforeBytes": 2300,
+    "afterBytes": 3553,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Ayelor.md": {
+    "sha256": "e412a54b90f91cbafffcdc9cec5b298ca5476def23b72b7c34a8294b993215e0",
+    "beforeBytes": 2285,
+    "afterBytes": 3539,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Esharan.md": {
+    "sha256": "ef2a899484e1aaf2a1f9372f5c378170e25a0623edcf7fb5c74265eeb10056bc",
+    "beforeBytes": 2302,
+    "afterBytes": 3537,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Nanaya.md": {
+    "sha256": "59249860fac674fa341cddcf981481a1ccac3d670ac66768f0e667fd00932710",
+    "beforeBytes": 2310,
+    "afterBytes": 3549,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Obara.md": {
+    "sha256": "18a8cd337ffb215fd72c0f145b0dc4af6eec693c28ec27d19f5d2ff63d9531d7",
+    "beforeBytes": 2303,
+    "afterBytes": 3549,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Ogara.md": {
+    "sha256": "c2e5e089ce7704060d2bbcabb95b89c0bf34f862de496d4aef0cb7f59d980180",
+    "beforeBytes": 2293,
+    "afterBytes": 3527,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Oloran.md": {
+    "sha256": "d74533564676899691a7b49f60f0a2fa28f2fb93b64c7b6d8b738129c8c26cc7",
+    "beforeBytes": 2414,
+    "afterBytes": 3682,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Oruna.md": {
+    "sha256": "7e5be7da5e5cc703d8fc21a0d0dec6ec49fccc8ff288533edfcc711010ab46f1",
+    "beforeBytes": 2292,
+    "afterBytes": 3556,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Oshara.md": {
+    "sha256": "a401421126d85191dccc4101b90eefe011fbba6f36d395183a57a0645807bb82",
+    "beforeBytes": 2302,
+    "afterBytes": 3572,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Shangoar.md": {
+    "sha256": "964bdcbe40d5fe558a8390c60fd8689244774c3c6c3f291d35ba8d49b246e37c",
+    "beforeBytes": 2309,
+    "afterBytes": 3554,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Yemara.md": {
+    "sha256": "19cbe98cc52b6773fe205fb480eb96acfde68c2b080ff1fad1f2a415bf0273c4",
+    "beforeBytes": 2303,
+    "afterBytes": 3576,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Dieux/Hinara.md": {
+    "sha256": "eaaea31290d57569cd0ba28e6b728c6558da97cc4dc4d9316fea85b3bb78b510",
+    "beforeBytes": 2307,
+    "afterBytes": 3558,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Dieux/Kanora.md": {
+    "sha256": "64a44845509b84771860d81d162046c5aeeb5f2871995f8fc9f152f84a640d88",
+    "beforeBytes": 2323,
+    "afterBytes": 3586,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Dieux/Matangi.md": {
+    "sha256": "e7a46608d73611c7fa8ac476910bd3f53317e7624014a9e7fc0054aded0985b5",
+    "beforeBytes": 2308,
+    "afterBytes": 3555,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Dieux/Maukor.md": {
+    "sha256": "ff0475b2cf24cd9fc03dd9eb780b417d7606ecd518e6cbe4c365967f890fb9d7",
+    "beforeBytes": 2301,
+    "afterBytes": 3566,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Dieux/Peleara.md": {
+    "sha256": "8ebb350eede5cd26a7a5efd0b5afd6a7079748632ba674ca040cba0d2b491575",
+    "beforeBytes": 2302,
+    "afterBytes": 3538,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Dieux/Rongara.md": {
+    "sha256": "3f2b1995309774cdb5056857879b8bf0fa4f0854e25d9737346d9408d8693955",
+    "beforeBytes": 2320,
+    "afterBytes": 3585,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Dieux/Tanea.md": {
+    "sha256": "cdf890232ff70b7deb19fb434e6f371ae1ecba1cb5af8792b328e504117cac50",
+    "beforeBytes": 2294,
+    "afterBytes": 3566,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Dieux/Tangaro.md": {
+    "sha256": "aa15f7cbff8a5906f0e9e5219be5540779203e77e6fc6a23006b7ba1045b420c",
+    "beforeBytes": 2415,
+    "afterBytes": 3692,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Dieux/Tavarua.md": {
+    "sha256": "9acff24457825b73280e91bc8096891bf18e4eea14726d30f446176a72c08be0",
+    "beforeBytes": 2318,
+    "afterBytes": 3564,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Dieux/Whirok.md": {
+    "sha256": "87f06744ad027effdbe57b6e0cd210a30fad22d2a826ebc61ae859956637ef57",
+    "beforeBytes": 2300,
+    "afterBytes": 3552,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/20 — Espèces hybrides établies/Lignées hybrides avec Alpha/Varkanes — Vampire + Loup-garou.md": {
+    "sha256": "9e6eb1363a6cd28eb0e871ac1154f71d76a2f2a9018cf4cf9a61680b531de2bf",
+    "beforeBytes": 1977,
+    "afterBytes": 2933,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Draevor — Guerre.md": {
+    "sha256": "96dc89db89f48cd1327ed8becba9a7da53833549a299dd5f168d34556bab9560",
+    "beforeBytes": 1284,
+    "afterBytes": 2171,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Korvath — Famine.md": {
+    "sha256": "13d005511c87a6f58260aa109ee5cd6da666cfd1ee41a892ef9f422eeaf88945",
+    "beforeBytes": 1270,
+    "afterBytes": 2145,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Malrhen — Mensonge.md": {
+    "sha256": "80149bd4d9e19f8effd75ad5d19a9ac7d900af3b875775f48816065f3a192a77",
+    "beforeBytes": 1272,
+    "afterBytes": 2168,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Nerezha — Peste.md": {
+    "sha256": "c050bb7428a23d16e99396d8072c326b02ae3e5defbe3fc385e8540fb5f9d976",
+    "beforeBytes": 1297,
+    "afterBytes": 2207,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Othmara — Désespoir.md": {
+    "sha256": "b38281f60340c164eae68e6a5b069a7d1e73855983e9289ccb697db0a6415ac3",
+    "beforeBytes": 1297,
+    "afterBytes": 2193,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Selythra — Désir.md": {
+    "sha256": "80324dfdb35f7610c1de4129419becdcc24ae93c38e6c5c2f42d4dfbc080ef41",
+    "beforeBytes": 1277,
+    "afterBytes": 2231,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Varkhaz — Domination.md": {
+    "sha256": "8006ce819629539481205673b16b4d7487aff7b1a0423fcb565d46bd2f4de423",
+    "beforeBytes": 1334,
+    "afterBytes": 2397,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/02 — Archidémons/Caïn — Archidémon de la Marque.md": {
+    "sha256": "fbaa7b25ba9edc0b30bacb270fe4c529c05fae8166bb72eb8a9124409cdad8b9",
+    "beforeBytes": 1454,
+    "afterBytes": 2358,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/Aurelian — Gardien des Enfers.md": {
+    "sha256": "273a2e63afbaf219543a6b5899ed753e73aef952946f2d3aa66c6963d5f3dcb5",
+    "beforeBytes": 2555,
+    "afterBytes": 3478,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/Melekhar — Premier Infernal.md": {
+    "sha256": "978d8869b736717183575b72228421dca73b3d700c5e8d086b16b0d40b37ac60",
+    "beforeBytes": 2466,
+    "afterBytes": 3376,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/16 — Princes Archontes/Caladrya — Seuils.md": {
+    "sha256": "c00fef05f56e13e6336133d51a194a49d45d4f4bb1ce3346f7b26ce212859f0d",
+    "beforeBytes": 1141,
+    "afterBytes": 1927,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/16 — Princes Archontes/Elyndra — Mémoire.md": {
+    "sha256": "170b21796141e8d245366e0450c76383c24f7f8f9ddbcc00ba07c5aa8034f5eb",
+    "beforeBytes": 1137,
+    "afterBytes": 1962,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/16 — Princes Archontes/Judraël — Jugement.md": {
+    "sha256": "b9c7dc666a4e1759b2408cb8a753c11db64558b56a0629b465573fd6b7223fc9",
+    "beforeBytes": 1146,
+    "afterBytes": 1960,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/16 — Princes Archontes/Maroviel — Guerre.md": {
+    "sha256": "d8b87d4369359e2d10ccb84562b2c732efad632d77caab6285ccab52ed930e89",
+    "beforeBytes": 1117,
+    "afterBytes": 1959,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/16 — Princes Archontes/Oryndel — Verbe.md": {
+    "sha256": "8b4b45ae8bad802a4f6e17a71a0287fd7f3ba9b15778955811c3910dd8ff60e9",
+    "beforeBytes": 1115,
+    "afterBytes": 1911,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/16 — Princes Archontes/Seraphyna — Feu sacré.md": {
+    "sha256": "9aae961c1d33ffbaaa840f68e30844aa34a8262bd585ffc4e43601e54432143a",
+    "beforeBytes": 1173,
+    "afterBytes": 2032,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/16 — Princes Archontes/Solvaris — Loi.md": {
+    "sha256": "45f545bc71da4d3752ed49e70cfca2e7ad177c176b6d367ea02f2973d1e02110",
+    "beforeBytes": 1163,
+    "afterBytes": 2103,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/08 — ENTITÉS APOCALYPTIQUES/Les Quatre Cavaliers/Cavalier de Mort.md": {
+    "sha256": "74f565a58dd71f2116e7e57a7973750e7dc71ccd5b812ddcd072fa95c4ea7341",
+    "beforeBytes": 1354,
+    "afterBytes": 2264,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/08 — ENTITÉS APOCALYPTIQUES/Les Quatre Cavaliers/Famine.md": {
+    "sha256": "f4b057360874f3ee29e59c1a3091614ccfe74d6ec0046ddffbcbd51ece803ed6",
+    "beforeBytes": 1267,
+    "afterBytes": 2144,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/08 — ENTITÉS APOCALYPTIQUES/Les Quatre Cavaliers/Guerre.md": {
+    "sha256": "5ace52457d83ad5b42186a58f8efdedaa6cc3abd549b8f11873b4dcfcd68fdbd",
+    "beforeBytes": 1324,
+    "afterBytes": 2197,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/08 — ENTITÉS APOCALYPTIQUES/Les Quatre Cavaliers/Peste.md": {
+    "sha256": "f7121c60197b265a4af562a8bcb7ff14e6de8561f1ce9aacaad6fdace3724eaf",
+    "beforeBytes": 1339,
+    "afterBytes": 2242,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide.md": {
+    "sha256": "00b376e9384ee06c20cee25d2f8a701356a4693ab3122b48e02ac515e355991b",
+    "beforeBytes": 1196,
+    "afterBytes": 2076,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort.md": {
+    "sha256": "d887645ffcf4d486f5a00548a758b89f439f3e3e3961a9105bd664d85a88733e",
+    "beforeBytes": 1361,
+    "afterBytes": 2221,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Noctis — Ténèbre.md": {
+    "sha256": "f532e6f5fc9f370dbbca2bb5ad8bf475f521bd2ee082cf252ecd312c95f4a2d9",
+    "beforeBytes": 1584,
+    "afterBytes": 2494,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Theon — Le Créateur.md": {
+    "sha256": "844242a0f247a2e51b8fc6f7d79875e5dbc668b46cf67587fc6302dc8d7d60bb",
+    "beforeBytes": 2242,
+    "afterBytes": 3180,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Entités cosmiques/Eliam — Théandrin.md": {
+    "sha256": "bc3d6f1071fd3bbed3da1d2108a5315a06afbc495aecf80adb33756f0a79cc96",
+    "beforeBytes": 1748,
+    "afterBytes": 2641,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Cambion — Infernal + Humain.md": {
+    "sha256": "d9611111cd44ee2cbc6034b82fc3318a0e81342cca192f2af0d006ae457012c1",
+    "beforeBytes": 603,
+    "afterBytes": 1455,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Éclipsar — Céleste + Infernal.md": {
+    "sha256": "826ad8fe6d8b9b1e3213b79346d3daa0661530b3e888734a71b921e5a6e67d35",
+    "beforeBytes": 1225,
+    "afterBytes": 2168,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Noxéen — Ténèbre + Humain.md": {
+    "sha256": "e76ec72400acacdef88c0125dcba367f72f2e961157d898046b53be4b752206d",
+    "beforeBytes": 1055,
+    "afterBytes": 1951,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Théandrin — Dieu + Humain.md": {
+    "sha256": "731ab3c1b1cbf58b63742890909ca8e27a95a045bc6864b4f385392a3a29a7a1",
+    "beforeBytes": 761,
+    "afterBytes": 1549,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Kaelor.md": {
+    "sha256": "e0f92b490a0e9ba7ea6f68f113c20f811260e2d8a6ecc9bf21324e55c9a6c85a",
+    "beforeBytes": 1408,
+    "afterBytes": 2274,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Lysara.md": {
+    "sha256": "ba7ca89f11305538ecafc01613b8c631ac3666561e8450f67e6ab34fddc9f7aa",
+    "beforeBytes": 1408,
+    "afterBytes": 2241,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Melios.md": {
+    "sha256": "b39978be9571c6c8aa7417f33cb3da88c5044d356fa18928dd9b67f8de2639b1",
+    "beforeBytes": 1384,
+    "afterBytes": 2213,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Thérian.md": {
+    "sha256": "57e83dac159edc3e67a837aa3096498832bb4ed7908bb51ab2500300df3d3263",
+    "beforeBytes": 1380,
+    "afterBytes": 2209,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Demi-dieux/Brynja.md": {
+    "sha256": "dcf2b8e9d7c94a8797870e9e4a5201c7a2974ba30a9d3f3b3e7d8e6e014c88a5",
+    "beforeBytes": 1387,
+    "afterBytes": 2210,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Demi-dieux/Haldrek.md": {
+    "sha256": "efaae74b148ead0da9b57a13db9b4313c772d085a88212e9f8249c21c5e45e8c",
+    "beforeBytes": 1379,
+    "afterBytes": 2219,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Demi-dieux/Sigrana.md": {
+    "sha256": "b104f03df112f6cbbd48484fb6724a7339671a0bb5a1fae4c46069fd73eaea01",
+    "beforeBytes": 1373,
+    "afterBytes": 2191,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Demi-dieux/Torven.md": {
+    "sha256": "0c4a74cc95cdb5f61ad460d901685f8e801265e9defe00f7e468be3bdb20c4f8",
+    "beforeBytes": 1364,
+    "afterBytes": 2174,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Demi-dieux/Kharim.md": {
+    "sha256": "aa14f156c5540a513d218bc7909fdd54b5cfd132c6fa952eacec062ff5b574d8",
+    "beforeBytes": 1375,
+    "afterBytes": 2208,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Demi-dieux/Merak.md": {
+    "sha256": "ab13d410771abc602f6c9f455efc80c2a1ec2204331c3a837b6447d0e61c13a1",
+    "beforeBytes": 1366,
+    "afterBytes": 2173,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Demi-dieux/Nefera.md": {
+    "sha256": "eaab928d69e4a9ecc038198fc783cdffe2de1c797cc07ceece11a3814f7212a6",
+    "beforeBytes": 1370,
+    "afterBytes": 2192,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Demi-dieux/Setari.md": {
+    "sha256": "d38f4aad11b97c8b8c2eea5fc96b36c9e94aa9dd7cc56c09cd45cfdaf1b9fbfc",
+    "beforeBytes": 1379,
+    "afterBytes": 2190,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Demi-dieux/Arkan.md": {
+    "sha256": "5e8ccc7f1e49a7295fe98644a0b1c09cfe9b1af83d8d6c9d0e80551740bf0e8c",
+    "beforeBytes": 1367,
+    "afterBytes": 2218,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Demi-dieux/Belrek.md": {
+    "sha256": "f1764f31ca4733633f0ea900457c8fc7551364b958aa9b0b1a1008768d26441c",
+    "beforeBytes": 1386,
+    "afterBytes": 2174,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Demi-dieux/Shira.md": {
+    "sha256": "efc0839b509490f836d247613cdae6f4b53bdf21bf24d5dc2a7cbcb1b76e9cd2",
+    "beforeBytes": 1368,
+    "afterBytes": 2185,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Demi-dieux/Branek.md": {
+    "sha256": "969f509c3b32a761229cd2973c3d0fae207068662f88f6919527cbb58ed897bf",
+    "beforeBytes": 1376,
+    "afterBytes": 2199,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Demi-dieux/Cador.md": {
+    "sha256": "b3994e5683dde714a93ef776bb05dac8a562c1edd33bd2cba0d5526f7ca2631c",
+    "beforeBytes": 1375,
+    "afterBytes": 2201,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Demi-dieux/Maelia.md": {
+    "sha256": "c23fb6bb0f573d28090692a2ea5fbfde93d145972fee598d9745185f30810bb6",
+    "beforeBytes": 1373,
+    "afterBytes": 2161,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Demi-dieux/Mirena.md": {
+    "sha256": "774a9d8a043b8fffae7e801d3eb25600b367c4d75e9a9ce1108c039c428b1d4b",
+    "beforeBytes": 1376,
+    "afterBytes": 2181,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Demi-dieux/Radek.md": {
+    "sha256": "f9a3db1bf045d22c0fd9bb450b7ff0631dc427a26e0f822882d7dddbb39428c9",
+    "beforeBytes": 1364,
+    "afterBytes": 2158,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/06 — Panthéon Vezdari/Demi-dieux/Volkar.md": {
+    "sha256": "b15fb9b74e1d1a01c15b321f45ab81f06f656b0500fd15d666e5f517655a8b7f",
+    "beforeBytes": 1375,
+    "afterBytes": 2192,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Demi-dieux/Axol.md": {
+    "sha256": "af88d55ba02eb038a3026edbbea0a3d4cc345cdf5f7b004dbb33ed1275b726dd",
+    "beforeBytes": 1361,
+    "afterBytes": 2174,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Demi-dieux/Mazal.md": {
+    "sha256": "143e00434c0cd8612339d0137b81e307a78473e6ce0d8b0fe2a6d42897d6fdb3",
+    "beforeBytes": 1365,
+    "afterBytes": 2189,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/07 — Panthéon Tzalari/Demi-dieux/Teyra.md": {
+    "sha256": "deb0694166ce5c3ecf9808f83331e529947de865c73c4db6c62fcd1d56557bbd",
+    "beforeBytes": 1364,
+    "afterBytes": 2151,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Demi-dieux/Akito.md": {
+    "sha256": "fe7f54c2441c4730370fbd239ebb1e1abb7acb60628809550901380f1a1e8a1d",
+    "beforeBytes": 1365,
+    "afterBytes": 2171,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Demi-dieux/Kenzo.md": {
+    "sha256": "95218672ba73c12a5c0d524256c33ac23f52a495dd94e2d9ba7cc8b9fcc724cf",
+    "beforeBytes": 1364,
+    "afterBytes": 2170,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Demi-dieux/Sayara.md": {
+    "sha256": "464ff451c6ddd6c767ec684eab1e71ec010bb223294d9b74bc2aeeb6ff158db2",
+    "beforeBytes": 1385,
+    "afterBytes": 2210,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Demi-dieux/Ashani.md": {
+    "sha256": "42ec123532e610232d75c353e78286a4c86156bcfec7bdad3b19a7bf84474f7a",
+    "beforeBytes": 1373,
+    "afterBytes": 2189,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Demi-dieux/Kemba.md": {
+    "sha256": "6e86c692a210ff7ed49c35d27898c5af1667b87d10f371c29404f660284731f8",
+    "beforeBytes": 1360,
+    "afterBytes": 2184,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Demi-dieux/Yaro.md": {
+    "sha256": "d74c18f294b21debbba6c3b42321306a239e1343fc6cff1b46e7a3fe907ca772",
+    "beforeBytes": 1360,
+    "afterBytes": 2182,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Demi-dieux/Leina.md": {
+    "sha256": "c1e3fd0630c1aec6eac55dc5754f5ccff7daf4ddc77ad6daeecac0ffab56ce2c",
+    "beforeBytes": 1380,
+    "afterBytes": 2187,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Demi-dieux/Makoa.md": {
+    "sha256": "daf759ef7aaee9743c9c2231fd317182e577242944bf99d037129258e05d33a4",
+    "beforeBytes": 1367,
+    "afterBytes": 2189,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/05 — DIEUX PAÏENS/10 — Panthéon Talukai/Demi-dieux/Tauri.md": {
+    "sha256": "82d2cd0c5e6f8fa76a682fa37ac366e267fac4fccd2ba24d53e7451da0fc5dcf",
+    "beforeBytes": 1362,
+    "afterBytes": 2184,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion d’Archidémon.md": {
+    "sha256": "c1becf38ee35c1359b66b14ce72ce1a832e99fec03df11242acc40a415a4cbc4",
+    "beforeBytes": 1359,
+    "afterBytes": 2303,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion d’Incube ou Succube.md": {
+    "sha256": "9f7b5e2d3a6efd902a6434c31aa0214cbd24ae152c964c23983b25e2178e7059",
+    "beforeBytes": 1395,
+    "afterBytes": 2344,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion de Boucher infernal.md": {
+    "sha256": "038da17e104567a5b73b0d8ad3366da302814e3b1a9b069c744f9083809422ac",
+    "beforeBytes": 1379,
+    "afterBytes": 2269,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion de Démon guerrier.md": {
+    "sha256": "92d9eed087f81fda19aa7f185695e078c8ecc1f6abd2dcc4b3ee6165581bbedf",
+    "beforeBytes": 1360,
+    "afterBytes": 2251,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion de Démon majeur.md": {
+    "sha256": "aa9aaaf0e6dd3f268f9af7cf9979060e2971fa943c18734f0df976e9de2d0a86",
+    "beforeBytes": 1357,
+    "afterBytes": 2282,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion de Démon mineur.md": {
+    "sha256": "01ab1ed201fd021680d936d0968dd4707522fccad3c94ae685d9a28a859dd0d0",
+    "beforeBytes": 1364,
+    "afterBytes": 2276,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion de Dévoreur d’âmes.md": {
+    "sha256": "8b6184796a07f98794aea80f038dd0184b8cd7413c2c14c6351c969d3ed2ffaa",
+    "beforeBytes": 1404,
+    "afterBytes": 2337,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion de Larve infernale.md": {
+    "sha256": "85db71c54bdb34c519d74b3cf773932dd3020587be65324acbccc1b8ce485b48",
+    "beforeBytes": 1396,
+    "afterBytes": 2273,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion de Possesseur.md": {
+    "sha256": "9fede64f16b6be3bb5196619cfab92be1b855e8582214a869734058ae005da8b",
+    "beforeBytes": 1376,
+    "afterBytes": 2304,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion de Prince Archidémon.md": {
+    "sha256": "4b3a40307a918938b70bd7e2c2be0e7b5afe2db1c53f968cc96f3b4bb583b3b3",
+    "beforeBytes": 1398,
+    "afterBytes": 2308,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Cambion de Tentateur.md": {
+    "sha256": "34f14086d03468c2fac2996826e7a67f25191fcff407519421dc5e52330b1cb3",
+    "beforeBytes": 1363,
+    "afterBytes": 2248,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim d’Archonte.md": {
+    "sha256": "a81450fa15026a523eb45f522fb3132c2c157f7cc2b7211b63ed54107c69c715",
+    "beforeBytes": 1378,
+    "afterBytes": 2315,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim d’Ardent.md": {
+    "sha256": "00226b41429771c6160ad6ab862d76c7cba075f4d43c2465e19475e56a753ab0",
+    "beforeBytes": 1330,
+    "afterBytes": 2223,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Chérubin du Seuil.md": {
+    "sha256": "c6916a4ad0e84dabb53335e7026918cada98752e45a1a0ea0e45abe63c365c72",
+    "beforeBytes": 1362,
+    "afterBytes": 2224,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Domination.md": {
+    "sha256": "0d68d8ed5d69f256f148ed887c7134dd10b80a3b61438c2f7e91f0b74ca74e40",
+    "beforeBytes": 1356,
+    "afterBytes": 2226,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Gardien mineur.md": {
+    "sha256": "7dc72a4c3e2d4e067e766b1af73c64aedc7a6b95bbc7e7a5bb07a0e0db5c205d",
+    "beforeBytes": 1360,
+    "afterBytes": 2213,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Lieur.md": {
+    "sha256": "dfe4c26970ac70675c68efd0221be28db33879ef8c57bfa67d5a695e57ee4b0c",
+    "beforeBytes": 1364,
+    "afterBytes": 2252,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Messager.md": {
+    "sha256": "da02f904cb3487caa2a425e1a0952cc2f3aa172a72f7a0005109ff1b974e0797",
+    "beforeBytes": 1353,
+    "afterBytes": 2236,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Miséricordieux.md": {
+    "sha256": "f8bad0193ba0ee6c531d65116299ad3d324fc4b56a69fea0abdee47684a6ab18",
+    "beforeBytes": 1353,
+    "afterBytes": 2246,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Porteur du Trône.md": {
+    "sha256": "078a441826ed4ff877889fb3ef191b2c88d90b53f238b044e4625ae262a9ae55",
+    "beforeBytes": 1367,
+    "afterBytes": 2258,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Prince Archonte.md": {
+    "sha256": "bf550737fbe656e0a1f05ac61399615b7cd5baa5813b3629a72ac3ba8d058cd7",
+    "beforeBytes": 1396,
+    "afterBytes": 2253,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Principat.md": {
+    "sha256": "48fae15477c42502834df72fc66ebc268de796ef506c5ca25ac6285863a2683a",
+    "beforeBytes": 1348,
+    "afterBytes": 2224,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Puissance.md": {
+    "sha256": "74e4175817fad39d798c38d76f01a5dc7a33d4710b247b7796f601351378ea79",
+    "beforeBytes": 1350,
+    "afterBytes": 2235,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Scribe.md": {
+    "sha256": "65a13b0658a213b64e42a9c4054f5fbcfd97dfd60a51915c0e3500e6e634f346",
+    "beforeBytes": 1356,
+    "afterBytes": 2228,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Trône Vivant.md": {
+    "sha256": "42c6929d9008c20c54ef7f5960de425496594e97f777050f17339af9b763973d",
+    "beforeBytes": 1356,
+    "afterBytes": 2211,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Veilleur.md": {
+    "sha256": "992f39d124f9821bed0bea165462b386cb6e5913a1f9c5d96764c38dc405a6a7",
+    "beforeBytes": 1358,
+    "afterBytes": 2208,
+    "sourcePreserved": true
+  },
+  "01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Vertu.md": {
+    "sha256": "e97eeb85c9182a0f2d53e2570365e5f71388adbc124325c762862bbd3182291f",
+    "beforeBytes": 1338,
+    "afterBytes": 2176,
+    "sourcePreserved": true
+  }
+}

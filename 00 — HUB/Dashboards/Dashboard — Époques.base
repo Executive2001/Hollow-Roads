@@ -1,0 +1,13 @@
+filters:
+  and:
+    - 'type == "era"'
+views:
+  - type: table
+    name: "Époques"
+    order:
+      - file.name
+      - type
+      - status
+    sort:
+      - property: file.name
+        direction: ASC

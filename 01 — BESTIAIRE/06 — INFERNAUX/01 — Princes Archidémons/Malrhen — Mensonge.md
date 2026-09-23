@@ -1,0 +1,87 @@
+---
+type: prince_archidemon
+status: canon
+direction_horrifique: true
+couche_realiste: true
+developpement: draft
+revision_bestiaire: 2026-09-22
+categorie: "Infernaux"
+unique: true
+tags:
+  - hollow-roads
+  - bestiaire
+---
+
+# Malrhen — Mensonge
+
+## Rang
+
+**Prince Archidémon — Mensonge**
+
+## Position
+
+Prince des récits trompeurs. Sa puissance se situe très au-dessus d'un Archidémon ordinaire.
+
+## Domaine
+
+Sa nature infernale est centrée sur **mensonge**.
+
+## Capacités
+
+- fabriquer illusions cohérentes, falsifier témoignages, exploiter demi-vérités ;
+- commandement de légions ;
+- création de pactes et malédictions liés à son domaine ;
+- résistance exceptionnelle aux armes et sorts non spécialisés ;
+- incarnation partielle dans le monde matériel même sous contraintes.
+
+## Limites
+
+Une vérité clairement établie et partagée par plusieurs témoins est plus difficile à altérer.
+
+## Rapport à Aurelian
+
+Avant la libération de Melekhar, il obéit à Aurelian dans le cadre de l'ordre infernal établi.
+
+## Rapport à Melekhar
+
+La présence du Premier Infernal réactive une loyauté ou soumission plus ancienne, supplantant l'autorité du Gardien.
+
+## Descendance
+
+Une union avec un humain peut produire un [[Cambion de Prince Archidémon]], extrêmement rare et potentiellement capable de rivaliser avec de nombreuses créatures majeures.
+
+## Présence et manifestation horrifique
+
+L’avatar semble familier mais n’est pas décrit de la même façon par deux témoins. Le déploiement conserve plusieurs visages plausibles, chacun cohérent de face et impossible à raccorder aux autres lorsqu’on tourne autour.
+
+## Fonctionnement et limites à préserver
+
+Les illusions et les témoignages falsifiés doivent conserver une logique exploitable. Une vérité établie et partagée lui résiste davantage. Son pouvoir ne sert pas à invalider rétroactivement toute preuve lorsque les enquêteurs progressent.
+
+## Situation de rencontre proposée
+
+Plusieurs documents authentiques soutiennent des récits incompatibles parce qu’une partie du contexte a été déplacée. Comparer sources indépendantes et chronologie crée une enquête possible malgré la puissance du Prince.
+
+
+<!-- REVISION-HORREUR-REALISME-V2 -->
+## Dossier princier — présence et horreur
+
+### Domaine
+
+Ce Prince incarne principalement **le Mensonge, la falsification et la manipulation de confiance**.
+
+### Écart de puissance
+
+Le canon impose un **écart majeur** entre un Prince et le rang immédiatement inférieur. Cet écart doit être visible par l'autorité, la portée et la maîtrise, pas seulement par davantage de force physique.
+
+### Manifestation
+
+Sa manifestation ne doit pas être seulement un démon plus massif. Le domaine doit contaminer le comportement de la scène : domination, guerre, peste, manque, désir, mensonge ou désespoir deviennent une pression mesurable sur les décisions et le décor.
+
+### Limites narratives
+
+Même un Prince n'est pas omnipotent. Son domaine, ses serments, son rang, la présence d'un rival de niveau comparable et les lois cosmiques fixent des limites. Une faiblesse intéressante est une condition exploitable, pas un objet trivial qui annule instantanément des millénaires de puissance.
+
+### Présence dans le monde réaliste
+
+Une venue directe doit laisser des conséquences : témoins affectés, systèmes institutionnels perturbés, traces magiques, lieux interdits, phénomènes physiques ou décisions collectives anormales. Plus la manifestation est complète, moins elle peut être traitée comme un incident isolé sans couverture.

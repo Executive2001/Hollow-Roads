@@ -1,0 +1,13 @@
+filters:
+  and:
+    - 'status == "review" || status == "draft"'
+views:
+  - type: table
+    name: "Canon à valider"
+    order:
+      - file.name
+      - type
+      - status
+    sort:
+      - property: file.name
+        direction: ASC

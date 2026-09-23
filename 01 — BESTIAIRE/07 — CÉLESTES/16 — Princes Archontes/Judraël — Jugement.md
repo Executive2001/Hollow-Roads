@@ -1,0 +1,83 @@
+---
+type: prince_archonte
+status: canon
+direction_horrifique: true
+couche_realiste: true
+developpement: draft
+revision_bestiaire: 2026-09-22
+categorie: "Célestes"
+unique: true
+tags:
+  - hollow-roads
+  - bestiaire
+---
+
+# Judraël — Jugement
+
+## Rang
+
+**Prince Archonte — Jugement**
+
+## Position
+
+Arbitre des fautes et conséquences. Il/elle appartient à une caste nettement supérieure aux Archontes ordinaires.
+
+## Domaine
+
+Son autorité céleste s'articule autour de **jugement**.
+
+## Capacités
+
+- percevoir intentions, peser actes, imposer sanctions célestes ;
+- commandement des rangs inférieurs ;
+- résistance extrême à la magie infernale ;
+- création de sceaux et d'avatars de haut niveau ;
+- intervention sur de vastes zones lorsque le Paradis soutient la manifestation.
+
+## Limite conceptuelle
+
+Juger exige des critères ; les situations moralement nouvelles peuvent mettre ses certitudes à l'épreuve.
+
+## Après la disparition de Theon
+
+Sa réaction à l'absence du Créateur devient un élément politique majeur du Paradis. Aucun Prince ne possède une légitimité évidente pour remplacer Theon.
+
+## Descendance
+
+Une union avec un humain peut produire un [[Néphilim de Prince Archonte]], événement extrêmement rare.
+
+## Présence et manifestation horrifique
+
+L’avatar peut écouter sans expression spectaculaire. Dans le déploiement, des surfaces de regard entourent un visage central ; les gestes semblent attendre une mesure avant de devenir possibles.
+
+## Fonctionnement et limites à préserver
+
+Percevoir les intentions n’abolit pas la nécessité de critères. Des actes aux conséquences inédites peuvent mettre son jugement en difficulté. Une sanction céleste ne prouve pas automatiquement que son interprétation est moralement juste.
+
+## Situation de rencontre proposée
+
+Un acte commis pour sauver quelqu’un a aussi causé un dommage. L’enjeu est de rendre visibles circonstances, choix et conséquences plutôt que de chercher une innocence simplifiée.
+
+
+<!-- REVISION-HORREUR-REALISME-V2 -->
+## Dossier princier — présence et horreur
+
+### Domaine
+
+Ce Prince incarne principalement **le Jugement, l’évaluation et la conséquence**.
+
+### Écart de puissance
+
+Le canon impose un **écart majeur** entre un Prince et le rang immédiatement inférieur. Cet écart doit être visible par l'autorité, la portée et la maîtrise, pas seulement par davantage de force physique.
+
+### Manifestation
+
+Sa manifestation ne doit pas être seulement 'plus grande' qu'un Archonte. Le domaine doit affecter la scène elle-même : règles, mémoire, parole, seuil, guerre, feu ou jugement deviennent perceptibles comme une contrainte du lieu.
+
+### Limites narratives
+
+Même un Prince n'est pas omnipotent. Son domaine, ses serments, son rang, la présence d'un rival de niveau comparable et les lois cosmiques fixent des limites. Une faiblesse intéressante est une condition exploitable, pas un objet trivial qui annule instantanément des millénaires de puissance.
+
+### Présence dans le monde réaliste
+
+Une venue directe doit laisser des conséquences : témoins affectés, systèmes institutionnels perturbés, traces magiques, lieux interdits, phénomènes physiques ou décisions collectives anormales. Plus la manifestation est complète, moins elle peut être traitée comme un incident isolé sans couverture.

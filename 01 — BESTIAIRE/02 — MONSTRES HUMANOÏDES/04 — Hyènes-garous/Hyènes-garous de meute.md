@@ -1,0 +1,88 @@
+---
+type: sous_type
+status: draft
+direction_horrifique: true
+couche_realiste: true
+developpement: draft
+revision_bestiaire: 2026-09-22
+categorie: "Monstres humanoïdes"
+espece: "Hyènes-garous"
+tags:
+  - hollow-roads
+  - bestiaire
+---
+
+# Hyènes-garous de meute
+
+## Classification
+
+Sous-type de [[Hyènes-garous]].
+
+## Identité
+
+Spécialistes du combat coopératif ; leurs réflexes s'accordent rapidement à ceux du clan.
+
+## Traits conservés de l'espèce
+
+Les individus conservent les capacités fondamentales des Hyènes-garous, notamment :
+- morsure parmi les plus fortes des garous.
+- résistance élevée aux maladies et toxines.
+- coordination de clan.
+
+## Particularités biologiques ou surnaturelles
+
+Le sous-type modifie la manière dont les traits de base s'expriment sans créer une espèce indépendante. Les unions avec d'autres sous-types de Hyènes-garous restent fertiles et produisent des descendants de la même espèce.
+
+## Limites
+
+Les faiblesses fondamentales demeurent :
+- moins furtifs que les félins.
+- rivalités sociales exploitables.
+
+## Société et fréquence
+
+La fréquence varie selon les régions et les lignées. Le sous-type peut former des familles, clans ou traditions propres sans posséder son propre Alpha.
+
+## Notes pour les Chasseurs
+
+Identifier le sous-type permet d'adapter l'approche, mais ne remplace jamais l'étude de l'individu.
+
+## Formes et singularité visuelle
+
+Une gueule se ferme au moment exact où une autre s'ouvre plus loin. Le cercle se déplace par petites corrections, chaque silhouette gardant un angle libre pour sa voisine.
+
+Les possibilités de repos, de dissimulation et de déploiement restent celles de [[Hyènes-garous]]. Les caractères décrits ici précisent cette variante ; ils ne lui accordent pas toutes les adaptations des autres sous-types.
+
+## Fonctionnement, coût et indices propres
+
+L'accord des réflexes suppose proximité et expérience commune. Une séparation ou un obstacle peut casser la combinaison sans rendre chaque membre inoffensif ; l'enquête suit les positions et les signaux.
+
+
+<!-- REVISION-HORREUR-REALISME-V2 -->
+## Dossier de terrain du sous-type
+
+### Ce qui doit rester commun à l'espèce
+
+Le sous-type reste biologiquement ou surnaturellement rattaché à **[[Hyènes-garous]]**. Il conserve donc les contraintes fondamentales de l'espèce, sauf exception explicitement décrite dans cette fiche. Il ne reçoit pas automatiquement les avantages des autres sous-types.
+
+### Différence fonctionnelle à rendre visible
+
+La coordination du groupe est un avantage appris et organisé ; elle ne donne pas une conscience collective omnisciente.
+
+### Forme et horreur
+
+La variante doit pouvoir être reconnue par **deux ou trois indices cohérents** plutôt que par une surcharge de détails. Une différence de couleur seule ne suffit pas : posture, rythme de déplacement, réaction à l'environnement, alimentation ou méthode de chasse doivent soutenir visuellement la spécialisation.
+
+### Coût et contrepartie
+
+Toute spécialisation importante doit déplacer un coût : besoin énergétique, récupération, dépendance à un milieu, perte de polyvalence, vulnérabilité accrue ou comportement plus prévisible. Un sous-type ne doit pas être seulement « la version meilleure » de l'espèce de base.
+
+### Traces dans un monde réaliste
+
+Ces espèces peuvent interagir directement avec la société humaine, parfois sous une apparence entièrement humaine, parfois par dissimulation partielle seulement. Administration, logement, travail, famille, argent, transport et soins restent des contraintes réelles dès lors qu'un individu vit parmi les humains.
+
+Pour cette variante, l'enquête doit rechercher ce qui se répète **uniquement quand ce sous-type est présent** : type de blessure, résidu, choix du terrain, horaire, schéma d'approche, alimentation ou réaction à une protection.
+
+### Utilisation narrative
+
+Le sous-type est utile lorsqu'il change la manière de comprendre la scène, pas uniquement la difficulté du combat. Une première rencontre peut être mal classée comme l'espèce de base, puis un indice propre à la variante oblige le joueur à réviser son diagnostic.

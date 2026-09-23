@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"n0","type":"file","file":"02 — MONDE/Cosmologie/Création du monde.md","x":0,"y":0,"width":420,"height":260},
+		{"id":"n1","type":"file","file":"08 — PERSONNAGES/Primordiaux/Theon.md","x":520,"y":-350,"width":400,"height":250},
+		{"id":"n2","type":"file","file":"08 — PERSONNAGES/Primordiaux/Noctis.md","x":520,"y":0,"width":400,"height":250},
+		{"id":"n3","type":"file","file":"08 — PERSONNAGES/Primordiaux/Mort.md","x":520,"y":350,"width":400,"height":250},
+		{"id":"n4","type":"file","file":"08 — PERSONNAGES/Primordiaux/Le Vide.md","x":520,"y":700,"width":400,"height":250},
+		{"id":"n5","type":"file","file":"11 — BIBLE DU CANON/CANON — Célestes.md","x":1040,"y":-200,"width":420,"height":260},
+		{"id":"n6","type":"file","file":"11 — BIBLE DU CANON/CANON — Démons.md","x":1040,"y":250,"width":420,"height":260}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"n0","toNode":"n1","label":"crée","fromSide":"top","toSide":"bottom"},
+		{"id":"e1","fromNode":"n0","toNode":"n2","label":"conflit","fromSide":"right","toSide":"left"},
+		{"id":"e2","fromNode":"n0","toNode":"n3","label":"coexiste","fromSide":"bottom","toSide":"top"},
+		{"id":"e3","fromNode":"n0","toNode":"n4","label":"coexiste","fromSide":"bottom","toSide":"top"},
+		{"id":"e4","fromNode":"n1","toNode":"n5","label":"ordre","fromSide":"right","toSide":"left"},
+		{"id":"e5","fromNode":"n6","toNode":"n1","label":"opposition","fromSide":"top","toSide":"bottom"}
+	]
+}

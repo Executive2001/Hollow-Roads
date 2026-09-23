@@ -1,0 +1,22 @@
+---
+type: index
+status: draft
+tags:
+  - hollow-roads
+  - personnages
+---
+
+# Historiques
+
+## Résumé
+
+Index des personnages classés dans la catégorie **Historiques**.
+
+Les doublons de classement sont acceptés via liens et tags : une même personne peut être Vesper, Chasseur, historique et décédée. Sa fiche principale ne doit cependant exister qu’une fois.
+
+## Chroniques ajoutées
+
+- [[Aren Kalem]]
+- [[Livia Varel]]
+- [[Runa Varel]]
+

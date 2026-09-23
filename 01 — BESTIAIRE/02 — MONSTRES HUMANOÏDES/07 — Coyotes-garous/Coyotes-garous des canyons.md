@@ -1,0 +1,88 @@
+---
+type: sous_type
+status: draft
+direction_horrifique: true
+couche_realiste: true
+developpement: draft
+revision_bestiaire: 2026-09-22
+categorie: "Monstres humanoïdes"
+espece: "Coyotes-garous"
+tags:
+  - hollow-roads
+  - bestiaire
+---
+
+# Coyotes-garous des canyons
+
+## Classification
+
+Sous-type de [[Coyotes-garous]].
+
+## Identité
+
+Escalade, sauts, orientation et survie en régions arides.
+
+## Traits conservés de l'espèce
+
+Les individus conservent les capacités fondamentales des Coyotes-garous, notamment :
+- ruse exceptionnelle.
+- lecture rapide de l'environnement.
+- furtivité.
+
+## Particularités biologiques ou surnaturelles
+
+Le sous-type modifie la manière dont les traits de base s'expriment sans créer une espèce indépendante. Les unions avec d'autres sous-types de Coyotes-garous restent fertiles et produisent des descendants de la même espèce.
+
+## Limites
+
+Les faiblesses fondamentales demeurent :
+- force et régénération inférieures à celles du Loup-garou.
+- moins efficaces dans un affrontement frontal.
+
+## Société et fréquence
+
+La fréquence varie selon les régions et les lignées. Le sous-type peut former des familles, clans ou traditions propres sans posséder son propre Alpha.
+
+## Notes pour les Chasseurs
+
+Identifier le sous-type permet d'adapter l'approche, mais ne remplace jamais l'étude de l'individu.
+
+## Formes et singularité visuelle
+
+Les longues oreilles dépassent d'une arête avant le visage. Les membres secs trouvent des prises étroites et disparaissent derrière une seconde paroi avec très peu d'élan.
+
+Les possibilités de repos, de dissimulation et de déploiement restent celles de [[Coyotes-garous]]. Les caractères décrits ici précisent cette variante ; ils ne lui accordent pas toutes les adaptations des autres sous-types.
+
+## Fonctionnement, coût et indices propres
+
+L'orientation et les sauts favorisent les itinéraires complexes. L'eau reste une ressource dans les milieux arides ; traces de repos et caches éclairent le trajet autant que les points de bond.
+
+
+<!-- REVISION-HORREUR-REALISME-V2 -->
+## Dossier de terrain du sous-type
+
+### Ce qui doit rester commun à l'espèce
+
+Le sous-type reste biologiquement ou surnaturellement rattaché à **[[Coyotes-garous]]**. Il conserve donc les contraintes fondamentales de l'espèce, sauf exception explicitement décrite dans cette fiche. Il ne reçoit pas automatiquement les avantages des autres sous-types.
+
+### Différence fonctionnelle à rendre visible
+
+Ce sous-type doit modifier au moins une capacité, un coût, un habitat, un comportement ou une signature visuelle de l'espèce de base sans devenir une nouvelle espèce.
+
+### Forme et horreur
+
+La variante doit pouvoir être reconnue par **deux ou trois indices cohérents** plutôt que par une surcharge de détails. Une différence de couleur seule ne suffit pas : posture, rythme de déplacement, réaction à l'environnement, alimentation ou méthode de chasse doivent soutenir visuellement la spécialisation.
+
+### Coût et contrepartie
+
+Toute spécialisation importante doit déplacer un coût : besoin énergétique, récupération, dépendance à un milieu, perte de polyvalence, vulnérabilité accrue ou comportement plus prévisible. Un sous-type ne doit pas être seulement « la version meilleure » de l'espèce de base.
+
+### Traces dans un monde réaliste
+
+Ces espèces peuvent interagir directement avec la société humaine, parfois sous une apparence entièrement humaine, parfois par dissimulation partielle seulement. Administration, logement, travail, famille, argent, transport et soins restent des contraintes réelles dès lors qu'un individu vit parmi les humains.
+
+Pour cette variante, l'enquête doit rechercher ce qui se répète **uniquement quand ce sous-type est présent** : type de blessure, résidu, choix du terrain, horaire, schéma d'approche, alimentation ou réaction à une protection.
+
+### Utilisation narrative
+
+Le sous-type est utile lorsqu'il change la manière de comprendre la scène, pas uniquement la difficulté du combat. Une première rencontre peut être mal classée comme l'espèce de base, puis un indice propre à la variante oblige le joueur à réviser son diagnostic.

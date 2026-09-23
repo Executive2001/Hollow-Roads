@@ -1,0 +1,13 @@
+filters:
+  and:
+    - 'file.inFolder("02 — MONDE")'
+views:
+  - type: table
+    name: "Lieux"
+    order:
+      - file.name
+      - type
+      - status
+    sort:
+      - property: file.name
+        direction: ASC

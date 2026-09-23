@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"n0","type":"file","file":"03 — FACTIONS/Vesper/Maison Vesper.md","x":0,"y":0,"width":420,"height":260},
+		{"id":"n1","type":"file","file":"03 — FACTIONS/Chasseurs/Chasseurs.md","x":500,"y":-300,"width":420,"height":260},
+		{"id":"n2","type":"file","file":"03 — FACTIONS/Organisations célestes/Organisations célestes.md","x":500,"y":0,"width":420,"height":260},
+		{"id":"n3","type":"file","file":"03 — FACTIONS/Cultes infernaux/Cultes infernaux.md","x":500,"y":300,"width":420,"height":260},
+		{"id":"n4","type":"file","file":"03 — FACTIONS/Gouvernements/Gouvernements.md","x":1000,"y":-150,"width":420,"height":260},
+		{"id":"n5","type":"file","file":"03 — FACTIONS/Organisations modernes/Organisations modernes.md","x":1000,"y":200,"width":420,"height":260}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"n0","toNode":"n1","label":"alliances variables","fromSide":"right","toSide":"left"},
+		{"id":"e1","fromNode":"n0","toNode":"n2","label":"méfiance","fromSide":"right","toSide":"left"},
+		{"id":"e2","fromNode":"n0","toNode":"n3","label":"ennemis","fromSide":"right","toSide":"left"},
+		{"id":"e3","fromNode":"n0","toNode":"n4","label":"coopération / conflit","fromSide":"right","toSide":"left"},
+		{"id":"e4","fromNode":"n0","toNode":"n5","label":"coopération","fromSide":"right","toSide":"left"}
+	]
+}

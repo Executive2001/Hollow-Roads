@@ -1,0 +1,102 @@
+---
+type: retcon_log
+status: canon
+tags:
+  - hollow-roads
+  - canon
+  - retcon
+---
+
+# RETCONS
+
+## Registre
+
+### Format
+- **Date :**
+- **Élément :**
+- **Ancienne version :**
+- **Nouvelle version :**
+- **Raison :**
+- **Fichiers impactés :**
+
+## Retcons déjà actés
+
+### Aurelian remplace « Lucifer »
+Le nom de travail Lucifer est supprimé du canon au profit d’Aurelian.
+
+### Melekhar = Premier Infernal
+Les anciennes versions séparant Melekhar d’un autre « Satan » sont fusionnées.
+
+### Panthère-garou supprimée
+Les félins-garous conservés ont des niches propres.
+
+### Rugaru
+Devient sous-type de Loup-garou.
+
+### Peaux-creuses
+Supprimées.
+
+### Sangs-vides
+Deviennent Vampires ratés.
+
+### Striges
+Deviennent sous-type vampirique se nourrissant d’énergie vitale.
+
+### Morts liés / Poltergeists / Noyés
+Fusionnés comme sous-types génériques de Fantômes ou Revenants.
+
+### Origine des Primordiaux précisée — 2026-09-23
+- **Ancienne version :** ordre d'apparition de Theon, Noctis, Mort et du Vide non défini.
+- **Nouvelle version :** le Vide est premier ; son éveil engendre Theon et Noctis ; Mort émerge des cycles de création/destruction.
+- **Fichiers impactés :** Cosmologie, Histoire du Monde, Primordiaux.
+
+### Huit Princes Archontes originels — 2026-09-23
+- **Ancienne version :** sept Princes Archontes présentés comme totalité originelle.
+- **Nouvelle version :** huit Princes originels, Aurelian étant le huitième ; sept restent actifs après sa chute.
+- **Raison :** réconcilier le rôle originel d'Aurelian avec la hiérarchie actuelle.
+- **Fichiers impactés :** Célestes, Histoire, Aurelian, Princes Archontes.
+
+### Origine de Melekhar — 2026-09-23
+- **Ancienne version :** Premier Infernal sans mécanisme d'apparition verrouillé.
+- **Nouvelle version :** le Royaume démoniaque engendre Melekhar et les Sept Princes après l'emprisonnement de Noctis.
+- **Fichiers impactés :** Démons, Cosmologie, Histoire.
+
+### Départ de Theon et Eliam — 2026-09-23
+- **Ancienne version :** Theon « disparaît » après la résurrection d'Eliam.
+- **Nouvelle version :** Theon et Eliam quittent secrètement le Paradis accessible après la résurrection ; pour les Célestes, Theon devient effectivement introuvable.
+- **Fichiers impactés :** Chronologie, Eliam, Paradis.
+
+### Pacte des âmes nahrites — 2026-09-23
+- **Ancienne version :** imposture de Melekhar limitée à l'événement fondateur.
+- **Nouvelle version :** l'imposture contient un lien métaphysique capable de revendiquer les âmes des fidèles entrant volontairement dans le pacte par la prière.
+- **Important :** la Foi nahrite reste une religion humaine autonome ; ses croyants sont victimes de la fraude, pas complices automatiques.
+- **Fichiers impactés :** Religions, Melekhar, Histoire du Faux Dieu, Hollow Roads.
+
+### Âge des Monstres = Préhistoire — 2026-09-23
+- **Ancienne version :** le titre L’ÂGE DES MONSTRES désignait la Chronique industrielle de Miriam.
+- **Nouvelle version :** L’ÂGE DES MONSTRES désigne la Préhistoire surnaturelle ; la Chronique de Miriam devient L’ÂGE DE FER.
+- **Fichiers impactés :** Chroniques, Histoire, Miriam, HUB.
+
+### Origine réelle des Chasseurs — 2026-09-23
+- **Ancienne version :** Narel et d'autres figures antiques étaient décrits comme premiers Chasseurs.
+- **Nouvelle version :** ils sont des précurseurs ; le premier ordre indépendant de Chasseurs naît après la purge de l'ordre religieux en 1307–1315.
+- **Nouvelle faction :** La Veille.
+
+### Lignée des Chroniques — 2026-09-23
+- **Ancienne version :** les protagonistes historiques n'étaient pas nécessairement biologiquement liés aux Vesper.
+- **Nouvelle version :** à l'exception d'Aurelian, ils appartiennent à la lignée ou à une branche familiale qui mène aux Vesper de Hollow Roads.
+- **Kaelor :** demi-dieu ancestral dont le sang se dilue dans la descendance humaine.
+
+### Dernier Sceau déplacé — 2026-09-23
+- **Ancienne version :** 1999–2003.
+- **Nouvelle version :** 1977–1979.
+- **Raison :** les deux protagonistes jouables de Hollow Roads naissent dans les années 1980 avec quatre ans d'écart ; les Chroniques doivent s'arrêter avant leur naissance.
+
+### Familles de Minuit — 2026-09-23
+- Ajout d'une Chronique criminelle 1927–1934.
+- Le protagoniste Lucien Vesper est un véritable mafieux.
+- Les familles criminelles peuvent être humaines, monstrueuses ou hybrides.
+
+### Présence infernale continue — 2026-09-23
+- Les démons sont significativement présents dans toutes les Chroniques.
+- Leur présence ne remplace pas les causes humaines des événements historiques.

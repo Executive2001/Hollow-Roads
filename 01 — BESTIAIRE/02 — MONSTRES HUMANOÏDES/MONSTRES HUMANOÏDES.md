@@ -1,0 +1,72 @@
+---
+type: categorie_bestiaire
+status: canon
+developpement: draft
+revision_bestiaire: 2026-09-22
+direction_horrifique: true
+couche_realiste: true
+alpha: "[[Alpha — La Mère des Monstres]]"
+tags:
+  - hollow-roads
+  - bestiaire
+---
+
+# MONSTRES HUMANOÏDES
+
+## Définition
+
+Les Monstres humanoïdes sont des espèces surnaturelles dont la forme principale conserve une organisation corporelle humaine ou semi-humaine : station verticale, membres articulés comparables, communication complexe et capacité fréquente à vivre au contact des sociétés humaines.
+
+## Alpha de catégorie
+
+[[Alpha — La Mère des Monstres]]
+
+## Principes
+
+- « Humanoïde » décrit une morphologie, pas une intelligence ou une moralité.
+- La plupart des espèces peuvent se reproduire entre elles uniquement dans des conditions particulières ; un croisement viable crée une **nouvelle espèce**, pas un demi-monstre.
+- Un enfant issu d'un humain et d'un monstre appartient directement à l'espèce monstrueuse.
+- Les variantes régionales ou culturelles ne deviennent des sous-types que si elles présentent une différence surnaturelle stable.
+
+## Grandes familles
+
+### Prédateurs hématophages ou nécrophages
+[[Vampires]], [[Goules]], [[Wendigos]]
+
+### Garous
+[[Loups-garous]], [[Ours-garous]], [[Hyènes-garous]], [[Jaguars-garous]], [[Lions-garous]], [[Coyotes-garous]], [[Tigres-garous]], [[Sangliers-garous]], [[Crocodiles-garous]]
+
+### Transformateurs et réceptacles
+[[Métamorphes]], [[Kitsunes]]
+
+### Espèces anciennes ou spécialisées
+[[Valkaes]], [[Kairnides]], [[Lamies]], [[Sirènes]], [[Girtablilus]]
+
+### Lignées croisées
+[[Espèces hybrides établies]]
+
+
+<!-- REVISION-HORREUR-REALISME-V2 -->
+## Guide d’écriture de la catégorie
+
+### Principe de réalisme
+
+Cette catégorie doit rester compatible avec un monde matériel crédible : ressources, distances, témoins, blessures, institutions et conséquences continuent d'exister autour du surnaturel.
+
+### Règle d’horreur
+
+La peur doit venir de la **nature propre** des êtres de cette catégorie. Éviter d'utiliser la même transformation pour tout le bestiaire. Une présence lente, une voix, une modification du lieu, une masse ou une règle surnaturelle peuvent être plus efficaces qu'une anatomie constamment agressive.
+
+### Moralité
+
+La classification ne constitue jamais un alignement moral. Une créature peut être prédatrice, défensive, neutre, civilisée, criminelle ou alliée selon l'individu et les circonstances.
+
+### Continuité
+
+Toute nouvelle fiche de cette catégorie doit préciser :
+- sa relation à l'Alpha si la catégorie en possède un ;
+- son mode d'apparition ou de reproduction ;
+- son apparence passive et sa manifestation active si ces notions existent ;
+- ses besoins matériels ;
+- ce qu'un témoin ordinaire pourrait réellement observer ;
+- ce qu'un Chasseur doit confirmer avant d'agir.

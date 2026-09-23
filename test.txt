@@ -1,0 +1,15 @@
+| #    |            Dates | Jeu                            | Protagoniste        |    Âge | Nature   |
+| ---- | ---------------: | ------------------------------ | ------------------- | -----: | -------- |
+| I    | 1258–1243 av. EC | **La Première Alliance**       | Narel Avesh         | 24 ans | Humain   |
+| II   |         29–33 EC | **Le Fils du Créateur**        | Cassian Varel       | 27 ans | Humain   |
+| III  |          624–632 | **Le Faux Dieu**               | Azar Nahir          | 31 ans | Humain   |
+| IV   |        1187–1193 | **La Guerre des Ordres**       | Aldric de Varenne   | 34 ans | Humain   |
+| V    |        1348–1352 | **La Mort Noire**              | Ysabeau Vesper      | 30 ans | Humaine  |
+| VI   |        1492–1498 | **Au-delà de l'Océan**         | Mateo de Aranda     | 29 ans | Humain   |
+| VII  |        1611–1616 | **Les Cendres des Innocentes** | Eleanor Vesper      | 27 ans | Sorcière |
+| VIII |        1873–1879 | **La Frontière Maudite**       | Nathaniel Vesper    | 36 ans | Humain   |
+| IX   |        1891–1895 | **L'Âge des Monstres**         | Miriam Vesper       | 32 ans | Humaine  |
+| X    |        1916–1918 | **La Grande Guerre**           | Gabriel Vesper      | 27 ans | Humain   |
+| XI   |        1942–1945 | **La Guerre Occulte**          | Elias Vesper        | 34 ans | Humain   |
+| XII  |        1962–1968 | **Les Ombres du Siècle**       | Mara Vesper         | 29 ans | Humaine  |
+| XIII |        2000-2030 | **Hollow Roads**               | protagoniste actuel |      — | —        |

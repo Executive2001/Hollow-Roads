@@ -1,0 +1,93 @@
+---
+type: nephilim
+status: draft
+direction_horrifique: true
+couche_realiste: true
+developpement: draft
+revision_bestiaire: 2026-09-22
+categorie: "Célestes"
+espece: "Néphilim"
+tags:
+  - hollow-roads
+  - bestiaire
+---
+
+# Néphilim de Messager
+
+## Classification
+
+Néphilim issu d'un parent de rang **Messager**.
+
+## Potentiel
+
+Potentiel céleste indicatif : **3/10** dans l'échelle interne des Néphilim.
+
+Cette valeur représente un plafond possible. Un individu non entraîné peut rester très inférieur à ce potentiel.
+
+## Héritage
+
+Traits les plus probables : **vitesse, communication, perception des routes célestes**.
+
+## Physique
+
+La majorité peut paraître entièrement humaine. Des signes célestes peuvent apparaître :
+- lumière dans les iris ;
+- marques géométriques ;
+- ombres ou halos anormaux ;
+- manifestation temporaire de structures ressemblant à des ailes sans être nécessairement physiques.
+
+## Pouvoirs
+
+- affinité élevée avec la magie céleste ;
+- résistance partielle à la corruption ;
+- capacités dépendant du rang parental ;
+- physiologie humaine améliorée.
+
+## Limites
+
+- pas d'accès automatique à toute la puissance du parent ;
+- épuisement physique ;
+- vulnérabilité à la magie spécialisée anti-céleste ;
+- conflits identitaires possibles entre héritage et culture humaine.
+
+## Alignement
+
+Le Néphilim conserve un libre arbitre complet. Son ascendance ne fixe ni sa morale ni son allégeance.
+
+## Apparence humaine et manifestation de l’héritage
+
+Un mouvement rapide laisse une impression de lumière autour du regard et des épaules. La voix peut sembler arriver avec une précision qui ne correspond pas à la distance humaine attendue.
+
+## Expression concrète et limites individuelles
+
+Communication et perception de routes célestes n’accordent pas une téléportation générale. L’individu doit connaître ou percevoir un accès et supporter la fatigue liée à l’usage de ses dons.
+
+La manifestation ne fixe pas la morale de la personne. Sa maîtrise, son histoire et ses besoins de récupération doivent être établis pour la rencontre ; l’apparence au repos peut rester entièrement humaine. Les détails proposés ne fixent pas une nouvelle date, un parent supplémentaire ou un statut contemporain.
+
+
+<!-- REVISION-HORREUR-REALISME-V2 -->
+## Dossier d’héritage — corps, manifestation et vie quotidienne
+
+### Apparence de base
+
+L'apparence au repos peut être entièrement humaine. L'héritage se manifeste par signes partiels avant un éventuel déploiement complet : yeux, marques, chaleur, ombre, ailes non matérielles, densité de présence ou déformation liée au domaine parental. Aucun de ces signes ne fixe la morale de l'individu.
+
+### Expression de l’héritage céleste
+
+Le potentiel dépend du **rang du parent céleste**, mais l'individu ne naît pas avec la maîtrise adulte de ce parent. L'enfance, l'entraînement, les traumatismes, la magie étudiée et les choix personnels déterminent ce qui devient réellement accessible.
+
+### Forme monstrueuse ou déploiement
+
+Chez un Néphilim, l'horreur doit venir d'un **corps humain qui contient plus qu'il ne devrait**. La transformation ne doit pas forcément devenir permanente : une poussée de puissance peut faire apparaître des structures, une voix secondaire, une lumière, une ombre ou une anatomie partielle avant de retomber.
+
+### Coûts physiologiques
+
+Fatigue, besoin de récupération, douleur, perte de contrôle d'un sens, fièvre, froid, faim, saturation magique ou difficulté à revenir à l'état humain sont des coûts possibles à choisir par personnage. Ils empêchent le potentiel héréditaire d'annuler toute tension.
+
+### Vie dans le monde réel
+
+Un Néphilim peut avoir famille, profession, documents, logement et relations humaines. Les problèmes apparaissent quand un pouvoir laisse une trace, quand une crise impose un refuge ou quand l'ascendance attire des factions. Cette couche sociale doit rester aussi importante que le combat.
+
+### Identification
+
+Aucun test physique banal ne suffit. L'enquête doit établir une manifestation surnaturelle, une lignée ou une signature énergétique fiable avant de classer quelqu'un comme Néphilim.

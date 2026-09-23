@@ -1,0 +1,13 @@
+filters:
+  and:
+    - file.inFolder("08 — PERSONNAGES")
+views:
+  - type: table
+    name: Personnages
+    order:
+      - file.name
+      - type
+      - status
+    sort:
+      - property: file.name
+        direction: ASC

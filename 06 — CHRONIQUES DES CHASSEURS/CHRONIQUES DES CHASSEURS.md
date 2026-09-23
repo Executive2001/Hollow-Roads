@@ -1,0 +1,50 @@
+---
+type: index
+status: canon
+tags:
+- hollow-roads
+- chroniques
+- index
+---
+
+# CHRONIQUES DES CHASSEURS
+
+## Définition
+
+Les Chroniques racontent la vie des **ancêtres et branches de la famille qui donnera les Vesper de Hollow Roads**.
+
+Le titre est rétrospectif : avant la destruction de l'ordre religieux médiéval racontée dans [[06 — CHRONIQUES DES CHASSEURS/11 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]], il n'existe **pas encore de métier ou d'ordre indépendant de Chasseurs**.
+
+Les protagonistes plus anciens sont des survivants, soldats, voyageurs, érudits, mages, gardiens, héros ou protecteurs dont les expériences seront conservées par la lignée.
+
+## Exception
+
+[[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]] est la seule Chronique dont le protagoniste ne descend pas de la lignée Vesper : on y incarne Aurelian pendant l'ère primordiale.
+
+## Règles désormais verrouillées
+
+- Toutes les Chroniques humaines après [[Kaelor]] suivent sa descendance directe ou une branche collatérale.
+- Kaelor est le demi-dieu dont le sang divin, progressivement dilué, reste une trace dans la famille.
+- Un descendant de demi-dieu avec un humain est humain, avec seulement une trace du sang divin.
+- Demi-dieu + Demi-dieu donne un demi-dieu.
+- Demi-dieu + Dieu peut donner un nouveau dieu.
+- Une branche de la famille peut devenir surnaturelle si un membre devient ou naît comme monstre humanoïde conscient.
+- Les Mages restent humains : la magie est apprenable par tout humain.
+- **Les Infernaux doivent être significativement présents dans toutes les Chroniques**, sans pour autant être la cause de tous les événements historiques.
+- Aucune Chronique de ce dossier ne dépasse 1979 dans la génération actuelle.
+- La future fratrie jouable de Hollow Roads naît dans les années 1980, avec exactement quatre ans d'écart.
+- Hollow Roads appartient à `07 — HOLLOW ROADS`, pas à ce dossier.
+
+## Navigation transversale
+
+- [[06 — CHRONIQUES DES CHASSEURS/Concept général|Concept général]]
+- [[06 — CHRONIQUES DES CHASSEURS/Chronologie des Chroniques|Chronologie des Chroniques]]
+- [[06 — CHRONIQUES DES CHASSEURS/Lignée des protagonistes|Lignée des protagonistes]]
+- [[06 — CHRONIQUES DES CHASSEURS/Avant les Chasseurs|Avant les Chasseurs]]
+- [[06 — CHRONIQUES DES CHASSEURS/Naissance des Chasseurs|Naissance des Chasseurs]]
+- [[06 — CHRONIQUES DES CHASSEURS/Présence infernale obligatoire|Présence infernale obligatoire]]
+- [[06 — CHRONIQUES DES CHASSEURS/Sang divin de la lignée Vesper|Sang divin de la lignée Vesper]]
+- [[06 — CHRONIQUES DES CHASSEURS/Branches surnaturelles de la famille|Branches surnaturelles de la famille]]
+- [[06 — CHRONIQUES DES CHASSEURS/Structure standard d’une Chronique|Structure standard d’une Chronique]]
+- [[06 — CHRONIQUES DES CHASSEURS/Matrice des héritages|Matrice des héritages]]
+- [[06 — CHRONIQUES DES CHASSEURS/Fins compatibles avec le canon|Fins compatibles avec le canon]]

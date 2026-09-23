@@ -1,0 +1,35 @@
+---
+type: chronicle_collectibles
+status: draft
+tags:
+- hollow-roads
+- chroniques
+- apres-le-tombeau
+---
+
+# Documents et collectables
+
+## Familles de documents
+
+- archives familiales ;
+- documents ordinaires de l'époque ;
+- témoignages contradictoires ;
+- preuves surnaturelles ;
+- traces infernales ;
+- objets personnels.
+
+## Pièces spécifiques
+
+- seconde partie du Journal de Cassian
+- sceau céleste brisé
+- liste des témoins
+
+## Règle
+
+Un collectable doit apporter :
+- information ;
+- caractérisation ;
+- contexte historique ;
+- ou conséquence de gameplay.
+
+Éviter les textes qui répètent seulement le résumé de la quête.

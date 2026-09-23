@@ -1,0 +1,52 @@
+---
+type: character
+status: draft
+tags:
+- hollow-roads
+- personnage
+- chroniques
+---
+
+# Adrien Vesper
+
+## Identité
+
+- **Nature :** Humain et Mage
+- **Période principale :** 1787–1794 EC
+- **Âge :** 35 ans
+- **Origine :** Edria
+
+## Rôle
+
+Avocat, Mage et Chasseur lié aux réseaux réformateurs.
+
+## Lignée
+
+Branche edrienne de la Maison Vesper.
+
+## Arc
+
+Il apprend que la magie et la preuve juridique suivent deux logiques différentes et qu’un témoignage surnaturel ne doit jamais être traité comme vérité automatique.
+
+## Compétences
+
+- droit
+- rhétorique
+- magie apprise
+- analyse documentaire
+- réseau urbain
+
+## Limites
+
+- physiologie humaine
+- coût de la magie
+- surveillance politique
+- risque de compromettre la Maison
+
+## Chronique jouable
+
+[[06 — CHRONIQUES DES CHASSEURS/16 — LES MASQUES DE CENDRE/LES MASQUES DE CENDRE|LES MASQUES DE CENDRE]]
+
+## Canon
+
+Les détails intimes non nécessaires à la continuité restent `draft`. La place dans la lignée et la période générale suivent les nouvelles règles des Chroniques.

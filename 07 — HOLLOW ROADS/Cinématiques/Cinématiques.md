@@ -1,0 +1,12 @@
+---
+type: index
+status: draft
+tags:
+  - hollow-roads
+  - projet-principal
+---
+
+# Cinématiques
+
+## Principes
+Réserver les cinématiques longues aux moments impossibles à exprimer correctement par le gameplay : libération de Melekhar, perte de contrôle d’Aurelian, première apparition pleine d’un Cavalier, rencontre avec Noctis et confrontation avec Theon.

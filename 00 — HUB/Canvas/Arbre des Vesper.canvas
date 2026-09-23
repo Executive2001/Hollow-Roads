@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"n0","type":"file","file":"08 — PERSONNAGES/Vesper/Aldric de Varenne.md","x":0,"y":0,"width":380,"height":240},
+		{"id":"n1","type":"file","file":"08 — PERSONNAGES/Vesper/Ysabeau Vesper.md","x":450,"y":0,"width":380,"height":240},
+		{"id":"n3","type":"file","file":"08 — PERSONNAGES/Vesper/Nathaniel Vesper.md","x":1350,"y":0,"width":380,"height":240},
+		{"id":"n4","type":"file","file":"08 — PERSONNAGES/Vesper/Miriam Vesper.md","x":1800,"y":0,"width":380,"height":240},
+		{"id":"n5","type":"file","file":"08 — PERSONNAGES/Vesper/Gabriel Vesper.md","x":2250,"y":0,"width":380,"height":240},
+		{"id":"n6","type":"file","file":"08 — PERSONNAGES/Vesper/Elias Vesper.md","x":2700,"y":0,"width":380,"height":240},
+		{"id":"n7","type":"file","file":"08 — PERSONNAGES/Vesper/Mara Vesper.md","x":3150,"y":0,"width":380,"height":240},
+		{"id":"n8","type":"file","file":"08 — PERSONNAGES/Vesper/Daniel Vesper.md","x":3600,"y":0,"width":380,"height":240},
+		{"id":"n2","type":"file","file":"08 — PERSONNAGES/Vesper/Eleanor Vesper.md","x":900,"y":0,"width":380,"height":240}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"n0","fromSide":"right","toNode":"n1","toSide":"left","label":"héritage à préciser"},
+		{"id":"e1","fromNode":"n1","fromSide":"right","toNode":"n2","toSide":"left","label":"héritage à préciser"},
+		{"id":"e2","fromNode":"n2","fromSide":"right","toNode":"n3","toSide":"left","label":"héritage à préciser"},
+		{"id":"e3","fromNode":"n3","fromSide":"right","toNode":"n4","toSide":"left","label":"héritage à préciser"},
+		{"id":"e4","fromNode":"n4","fromSide":"right","toNode":"n5","toSide":"left","label":"héritage à préciser"},
+		{"id":"e5","fromNode":"n5","fromSide":"right","toNode":"n6","toSide":"left","label":"héritage à préciser"},
+		{"id":"e6","fromNode":"n6","fromSide":"right","toNode":"n7","toSide":"left","label":"héritage à préciser"},
+		{"id":"e7","fromNode":"n7","fromSide":"right","toNode":"n8","toSide":"left","label":"héritage à préciser"}
+	]
+}

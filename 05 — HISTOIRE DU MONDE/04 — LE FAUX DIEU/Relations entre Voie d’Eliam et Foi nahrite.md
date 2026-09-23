@@ -1,0 +1,41 @@
+---
+type: era_detail
+status: draft
+tags:
+  - hollow-roads
+  - histoire
+  - religions
+  - relations
+---
+# Relations entre Voie d’Eliam et Foi nahrite
+
+## Concurrence
+
+Les deux traditions revendiquent une relation au même Créateur.
+
+Elles divergent sur :
+- Eliam ;
+- révélation ;
+- loi ;
+- autorité.
+
+## Histoire réelle
+
+Les relations comprennent :
+- commerce ;
+- coexistence ;
+- débats ;
+- alliances ;
+- guerres.
+
+Aucune formule unique ne décrit plus d'un millénaire de contacts.
+
+## Secret cosmique
+
+Ni les eliamites ordinaires ni les nahrites ordinaires ne savent que :
+- Theon a quitté le Paradis ;
+- Melekhar a usurpé son identité.
+
+## Conséquence
+
+Les conflits religieux sont des conflits humains réels, même lorsqu'ils reposent sur des informations cosmologiques incomplètes.

@@ -1,0 +1,56 @@
+---
+type: event
+status: canon
+canon_core: true
+tags:
+  - hollow-roads
+  - histoire
+  - melekhar
+  - ames
+  - nahrite
+---
+# Le Pacte des âmes nahrites
+
+## Canon
+
+L'imposture de Melekhar ne se limite pas à recevoir de l'adoration.
+
+Elle crée une **prise réelle sur les âmes** des personnes qui entrent volontairement dans la relation religieuse et prient sous l'identité divine qu'il a usurpée.
+
+## Mécanisme
+
+Dans la révélation fondatrice, Melekhar cache une clause métaphysique.
+
+L'entrée volontaire dans la Foi nahrite et la prière effectuée dans ce cadre créent le lien.
+
+Le mécanisme ne dépend pas de la moralité du fidèle ni de sa connaissance de Melekhar.
+
+## À la mort
+
+L'âme liée est attirée vers le Royaume démoniaque au lieu de suivre son trajet ordinaire.
+
+Elle tombe sous l'autorité de Melekhar.
+
+## Après son scellement
+
+Le mécanisme continue de fonctionner parce qu'il est inscrit dans le pacte, pas maintenu à chaque instant par une action consciente de Melekhar.
+
+Les âmes s'accumulent pendant des siècles.
+
+## Moralité
+
+Les croyants ne sont pas « condamnés parce qu'ils sont mauvais ».
+
+Ils sont victimes d'une fraude métaphysique.
+
+Une personne charitable, pacifique et sincère peut être prise exactement comme une personne violente.
+
+## Enjeu apocalyptique
+
+Quand Melekhar est libéré, il dispose potentiellement de millions d'âmes humaines liées à son autorité.
+
+Cela explique pourquoi même Aurelian craint l'ampleur de son retour.
+
+## À développer
+
+Les conditions exactes permettant de rompre ce lien — si elles existent avant Hollow Roads — doivent être validées séparément.

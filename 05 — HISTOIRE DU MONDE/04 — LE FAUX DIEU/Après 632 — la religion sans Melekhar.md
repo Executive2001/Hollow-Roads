@@ -1,0 +1,56 @@
+---
+type: era_detail
+status: canon
+canon_core: true
+tags:
+  - hollow-roads
+  - histoire
+  - nahrite
+  - religion
+---
+# Après 632 — la religion sans Melekhar
+
+## Changement fondamental
+
+Melekhar est scellé.
+
+Il ne dirige donc pas quotidiennement la religion qui s'est formée autour de son imposture.
+
+## Développement humain
+
+Pendant les siècles suivants apparaissent :
+- juristes ;
+- mystiques ;
+- poètes ;
+- scientifiques ;
+- réformateurs ;
+- conservateurs ;
+- mouvements caritatifs ;
+- écoles philosophiques.
+
+Ces traditions sont humaines.
+
+## Pourquoi la foi persiste
+
+La religion répond à des besoins réels :
+- sens ;
+- communauté ;
+- droit ;
+- solidarité ;
+- identité ;
+- spiritualité.
+
+Son origine frauduleuse n'annule pas automatiquement tout ce que les humains construisent ensuite.
+
+## Tragédie
+
+Le Pacte des âmes persiste en arrière-plan.
+
+Les fidèles peuvent donc bâtir une civilisation moralement riche tout en étant victimes d'une clause qu'aucun théologien ordinaire ne peut voir.
+
+## Conséquence pour Hollow Roads
+
+Révéler la vérité exige de distinguer :
+- l'imposture de Melekhar ;
+- les deux millénaires de culture humaine ;
+- le mécanisme infernal qui doit être brisé.

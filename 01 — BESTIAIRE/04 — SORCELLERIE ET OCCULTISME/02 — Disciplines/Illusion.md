@@ -1,0 +1,69 @@
+---
+type: discipline_magique
+status: draft
+developpement: draft
+revision_bestiaire: 2026-09-22
+direction_horrifique: true
+couche_realiste: true
+categorie: "Sorcellerie et occultisme"
+tags:
+  - hollow-roads
+  - bestiaire
+---
+
+# Illusion
+
+## Objet
+
+Cette discipline sert à modifier la perception sans nécessairement modifier la réalité.
+
+## Méthode générale
+
+images, sons, émotions, masquage mental.
+
+## Sources compatibles
+
+En théorie, toutes les sources peuvent contribuer, mais certaines sont plus naturelles selon l'effet recherché.
+
+## Risques
+
+les sens non ciblés et les instruments externes peuvent révéler l'illusion.
+
+## Niveau de maîtrise
+
+- **Novice** : effet simple et court.
+- **Pratiquant** : effets reproductibles et contrôlés.
+- **Expert** : combinaison de sources, conditions et contre-mesures.
+- **Maître** : adaptation immédiate, rituels complexes et création de méthodes nouvelles.
+
+## Usage par les Chasseurs
+
+Les Chasseurs utilisent souvent cette discipline de manière pragmatique, avec priorité à la fiabilité plutôt qu'à la puissance brute.
+
+
+<!-- REVISION-HORREUR-REALISME-V2 -->
+## Dossier pratique de la discipline
+
+### Procédure de référence
+
+Cette discipline se construit autour de : **modification d’un ou plusieurs sens sans modifier nécessairement la matière**. Les traditions peuvent employer des outils différents, mais elles doivent résoudre le même problème surnaturel.
+
+### Forme visible
+
+L'apparence dépend de la source magique employée. La discipline ne possède donc pas une couleur ou un effet visuel unique. Un sceau céleste et un sceau infernal suivent une logique de frontière comparable tout en présentant des manifestations très différentes.
+
+### Échec crédible
+
+Principaux risques : **désaccord entre sens, témoins non affectés, rupture par interaction physique**. Un échec doit produire un résultat lié à la procédure, pas une explosion arbitraire sans rapport avec ce qui était tenté.
+
+### Temps et matériel
+
+Plus l'effet est durable, étendu ou précis, plus il doit demander au moins l'un des éléments suivants : préparation, connaissances, catalyseur, concentration, plusieurs Mages, sacrifice de ressource ou maintien continu.
+
+### Enquête
+
+Les traces d'une discipline sont souvent plus fiables que sa source : disposition d'objets, cercle, inscriptions, altération ciblée d'un support, répétition d'un protocole ou relation contractuelle. Elles permettent de reconstituer **comment** l'effet a été produit avant de savoir par quelle énergie.
+
+### Usage horrifique
+
+La discipline devient inquiétante lorsqu'elle reste logique jusqu'au bout : un sceau qui tient quelque chose dehors tient peut-être aussi quelqu'un dedans ; une illusion parfaite échoue au toucher ; un exorcisme réussi peut laisser un hôte vivant mais grièvement épuisé.

@@ -1,0 +1,22 @@
+---
+type: index
+status: draft
+tags:
+  - hollow-roads
+  - projet-principal
+---
+
+# Fins
+
+## Fins
+À définir après stabilisation du plan de Theon.
+
+### Variables potentielles
+- avenir de Theon ;
+- liberté de Noctis ;
+- état des Enfers ;
+- rôle d’Aurelian ;
+- avenir du Paradis ;
+- survie de Melekhar ;
+- statut des Cavaliers ;
+- autonomie du monde.

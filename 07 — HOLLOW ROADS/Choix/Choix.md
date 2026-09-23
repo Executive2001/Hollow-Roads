@@ -1,0 +1,21 @@
+---
+type: index
+status: draft
+tags:
+  - hollow-roads
+  - projet-principal
+---
+
+# Choix
+
+## Types de choix
+- moral ;
+- relationnel ;
+- faction ;
+- information ;
+- sacrifice ;
+- rituel ;
+- union exceptionnelle.
+
+## Règle
+Un choix doit modifier quelque chose de concret : relation, ressource, disponibilité, état d’un lieu, survie ou fin.

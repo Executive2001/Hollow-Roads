@@ -1,0 +1,36 @@
+---
+type: event
+status: canon
+canon_core: true
+tags:
+  - hollow-roads
+  - histoire
+  - celestes
+  - archontes
+---
+# Les Huit Princes Archontes originels
+
+## Création
+
+Theon crée huit Célestes de rang princier avant l'emprisonnement de Noctis.
+
+| Prince originel | Domaine |
+|---|---|
+| [[Aurelian — Gardien des Enfers|Aurelian]] | Lumière / portage / liberté |
+| [[Solvaris — Loi]] | Loi |
+| [[Seraphyna — Feu sacré]] | Feu sacré |
+| [[Maroviel — Guerre]] | Guerre |
+| [[Elyndra — Mémoire]] | Mémoire |
+| [[Oryndel — Verbe]] | Verbe |
+| [[Caladrya — Seuils]] | Seuils |
+| [[Judraël — Jugement]] | Jugement |
+
+## Pourquoi l'histoire parle des Sept
+
+Aurelian cesse d'appartenir à la hiérarchie active après sa chute et son bannissement.
+
+Les époques humaines ne connaissent donc que **sept Princes Archontes du Paradis**.
+
+## Solvaris
+
+Après le départ d'Aurelian, Solvaris devient le plus puissant et le premier en autorité des sept Princes actifs.

@@ -1,0 +1,22 @@
+---
+type: rule
+status: canon
+tags:
+- hollow-roads
+- chroniques
+- continuite
+---
+
+# Règles de continuité
+
+1. Les faits historiques globaux sont fixes ; les détails personnels peuvent varier.
+2. Aurelian est le seul protagoniste extérieur à la lignée Vesper.
+3. Aren Kalem précède l'entrée du sang divin.
+4. Tous les protagonistes après Kaelor descendent de lui ou d'une branche issue de lui.
+5. Aucun vrai ordre de Chasseurs indépendant n'existe avant LES CENDRES DU SERMENT.
+6. Les démons sont présents dans toutes les Chroniques.
+7. Une catastrophe historique humaine ne doit pas être réécrite comme simple complot démoniaque.
+8. Les branches surnaturelles de la famille peuvent survivre plusieurs époques.
+9. Aucun jeu de ce dossier ne dépasse 1979.
+10. La future fratrie Vesper naît dans les années 1980 avec quatre ans d'écart.
+11. Hollow Roads lui-même appartient au dossier `07 — HOLLOW ROADS`.

@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"n0","type":"file","file":"00 — HUB/🏠 HOLLOW ROADS — ACCUEIL.md","x":0,"y":0,"width":400,"height":250},
+		{"id":"n1","type":"file","file":"01 — BESTIAIRE/BESTIAIRE.md","x":500,"y":-300,"width":400,"height":250},
+		{"id":"n2","type":"file","file":"02 — MONDE/MONDE.md","x":500,"y":0,"width":400,"height":250},
+		{"id":"n3","type":"file","file":"03 — FACTIONS/FACTIONS.md","x":500,"y":300,"width":400,"height":250},
+		{"id":"n4","type":"file","file":"04 — LORE/LORE.md","x":1000,"y":-300,"width":400,"height":250},
+		{"id":"n5","type":"file","file":"05 — HISTOIRE DU MONDE/HISTOIRE DU MONDE.md","x":1000,"y":0,"width":400,"height":250},
+		{"id":"n6","type":"file","file":"06 — CHRONIQUES DES CHASSEURS/CHRONIQUES DES CHASSEURS.md","x":1000,"y":300,"width":400,"height":250},
+		{"id":"n7","type":"file","file":"07 — HOLLOW ROADS/HOLLOW ROADS.md","x":1500,"y":0,"width":400,"height":250}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"n0","toNode":"n1","fromSide":"right","toSide":"left"},
+		{"id":"e1","fromNode":"n0","toNode":"n2","fromSide":"right","toSide":"left"},
+		{"id":"e2","fromNode":"n0","toNode":"n3","fromSide":"right","toSide":"left"},
+		{"id":"e3","fromNode":"n1","toNode":"n4","fromSide":"right","toSide":"left"},
+		{"id":"e4","fromNode":"n2","toNode":"n5","fromSide":"right","toSide":"left"},
+		{"id":"e5","fromNode":"n5","toNode":"n6","fromSide":"bottom","toSide":"top"},
+		{"id":"e6","fromNode":"n6","toNode":"n7","fromSide":"right","toSide":"left"}
+	]
+}

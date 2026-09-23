@@ -1,0 +1,88 @@
+---
+type: categorie_bestiaire
+status: canon
+developpement: draft
+revision_bestiaire: 2026-09-22
+direction_horrifique: true
+couche_realiste: true
+tags:
+  - hollow-roads
+  - bestiaire
+---
+
+# INFERNAUX
+
+## Définition
+
+Les Infernaux sont les êtres liés aux Enfers. Ils ne possèdent **aucun Alpha** : leur organisation repose sur l'ancienneté, la nature, la puissance et l'autorité infernale.
+
+## Premier Infernal
+
+[[Melekhar — Premier Infernal]] est le **Premier Infernal**, le plus ancien démon connu et l'équivalent du Satan de cet univers. « Premier » ne signifie pas Alpha.
+
+## Gardien des Enfers
+
+[[Aurelian — Gardien des Enfers]] est un ancien Céleste banni. Il exerce une autorité sur l'Enfer tant que Melekhar demeure scellé, mais cette autorité est artificielle et liée au rôle que Theon lui a laissé jouer.
+
+## Hiérarchie de puissance
+
+1. [[Melekhar — Premier Infernal]]
+2. [[Princes Archidémons]] — sept individus uniques, Varkhaz étant le plus puissant
+3. [[Archidémons]]
+4. [[Démons majeurs]]
+5. [[Tentateurs]]
+6. [[Possesseurs]]
+7. [[Dévoreurs d’âmes]]
+8. [[Bouchers infernaux]]
+9. [[Incubes et Succubes]]
+10. [[Démons guerriers]]
+11. [[Démons mineurs]]
+12. [[Larves infernales]]
+
+La hiérarchie est une simplification pratique : certaines spécialités permettent à un Infernal inférieur de vaincre un adversaire théoriquement supérieur dans des circonstances favorables.
+
+## Les Sept Princes Archidémons
+
+- [[Varkhaz — Domination]] — le plus puissant
+- [[Draevor — Guerre]]
+- [[Nerezha — Peste]]
+- [[Korvath — Famine]]
+- [[Selythra — Désir]]
+- [[Malrhen — Mensonge]]
+- [[Othmara — Désespoir]]
+
+## Cambions
+
+Une union entre un Infernal et un humain produit un [[Cambions|Cambion]]. Comme pour les Néphilim, la catégorie du parent surnaturel détermine le potentiel maximal de l'enfant.
+
+## Apocalypse
+
+Aurelian cherche durant des siècles à rouvrir complètement les Enfers et à déclencher l'Apocalypse afin de faire échouer le plan de Theon. Il pense contrôler les armées infernales.
+
+Lorsque Melekhar est libéré, l'autorité réelle de l'Enfer se réoriente vers son Premier. Aurelian découvre que ses armées ne lui appartenaient jamais entièrement et devient alors un allié de nécessité des Vesper.
+
+
+<!-- REVISION-HORREUR-REALISME-V2 -->
+## Guide d’écriture de la catégorie
+
+### Principe de réalisme
+
+Cette catégorie doit rester compatible avec un monde matériel crédible : ressources, distances, témoins, blessures, institutions et conséquences continuent d'exister autour du surnaturel.
+
+### Règle d’horreur
+
+La peur doit venir de la **nature propre** des êtres de cette catégorie. Éviter d'utiliser la même transformation pour tout le bestiaire. Une présence lente, une voix, une modification du lieu, une masse ou une règle surnaturelle peuvent être plus efficaces qu'une anatomie constamment agressive.
+
+### Moralité
+
+La classification ne constitue jamais un alignement moral. Une créature peut être prédatrice, défensive, neutre, civilisée, criminelle ou alliée selon l'individu et les circonstances.
+
+### Continuité
+
+Toute nouvelle fiche de cette catégorie doit préciser :
+- sa relation à l'Alpha si la catégorie en possède un ;
+- son mode d'apparition ou de reproduction ;
+- son apparence passive et sa manifestation active si ces notions existent ;
+- ses besoins matériels ;
+- ce qu'un témoin ordinaire pourrait réellement observer ;
+- ce qu'un Chasseur doit confirmer avant d'agir.

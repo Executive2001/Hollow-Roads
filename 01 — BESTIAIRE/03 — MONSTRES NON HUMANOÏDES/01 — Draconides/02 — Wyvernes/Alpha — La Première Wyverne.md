@@ -1,0 +1,71 @@
+---
+type: alpha_espece
+status: draft
+developpement: draft
+revision_bestiaire: 2026-09-22
+direction_horrifique: true
+couche_realiste: true
+categorie: "Monstres non humanoïdes"
+espece: "Wyvernes"
+unique: true
+tags:
+  - hollow-roads
+  - bestiaire
+---
+
+# Alpha — La Première Wyverne
+
+## Classification
+
+**Alpha de l'espèce [[Wyvernes]].**
+
+## Rôle fondateur
+
+La Première Wyverne est le premier individu connu à avoir stabilisé les caractéristiques de l'espèce.
+
+## Traits primordiaux
+
+- vitesse aérienne.
+- plongée et capture.
+- venin fréquent.
+- sens visuel à grande distance.
+
+## Limites
+
+Même un Alpha reste soumis aux lois fondamentales de son espèce :
+- intelligence généralement inférieure aux Dragons.
+- ailes indispensables à la mobilité.
+
+## Histoire
+
+Son époque, son territoire originel et les circonstances de son apparition restent à fixer dans la chronologie ancienne.
+
+
+<!-- REVISION-HORREUR-REALISME-V2 -->
+## Dossier de conception de l’Alpha
+
+### Statut ontologique
+
+Un Alpha est une **origine**, pas un grade politique. Même si cet individu a disparu, été emprisonné ou cessé de commander, aucun descendant ne devient automatiquement « nouvel Alpha ».
+
+### Apparence proposée
+
+La proposition visuelle doit partir de l'espèce [[Wyvernes]] et pousser ses traits fondateurs sans transformer l'Alpha en une autre nature. Le corps est construit autour des ailes-membres : lorsqu'elle se pose, les articulations alaires frappent le sol comme des bras trop longs. Le venin et la tête mobile rendent le contact rapproché dangereux même lorsque les ailes sont endommagées.
+
+### Puissance et retenue
+
+L'Alpha peut dépasser fortement un représentant ordinaire, mais il reste soumis aux lois fondamentales de sa nature. Sa puissance doit se traduire par maîtrise, endurance, ancienneté ou pureté du trait fondateur plutôt que par l'ajout automatique de tous les pouvoirs imaginables.
+
+### Traces et héritage
+
+Marques d'appui de membranes, traces de serres postérieures, venin, attaques depuis hauteur et carcasses déplacées vers des perchoirs.
+
+Son influence peut aussi apparaître indirectement : lignées, mutations, traditions, tabous, reliques, récits contradictoires ou territoires façonnés par sa présence passée.
+
+### Rencontre horrifique
+
+La première impression devrait être celle d'une règle de l'espèce rendue **trop ancienne et trop sûre d'elle-même**. L'Alpha n'a pas besoin de se précipiter pour être dangereux ; la connaissance du terrain et des comportements descendants peut suffire à créer une tension.
+
+### Éléments volontairement non verrouillés
+
+Tant que la chronologie ne les fixe pas, ne pas inventer comme faits définitifs : identité civile, date exacte de naissance, lieu d'origine, sexe, mort, captivité ou présence à l'époque contemporaine.
