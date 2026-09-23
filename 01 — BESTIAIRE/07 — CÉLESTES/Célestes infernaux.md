@@ -21,8 +21,6 @@ Les premiers apparaissent dans [[LA CHUTE DU PROTECTEUR]]. Aurelian leur enseign
 
 Ils conservent une géométrie céleste mais développent lumière rouge ou sombre, halo fracturé, asymétries, matière infernale incorporée et traces d'exposition au Royaume démoniaque.
 
-Aucun hôte humain n'est nécessaire.
-
 ## Capacités
 
 - pouvoirs correspondant au rang céleste d'origine ;
