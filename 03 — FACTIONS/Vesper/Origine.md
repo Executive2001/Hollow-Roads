@@ -15,7 +15,7 @@ tags:
 La famille qui deviendra Vesper remonte bien avant l'existence des Chasseurs.
 
 Parmi ses ancêtres et branches figurent :
-- [[Aren Kalem]] ;
+- [[Narek Kalem]] ;
 - [[Kaelor]] ;
 - [[Narel Avesh]] ;
 - [[Cassian Varel]] ;

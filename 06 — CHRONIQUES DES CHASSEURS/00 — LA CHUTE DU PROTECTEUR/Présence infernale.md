@@ -1,38 +1,45 @@
 ---
 type: chronicle_infernal
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - infernaux
 ---
 # Présence infernale
 
-## Toute la campagne
+## Avant Melekhar
 
-La présence démoniaque est constante.
+Le Royaume démoniaque existe dès les premières missions.
 
-Avant Melekhar, le Royaume démoniaque produit des **formes proto-infernales** : manifestations et organismes hostiles dépourvus de société consciente.
+Il produit des proto-infernaux :
+- prédateurs ;
+- essaims ;
+- organismes de seuil ;
+- masses territoriales.
 
-## Actes I–II
+Ils ne possèdent pas encore une civilisation consciente.
 
-Aurelian combat des incursions qui servent à établir son rôle de protecteur et la signature visuelle du démoniaque.
+## Jurassique
 
-## Acte III
+Des proto-infernaux atteignent la Terre.
 
-Des proto-infernaux atteignent la Terre jurassique par des seuils. Aurelian doit empêcher leur établissement durable dans l'écosystème.
+Aurelian les détruit ou les repousse.
 
-## Acte IV
+Ils ne deviennent pas les monstres biologiques de l'Âge des Monstres.
 
-Le Royaume démoniaque réagit plus fortement à la prison de Noctis. Les formes hostiles deviennent plus coordonnées.
+## Après la révolte
 
-## Acte V
+L'arrivée de Célestes bannis transforme l'équilibre du Royaume démoniaque.
 
-Des brèches infernales compliquent la guerre céleste sans appartenir complètement à un camp.
+## Melekhar
 
-## Acte VI
+Melekhar est la première conscience infernale souveraine.
 
-Melekhar apparaît comme première conscience infernale souveraine. Avec lui naît une véritable politique infernale. Les Sept Princes Archidémons émergent.
+Avec lui apparaît la politique infernale.
 
-Cette distinction permet des démons pendant tout le jeu tout en conservant Melekhar comme Premier Infernal conscient.
+## Princes Archidémons
+
+Les Sept Princes émergent ensuite et se partagent des domaines.
+
+## Premières âmes humaines
+
+Les Infernaux découvrent des êtres capables de peur, culpabilité, désir et regret à une échelle qu'ils ne connaissaient pas.
+
+Au cours des millénaires, le contact avec les âmes humaines leur permettra de comprendre progressivement des sentiments qu'ils ne possédaient pas au début de cette Chronique.

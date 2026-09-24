@@ -1,33 +1,96 @@
 ---
 type: chronicle_cast
-status: draft
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
+status: canon
 ---
 # Personnages
 
-## Principaux
+## Aurelian
+Protagoniste.
 
-- [[Aurelian — Gardien des Enfers|Aurelian]] — protagoniste ;
-- [[Theon — Le Créateur|Theon]] — autorité et antagoniste structurel ;
-- [[Noctis — Ténèbre|Noctis]] — Primordiale emprisonnée et présence psychique ;
-- [[Melekhar — Premier Infernal|Melekhar]] — boss final ;
-- Solvaris — Loi et ordre ;
-- Seraphyna — Feu sacré ;
-- Maroviel — Guerre ;
-- Elyndra — Mémoire ;
-- Oryndel — Verbe ;
-- Caladrya — Seuils ;
-- Judraël — Jugement.
+Premier Archonte créé et futur Gardien des Enfers.
 
-## Compagnons de travail
+## Theon
+Créateur.
 
-Noms non verrouillés :
-- Vaelor — Puissance défensive ;
-- Ilyraen — Scribe ;
-- Therael — Ardent ;
-- Cyrane — Gardienne de seuil.
+Protecteur, législateur et antagoniste structurel.
 
-Ils servent à montrer différentes manières d'apprendre le libre arbitre. Tous ne sont pas obligés de survivre.
+## Noctis
+Primordiale emprisonnée.
+
+Voix permanente dans l'esprit d'Aurelian après la Marque.
+
+## Solvaris
+Défenseur de la Loi céleste.
+
+Il devient le principal opposant institutionnel à la diffusion du libre arbitre.
+
+## Seraphyna
+Prince du Feu sacré.
+
+Perçoit très tôt la dégradation d'Aurelian.
+
+## Maroviel
+Prince lié à la guerre.
+
+Antagoniste militaire majeur pendant la révolte.
+
+## Elyndra
+Prince de la Mémoire.
+
+Détermine ce que le Paradis conservera des événements.
+
+## Oryndel
+Prince du Verbe.
+
+Participe à la création du récit officiel.
+
+## Caladrya
+Prince des Seuils.
+
+Ses domaines sont centraux pour la fuite des Bannis.
+
+## Judraël
+Prince du Jugement.
+
+Participe à la condamnation de la dissidence.
+
+## Vaelor
+Puissance céleste et compagnon militaire.
+
+Nom de travail.
+
+## Ilyraen
+Scribe apprenant à choisir ce qu'il refuse d'écrire.
+
+Nom de travail.
+
+## Therael
+Ardent apprenant à refuser un ordre de guerre.
+
+Nom de travail.
+
+## Cyrane
+Gardienne de seuil capable de sauver plusieurs dissidents.
+
+Nom de travail.
+
+## Melekhar
+Premier Infernal conscient.
+
+Boss majeur de l'Acte VI.
+
+## Aren
+Premier Éveillé masculin.
+
+Humain issu de l'évolution.
+
+## Naëra
+Première Éveillée féminine.
+
+Elle choisit elle-même le Discernement.
+
+## Eshmara
+Humaine transformée accidentellement en Mère des Monstres.
+
+## Sairn
+Humain devenu porteur de la Marque puis Archidémon unique.

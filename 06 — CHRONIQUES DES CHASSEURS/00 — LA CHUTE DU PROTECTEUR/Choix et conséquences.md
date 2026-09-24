@@ -1,47 +1,120 @@
 ---
 type: chronicle_choices
-status: draft
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
+status: canon
 ---
 # Choix et conséquences
 
-## Faits fixes
+## Canon fixe
 
-Noctis est emprisonnée, Aurelian porte la Marque, se rebelle, est banni, affronte Melekhar et transmet finalement la Marque à Caïn.
+Les choix ne peuvent pas empêcher :
+- emprisonnement de Noctis ;
+- corruption d'Aurelian ;
+- enseignement du libre arbitre ;
+- révolte ;
+- bannissement ;
+- création de Nelyrion ;
+- apparition de Melekhar ;
+- bannissement d'Aren et Naëra ;
+- naissance d'Eshmara et Urveth ;
+- création de la Pesée des Choix ;
+- transfert de la Marque à Sairn ;
+- création de la Loi de l'Ancrage ;
+- opposition finale d'Aurelian à Theon.
 
-Les choix déterminent la manière dont ces événements se produisent et ce qui survit jusqu'à Hollow Roads.
+## Rapport à Theon
 
-## Relation à Noctis
+Le joueur peut obéir par :
+- confiance ;
+- devoir ;
+- peur du chaos ;
+- réticence.
 
-Le joueur peut l'écouter, la contredire, la croire partiellement ou refuser certaines conversations. Cela modifie les scènes de la Chambre de Ténèbre et la compréhension qu'Aurelian a de Theon.
+Cela change la brutalité de la rupture, pas sa destination.
+
+## Rapport à Noctis
+
+Aurelian peut l'écouter, la confronter, ignorer certaines apparitions ou reconnaître des vérités partielles.
+
+Certaines scènes du Livre de la Chute sont plus complètes selon ces choix.
 
 ## Enseigner le libre arbitre
 
-Le joueur choisit quels Célestes il tente d'éveiller au concept de choix. Cela modifie la composition des futurs Célestes infernaux.
+Le joueur choisit :
+- à quels Célestes parler ;
+- jusqu'où aller ;
+- s'il prend la responsabilité de leurs actes.
+
+Cela détermine compagnons bannis, survivants, futurs Célestes infernaux et reliques disponibles.
 
 ## Usage de la Marque
 
-L'exploitation de la puissance rouge facilite certains combats mais accélère déformation et dommages collatéraux. Aucun compteur moral n'interprète automatiquement ce choix.
+L'état cramoisi peut être exploité.
+
+Conséquences :
+- victoire plus rapide ;
+- plus de dommages collatéraux ;
+- transformation visuelle accélérée ;
+- peur de certains compagnons.
 
 ## Révolte
 
-Approches : extraction discrète, affrontement frontal, tentative de convaincre un Prince, sabotage de seuils, refus de tuer des loyalistes.
+Approches possibles :
+- extraction ;
+- négociation ;
+- sabotage ;
+- confrontation.
 
-## Guerre infernale
+## Nelyrion
 
-Le joueur choisit ce qu'il privilégie face à Melekhar : territoire, compagnons, contrôle des portes ou sauvegarde d'une relique.
+Le joueur choisit quelles fonctions d'Elyrion reproduire en premier :
+- défense ;
+- passage ;
+- refuge ;
+- archive ;
+- forge.
 
-## Variations persistantes
+## Aren et Naëra
 
-Peuvent changer sans casser le canon :
-- survivants parmi les bannis ;
-- détenteur de certaines reliques ;
-- sections du Livre de la Chute écrites par un témoin direct ;
-- dette entre Aurelian et certains Princes.
+Le résultat est fixe : ils accèdent au Discernement.
 
-## Interdits
+Aurelian peut les convaincre par :
+- vérité ;
+- manipulation ;
+- accusation contre Theon ;
+- défense du droit au choix.
 
-Aucune fin ne peut réconcilier Aurelian avec Theon, transformer Melekhar en subordonné, libérer Noctis définitivement ou empêcher le transfert futur de la Marque.
+## Eshmara
+
+Aurelian peut :
+- tenter de l'aider ;
+- la considérer comme erreur à corriger ;
+- assumer sa responsabilité ;
+- fuir les conséquences.
+
+Eshmara survit dans tous les cas.
+
+## Âmes humaines
+
+Aurelian peut accueillir plus ou moins activement les premières âmes condamnées.
+
+Cela détermine la culture initiale de Nelyrion.
+
+## Sairn
+
+Aurelian transfère la Marque dans tous les cas.
+
+Le joueur décide :
+- ce qu'il lui révèle ;
+- s'il demande consentement ;
+- s'il minimise le danger ;
+- s'il agit dans l'urgence.
+
+La responsabilité morale change profondément, pas le fait historique.
+
+## Héritage
+
+Les variantes peuvent modifier :
+- témoignage d'un Céleste infernal ;
+- section du Livre de la Chute ;
+- état d'une relique ;
+- opinion contemporaine d'Aurelian sur son propre passé.

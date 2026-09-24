@@ -9,7 +9,7 @@ tags:
 
 # Protagoniste
 
-## [[Aren Kalem]]
+## [[Narek Kalem]]
 
 - **Âge :** environ 30 ans
 - **Nature :** Humain sans pouvoir au début

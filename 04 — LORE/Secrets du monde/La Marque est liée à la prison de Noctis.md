@@ -14,7 +14,7 @@ tags:
 
 ## Porteurs
 - Aurelian ;
-- puis [[Caïn — Archidémon de la Marque]].
+- puis [[Sairn — Archidémon de la Marque]].
 
 ## Effet
 Elle altère profondément son porteur.

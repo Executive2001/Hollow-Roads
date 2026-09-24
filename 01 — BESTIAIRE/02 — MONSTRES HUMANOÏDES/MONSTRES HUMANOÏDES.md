@@ -5,7 +5,7 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-alpha: "[[Alpha — La Mère des Monstres]]"
+alpha: "[[Eshmara — La Mère des Monstres]]"
 tags:
   - hollow-roads
   - bestiaire
@@ -19,7 +19,7 @@ Les Monstres humanoïdes sont des espèces surnaturelles dont la forme principal
 
 ## Alpha de catégorie
 
-[[Alpha — La Mère des Monstres]]
+[[Eshmara — La Mère des Monstres]]
 
 ## Principes
 
@@ -70,3 +70,13 @@ Toute nouvelle fiche de cette catégorie doit préciser :
 - ses besoins matériels ;
 - ce qu'un témoin ordinaire pourrait réellement observer ;
 - ce qu'un Chasseur doit confirmer avant d'agir.
+
+## Origine commune des premières lignées
+
+Les premières lignées humanoïdes monstrueuses apparaissent après la transformation d'[[Eshmara — La Mère des Monstres|Eshmara]].
+
+Son union avec [[Aren — Premier Éveillé|Aren]] produit plusieurs Alphas fondateurs.
+
+Cette origine explique une partie de la compatibilité biologique entre humains et monstres humanoïdes.
+
+Toutes les espèces actuelles ne sont cependant pas des enfants directs d'Eshmara : certaines apparaissent plus tard par transformation, magie, symbiose ou diversification.

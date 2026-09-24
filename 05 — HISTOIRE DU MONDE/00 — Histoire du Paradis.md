@@ -1,61 +1,52 @@
 ---
-type: history_theme
+type: history_transverse
 status: canon
-canon_core: true
 tags:
   - hollow-roads
   - histoire
   - paradis
-  - celestes
 ---
-# 00 — Histoire du Paradis
+# Histoire du Paradis
 
-## Fondation
+## Elyrion
 
-Theon crée le Royaume céleste avant l'univers matériel.
+Theon crée Elyrion avant l'humanité.
+
+La cité sert d'abord exclusivement aux Célestes.
 
 ## Huit Princes
 
-Il crée huit Princes originels.
+Aurelian est le premier Archonte créé.
 
-Aurelian reçoit un libre arbitre exceptionnel.
-
-## Prison de Noctis
-
-Les huit participent à l'emprisonnement.
-
-Aurelian devient porteur de la Marque.
+Sept autres Princes suivent.
 
 ## Chute d'Aurelian
 
-La corruption provoque sa rupture et son bannissement.
+Sa révolte retire le huitième Prince de la hiérarchie.
 
-Le Paradis ne compte plus que sept Princes actifs.
+Sept Princes restent au Royaume céleste.
 
-## Âges humains
+## Arrivée des âmes humaines
 
-Les Célestes interviennent dans les traditions humaines.
+Theon crée plusieurs niveaux urbains.
 
-Avec le temps, leurs apparitions deviennent moins directes.
+### Cités archontiques
+La majorité des âmes admises y réside.
 
-## 33 EC
+### Cités princières
+Administrées par les sept Princes.
 
-Après la résurrection d'Eliam, Theon et Eliam quittent secrètement le Paradis accessible.
+### Elyrion
+Centre politique et spirituel le plus élevé.
 
-## Après 33
+## Loi de l'Ancrage
 
-Les sept Princes maintiennent :
-- loi ;
-- passages ;
-- missions ;
-- archives.
+Après le transfert de la Marque à Sairn, les Célestes ne peuvent plus demeurer librement sur Terre sans hôte.
 
-Ils ne disposent plus de contact direct avec leur Créateur.
+## Après Eliam
 
-## Conséquence
+Theon quitte le Royaume céleste après la résurrection d'Eliam.
 
-Le Paradis devient une institution fonctionnant à partir de textes et d'ordres anciens — comme beaucoup d'institutions humaines qu'il prétend dépasser.
+Solvaris devient l'autorité fonctionnelle principale.
 
-## Hollow Roads
-
-Les divergences deviennent ouvertes lorsque l'Apocalypse exige d'interpréter des ordres impossibles à confirmer.
+Elyrion continue d'exister sans son Créateur.

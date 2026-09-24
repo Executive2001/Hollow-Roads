@@ -96,3 +96,24 @@ Toute nouvelle fiche de cette catégorie doit préciser :
 ## État exceptionnel
 
 - [[Célestes infernaux]] — Célestes bannis et transformés par une exposition prolongée au Royaume démoniaque.
+
+## Loi de l'Ancrage
+
+Depuis le transfert de la Marque à Sairn, un Céleste ne peut plus demeurer durablement sur Terre sous sa vraie forme.
+
+Il doit utiliser :
+- hôte ;
+- incarnation ;
+- ancrage biologique préparé.
+
+Une manifestation véritable reste possible brièvement.
+
+Cette restriction ne s'appliquait pas pendant LA CHUTE DU PROTECTEUR avant l'Acte VIII.
+
+## Apprentissage émotionnel
+
+Les Célestes n'ont pas été créés avec une compréhension complète des sentiments humains.
+
+Le contact prolongé avec les âmes leur permet d'en apprendre progressivement certaines formes.
+
+Voir [[04 — LORE/Surnaturel/Apprentissage des sentiments par les entités|Apprentissage des sentiments par les entités]].

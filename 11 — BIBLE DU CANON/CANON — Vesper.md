@@ -30,7 +30,7 @@ Il ne faut plus appeler Narel, Cassian, Azar ou les autres figures antiques « C
 À l'exception d'Aurelian dans LA CHUTE DU PROTECTEUR, les protagonistes des Chroniques sont des ancêtres ou des branches de la famille qui mène aux Vesper de Hollow Roads.
 
 ### Avant Kaelor
-[[Aren Kalem]] est un ancêtre humain de la lignée mortelle.
+[[Narek Kalem]] est un ancêtre humain de la lignée mortelle.
 
 ### Kaelor
 [[Kaelor]] est le demi-dieu dont descend toute la lignée des protagonistes postérieurs.

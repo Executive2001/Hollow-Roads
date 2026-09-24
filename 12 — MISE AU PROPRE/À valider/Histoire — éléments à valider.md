@@ -23,7 +23,7 @@ Centraliser uniquement les décisions historiques qui restent réellement ouvert
 - huit Princes Archontes existent à l'origine, Aurelian compris ;
 - Noctis est emprisonnée via la Marque portée d'abord par Aurelian ;
 - le Royaume démoniaque engendre Melekhar et les Sept Princes Archidémons ;
-- Aurelian transmet la Marque à Caïn ;
+- Aurelian transmet la Marque à Sairn ;
 - après la résurrection d'Eliam, Theon et Eliam quittent secrètement le Paradis accessible ;
 - Melekhar exploite l'absence de Theon pour son imposture nahrite ;
 - Azar scelle Melekhar sans supprimer la religion ni le lien métaphysique existant.
@@ -43,9 +43,9 @@ Voir [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Scellement de Melekhar — d
 ## Préhistoire et Antiquité
 
 À valider :
-- date exacte du transfert de la Marque à Caïn ;
-- identité et histoire définitives du frère de Caïn ;
-- durée de la transformation de Caïn ;
+- date exacte du transfert de la Marque à Sairn ;
+- identité et histoire définitives du frère de Sairn ;
+- durée de la transformation de Sairn ;
 - chronologie précise de ses rencontres avec Aurelian ;
 - date et nom définitifs du Déluge des Trois Fleuves ;
 - fonction exacte du dispositif de Qadresh ;

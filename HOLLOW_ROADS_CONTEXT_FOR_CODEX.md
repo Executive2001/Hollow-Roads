@@ -47,7 +47,7 @@ Il n’existe pas de voile magique universel. Le secret surnaturel dépend surto
 - Theon crée huit Princes Archontes originels : Aurelian + les sept Princes actifs actuels.
 - Aurelian est le Porteur de Lumière et reçoit un libre arbitre exceptionnel.
 - Noctis est emprisonnée par Theon et les huit Princes Archontes originels.
-- la Marque est liée à cette prison ; Aurelian la porte puis la transmet à Caïn.
+- la Marque est liée à cette prison ; Aurelian la porte puis la transmet à Sairn.
 - Aurelian retrouve sa lucidité après avoir perdu la Marque mais reste banni du Paradis.
 - Eliam = unique Théandrin connu, fils de Theon et d’une humaine.
 - Eliam meurt, ressuscite et révèle sa nature cosmique.
@@ -187,11 +187,11 @@ La chronologie a été réorientée autour de la seconde génération des Chroni
 - les premières civilisations se structurent lorsque des humains demandent protection aux Dieux païens ;
 - le Panthéon Arqashi sert de foyer principal de travail pour cette transition ;
 - les dieux accélèrent et organisent des inventions déjà humaines ;
-- Aren Kalem reçoit une magie structurée et transmissible.
+- Narek Kalem reçoit une magie structurée et transmissible.
 
 ## Âge des Dieux
 - Kaelor est un demi-dieu aelyrien ;
-- sa mère descend de la lignée d'Aren Kalem ;
+- sa mère descend de la lignée d'Narek Kalem ;
 - tous les protagonistes familiaux postérieurs descendent de Kaelor ou d'une branche issue de lui ;
 - Demi-dieu + Humain → Humain avec trace divine diluée ;
 - Demi-dieu + Demi-dieu → Demi-dieu ;
@@ -210,7 +210,7 @@ La purge de l'ordre religieux mène à la fondation de **la Veille**, premier or
 `06 — CHRONIQUES DES CHASSEURS` contient 24 Chroniques :
 
 1. LA CHUTE DU PROTECTEUR — Aurelian — ère primordiale.
-2. L’ÂGE DES MONSTRES — Aren Kalem — Préhistoire.
+2. L’ÂGE DES MONSTRES — Narek Kalem — Préhistoire.
 3. LE SANG DES DIEUX — Kaelor.
 4. LE DERNIER HÉROS — Kaelor.
 5. LA PREMIÈRE ALLIANCE — Narel Avesh.
@@ -284,11 +284,33 @@ Les détails nouvellement créés qui ne sont pas explicitement verrouillés res
 - Noctis devient une voix et une présence psychique visible uniquement d'Aurelian via la Marque.
 - Aucune romance dans cette Chronique.
 - La campagne utilise le Royaume céleste, le Royaume démoniaque et la Terre jurassique.
-- Aucun humain pendant le gameplay ; Caïn apparaît seulement dans une coda canonique après une immense ellipse.
+- Aucun humain pendant le gameplay ; Sairn apparaît seulement dans une coda canonique après une immense ellipse.
 - Des proto-infernaux sont présents dès le début ; Melekhar reste le Premier Infernal conscient.
 - Les bannis deviennent les premiers Célestes infernaux.
 - Melekhar est le boss final de l'Acte VI.
 - Aurelian contrôle ensuite certains seuils sans devenir souverain naturel des Infernaux.
-- Après le transfert de la Marque à Caïn, Aurelian retrouve une morphologie plus céleste mais conserve une lumière rouge.
+- Après le transfert de la Marque à Sairn, Aurelian retrouve une morphologie plus céleste mais conserve une lumière rouge.
 - Les Infernaux rédigent `Le Livre de la Chute`, retrouvé par les Vesper dans Hollow Roads.
 - Plusieurs reliques d'Aurelian peuvent être retrouvées dans le jeu principal.
+
+## MISE À JOUR — CHUTE DU PROTECTEUR / ORIGINES HUMAINES ET APRÈS-VIE (2026-09-24)
+
+- Capitale céleste : **Elyrion**.
+- Aurelian bâtit **Nelyrion**, copie déformée d'Elyrion, après son bannissement.
+- Melekhar possède **Kharoth**, cité native du Royaume démoniaque.
+- Le Royaume démoniaque est initialement sans civilisation organisée ; des proto-infernaux y existent.
+- Homo sapiens apparaît par évolution.
+- **Aren** et **Naëra** sont les Premiers Éveillés choisis par Theon, pas les deux premiers humains biologiques.
+- Aurelian les pousse à accéder au Discernement et Theon les bannit.
+- Le passage d'Aurelian provoque accidentellement **Eshmara**, Mère des Monstres, et **Urveth**, Première Bête.
+- Aren et Eshmara produisent plusieurs premières lignées Alpha humanoïdes.
+- Theon formalise la **Pesée des Choix** pour orienter les âmes humaines.
+- Le Paradis se structure en cités archontiques, cités princières puis Elyrion.
+- L'Enfer se structure de Nelyrion vers les cités des Bannis, le Rempart Cramoisi, les domaines archidémoniaques puis Kharoth.
+- Caïn est remplacé par **Sairn** dans le canon.
+- Aurelian transmet la Marque à Sairn.
+- Theon crée alors le **Sceau d'Aurelian** et la **Loi de l'Ancrage**.
+- Après cette loi, Célestes et Infernaux doivent utiliser un hôte/ancrage pour demeurer durablement sur Terre.
+- Aurelian est personnellement scellé dans le Royaume démoniaque et ne peut pas simplement utiliser un hôte.
+- Le protagoniste préhistorique auparavant nommé Aren Kalem est renommé **Narek Kalem** pour éviter la confusion avec Aren, Premier Éveillé.
+

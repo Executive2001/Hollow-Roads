@@ -26,7 +26,7 @@ Les humains affrontant le surnaturel sont :
 
 ## Précurseurs familiaux
 
-### Aren Kalem
+### Narek Kalem
 Survit à l'Âge des Monstres et reçoit une forme structurée de magie apprenable.
 
 ### Kaelor

@@ -1,6 +1,6 @@
 ---
 type: plane
-status: draft
+status: canon
 tags:
   - hollow-roads
   - monde
@@ -11,46 +11,48 @@ tags:
 
 ## Nature
 
-Le Royaume céleste est le domaine institutionnel et métaphysique des Célestes. Il est associé à l’ordre instauré par Theon, mais il ne doit pas être décrit comme un paradis moralement parfait.
+Le Royaume céleste est le domaine institutionnel et métaphysique créé par Theon avant l'univers matériel.
 
-## Structure
+Il n'est pas moralement parfait par définition.
 
-Il contient des espaces adaptés à des êtres dont la perception et l’anatomie ne sont pas humaines. Les descriptions humaines — palais, escaliers, trônes, bibliothèques — peuvent être des traductions perceptives de structures plus complexes.
+## Elyrion
 
-## Hiérarchie
+[[02 — MONDE/Dimensions/Elyrion|Elyrion]] est sa première cité.
 
-La hiérarchie complète est définie dans [[CANON — Célestes]]. Les [[Princes Archontes]] se situent très au-dessus des Archontes ordinaires.
+Elle existe avant l'humanité et sert d'abord exclusivement aux Célestes.
+
+## Huit Princes originels
+
+Aurelian est le premier Archonte créé.
+
+Sept autres Princes suivent :
+Solvaris, Seraphyna, Maroviel, Elyndra, Oryndel, Caladrya et Judraël.
+
+Après la chute d'Aurelian, sept Princes restent actifs au Royaume céleste.
+
+## Arrivée des âmes humaines
+
+Lorsque les premières âmes humaines doivent être accueillies, Theon étend le Royaume céleste.
+
+Il crée :
+- nombreuses cités archontiques ;
+- [[02 — MONDE/Dimensions/Sept cités princières|Sept cités princières]] ;
+- Elyrion comme niveau supérieur.
+
+La destination dépend de la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] et de l'histoire propre de l'âme.
+
+## Architecture
+
+Les formes humaines « palais », « rues » ou « bibliothèques » sont des traductions perceptives de structures plus complexes.
+
+## Loi de l'Ancrage
+
+Après Sairn, les Célestes ne peuvent plus demeurer durablement sur Terre sans hôte ou incarnation compatible.
 
 ## Après 33 EC
 
-Après la résurrection d’Eliam :
+Après la résurrection d'Eliam :
 - Theon disparaît ;
 - les Célestes ne parviennent pas à le retrouver ;
-- l’institution continue de fonctionner ;
-- certaines décisions sont prises au nom d’une autorité absente ;
-- les archives deviennent politiquement sensibles.
-
-## Horreur céleste
-
-L’horreur céleste ne repose pas uniquement sur la cruauté. Elle peut venir de :
-- perfection imposée ;
-- absence de consentement ;
-- purification qui détruit autant qu’elle sauve ;
-- êtres incapables de comprendre pourquoi un humain refuse leur ordre ;
-- architecture sans échelle humaine ;
-- voix ou lumière saturant les sens.
-
-## Accès humain
-
-Extrêmement rare, dangereux et généralement médié par une entité, un seuil ou un artefact.
-
-## Fondation et huit Princes originels
-
-Le Royaume céleste est créé par Theon avant l'univers matériel.
-
-Theon crée ensuite huit Princes Archontes originels :
-Aurelian, Solvaris, Seraphyna, Maroviel, Elyndra, Oryndel, Caladrya et Judraël.
-
-Après la chute d'Aurelian, le Royaume céleste ne reconnaît plus que sept Princes actifs.
-
-Après 33 EC, Theon quitte secrètement le Paradis accessible avec Eliam. Les institutions célestes continuent alors sans contact direct avec leur Créateur.
+- Solvaris devient l'autorité fonctionnelle principale ;
+- Elyrion continue de fonctionner sans son Créateur.

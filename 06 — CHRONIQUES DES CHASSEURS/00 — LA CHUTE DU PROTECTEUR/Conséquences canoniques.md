@@ -1,46 +1,62 @@
 ---
 type: chronicle_consequences
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - canon
 ---
 # Conséquences canoniques
 
-## Obligatoire
+## Cosmologie
 
-1. Aurelian est le premier Archonte créé.
-2. Theon crée ensuite les sept autres Princes.
-3. Aurelian est le seul Céleste créé avec la connaissance consciente du libre arbitre.
-4. Il peut enseigner ce concept.
-5. Noctis est emprisonnée.
-6. Aurelian porte la Marque.
-7. Noctis devient une présence mentale à travers la Marque.
-8. La lumière d'Aurelian passe progressivement du blanc au rouge.
-9. Aurelian se rebelle.
-10. Plusieurs Célestes le suivent.
-11. Les survivants bannis deviennent les premiers Célestes infernaux.
-12. Melekhar apparaît comme Premier Infernal conscient.
-13. Les Sept Princes Archidémons apparaissent.
-14. Aurelian affronte Melekhar pour le contrôle du Royaume démoniaque.
-15. Il contrôle certains seuils sans devenir souverain naturel des Infernaux.
-16. Bien plus tard, Aurelian transmet la Marque à Caïn.
-17. Les déformations régressent mais sa lumière reste rouge.
-18. Aurelian reste anti-céleste et hostile à la tyrannie de Theon.
+- Elyrion devient la première cité du Royaume céleste.
+- Aurelian bâtit Nelyrion après son bannissement.
+- Melekhar fait émerger Kharoth selon une logique proprement infernale.
+- le Royaume démoniaque est divisé entre territoires d'Aurelian, Bannis, Princes et Melekhar.
 
-## Héritage à long terme
+## Libre arbitre
 
-### Livre de la Chute
-Les Infernaux rédigent [[04 — LORE/Textes anciens/Le Livre de la Chute|Le Livre de la Chute]], archive extrêmement ancienne échappant au contrôle narratif du Paradis.
+- Aurelian reste le seul Céleste créé avec sa connaissance explicite ;
+- il enseigne le concept à d'autres ;
+- ces alliés deviennent les premiers Célestes infernaux.
 
-### Reliques
-Armes, armures, clés et fragments à double signature céleste/infernale survivent.
+## Humanité
 
-### Célestes infernaux
-Ils constituent une mémoire indépendante de la chute.
+- l'humanité apparaît par évolution ;
+- Aren et Naëra sont des Premiers Éveillés, pas les deux premiers Homo sapiens biologiques ;
+- Aurelian favorise leur désobéissance ;
+- Theon les exile du Sanctuaire d'Ilmar.
 
-## Pour Hollow Roads
+## Monstres
 
-Les Vesper retrouvent le Livre et des reliques. Leur combinaison peut débloquer une parenthèse jouable où le joueur incarne Aurelian.
+- le passage d'Aurelian provoque accidentellement la naissance d'Eshmara et Urveth ;
+- Eshmara devient origine biologique de plusieurs premières lignées humanoïdes ;
+- Aren et Eshmara produisent les premières branches Alpha humanoïdes ;
+- Urveth devient Alpha de la grande catégorie non humanoïde ;
+- l'Âge des Monstres devient possible.
+
+## Âmes
+
+- Theon formalise la Pesée des Choix ;
+- Elyrion et les cités célestes reçoivent les âmes ;
+- Aurelian protège certaines âmes dans Nelyrion ;
+- le Rempart Cramoisi sépare cette zone des domaines archidémoniaques.
+
+## Sairn
+
+- Aurelian transmet la Marque à Sairn ;
+- Sairn devient Archidémon de la Marque ;
+- Aurelian retrouve une morphologie plus céleste mais conserve sa lumière rouge.
+
+## Lois
+
+- Theon crée le Sceau d'Aurelian ;
+- Theon impose la Loi de l'Ancrage ;
+- les Célestes et Infernaux doivent désormais utiliser un hôte ou un ancrage pour rester durablement sur Terre.
+
+## Hollow Roads
+
+Les Vesper retrouvent :
+- Livre de la Chute ;
+- reliques d'Aurelian ;
+- traces des Bannis ;
+- contradictions avec la version céleste officielle.
+
+Cette découverte peut déclencher la Chronique comme parenthèse jouable.

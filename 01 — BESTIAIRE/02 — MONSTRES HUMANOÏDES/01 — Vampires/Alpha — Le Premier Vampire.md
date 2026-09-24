@@ -72,3 +72,7 @@ La première impression devrait être celle d'une règle de l'espèce rendue **t
 ### Éléments volontairement non verrouillés
 
 Tant que la chronologie ne les fixe pas, ne pas inventer comme faits définitifs : identité civile, date exacte de naissance, lieu d'origine, sexe, mort, captivité ou présence à l'époque contemporaine.
+
+## Origine fondatrice
+
+Le Premier Vampire appartient à la première génération issue d'Aren et Eshmara. Son métabolisme stabilise une dépendance au sang et à l'énergie vitale.

@@ -34,7 +34,7 @@ Sa place dans la hiérarchie céleste est supprimée.
 
 ## Après la Marque
 
-Bien plus tard, il transfère la Marque à [[Caïn]].
+Bien plus tard, il transfère la Marque à [[Sairn]].
 
 Sa lucidité revient progressivement, mais :
 - les morts restent morts ;
@@ -44,3 +44,11 @@ Sa lucidité revient progressivement, mais :
 ## Conséquence institutionnelle
 
 À partir de cette rupture, on ne parle plus que des **Sept Princes Archontes**.
+
+## Nelyrion
+
+Après le bannissement, Aurelian tente de recréer le foyer perdu d'Elyrion.
+
+Il fonde Nelyrion.
+
+La ville devient le premier espace structuré du Royaume démoniaque, mais son architecture est une imitation déformée plutôt qu'une culture infernale native.

@@ -1,49 +1,57 @@
 ---
 type: chronicle_system
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - marque
 ---
-# Transformation d’Aurelian
+# Transformation d'Aurelian
 
-## Principe
-
-La Marque ne transforme pas Aurelian en Infernal de naissance. Elle déforme une architecture céleste sous la pression de la prison de Noctis.
-
-## Stade I — Porteur de Lumière
+## Stade 0 — Création
 - lumière blanche ;
 - halo intact ;
-- vraie forme céleste non humaine ;
-- armure céleste stable.
+- géométrie archontique parfaite.
 
-## Stade II — Fissure rouge
-- veines rouges dans la lumière ;
-- irisation rouge des organes sensoriels ;
-- ombre légèrement désynchronisée ;
-- premières réactions de Noctis.
+## Stade I — Porteur
+- première veine rouge ;
+- ombre légèrement désynchronisée.
 
-## Stade III — Présence de Noctis
-- ailes traversées de zones sombres ;
-- rouge visible à chaque usage de la Marque ;
-- reflet parfois occupé par Noctis ;
-- visage moins stable.
+## Stade II — Jurassique
+- halo blanc et rouge ;
+- yeux rouges lors des pouvoirs de Marque ;
+- ailes présentant des fractures sombres.
+
+## Stade III — Dissident
+- armure contaminée ;
+- silhouette plus angulaire ;
+- lumière rouge visible au repos.
 
 ## Stade IV — Révolte
-- halo fracturé ;
-- structure plus angulaire ;
-- armure contaminée par une matière rouge/noire ;
-- silhouette pouvant être prise pour un Archidémon par un futur humain.
+- halo fragmenté ;
+- ailes partiellement brûlées sans combustion ;
+- visage que des humains futurs décriraient comme démoniaque.
 
-## Stade V — Exilé
-Dans le Royaume démoniaque, Aurelian atteint une apparence mi-Archonte, mi-forme démoniaque. Sa nature reste céleste.
+## Stade V — Nelyrion
+- forme presque mi-Archonte / mi-Archidémon ;
+- lumière rouge dominante ;
+- forte résonance avec le Royaume démoniaque.
 
-## Après le transfert à Caïn
-- régression des déformations ;
-- traits célestes stabilisés ;
-- lumière rouge permanente ;
-- halo gardant des cicatrices visibles.
+## Stade VI — Premiers humains
+La forme reste très altérée.
 
-Cette lumière rouge devient la signature durable de sa chute.
+Aurelian doit réduire sa manifestation pour ne pas tuer involontairement les humains par pression surnaturelle.
+
+## Stade VII — Avant Sairn
+Point maximal de déformation.
+
+Noctis et Aurelian ont parfois des contours visuels qui se superposent.
+
+## Transfert
+La Marque quitte Aurelian.
+
+La transformation régresse brutalement.
+
+## État définitif
+- vraie forme archontique restaurée ;
+- halo portant des fractures permanentes ;
+- lumière rouge ;
+- capacité à utiliser une partie de l'énergie infernale apprise pendant l'exil.
+
+La lumière rouge reste la cicatrice visuelle de son histoire.

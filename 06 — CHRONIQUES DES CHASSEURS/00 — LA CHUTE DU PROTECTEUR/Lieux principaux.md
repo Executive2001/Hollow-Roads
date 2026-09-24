@@ -1,62 +1,71 @@
 ---
 type: chronicle_locations
-status: draft
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - celeste
-  - infernal
-  - jurassique
+status: canon
 ---
 # Lieux principaux
 
 ## Royaume céleste
 
-### Le Premier Trône
-Lieu de création d'Aurelian. Volumes sans mur extérieur visible, lumière faisant office de matière, distances changeant selon le rang de l'être qui traverse.
+### Elyrion
+Première cité céleste.
 
-### La Forge des Formes
-Espace où plusieurs premiers ordres célestes sont stabilisés. Aurelian y assiste à la création des autres Princes.
+Centre politique, administratif et symbolique.
 
-### Tribunal de Loi
-Espace lié à Solvaris, devenu hostile pendant la révolte.
+### Premier Trône
+Lieu lié à Theon.
+
+### Forge des Formes
+Création et stabilisation des premiers Célestes.
 
 ### Portes de Caladrya
-Réseau majeur de seuils reliant Royaume céleste, univers matériel et limites démoniaques.
+Réseau de seuils.
 
 ### Atelier de la Marque
-Lieu de conception de la prison de Noctis. La lumière y produit progressivement des ombres qui n'existaient pas auparavant.
+Lieu où la prison de Noctis est conçue.
 
 ## Terre jurassique
 
 ### Vallée des Géants
-Forêt ouverte fréquentée par de grands sauropodes ; premier grand espace terrestre.
+Région de sauropodes.
 
 ### Falaises de Cendre
-Zone volcanique où une brèche démoniaque se forme.
+Zone volcanique et brèche proto-infernale.
 
 ### Mer de Téthys
-Séquence marine et aérienne au-dessus de reptiles marins.
+Séquences aériennes et marines.
 
 ### Forêt des Fougères Hautes
-Lieu plus calme où Noctis apparaît mentalement pendant une mission.
+Lieu où les apparitions de Noctis deviennent plus longues.
 
 ## Royaume démoniaque
 
-### Plaine sans Horizon
-Premier lieu de bannissement ; la distance n'y fonctionne pas de façon stable.
+### Nelyrion
+Copie déformée d'Elyrion construite par Aurelian.
 
-### Citadelle qui Pousse
-Forteresse apparaissant autour de Melekhar comme un organisme plutôt que comme un bâtiment construit.
+### Kharoth
+Cité native de Melekhar.
+
+### Rempart Cramoisi
+Plus tard construit pour séparer la zone protectrice d'Aurelian des territoires archidémoniaques.
 
 ### Portes Rouges
-Seuils qu'Aurelian cherche à contrôler ; future base de son rôle de gardien.
+Seuils contrôlés en partie par Aurelian.
 
-### Puits du Premier Infernal
-Arène et structure métaphysique du combat final.
+## Terre préhistorique humaine
 
-## Espace psychique
+### Sanctuaire d'Ilmar
+Lieu protégé où Theon place Aren et Naëra.
 
-### La Chambre de Ténèbre
-Lieu mental créé par la Marque entre Aurelian et Noctis. Aucun combat. Les souvenirs y prennent la forme de fragments de lieux. Noctis y apparaît entière et peut parler directement au joueur.
+### Arbre du Discernement
+Structure interdite.
+
+### Campements extérieurs
+Communautés humaines issues de l'évolution naturelle.
+
+### Site de la Décharge
+Lieu de naissance accidentelle d'Eshmara et Urveth.
+
+## Psychique
+
+### Chambre de Ténèbre
+Espace intérieur partagé indirectement avec Noctis.

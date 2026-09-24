@@ -13,50 +13,55 @@ tags:
 ## Identité
 
 - **Protagoniste :** [[Aurelian — Gardien des Enfers|Aurelian]]
-- **Période :** ère primordiale, avec de très grandes ellipses cosmiques
-- **Espaces jouables :** [[Royaume céleste]], [[Royaume démoniaque]], Terre jurassique et espace psychique d'Aurelian
-- **Genre :** horreur cosmique, tragédie céleste, action surnaturelle à très haute puissance
+- **Période :** de l'ère primordiale aux premières générations humaines, avec des ellipses de millions puis de milliards d'années
+- **Espaces :** [[02 — MONDE/Dimensions/Elyrion|Elyrion]], [[Royaume céleste]], Terre jurassique, [[02 — MONDE/Dimensions/Nelyrion|Nelyrion]], [[02 — MONDE/Dimensions/Kharoth|Kharoth]], [[Royaume démoniaque]], [[02 — MONDE/Sites surnaturels/Sanctuaire d’Ilmar|Sanctuaire d’Ilmar]] et [[La Chambre de Ténèbre]]
+- **Genre :** tragédie cosmique, horreur métaphysique, action surnaturelle de très haute puissance
 - **Particularité :** seule Chronique dont le protagoniste n'appartient pas à la lignée Vesper
-- **Humains :** aucun humain pendant la campagne jouable ; Caïn n'apparaît que dans une coda canonique non jouable après une ellipse immense
+- **Durée cible :** 15–20 h en histoire principale ; 22–25 h avec toutes les séquences relationnelles et missions optionnelles
 
 ## Promesse
 
-Le joueur incarne **le premier Archonte créé**, le plus puissant Céleste de sa génération et le seul que Theon a créé avec la connaissance consciente du libre arbitre.
+Le joueur incarne le premier Archonte créé : le protecteur favori de Theon, Porteur de Lumière et seul Céleste créé avec la connaissance consciente du libre arbitre.
 
-Aurelian commence comme protecteur absolu de la Création. Il reçoit les ordres de Theon, détruit des incursions démoniaques, sécurise les premiers seuils et finit par enseigner à d'autres Célestes ce qu'aucun d'eux ne sait encore nommer : **choisir**.
+La campagne explique l'origine de plusieurs structures fondamentales de Hollow Roads :
 
-Lorsque Theon décide d'emprisonner Noctis, Aurelian devient le porteur de [[La Marque]]. La prison fonctionne, mais la présence de Noctis s'installe dans son esprit et la Marque transforme progressivement sa lumière blanche en lumière rouge.
+- la dissidence céleste ;
+- les [[Célestes infernaux]] ;
+- [[02 — MONDE/Dimensions/Nelyrion|Nelyrion]], miroir déformé d'[[02 — MONDE/Dimensions/Elyrion|Elyrion]] ;
+- l'opposition entre Aurelian et [[Melekhar — Premier Infernal]] ;
+- l'apparition de [[Eshmara — La Mère des Monstres|Eshmara]] et [[Urveth — La Première Bête|Urveth]] ;
+- les premières lignées de monstres humanoïdes ;
+- la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] ;
+- l'organisation du Royaume céleste et du Royaume démoniaque pour accueillir les âmes humaines ;
+- le transfert de la Marque à [[Sairn — Archidémon de la Marque|Sairn]] ;
+- le [[02 — MONDE/Cosmologie/Sceau d’Aurelian|Sceau d’Aurelian]] ;
+- la [[02 — MONDE/Cosmologie/Loi de l’Ancrage|Loi de l’Ancrage]].
 
-La Chronique raconte comment un protecteur devient rebelle, comment une révolte céleste engendre des bannis, puis comment Aurelian découvre dans le Royaume démoniaque une puissance qu'il ne contrôle pas : [[Melekhar — Premier Infernal]].
+## Arc d'Aurelian
 
-## Axes fondamentaux
+**Protecteur parfait → porteur de la Marque → dissident → rebelle → exilé → bâtisseur de Nelyrion → corrupteur des Premiers Éveillés → responsable involontaire de la naissance des monstres → porteur désespéré → libéré de la Marque mais définitivement anti-Theon.**
 
-1. obéissance contre choix ;
-2. protection contre domination ;
-3. corruption de la Marque sans suppression de responsabilité ;
-4. naissance de la dissidence céleste ;
-5. différence entre Célestes bannis et véritables Infernaux ;
-6. guerre pour le contrôle des seuils du Royaume démoniaque ;
-7. transformation visuelle et mécanique d'Aurelian.
+## Structure
 
-## Navigation
+1. [[Prologue — Le Premier Archonte]]
+2. [[Acte I — Le Protecteur]]
+3. [[Acte II — La Prison]]
+4. [[Acte III — Le Monde sans Hommes]]
+5. [[Acte IV — Le Premier Choix]]
+6. [[Acte V — La Révolte]]
+7. [[Acte VI — L’Exil]]
+8. [[Acte VII — Les Premiers Éveillés]]
+9. [[Acte VIII — Le Dernier Passage]]
+10. [[Épilogue — La Lumière Rouge]]
 
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Pitch|Pitch]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Époque|Époque]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Protagoniste|Protagoniste]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Histoire principale|Histoire principale]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Structure des actes|Structure des actes]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Gameplay|Gameplay]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Transformation d’Aurelian|Transformation d’Aurelian]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Compagnons et relations|Compagnons et relations]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Antagonistes et menaces|Antagonistes et menaces]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Boss — Melekhar|Boss — Melekhar]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Choix et conséquences|Choix et conséquences]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Direction horrifique|Direction horrifique]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Lieux principaux|Lieux principaux]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Factions|Factions]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Créatures|Créatures]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Présence infernale|Présence infernale]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Objets et héritages|Objets et héritages]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Conséquences canoniques|Conséquences canoniques]]
-- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Fins|Fins]]
+## Règles narratives
+
+- Aurelian reste extrêmement puissant.
+- La Marque influence mais n'annule jamais son agence.
+- Noctis n'est ni une « vraie méchante » ni une conseillère infaillible.
+- Theon n'est pas combattu comme boss pendant cette Chronique.
+- Melekhar n'est jamais un serviteur d'Aurelian.
+- Aucun système de romance n'existe pour Aurelian.
+- Les relations humaines tardives sont des faits narratifs, pas des romances jouables.
+- Il n'existe ni enquête traditionnelle ni documents collectables.
+- Les formes véritables des Célestes et Infernaux sont visibles avant la création de la [[02 — MONDE/Cosmologie/Loi de l’Ancrage|Loi de l’Ancrage]].

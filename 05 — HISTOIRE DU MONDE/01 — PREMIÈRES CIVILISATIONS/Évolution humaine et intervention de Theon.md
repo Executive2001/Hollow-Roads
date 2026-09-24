@@ -12,17 +12,17 @@ tags:
 
 ## Canon
 
-Theon crée l'humanité **par l'évolution**.
+Theon crée les conditions permettant l'humanité **par l'évolution**.
 
 Il ne façonne pas un premier couple adulte à partir de matière inerte.
 
 ## Mécanisme
 
-Son intervention se situe au niveau des conditions :
+Son intervention cosmologique se situe d'abord au niveau des conditions :
 - stabilité de certaines lois physiques ;
 - chimie compatible avec le vivant ;
 - persistance des environnements nécessaires ;
-- éventuellement infimes impulsions dont l'effet se déploie sur des millions d'années.
+- évolution naturelle sur des millions d'années.
 
 Les espèces humaines apparaissent donc par :
 - sélection ;
@@ -30,18 +30,32 @@ Les espèces humaines apparaissent donc par :
 - migration ;
 - adaptation.
 
-## Libre développement
+## Aren et Naëra
 
-Une fois l'humanité consciente, Theon la laisse largement tranquille pendant une longue période.
+Lorsque Homo sapiens possède déjà des populations nombreuses et une culture complexe, Theon choisit deux individus :
+- [[Aren — Premier Éveillé|Aren]] ;
+- [[Naëra — Première Éveillée|Naëra]].
+
+Il les place au [[02 — MONDE/Sites surnaturels/Sanctuaire d’Ilmar|Sanctuaire d'Ilmar]].
+
+Ils ne sont pas biologiquement les premiers humains.
+
+Ils sont les premiers humains élevés directement sous une protection et un enseignement célestes.
+
+## Après le bannissement
+
+Aren et Naëra rejoignent les autres communautés humaines.
+
+Theon revient ensuite à une politique d'intervention beaucoup plus indirecte.
 
 Cette distance permet :
-- cultures indépendantes ;
+- cultures autonomes ;
 - religions propres ;
 - pactes avec d'autres puissances ;
-- vénération des Dieux païens.
+- apparition progressive du culte des Dieux païens.
 
 ## Conséquence théologique
 
-Les récits ultérieurs d'un « premier homme » ou d'une création instantanée sont des mythes religieux simplifiant un processus réel.
+Les récits ultérieurs d'un « premier homme » ou d'une création instantanée sont des simplifications mythologiques de l'épisode des Premiers Éveillés.
 
-Cette distinction est importante dans un monde où la paléontologie et la génétique fonctionnent normalement.
+La paléontologie et la génétique restent donc pleinement valides dans Hollow Roads.

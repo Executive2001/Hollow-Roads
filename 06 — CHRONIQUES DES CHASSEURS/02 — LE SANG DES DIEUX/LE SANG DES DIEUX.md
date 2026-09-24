@@ -23,7 +23,7 @@ protagoniste: Kaelor
 
 ## Place dans la lignée
 
-Fils de Varkéon et d’une mortelle descendante d’Aren Kalem. Tous les protagonistes de la lignée humaine après Kaelor descendent de lui ou d’une branche issue de lui.
+Fils de Varkéon et d’une mortelle descendante d’Narek Kalem. Tous les protagonistes de la lignée humaine après Kaelor descendent de lui ou d’une branche issue de lui.
 
 ## Ouverture
 

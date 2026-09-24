@@ -12,8 +12,8 @@ tags:
 
 - émergence des premiers cultes durables autour de Dieux païens réels
 - apparition d’archives distinguant progressivement les morts, les monstres et les puissances divines
-- transfert de la Marque d’Aurelian à Caïn au cours du Néolithique ancien — date à verrouiller
-- transformation progressive de Caïn en Archidémon de la Marque
+- transfert de la Marque d’Aurelian à Sairn au cours du Néolithique ancien — date à verrouiller
+- transformation progressive de Sairn en Archidémon de la Marque
 - catastrophes fluviales à l’origine du cycle du Déluge des Trois Fleuves
 - expériences de seuil à Qadresh donnant naissance au mythe de la Tour
 - mise en place de routes commerciales qui transportent aussi reliques, maladies et créatures

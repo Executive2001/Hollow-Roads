@@ -29,8 +29,8 @@ Son statut ne se transmet pas à sa mort.
 ## Alphas de catégorie
 
 - [[Alpha — L’Outre-Mort]] — Morts, esprits et revenants.
-- [[Alpha — La Mère des Monstres]] — Monstres humanoïdes.
-- [[Alpha — La Première Bête]] — Monstres non humanoïdes.
+- [[Eshmara — La Mère des Monstres]] — Monstres humanoïdes.
+- [[Urveth — La Première Bête]] — Monstres non humanoïdes.
 - [[Alpha — Le Premier Éveillé]] — Sorcellerie et occultisme.
 - [[Alpha — Aionor, le Premier Dieu]] — Dieux païens.
 

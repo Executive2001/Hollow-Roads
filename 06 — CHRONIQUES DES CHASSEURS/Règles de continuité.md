@@ -11,7 +11,7 @@ tags:
 
 1. Les faits historiques globaux sont fixes ; les détails personnels peuvent varier.
 2. Aurelian est le seul protagoniste extérieur à la lignée Vesper.
-3. Aren Kalem précède l'entrée du sang divin.
+3. Narek Kalem précède l'entrée du sang divin.
 4. Tous les protagonistes après Kaelor descendent de lui ou d'une branche issue de lui.
 5. Aucun vrai ordre de Chasseurs indépendant n'existe avant LES CENDRES DU SERMENT.
 6. Les démons sont présents dans toutes les Chroniques.

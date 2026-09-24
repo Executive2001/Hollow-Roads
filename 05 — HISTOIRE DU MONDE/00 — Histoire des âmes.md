@@ -1,51 +1,52 @@
 ---
-type: history_theme
+type: history_transverse
 status: canon
-canon_core: true
 tags:
   - hollow-roads
   - histoire
   - ames
-  - apres-vie
 ---
-# 00 — Histoire des âmes
+# Histoire des âmes
 
-## Humanité ancienne
+## Avant l'humanité
 
-Les humains constatent :
-- fantômes ;
-- rêves de morts ;
-- revenants.
+Les structures permettant l'existence de l'âme précèdent Homo sapiens, mais aucun système humain d'après-vie n'est encore nécessaire.
 
-Ils développent des rites funéraires bien avant de comprendre le mécanisme.
+## Premières morts humaines
 
-## Religions
+Les premières âmes humaines persistantes obligent Theon à formaliser un mécanisme d'orientation :
+[[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]].
 
-Les traditions proposent des destinations morales après la mort.
+## Paradis
 
-Certaines correspondent partiellement à des mécanismes réels, d'autres sont symboliques.
+Theon transforme le Royaume céleste en espace capable d'accueillir des âmes.
 
-## L'Outre-Mort
+Hiérarchie générale :
+- cités d'Archontes ;
+- cités des Princes Archontes ;
+- Elyrion.
 
-La persistance post-mortem ne dépend pas uniquement d'une religion.
+## Enfer
 
-## Enfers
+Le Royaume démoniaque reçoit également des âmes.
 
-Les pactes peuvent détourner une âme.
+Aurelian protège certaines d'entre elles :
+- Nelyrion ;
+- cités des Bannis ;
+- Rempart Cramoisi.
 
-Le cas nahrite est le plus massif : une clause cachée associe une pratique religieuse à la revendication de Melekhar.
+Au-delà s'étendent :
+- domaines des Princes Archidémons ;
+- Kharoth.
 
-## Célestes
+## Pactes
 
-Le Royaume céleste peut accueillir, transporter ou protéger certaines âmes sans être pour autant l'unique mécanisme de l'après-vie.
+Au fil de l'histoire, plusieurs puissances découvrent qu'un pacte peut créer une revendication sur une âme.
 
-## Hollow Roads
+Melekhar exploitera cette faille dans sa fausse révélation nahrite.
 
-La crise rend visible ce qui était séparé :
-- mort biologique ;
-- persistance ;
-- destination ;
-- pacte ;
-- autorité.
+## Enjeu de Hollow Roads
 
-Cela transforme l'Apocalypse en crise des vivants **et** des morts.
+Les âmes ne sont pas automatiquement la propriété de Theon, d'Aurelian ou de Melekhar.
+
+Le contrôle des systèmes qui les orientent devient un enjeu majeur de l'Apocalypse.

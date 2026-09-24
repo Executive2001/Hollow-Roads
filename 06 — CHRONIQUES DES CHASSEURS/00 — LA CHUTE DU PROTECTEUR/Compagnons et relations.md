@@ -1,59 +1,90 @@
 ---
 type: chronicle_relationships
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - noctis
-  - celestes-infernaux
 ---
 # Compagnons et relations
 
-## Règle générale
+## Règle
 
-Aucune romance. Célestes et premiers Infernaux ne possèdent pas encore une culture humaine de l'amour romantique, du couple ou de la sexualité.
+Aucune romance jouable pour Aurelian.
 
-Les relations reposent sur loyauté, confiance, dette, fonction, admiration, désaccord et choix partagé.
+Les Célestes et premiers Infernaux ne possèdent pas encore la connaissance complète des sentiments humains.
 
-## Noctis — la voix dans sa tête
+Les relations reposent sur :
+- fonction ;
+- confiance ;
+- choix ;
+- loyauté ;
+- fascination ;
+- conflit.
 
-Après l'ancrage de la Marque, Noctis devient une présence mentale permanente.
+## Noctis
 
-Aurelian peut :
-- l'entendre ;
-- la voir ;
-- lui répondre au milieu d'une scène ;
-- la retrouver dans [[La Chambre de Ténèbre]].
+Compagnon psychique central.
 
-Personne d'autre ne perçoit directement sa projection.
+Après la Marque :
+- Aurelian l'entend ;
+- il peut la voir ;
+- elle apparaît au milieu de scènes où personne d'autre ne la perçoit ;
+- certaines conversations se déroulent dans la Chambre de Ténèbre.
 
-Noctis n'est ni une tentatrice maléfique ni un mentor toujours honnête. Elle défend sa liberté, dit certaines vérités, en omet d'autres et peut ne pas comprendre les conséquences des structures qu'elle détruit.
+Elle est tour à tour informative, intrusive, provocatrice et accusatrice.
+
+Noctis est la première à dire à Aurelian qu'il reproduit les méthodes de Theon lorsqu'il utilise Aren et Naëra comme démonstration philosophique.
+
+Ce lien n'est jamais romantique.
 
 ## Solvaris
 
-Référence de l'ordre céleste après Aurelian. Il considère d'abord Aurelian comme modèle puis voit la diffusion du libre arbitre comme un risque systémique.
+Ancien frère de fonction.
 
-## Seraphyna
+Le conflit avec lui incarne l'opposition entre libre arbitre et stabilité institutionnelle.
 
-Elle perçoit tôt la dégradation d'Aurelian. Elle hésite entre protection du Prince et fidélité à l'ordre de Theon mais reste principalement loyaliste.
+## Vaelor
 
-## Célestes pouvant apprendre à choisir
+Puissance de défense.
 
-Noms de travail :
-- **Vaelor**, Puissance défensive ;
-- **Ilyraen**, Scribe ;
-- **Therael**, Ardent ;
-- **Cyrane**, Gardienne de seuil.
+Peut devenir le principal compagnon militaire banni.
 
-Ils peuvent être convaincus, perdus, capturés ou bannis selon les choix.
+## Ilyraen
 
-## Célestes infernaux
+Scribe.
 
-Les alliés bannis qui survivent au Royaume démoniaque deviennent progressivement des [[Célestes infernaux]]. Ils conservent leur noyau céleste et leur mémoire mais acquièrent une signature infernale secondaire.
+Son premier acte de libre arbitre peut être le refus d'inscrire une version officielle mensongère.
 
-Ils ne deviennent pas des créations de Melekhar.
+## Therael
 
-## Héritage
+Ardent.
 
-Certains peuvent encore exister pendant Hollow Roads et témoigner de la chute.
+Découvre qu'un ordre de guerre peut être refusé.
+
+## Cyrane
+
+Gardienne de seuil.
+
+Son choix décide si certains dissidents peuvent fuir plutôt qu'être détruits.
+
+## Melekhar
+
+Relation antagoniste mais structurante.
+
+Melekhar et Aurelian peuvent reconnaître leur puissance mutuelle sans devenir alliés.
+
+## Aren et Naëra
+
+Aurelian les considère d'abord comme une démonstration philosophique.
+
+Cette déshumanisation constitue une faute de son arc.
+
+## Eshmara
+
+Aurelian la voit comme conséquence vivante de son intrusion sur Terre.
+
+Elle peut refuser d'être traitée comme « erreur ».
+
+## Sairn
+
+Relation courte mais capitale.
+
+Le transfert de la Marque pose la question la plus dure de la Chronique :
+Aurelian peut-il réclamer sa liberté en condamnant quelqu'un d'autre à porter sa prison ?

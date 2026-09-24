@@ -1,28 +1,29 @@
 ---
 type: chronicle_collectibles
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - none
 ---
 # Documents et collectables
 
-## Règle
+## Aucun collectible documentaire
 
-**Aucun document collectible et aucun système de notes ramassées.**
+La Chronique ne possède aucun journal, lettre, tablette ou document à ramasser.
 
-Il n'y a pas de civilisation humaine et la connaissance ne doit pas être distribuée sous forme de journaux au sol.
+Même lorsque des humains apparaissent dans les Actes VII et VIII, aucune écriture structurée n'existe encore.
 
-## Remplacement
+## Ce qui remplace les collectables
 
-Le joueur peut débloquer des souvenirs, conversations optionnelles avec Noctis, scènes relationnelles et visions de la Marque. Ce sont des expériences, pas des objets collectables.
+Le contenu optionnel repose sur :
+- souvenirs d'Aurelian ;
+- conversations avec Noctis ;
+- scènes de compagnons ;
+- visions de la Marque ;
+- lieux optionnels ;
+- reliques utilisées, non collectionnées comme notes.
 
 ## Le Livre de la Chute
 
-[[04 — LORE/Textes anciens/Le Livre de la Chute|Le Livre de la Chute]] n'est pas collecté pendant la Chronique. Sa rédaction commence après les événements principaux. Les Vesper le retrouveront des millions d'années plus tard dans Hollow Roads.
+Le Livre est rédigé après les événements par des Infernaux et des témoins de l'exil.
 
-## Équipement
+Il n'est donc jamais trouvé comme objet collectible pendant la Chronique.
 
-Armes et armures obtenues par scénario sont des équipements de gameplay, pas des collectables encyclopédiques.
+Il est découvert beaucoup plus tard dans Hollow Roads.

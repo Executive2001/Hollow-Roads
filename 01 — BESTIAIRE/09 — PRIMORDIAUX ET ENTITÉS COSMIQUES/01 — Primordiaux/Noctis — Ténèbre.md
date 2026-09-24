@@ -35,7 +35,7 @@ Noctis n'est donc pas absente : elle est **contenue**.
 
 La Marque transmet la pression de sa prison à son porteur. Elle ne rend pas automatiquement mauvais, mais son poids peut amplifier failles psychologiques, rage, obsession et isolement.
 
-Après Aurelian, elle passe à Caïn.
+Après Aurelian, elle passe à Sairn.
 
 ## Pouvoirs
 

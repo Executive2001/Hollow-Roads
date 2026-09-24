@@ -1,41 +1,76 @@
 ---
 type: chronicle_horror
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - cosmic-horror
-  - body-horror
 ---
 # Direction horrifique
 
-## Principe
+## Avant la Loi de l'Ancrage
 
-Aucun humain n'existe dans la campagne pour servir de référence anatomique. Célestes et Infernaux apparaissent donc dans leurs **vraies formes**, sans hôte humain et sans masque humain.
+Célestes et Infernaux peuvent apparaître sur Terre dans leurs vraies formes.
+
+Ils ne disposent d'aucun masque humain naturel.
 
 ## Célestes
 
-Ils peuvent présenter symétries impossibles, plans multiples d'ailes, structures lumineuses tenant lieu de membres, organes sensoriels non biologiques et voix superposées.
+Leur beauté est étrangère, pas humaine.
 
-Un Céleste de guerre doit pouvoir être aussi effrayant qu'un démon.
+Caractéristiques possibles :
+- géométrie impossible ;
+- multiples plans d'ailes ;
+- yeux fonctionnels disposés selon un ordre non biologique ;
+- voix polyphoniques ;
+- lumière trop intense ;
+- corps dont certaines parties n'existent que sous certains angles.
+
+La révolte doit rendre les Célestes aussi terrifiants visuellement que les Infernaux.
 
 ## Infernaux
 
-Leur apparence ne doit pas se résumer à cornes et feu rouge. Ils peuvent sembler faits de matière vivante, pierre, métal brûlé et structures organiques incompatibles avec la biologie terrestre.
+Ils sont plus organiques, asymétriques et territoriaux.
+
+Avant les hôtes humains, aucune apparence séduisante n'est nécessaire.
 
 ## Aurelian
 
-La transformation progressive constitue le body horror central. Le joueur connaît son état initial et remarque chaque fissure, chaque veine rouge et chaque modification du halo.
+Body horror central :
+- fissures rouges ;
+- halo brisé ;
+- ailes déformées ;
+- visage presque archidémoniaque ;
+- restauration brutale après le transfert à Sairn.
 
 ## Noctis
 
-Elle n'est pas un monstre classique. Dans la Chambre de Ténèbre, elle est parfois visible seulement parce que l'absence de lumière produit une silhouette impossible.
+Horreur de l'absence.
 
-## Terre jurassique
+Elle apparaît comme quelque chose que l'esprit d'Aurelian doit traduire en silhouette pour pouvoir lui parler.
 
-La faune n'est pas monstrueuse. La peur vient de l'échelle, de la prédation naturelle et surtout du fait que la guerre cosmique envahit un écosystème innocent.
+## Eshmara
 
-## Violence
+Son horreur vient de la conservation de sa conscience.
 
-Le gore existe mais reste spécifique. Une blessure céleste peut libérer lumière et structure ; une blessure infernale peut contaminer le décor avant de produire un équivalent de sang.
+Elle sait qu'elle était humaine.
+
+Son corps acquiert des propriétés qu'aucune biologie ordinaire ne permet :
+- régénération ;
+- plasticité ;
+- transmission héréditaire dominante ;
+- réaction à plusieurs signatures surnaturelles.
+
+## Urveth
+
+Urveth ne doit pas ressembler à un dinosaure mutant.
+
+Il représente la première architecture monstrueuse non humanoïde devenue stable.
+
+## Loi de l'Ancrage
+
+La fin de la Chronique crée l'horreur future des possessions.
+
+Les formes cosmiques doivent désormais rentrer dans des corps trop petits pour elles.
+
+C'est l'origine visuelle de :
+- visages distendus ;
+- articulations impossibles ;
+- lumières sous la peau ;
+- hôtes dont l'anatomie se déforme lorsque la vraie forme tente de passer.

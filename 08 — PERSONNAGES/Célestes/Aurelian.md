@@ -42,4 +42,4 @@ Les détails non explicitement verrouillés restent `draft`.
 
 ## LA CHUTE DU PROTECTEUR
 
-Aurelian est le premier Archonte créé et le protagoniste de la Chronique primordiale. Sa trajectoire y établit libre arbitre, relation psychique avec Noctis, corruption de la Marque, révolte, bannissement, Célestes infernaux et conflit originel avec Melekhar. Après le transfert de la Marque à Caïn, il retrouve une apparence plus céleste mais conserve une lumière rouge et une hostilité durable envers l'autorité de Theon.
+Aurelian est le premier Archonte créé et le protagoniste de la Chronique primordiale. Sa trajectoire y établit libre arbitre, relation psychique avec Noctis, corruption de la Marque, révolte, bannissement, Célestes infernaux et conflit originel avec Melekhar. Après le transfert de la Marque à Sairn, il retrouve une apparence plus céleste mais conserve une lumière rouge et une hostilité durable envers l'autorité de Theon.

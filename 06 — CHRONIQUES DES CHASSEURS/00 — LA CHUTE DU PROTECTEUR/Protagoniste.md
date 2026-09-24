@@ -1,42 +1,63 @@
 ---
 type: chronicle_character
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - aurelian
 ---
 # Protagoniste
 
 ## Aurelian
 
 - **Nature :** Céleste
-- **Rang :** Prince Archonte
-- **Statut :** premier Archonte créé
-- **Titre :** Porteur de Lumière
-- **Fonction initiale :** protecteur des seuils et exécuteur des volontés de Theon
-- **Singularité :** seul Céleste créé avec la connaissance consciente du libre arbitre
-
-## Le premier choix
-
-Les autres Célestes peuvent interpréter un ordre, mais n'ont pas initialement le concept permettant de penser : « je pourrais décider autrement parce que je le veux ».
-
-Aurelian peut leur enseigner cette idée. Il ne leur donne pas une énergie nouvelle : il leur donne un langage mental pour une possibilité jusque-là impensée.
+- **Rang :** premier Archonte créé
+- **Titre initial :** Porteur de Lumière
+- **Fonction initiale :** Protecteur de la Création
+- **État final :** Gardien des Enfers, banni, lumière rouge
+- **Particularité :** seul Céleste créé avec la connaissance consciente du libre arbitre
 
 ## Puissance
 
-Aurelian peut voler, ouvrir des seuils, projeter sa lumière, manipuler des masses immenses, combattre plusieurs menaces simultanément et survivre à des environnements létaux pour toute vie humaine.
+Aurelian peut :
+- voler librement ;
+- traverser certains seuils ;
+- imposer son autorité à des structures célestes ;
+- générer des armes de lumière ;
+- survivre à des environnements mortels ;
+- combattre plusieurs entités majeures.
 
-## Vulnérabilités crédibles
+## Vulnérabilités
 
+La Chronique ne le rend pas artificiellement fragile.
+
+Ses limites sont :
 - Theon lui est supérieur ;
-- plusieurs Princes peuvent le contenir ensemble ;
+- plusieurs Princes réunis peuvent le contenir ;
 - la Marque agit de l'intérieur ;
-- Noctis partage progressivement son espace mental ;
-- Melekhar peut lui opposer une puissance de même ordre ;
-- protéger un lieu ou un compagnon limite l'usage de la force brute.
+- protéger un allié ou un écosystème limite la force utilisable ;
+- Melekhar peut soutenir un affrontement à son échelle ;
+- les conséquences de ses choix sont impossibles à frapper avec une épée.
 
-## Arc idéologique
+## Libre arbitre
 
-Aurelian commence comme protecteur de l'ordre. Il termine comme adversaire de la domination céleste. Après avoir retrouvé sa lucidité, il ne redevient pas loyal à Theon. Sa volonté future de provoquer l'Apocalypse pour faire échouer le plan du Créateur naît ici.
+Aurelian n'est pas le seul Céleste techniquement capable de choix.
+
+Il est le seul créé avec **la connaissance du concept**.
+
+Il peut donc apprendre aux autres à reconnaître ce qu'ils font déjà parfois instinctivement.
+
+## Responsabilité
+
+La Marque le corrompt sans l'innocenter.
+
+Il reste responsable :
+- d'avoir utilisé Aren et Naëra ;
+- d'avoir forcé les protections de la Terre ;
+- d'avoir provoqué indirectement Eshmara et Urveth ;
+- d'avoir transféré la Marque à Sairn.
+
+## État final
+
+Après Sairn :
+- morphologie archontique restaurée ;
+- lumière rouge permanente ;
+- hostilité consciente envers Theon ;
+- refus de nier ses propres fautes ;
+- désir futur de déclencher l'Apocalypse pour briser le système de Theon.

@@ -38,7 +38,7 @@ La [[La Marque|Marque]] liée à la prison de Noctis altère [[Aurelian — Gard
 
 Elle amplifie et déforme sans transformer Aurelian en marionnette dépourvue d'agence.
 
-Lorsqu'il la transmet à Caïn :
+Lorsqu'il la transmet à Sairn :
 - la pression cesse ;
 - sa lucidité revient progressivement ;
 - ses actes restent les siens ;

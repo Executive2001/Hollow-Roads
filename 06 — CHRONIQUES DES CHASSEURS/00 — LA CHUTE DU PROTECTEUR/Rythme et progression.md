@@ -1,20 +1,61 @@
 ---
 type: chronicle_pacing
 status: draft
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
 ---
 # Rythme et progression
 
-1. **Domination** — le joueur découvre la puissance d'Aurelian.
-2. **Friction** — les objectifs exigent protection et contrôle.
-3. **Doute** — Noctis entre dans l'espace mental.
-4. **Corruption** — les pouvoirs rouges apparaissent et sont mécaniquement séduisants.
-5. **Guerre céleste** — les ennemis connaissent les capacités d'Aurelian.
-6. **Exil** — perte des autorisations célestes, adaptation au Royaume démoniaque.
-7. **Melekhar** — pic de puissance et de difficulté.
-8. **Silence** — ralentissement après le boss, puis coda de Caïn.
+## Phase 1 — Domination
 
-La progression n'est pas « faible vers fort ». Elle est : **puissant → plus libre → plus corrompu → banni → lucide mais irréversiblement transformé**.
+Aurelian est volontairement écrasant.
+
+Le joueur apprend la puissance avant le doute.
+
+## Phase 2 — Fissure
+
+Noctis et la Marque ralentissent le rythme.
+
+Les premières séquences psychiques apparaissent.
+
+## Phase 3 — Contrôle
+
+Jurassique.
+
+Le défi est de ne pas détruire ce qu'on protège.
+
+## Phase 4 — Idée dangereuse
+
+Moins de combat, plus de scènes de compagnons.
+
+Aurelian enseigne le choix.
+
+## Phase 5 — Guerre
+
+Pic d'action céleste.
+
+## Phase 6 — Exil
+
+Nouvelle exploration.
+
+La construction de Nelyrion donne une respiration avant Melekhar.
+
+## Phase 7 — Humanité
+
+Changement radical d'échelle.
+
+Le jeu devient plus silencieux, presque intime.
+
+Aurelian est physiquement gigantesque face aux enjeux humains.
+
+## Phase 8 — Responsabilité
+
+Eshmara, premières âmes et Sairn.
+
+La tension vient moins des ennemis que de ce qu'Aurelian décide de faire.
+
+## Épilogue
+
+Silence.
+
+Aucune victoire triomphale.
+
+Le joueur voit Aurelian enfin libéré de la Marque, mais enfermé dans l'Enfer qu'il a contribué à structurer.

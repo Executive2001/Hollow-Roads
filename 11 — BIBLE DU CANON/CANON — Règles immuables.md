@@ -25,19 +25,19 @@ tags:
 ## Célestes et Marque
 
 12. Theon crée huit Princes Archontes originels.
-13. Aurelian est l'un de ces huit et porte le titre de Porteur de Lumière.
-14. Theon lui accorde un libre arbitre exceptionnel.
+13. Aurelian est le premier des huit Princes Archontes créés et porte le titre de Porteur de Lumière.
+14. Aurelian est le seul Céleste créé avec la connaissance consciente du libre arbitre ; il peut enseigner ce concept à d'autres Célestes.
 15. Theon et les huit Princes emprisonnent Noctis.
 16. La Marque est l'ancre vivante de cette prison.
 17. Aurelian est le premier porteur de la Marque.
 18. La Marque corrompt progressivement Aurelian sans faire de Noctis une entité maléfique.
-19. Aurelian transmet ensuite la Marque à Caïn.
+19. Aurelian transmet ensuite la Marque à Sairn.
 20. Aurelian retrouve sa lucidité après le transfert mais reste banni.
 21. Après la chute d'Aurelian, il reste sept Princes Archontes actifs ; Solvaris est le plus puissant des sept.
 
 ## Infernaux
 
-22. Le Royaume démoniaque engendre Melekhar après l'emprisonnement de Noctis.
+22. Le Royaume démoniaque engendre Melekhar après la prison de Noctis, la révolte céleste et le bannissement d'Aurelian.
 23. Melekhar est le Premier Infernal.
 24. Sept Princes Archidémons sont engendrés avec lui ou dans la même réaction cosmique.
 25. Varkhaz est le plus puissant des sept Princes Archidémons.
@@ -48,7 +48,7 @@ tags:
 ## Humanité et religions
 
 29. L'humanité apparaît par évolution dans un monde dont Theon a créé les conditions.
-30. Theon laisse longtemps l'humanité se développer sans intervention directe.
+30. Après l'émergence naturelle d'Homo sapiens, Theon sélectionne Aren et Naëra comme Premiers Éveillés ; après leur bannissement, il revient à une intervention largement indirecte.
 31. Les humains cohabitent avec des êtres surnaturels et vénèrent des Dieux païens réels.
 32. La jalousie de Theon contribue à son intervention monothéiste.
 33. Eliam est l'unique Théandrin connu, fils de Theon et d'une humaine.
@@ -117,3 +117,17 @@ tags:
 84. Les deux protagonistes principaux de Hollow Roads forment une fratrie Vesper née dans les années 1980, avec exactement quatre ans d'écart.
 85. Les fichiers Markdown des Chroniques ne portent plus de préfixes numériques ; seuls les dossiers sont numérotés pour l'ordre chronologique.
 
+## Ajouts — Chute du Protecteur
+
+- Elyrion est la première cité céleste.
+- Nelyrion est une copie déformée d'Elyrion construite par Aurelian.
+- Kharoth est la cité native de Melekhar.
+- Aren et Naëra sont des Premiers Éveillés, pas les premiers Homo sapiens biologiques.
+- Aurelian participe à leur désobéissance.
+- Eshmara et Urveth apparaissent accidentellement lors de son passage.
+- Eshmara est l'origine de plusieurs premières lignées monstrueuses humanoïdes.
+- Urveth est le premier monstre non humanoïde stable.
+- Theon crée la Pesée des Choix lorsque les premières âmes humaines doivent être orientées.
+- Aurelian transmet la Marque à Sairn.
+- Theon crée ensuite le Sceau d'Aurelian et la Loi de l'Ancrage.
+- Un Céleste ou Infernal doit utiliser un hôte/ancrage pour demeurer durablement sur Terre après cette loi.

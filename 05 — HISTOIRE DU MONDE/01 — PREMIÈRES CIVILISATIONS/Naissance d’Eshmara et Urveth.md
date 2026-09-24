@@ -1,0 +1,29 @@
+---
+type: history_event
+status: canon
+tags:
+  - hollow-roads
+  - histoire
+  - monstres
+---
+# Naissance d'Eshmara et Urveth
+
+## Cause
+
+Le passage d'Aurelian à travers les protections de la Terre provoque une décharge métaphysique.
+
+## Eshmara
+
+Une humaine survit et devient la première matrice monstrueuse humanoïde stable.
+
+## Urveth
+
+Des organismes animaux affectés produisent la première architecture monstrueuse non humanoïde stable.
+
+## Conséquence
+
+Le surnaturel terrestre cesse d'être limité aux esprits, divinités ou intrusions d'autres plans.
+
+Des espèces biologiques monstrueuses peuvent désormais se reproduire dans le monde matériel.
+
+Cette transition prépare l'Âge des Monstres.

@@ -86,3 +86,17 @@ Toute nouvelle fiche de cette catégorie doit préciser :
 - ses besoins matériels ;
 - ce qu'un témoin ordinaire pourrait réellement observer ;
 - ce qu'un Chasseur doit confirmer avant d'agir.
+
+## Loi de l'Ancrage
+
+Après le transfert de la Marque à Sairn, les Infernaux ne peuvent plus maintenir durablement leur vraie forme sur Terre sans hôte ou ancrage.
+
+Les Possesseurs ne sont donc pas les seuls Infernaux capables d'utiliser des hôtes ; ils sont ceux dont l'occupation du corps est la spécialité principale.
+
+## Apprentissage émotionnel
+
+Les premiers Infernaux ne possèdent pas encore la compréhension humaine complète des sentiments.
+
+Le contact avec les âmes et les hôtes leur permet de développer des formes d'attachement, désir, deuil ou jalousie au fil des millénaires.
+
+Voir [[04 — LORE/Surnaturel/Apprentissage des sentiments par les entités|Apprentissage des sentiments par les entités]].

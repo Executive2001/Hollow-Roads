@@ -49,3 +49,10 @@ Après des cycles de création et destruction, Mort émerge.
 Theon crée ensuite Royaume céleste et Royaume démoniaque. La tension entre ces deux domaines engendre l'univers matériel.
 
 Cette cosmologie ne remplace pas la physique : une fois l'univers apparu, matière, étoiles, planètes et vie suivent des processus naturels observables.
+
+## Lois ajoutées
+
+- [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]]
+- [[02 — MONDE/Cosmologie/Loi de l’Ancrage|Loi de l’Ancrage]]
+- [[02 — MONDE/Cosmologie/Sceau d’Aurelian|Sceau d’Aurelian]]
+- [[Architecture de l’après-vie]]

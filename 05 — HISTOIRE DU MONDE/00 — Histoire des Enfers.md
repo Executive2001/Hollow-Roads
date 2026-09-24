@@ -1,55 +1,58 @@
 ---
-type: history_theme
+type: history_transverse
 status: canon
-canon_core: true
 tags:
   - hollow-roads
   - histoire
   - enfers
-  - infernaux
 ---
-# 00 — Histoire des Enfers
+# Histoire des Enfers
 
-## Avant les Infernaux
+## Royaume sans civilisation
 
-Le Royaume démoniaque existe comme domaine d'équilibre créé par Theon.
+Le Royaume démoniaque existe avant les véritables Infernaux.
 
-Il ne contient pas encore la hiérarchie infernale connue.
+Il contient une faune proto-infernale mais aucune capitale organisée.
 
-## Après la prison de Noctis
+## Nelyrion
 
-Le Royaume réagit au déséquilibre et engendre :
-- Melekhar ;
-- sept Princes Archidémons.
+Après son bannissement, Aurelian construit Nelyrion comme copie déformée d'Elyrion.
 
-## Melekhar
+## Kharoth
 
-Le Premier Infernal exerce une autorité naturelle sur la hiérarchie.
+Melekhar apparaît comme Premier Infernal conscient et fait émerger Kharoth.
 
-## Aurelian
+## Guerre des portes
 
-Après sa chute, Aurelian traverse et utilise les seuils infernaux sans devenir un Infernal.
+Aurelian et Melekhar s'affrontent.
 
-Son autorité reste limitée tant que Melekhar agit librement.
+Aurelian conserve plusieurs seuils.
+
+Melekhar demeure l'autorité naturelle des Infernaux.
+
+## Âmes
+
+Lorsque les humains meurent, le Royaume démoniaque commence à recevoir leurs âmes.
+
+Aurelian crée un espace plus protecteur :
+- Nelyrion ;
+- cités des Célestes infernaux ;
+- Rempart Cramoisi.
+
+Au-delà règnent les Princes et Melekhar.
+
+## Sceau d'Aurelian
+
+Après Sairn, Aurelian ne peut plus quitter le Royaume démoniaque.
+
+Cette prison nourrit son obsession pour l'Apocalypse.
 
 ## 632
 
-Azar scelle Melekhar.
+Melekhar est scellé par Azar Nahir.
 
-## Après 632
-
-Aurelian devient progressivement gardien fonctionnel des Enfers.
-
-Il gère les portes et croit de plus en plus contrôler l'armée.
-
-## Âmes nahrites
-
-Le Pacte fondamental détourne vers les Enfers les âmes des fidèles liés par la prière.
-
-Elles s'accumulent sous la souveraineté latente de Melekhar.
+Aurelian exerce alors plus facilement une autorité fonctionnelle sur certaines armées infernales.
 
 ## Apocalypse
 
-La libération de Melekhar révèle la différence entre :
-- administration temporaire d'Aurelian ;
-- souveraineté infernale de Melekhar.
+Lorsque Melekhar revient, les Infernaux reconnaissent de nouveau leur autorité native.

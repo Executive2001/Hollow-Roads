@@ -15,7 +15,7 @@ tags:
 
 Les règles structurantes validées sont :
 - Aurelian est l'unique protagoniste hors lignée ;
-- Aren Kalem appartient à la lignée pré-divine ;
+- Narek Kalem appartient à la lignée pré-divine ;
 - Kaelor introduit le sang demi-divin ;
 - tous les protagonistes postérieurs appartiennent à sa descendance ou à une branche ;
 - les vrais Chasseurs n'apparaissent qu'après la purge médiévale ;

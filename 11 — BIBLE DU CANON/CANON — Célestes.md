@@ -52,3 +52,11 @@ Theon lui a accordé un libre arbitre exceptionnel.
 Aucun Alpha.
 
 Eliam n'est pas un simple Céleste : il est Théandrin.
+
+## Loi de l'Ancrage
+
+Après le transfert de la Marque à Sairn, les Célestes doivent utiliser un hôte ou une incarnation compatible pour demeurer durablement sur Terre.
+
+Avant cette loi, ils pouvaient s'y manifester librement sous leur vraie forme.
+
+Aurelian n'est pas simplement soumis à cette loi : il est personnellement scellé dans le Royaume démoniaque.

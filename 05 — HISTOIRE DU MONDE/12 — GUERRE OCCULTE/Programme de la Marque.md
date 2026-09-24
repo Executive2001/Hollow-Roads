@@ -13,7 +13,7 @@ tags:
 
 Le régime récupère un fragment, résidu ou artefact **lié** à la Marque.
 
-Il ne possède pas la Marque elle-même, toujours associée à Caïn.
+Il ne possède pas la Marque elle-même, toujours associée à Sairn.
 
 ## Objectif
 

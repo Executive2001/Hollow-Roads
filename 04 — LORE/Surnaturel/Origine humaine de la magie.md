@@ -38,9 +38,9 @@ Ils accélèrent :
 - compréhension des sources ;
 - distinction entre coût, effet et symbole.
 
-## Aren Kalem
+## Narek Kalem
 
-[[Aren Kalem]] est le premier ancêtre Vesper connu à recevoir et transmettre une forme structurée de magie apprenable.
+[[Narek Kalem]] est le premier ancêtre Vesper connu à recevoir et transmettre une forme structurée de magie apprenable.
 
 Il n'obtient pas un « sang magique ».
 
@@ -51,3 +51,11 @@ Il apprend une méthode.
 Les Mages restent humains.
 
 La magie ne constitue pas une espèce et n'est pas automatiquement héréditaire, sauf dons particuliers explicitement classés comme tels.
+
+## Distinction avec Aren, Premier Éveillé
+
+[[Aren — Premier Éveillé|Aren]] appartient aux premiers temps mythiques de l'humanité.
+
+Il n'est pas le même personnage que [[Narek Kalem]], protagoniste de L'ÂGE DES MONSTRES.
+
+Narek vit des millénaires plus tard et devient le premier ancêtre de la lignée Vesper connu pour recevoir une méthode de magie structurée et transmissible.

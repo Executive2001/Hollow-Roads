@@ -26,10 +26,10 @@ tags:
 - contacts avec Dieux païens ;
 - naissance des premières traditions de chasse.
 
-## Caïn
-Aurelian transmet la Marque à Caïn.
+## Sairn
+Aurelian transmet la Marque à Sairn.
 
-Caïn devient un Archidémon unique sous l'effet combiné :
+Sairn devient un Archidémon unique sous l'effet combiné :
 - de la Marque ;
 - de sa violence ;
 - de la pression de la prison de Noctis.
@@ -67,3 +67,9 @@ Ces catégories restent instables pendant des millénaires.
 - le Paradis se fracture ;
 - Noctis redevient un enjeu direct ;
 - Theon revient comme adversaire final.
+
+## Origine des monstres terrestres
+
+Les premières architectures monstrueuses terrestres stables apparaissent avec Eshmara et Urveth, conséquences accidentelles du passage d'Aurelian à travers les protections terrestres.
+
+Après Sairn, la Loi de l'Ancrage transforme également la manière dont Célestes et Infernaux interagissent avec le monde : la possession et l'incarnation deviennent nécessaires pour une présence durable.

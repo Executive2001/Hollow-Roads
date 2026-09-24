@@ -100,3 +100,14 @@ Fusionnés comme sous-types génériques de Fantômes ou Revenants.
 ### Présence infernale continue — 2026-09-23
 - Les démons sont significativement présents dans toutes les Chroniques.
 - Leur présence ne remplace pas les causes humaines des événements historiques.
+
+### Origines humaines, monstres et Ancrage — 2026-09-24
+
+- **Ancienne version :** Theon laissait évoluer l'humanité sans épisode précis de Premiers Éveillés.
+- **Nouvelle version :** Aren et Naëra sont choisis au sein d'Homo sapiens existants et vivent au Sanctuaire d'Ilmar.
+- **Nouvelle version :** Aurelian provoque leur désobéissance au Discernement.
+- **Nouvelle version :** son passage crée accidentellement Eshmara et Urveth.
+- **Nouvelle version :** Eshmara devient origine de plusieurs premières lignées monstrueuses humanoïdes.
+- **Nouvelle version :** Sairn remplace le nom Caïn.
+- **Nouvelle version :** le transfert de la Marque à Sairn provoque la Loi de l'Ancrage et le Sceau d'Aurelian.
+- **Nouvelle version :** Elyrion, Nelyrion et Kharoth structurent désormais les deux Royaumes.

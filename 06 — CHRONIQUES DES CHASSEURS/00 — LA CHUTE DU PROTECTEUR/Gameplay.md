@@ -1,69 +1,85 @@
 ---
 type: chronicle_gameplay
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - combat
 ---
 # Gameplay
 
-## Fantaisie fondamentale
+## Fantaisie
 
-Le joueur doit sentir qu'il incarne un Archonte de premier rang. Aurelian n'utilise pas une arme par faiblesse : l'arme canalise une puissance qui serait autrement trop destructrice.
+Le joueur incarne un être capable de dominer physiquement la plupart des adversaires ordinaires.
 
-## Mobilité
+La difficulté vient de :
+- objectifs simultanés ;
+- adversaires de même échelle ;
+- coût des dégâts collatéraux ;
+- corruption ;
+- protection d'alliés ;
+- choix de loi et de territoire.
 
-- vol libre dans de grands espaces ;
-- accélérations brutales ;
-- déplacement court entre points de lumière ;
-- combat vertical ;
-- franchissement de seuils ;
-- atterrissages capables de modifier le décor.
+## Combat
 
-## Pouvoirs initiaux
-
-### Lumière blanche
-- projectiles et lames ;
+Aurelian dispose de :
+- vol libre ;
+- lumière blanche ;
+- lumière cramoisie ;
+- autorité sur certains seuils ;
+- combat de mêlée avec la Lame de l'Aube Rouge ;
 - boucliers ;
-- impulsions ;
-- purification de formes proto-infernales ;
-- plateformes ou ponts temporaires de lumière.
+- impulsions de grande zone ;
+- déplacement instantané court.
 
-### Autorité céleste
-Aurelian peut commander à certaines portes, ponts et structures métaphysiques. Cette autorité se dégrade après la rébellion.
+## Marque
 
-### Vol archontique
-Le combat aérien est un pilier normal et non une séquence exceptionnelle.
-
-## La Marque comme système
-
-### État blanc
+### Blanc
 - précision ;
+- contrôle ;
+- protection ;
+- faible dommage collatéral.
+
+### Rouge
+- destruction ;
+- pénétration des défenses ;
+- régénération agressive ;
+- grandes zones d'effet ;
+- transformation accélérée.
+
+## Révolte
+
+Les combats célestes introduisent :
+- adversaires capables de voler ;
+- annulation mutuelle d'autorité ;
+- géométrie des niveaux qui se reconfigure.
+
+## Nelyrion
+
+Phase de construction narrative.
+
+Le joueur choisit quelles fonctions d'Elyrion reproduire en priorité :
 - défense ;
-- meilleure maîtrise du dommage collatéral.
+- passage ;
+- refuge ;
+- archive ;
+- forge.
 
-### État cramoisi
-- force brute accrue ;
-- attaques de zone ;
-- bris de protections auparavant inviolables ;
-- récupération agressive ;
-- déformation physique plus visible.
+Ce n'est pas un city-builder complet, mais ces choix modifient la ville.
 
-Il n'existe pas de jauge morale « bon/mauvais ». La conséquence est physique, relationnelle et narrative.
+## Acte VII
 
-## Système de libre arbitre
+Aurelian est immense face aux humains.
 
-Aurelian peut aider certains Célestes à conceptualiser le choix. Cela passe par des dialogues et des actes, pas par une jauge d'amitié. Un allié le rejoint lorsqu'il apprend réellement à décider contre sa fonction.
+Le gameplay impose volontairement de réduire sa puissance.
 
-## Dommages collatéraux
+Un mouvement trop violent peut tuer ceux qu'il prétend vouloir libérer.
 
-La puissance n'est pas toujours la solution. Sur Terre jurassique, une attaque trop forte peut effondrer un seuil, détruire un habitat ou tuer une faune que le joueur devait protéger.
+## Acte VIII
 
-## Boss
+La dernière mission terrestre est plus tendue :
+Theon surveille activement les seuils.
 
-- grand proto-infernal ;
-- gardien céleste de seuil ;
-- Prince loyaliste selon la mise en scène retenue ;
-- [[Boss — Melekhar]].
+Après le transfert à Sairn, le joueur perd temporairement les pouvoirs de Marque et découvre le style de combat d'Aurelian libéré.
+
+## Final
+
+Il n'y a pas de boss après le transfert.
+
+La conclusion est idéologique, pas une surenchère de combat.

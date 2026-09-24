@@ -1,33 +1,52 @@
 ---
 type: chronicle_creatures
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - jurassique
-  - proto-infernaux
 ---
 # Créatures
 
+## Phase cosmique
+
+### Proto-infernaux
+Faune démoniaque du Royaume infernal avant l'apparition de Melekhar.
+
+### Célestes
+Toutes les castes apparaissent dans leurs formes véritables.
+
 ## Terre jurassique
 
-Aucun monstre connu des traditions humaines futures.
+Aucune espèce monstrueuse connue des humains futurs.
 
-Faune possible : Allosaurus, Ceratosaurus, Stegosaurus, Diplodocus, Apatosaurus, Camarasaurus, petits théropodes, ptérosaures, plésiosaures, ichthyosaures et autres espèces adaptées à la période retenue.
+Faune naturelle :
+- grands sauropodes ;
+- théropodes ;
+- stégosauriens ;
+- ptérosaures ;
+- reptiles marins ;
+- faune jurassique ordinaire.
 
-Ces animaux sont traités comme des animaux réels : ils chassent, fuient, protègent leur territoire et n'ont aucune compréhension de la guerre cosmique.
+Ces animaux ne sont pas surnaturels.
 
-## Royaume démoniaque avant Melekhar
+## Après le passage d'Aurelian
 
-Des **proto-infernaux** existent : formes produites spontanément par le Royaume, hostiles mais sans civilisation consciente.
+### Eshmara
+Première matrice humanoïde monstrueuse stable.
 
-Designs possibles : prédateurs sans tête identifiable, organismes utilisant une gravité locale, essaims de structures osseuses, masses capables de franchir un seuil incomplet.
+### Urveth
+Premier monstre non humanoïde stable.
 
-## Après Melekhar
+## Premiers Alphas humanoïdes
 
-Apparaissent Melekhar, les Sept Princes Archidémons, premiers Infernaux majeurs et premières cohortes organisées.
+Les premières unions entre Aren et Eshmara donnent naissance à plusieurs branches fondatrices.
 
-## Royaume céleste
+Les trois premières lignées clairement retenues sont :
+- [[Alpha — Le Premier Vampire|Le Premier Vampire]] ;
+- [[Alpha — Le Premier Visage|Le Premier Visage]] ;
+- [[Alpha — La Première Goule|La Première Goule]].
 
-Les adversaires célestes ne sont pas des « monstres » inférieurs. Le jeu montre leurs véritables formes de rang.
+Les autres espèces humanoïdes apparaissent plus tard par diversification, transformation, magie, esprit ou environnement.
+
+## Règle
+
+Cette origine commune explique pourquoi de nombreuses espèces humanoïdes monstrueuses restent biologiquement compatibles avec l'humanité et entre elles.
+
+Elle n'implique pas que toutes les espèces du bestiaire descendent directement du même enfant.

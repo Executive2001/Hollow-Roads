@@ -27,7 +27,7 @@ Les premiers grands pactes avec les panthéons permettent d'organiser et transme
 
 Le Panthéon Arqashi sert de foyer principal dans la Chronique L’ÂGE DES MONSTRES.
 
-[[Aren Kalem]] reçoit une méthode de magie structurée qu'un humain ordinaire peut apprendre.
+[[Narek Kalem]] reçoit une méthode de magie structurée qu'un humain ordinaire peut apprendre.
 
 ## Règle
 

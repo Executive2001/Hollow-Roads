@@ -30,3 +30,9 @@ Les organisations de ce dossier sont des **propositions de travail**. Leur exist
 ## Dissidence primordiale
 
 - [[Les Bannis d’Aurelian]] — Célestes ayant appris à choisir puis suivi Aurelian dans l'exil.
+
+## Géographie institutionnelle
+
+Les organisations célestes sont principalement implantées à [[02 — MONDE/Dimensions/Elyrion|Elyrion]] et dans les cités princières/archontiques créées après l'arrivée des âmes humaines.
+
+Les Bannis d'Aurelian développent leur propre réseau autour de [[02 — MONDE/Dimensions/Nelyrion|Nelyrion]].

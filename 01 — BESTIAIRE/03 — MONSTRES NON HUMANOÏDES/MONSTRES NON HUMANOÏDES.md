@@ -5,7 +5,7 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-alpha: "[[Alpha — La Première Bête]]"
+alpha: "[[Urveth — La Première Bête]]"
 tags:
   - hollow-roads
   - bestiaire
@@ -19,7 +19,7 @@ Cette catégorie regroupe les espèces surnaturelles dont la morphologie princip
 
 ## Alpha de catégorie
 
-[[Alpha — La Première Bête]]
+[[Urveth — La Première Bête]]
 
 ## Principes
 
@@ -78,3 +78,9 @@ Toute nouvelle fiche de cette catégorie doit préciser :
 - ses besoins matériels ;
 - ce qu'un témoin ordinaire pourrait réellement observer ;
 - ce qu'un Chasseur doit confirmer avant d'agir.
+
+## Origine de la catégorie
+
+[[Urveth — La Première Bête|Urveth]] constitue la première architecture monstrueuse non humanoïde stable apparue sur Terre.
+
+Il naît accidentellement lors du passage d'Aurelian à travers les protections terrestres.

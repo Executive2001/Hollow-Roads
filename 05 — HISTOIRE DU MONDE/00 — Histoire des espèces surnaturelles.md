@@ -1,60 +1,45 @@
 ---
-type: history_theme
-status: draft
+type: history_transverse
+status: canon
 tags:
   - hollow-roads
   - histoire
   - bestiaire
-  - evolution
 ---
-# 00 — Histoire des espèces surnaturelles
+# Histoire des espèces surnaturelles
 
-## Avant l'histoire écrite
+## Avant les monstres terrestres
 
-De nombreuses espèces sont déjà présentes lorsque les premières cités apparaissent.
+Célestes, proto-infernaux, Primordiaux et Dieux ne constituent pas encore le bestiaire biologique terrestre.
 
-Leur origine varie :
-- évolution surnaturelle ;
-- transformation ;
-- malédiction ;
-- création divine ;
-- croisement stabilisé ;
-- phénomène spirituel.
+## Accident d'Aurelian
 
-## Contact humain
+Le passage d'Aurelian vers le Sanctuaire d'Ilmar provoque la naissance d'Eshmara et Urveth.
 
-Les humains modifient leur écologie :
-- villes pour Vampires ;
-- cimetières pour Goules ;
-- routes pour prédateurs mobiles ;
-- mines pour espèces souterraines.
+## Eshmara
 
-## Persécutions
+Première matrice humanoïde monstrueuse stable.
 
-Certaines espèces deviennent plus rares à cause :
-- chasse ;
-- perte d'habitat ;
-- urbanisation ;
-- guerre.
+Ses descendants avec Aren produisent plusieurs lignées fondatrices.
 
-## Modernité
+## Urveth
 
-Les espèces les plus capables d'adaptation sociale survivent mieux.
+Première architecture monstrueuse non humanoïde stable.
 
-Celles dont la forme monstrueuse est difficile à dissimuler se concentrent dans :
-- zones isolées ;
-- communautés protégées ;
-- réseaux de faction.
+## Âge des Monstres
 
-## XXe siècle
+Au cours de la Préhistoire :
+- les lignées se diversifient ;
+- certaines chassent les humains ;
+- d'autres cohabitent ;
+- les humains restent souvent des proies.
 
-Militarisation et laboratoires provoquent :
-- mutations ;
-- lignées artificielles ;
-- populations déplacées.
+## Dieux païens
 
-## Règle historique
+Les premières civilisations humaines obtiennent progressivement protection, savoir et organisation auprès des panthéons.
 
-Le bestiaire contemporain n'est pas figé.
+Cette transition réduit la domination directe des monstres sans les faire disparaître.
 
-Il est le résultat de milliers d'années d'interaction avec la société humaine.
+## Époque historique
+
+Les espèces se cachent de plus en plus à mesure que les États, religions, chasseurs et technologies augmentent la capacité humaine à les identifier et les éliminer.

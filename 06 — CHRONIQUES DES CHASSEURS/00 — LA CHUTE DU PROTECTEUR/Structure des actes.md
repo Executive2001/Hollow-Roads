@@ -1,27 +1,38 @@
 ---
 type: chronicle_structure
-status: draft
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
+status: canon
 ---
 # Structure des actes
 
-| Segment | Fonction | Antagonisme dominant | État d'Aurelian |
-|---|---|---|---|
-| Ouverture | création, tutoriel | aucun conflit ouvert | lumière blanche |
-| Acte I | protecteur | proto-infernaux | certitude |
-| Acte II | rencontre avec Noctis | ordre de Theon | premier doute |
-| Acte III | Terre jurassique | brèches démoniaques + Marque | blanc veiné de rouge |
-| Acte IV | libre arbitre | surveillance céleste | dissidence |
-| Acte V | révolte | Célestes loyalistes | forme quasi infernale |
-| Acte VI | exil | Melekhar et Infernaux | puissance rouge maximale |
-| Coda | transfert de la Marque | conséquence historique | lucide, banni, rouge |
+| Partie | Époque | Fonction dramatique | Menace dominante | État d'Aurelian |
+|---|---|---|---|---|
+| Prologue | hors mesure humaine | création d'Aurelian et d'Elyrion | aucune guerre ouverte | lumière blanche parfaite |
+| Acte I | ère primordiale | protecteur de la Création | proto-infernaux | certitude absolue |
+| Acte II | ère primordiale | prison de Noctis et Marque | peur de Theon / Marque | premières fissures |
+| Acte III | Jurassique | protéger une Terre sans humains | incursions proto-infernales | blanc veiné de rouge |
+| Acte IV | après de grandes ellipses | enseigner le libre arbitre | surveillance céleste | dissidence consciente |
+| Acte V | ère cosmique | guerre céleste | loyalistes / Princes | forme presque démoniaque |
+| Acte VI | après le bannissement | Nelyrion, Kharoth, Melekhar | Infernaux organisés | rouge dominant |
+| Acte VII | premiers Homo sapiens culturellement complexes | Aren, Naëra, Eshmara, Urveth, âmes | conséquences des choix d'Aurelian | lucidité fragmentée |
+| Acte VIII | premières générations humaines | Sairn et transfert de la Marque | Theon / loi cosmique | pic de déformation puis restauration |
+| Épilogue | immédiatement après | accepter les conséquences | aucun boss | forme archontique, lumière rouge |
 
-## Durée cible
+## Courbe générale
 
-- 10 à 14 heures en ligne principale ;
-- 15 à 18 heures en incluant toutes les missions relationnelles et combats optionnels.
+La progression ne repose pas sur « faible → puissant ».
 
-Il n'existe ni enquête traditionnelle ni chasse aux documents. La rejouabilité vient surtout des alliances, des réponses à Noctis, de la manière de conduire la révolte et de la survie des compagnons.
+Aurelian commence presque au sommet de la hiérarchie.
+
+La progression est :
+
+**obéissant → conscient → libre → corrompu → radicalisé → responsable → lucide.**
+
+## Ellipses
+
+Les ellipses sont une mécanique narrative centrale.
+
+Elles permettent :
+- de montrer des étoiles se former ;
+- de passer d'une Terre primitive au Jurassique ;
+- d'assister bien plus tard à l'apparition d'Homo sapiens ;
+- de conserver la continuité d'entités pour lesquelles des millions d'années ne constituent pas une vie entière.

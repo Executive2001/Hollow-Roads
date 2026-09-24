@@ -1,44 +1,77 @@
 ---
 type: chronicle_antagonists
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - theon
-  - melekhar
-  - celestes
 ---
 # Antagonistes et menaces
 
-## Theon
+## Proto-infernaux
 
-Antagoniste structurel. Il n'est pas le boss final de cette Chronique. Sa menace vient de son autorité absolue, de sa supériorité et du fait que presque tous les Célestes traitent ses décisions comme des lois de la réalité.
+Présents dès le début.
 
-## Proto-infernaux — présents dès le début
-
-Le Royaume démoniaque produit avant Melekhar des manifestations et organismes hostiles. Ils sont démoniaques mais dépourvus de véritable civilisation consciente.
-
-Ils permettent une présence infernale constante tout en préservant Melekhar comme **Premier Infernal conscient**.
+Ils donnent au Royaume démoniaque une existence dangereuse avant Melekhar sans contredire son statut de Premier Infernal conscient.
 
 ## La Marque
 
-Menace intérieure qui augmente parfois la puissance d'Aurelian mais altère perception, apparence, jugement et relation avec Noctis. Elle ne supprime jamais entièrement son agence.
+Menace intérieure constante.
+
+Elle :
+- augmente la puissance rouge ;
+- déforme l'apparence ;
+- amplifie certaines réactions ;
+- crée un lien psychique avec Noctis.
+
+Elle n'annule jamais totalement le libre arbitre.
+
+## Theon
+
+Antagoniste structurel.
+
+Il n'est pas un boss.
+
+Son pouvoir repose sur :
+- création ;
+- loi ;
+- hiérarchie ;
+- contrôle des seuils ;
+- capacité à modifier les règles de l'univers.
 
 ## Célestes loyalistes
 
-Pendant la révolte, les Célestes deviennent les principaux adversaires militaires. Ils ne sont pas mauvais : ils obéissent à leur conception de l'ordre.
+Pendant la révolte :
+- Gardiens ;
+- Puissances ;
+- Dominations ;
+- Ardents ;
+- Archontes ;
+- Princes.
 
-Adversaires possibles : Gardiens, Puissances, Dominations, Ardents, Archontes et un Prince selon la structure retenue.
-
-## Royaume démoniaque
-
-L'espace lui-même peut déplacer les sorties, absorber la lumière, plier la distance et produire des formes hostiles.
+Ils montrent leurs formes véritables.
 
 ## Melekhar
 
-Boss obligatoire de l'Acte VI. Il n'est ni serviteur, ni fils, ni création d'Aurelian. Il est la première conscience infernale souveraine née du Royaume démoniaque après le déséquilibre provoqué par la prison de Noctis.
+Boss majeur de l'Acte VI.
 
-## Sept Princes Archidémons
+Il défend Kharoth et refuse la colonisation céleste du Royaume démoniaque.
 
-Ils émergent autour de Melekhar. Ils sont déjà extrêmement dangereux et n'ont aucune raison de reconnaître Aurelian comme supérieur.
+## Les Princes Archidémons
+
+Ils apparaissent avec l'organisation infernale.
+
+Ils ne servent pas naturellement Aurelian.
+
+## Conséquences terrestres
+
+À partir de l'Acte VII, la menace devient aussi morale.
+
+Aurelian peut gagner militairement tout en provoquant :
+- bannissement d'Aren et Naëra ;
+- création accidentelle d'Eshmara ;
+- création d'Urveth ;
+- naissance de lignées monstrueuses ;
+- durcissement des lois de Theon.
+
+## Sairn
+
+Sairn n'est pas un boss pour Aurelian.
+
+Il devient la victime et le bénéficiaire terrible d'une décision d'Aurelian : lui transmettre la Marque.

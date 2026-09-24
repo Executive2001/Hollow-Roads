@@ -36,7 +36,7 @@ Cette page ne liste que les décisions **encore réellement ouvertes**. Les anci
 - mécanisme exact par lequel Melekhar est reconnu comme autorité première par les Infernaux ;
 - rapport ancien entre Melekhar et les Princes Archidémons ;
 - nature complète de la Marque comme prison de Noctis ;
-- état de Caïn à l'époque contemporaine ;
+- état de Sairn à l'époque contemporaine ;
 - raison pour laquelle Theon n'a pas détruit le Premier Infernal.
 
 ## Célestes

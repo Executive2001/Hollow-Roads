@@ -8,165 +8,151 @@ tags:
   - cosmologie
   - chronologie
 ---
-# 00 — Chronologie cosmologique
+# Chronologie cosmologique
 
-## Avant le temps matériel
+## 1. Le Vide
 
-### 1. Le Vide dort
-[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]] est la première entité connue.
+Le Vide est la première entité connue.
 
-À ce stade, parler de durée est impropre : ni espace matériel ni temps mesurable n'existent encore.
+Son éveil produit Theon et Noctis.
 
-Les textes célestes traduisent pourtant cette période comme un sommeil d'une durée impossible à représenter.
+## 2. Cycles primordiaux
 
-### 2. Le Vide prend conscience de lui-même
-La conscience produit une contradiction fondamentale : **l'Absence sait qu'elle existe**.
+Theon crée.
 
-De cette contradiction émergent deux entités :
+Noctis détruit.
 
-- **Le Lumineux**, qui prendra le nom de [[Theon — Le Créateur]] ;
-- **La Ténèbre**, qui prendra le nom de [[Noctis — Ténèbre]].
+L'irréversibilité née de cette interaction fait émerger Mort.
 
-Theon et Noctis sont donc « frère et sœur » au sens cosmologique : deux émanations jumelles du même éveil.
+## 3. Les deux Royaumes
 
-### 3. Les cycles de création et destruction
-Pendant une période que les traductions humaines décrivent comme des **milliards d'années**, Theon crée et Noctis défait.
+Theon crée :
+- le Royaume céleste ;
+- le Royaume démoniaque.
 
-Theon produit :
-- structures ;
-- formes ;
-- règles ;
-- continuités.
+La tension entre eux engendre l'univers matériel.
 
-Noctis les détruit ou les ramène à l'indifférencié.
+## 4. Elyrion
 
-Noctis n'agit pas par cruauté : défaire est sa manière naturelle d'exister.
+Theon crée Elyrion comme première cité céleste.
 
-### 4. Naissance de Mort
-À force de création suivie de destruction, une nouvelle réalité apparaît : certaines choses ne reviennent pas exactement à leur état précédent.
+Le Royaume démoniaque, lui, reste initialement sans civilisation construite.
 
-L'irréversibilité devient un principe.
+## 5. Aurelian puis les sept autres Princes
 
-Ce principe prend conscience sous la forme de [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]].
+Aurelian est le premier Archonte créé.
 
-Mort n'est créée volontairement ni par Theon ni par Noctis. Elle **émerge de leur interaction**.
+Il reçoit le titre de Porteur de Lumière et la connaissance consciente du libre arbitre.
 
-## Mise en place des Royaumes
+Theon crée ensuite :
+- Solvaris ;
+- Seraphyna ;
+- Maroviel ;
+- Elyndra ;
+- Oryndel ;
+- Caladrya ;
+- Judraël.
 
-### 5. Theon crée deux domaines d'équilibre
-Theon décide de stabiliser l'existence en créant deux royaumes opposés :
+## 6. Proto-infernaux
 
-- le [[Royaume céleste]] ;
-- le [[Royaume démoniaque]].
+Le Royaume démoniaque produit déjà des formes de vie surnaturelles dangereuses.
 
-À l'origine, « démoniaque » ne signifie pas encore « maléfique ». Il s'agit d'un domaine conçu comme contrepoids métaphysique au Royaume céleste.
+Elles ne constituent pas encore une civilisation infernale consciente.
 
-### 6. Naissance de l'univers matériel
-La simple coexistence de ces deux royaumes crée une tension stable entre deux ensembles de lois incompatibles.
+## 7. Prison de Noctis
 
-Cette tension engendre :
-- espace ;
-- temps ;
-- matière ;
-- énergie ;
-- causalité.
+Theon décide d'emprisonner Noctis.
 
-L'univers matériel apparaît comme un **troisième espace d'équilibre**.
-
-La Terre se forme ensuite par des processus naturels au sein de cet univers.
-
-## Les Huit Princes Archontes
-
-### 7. Création des huit Princes originels
-Theon crée huit êtres célestes de rang princier :
-
-1. [[Aurelian — Gardien des Enfers|Aurelian]], Porteur de Lumière ;
-2. [[Solvaris — Loi]] ;
-3. [[Seraphyna — Feu sacré]] ;
-4. [[Maroviel — Guerre]] ;
-5. [[Elyndra — Mémoire]] ;
-6. [[Oryndel — Verbe]] ;
-7. [[Caladrya — Seuils]] ;
-8. [[Judraël — Jugement]].
-
-Après la chute d'Aurelian, la hiérarchie céleste ne compte plus que **sept Princes Archontes actifs**. C'est l'origine de la formulation moderne « les Sept Princes Archontes ».
-
-### 8. Libre arbitre d'Aurelian
-Theon crée Aurelian avec la connaissance consciente du libre arbitre. Les autres Célestes ne reçoivent pas initialement ce concept ; Aurelian peut ensuite le leur enseigner.
-
-Aurelian devient capable de :
-- refuser explicitement un ordre ;
-- choisir un rôle différent de sa fonction ;
-- réinterpréter son devoir ;
-- agir contre la volonté du Créateur.
-
-Ce don le rend aussi apte à devenir un ancrage vivant pour un dispositif que les autres Célestes ne pourraient pas porter de la même manière.
-
-## L'emprisonnement de Noctis
-
-### 9. Peur de Theon
-Theon finit par considérer que Noctis peut détruire l'univers matériel.
-
-Sa peur devient politique : il décide que la préservation de la Création justifie l'enfermement de sa sœur.
-
-### 10. Création de la Marque
-Theon et les huit Princes construisent une prison métaphysique.
-
-La [[La Marque|Marque]] en est :
-- la clé ;
-- l'ancre ;
-- le point de contrainte vivant.
+Les huit Princes participent à la création de la Marque.
 
 Aurelian devient son porteur.
 
-### 11. Noctis est emprisonnée
-Noctis est enfermée.
+## 8. Terre jurassique
 
-La prison ne prouve pas qu'elle voulait anéantir l'humanité ; elle prouve seulement que Theon craignait ce qu'elle représentait.
+Des millions d'années passent.
 
-La pression de la prison commence à altérer Aurelian.
+Aurelian protège la Terre jurassique de plusieurs incursions proto-infernales.
 
-## Réaction du Royaume démoniaque
+La Marque transforme progressivement sa lumière et sa morphologie.
 
-### 12. Naissance de Melekhar
-L'emprisonnement d'une Primordiale par le camp céleste rompt l'équilibre que Theon pensait avoir créé.
+## 9. Enseignement du libre arbitre
 
-Le Royaume démoniaque réagit spontanément.
+Aurelian explique à plusieurs Célestes qu'ils peuvent choisir contre leur fonction.
 
-Il engendre [[Melekhar — Premier Infernal]], premier être véritablement infernal.
+Theon lui ordonne d'arrêter.
 
-### 13. Naissance des Sept Princes Archidémons
-Le même phénomène produit sept Princes :
+Aurelian refuse.
 
-- [[Varkhaz — Domination]] ;
-- [[Draevor — Guerre]] ;
-- [[Nerezha — Peste]] ;
-- [[Korvath — Famine]] ;
-- [[Selythra — Désir]] ;
-- [[Malrhen — Mensonge]] ;
-- [[Othmara — Désespoir]].
+## 10. Révolte céleste
 
-Ces êtres ne sont pas créés directement par Theon.
+La guerre éclate.
 
-## Héritage
+Aurelian et plusieurs alliés sont bannis.
 
-L'histoire cosmologique est donc fondée sur quatre erreurs ou paradoxes :
+## 11. Nelyrion
 
-1. le Vide produit quelque chose en prenant conscience ;
-2. Theon veut stabiliser ce qu'il ne contrôle pas entièrement ;
-3. l'emprisonnement de Noctis crée indirectement le premier Infernal ;
-4. Aurelian reçoit le libre arbitre puis devient le porteur d'une prison conçue par celui qui lui a donné cette liberté.
+Les Bannis arrivent dans un Royaume démoniaque sans grande architecture politique.
 
-Ces contradictions alimentent toute l'histoire ultérieure.
+Aurelian construit Nelyrion comme copie déformée d'Elyrion.
 
-### 13. La révolte et les bannis
+## 12. Melekhar et Kharoth
 
-Aurelian enseigne le choix à plusieurs Célestes. Sa révolte entraîne leur bannissement ; les survivants deviennent les premiers [[Célestes infernaux]].
+Le déséquilibre cosmique, la présence des Bannis et la maturation du Royaume démoniaque culminent dans l'apparition de Melekhar, Premier Infernal conscient.
 
-### 14. La guerre des portes
+Kharoth apparaît comme sa cité.
 
-Melekhar devient la première conscience infernale souveraine. Aurelian l'affronte pour le contrôle du Royaume démoniaque et conserve certaines portes sans devenir souverain naturel des Infernaux.
+Les Sept Princes Archidémons émergent à leur tour.
 
-### 15. Le transfert à Caïn
+## 13. Guerre des portes
 
-Bien plus tard, Aurelian transmet la Marque à Caïn. Sa forme redevient plus céleste mais sa lumière demeure rouge.
+Aurelian et Melekhar s'affrontent.
+
+Aurelian conserve certains seuils.
+
+Melekhar demeure l'autorité naturelle des Infernaux.
+
+## 14. Homo sapiens
+
+L'humanité apparaît par évolution.
+
+Theon sélectionne Aren et Naëra comme Premiers Éveillés.
+
+## 15. Discernement
+
+Aurelian les pousse à désobéir à l'interdit du Sanctuaire d'Ilmar.
+
+Theon les bannit.
+
+## 16. Naissance des monstres terrestres
+
+Le passage d'Aurelian provoque accidentellement :
+- Eshmara ;
+- Urveth.
+
+Aren et Eshmara produisent plusieurs premières lignées monstrueuses humanoïdes.
+
+## 17. Pesée des Choix
+
+Les premières morts humaines conduisent Theon à formaliser la Pesée des Choix.
+
+Le Royaume céleste et le Royaume démoniaque s'organisent pour recevoir les âmes.
+
+## 18. Sairn
+
+Aurelian revient une dernière fois sur Terre.
+
+Il transmet la Marque à Sairn.
+
+## 19. Sceau et Ancrage
+
+Theon crée :
+- le Sceau d'Aurelian ;
+- la Loi de l'Ancrage.
+
+À partir de ce moment, Célestes et Infernaux ont besoin d'un hôte ou d'un ancrage pour rester durablement sur Terre.
+
+## 20. Âge des Monstres
+
+Les lignées monstrueuses se diversifient.
+
+L'humanité reste longtemps vulnérable jusqu'à la montée des Dieux païens et des premières civilisations.

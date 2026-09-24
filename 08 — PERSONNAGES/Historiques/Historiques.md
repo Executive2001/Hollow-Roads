@@ -16,7 +16,13 @@ Les doublons de classement sont acceptés via liens et tags : une même personne
 
 ## Chroniques ajoutées
 
-- [[Aren Kalem]]
+- [[Narek Kalem]]
 - [[Livia Varel]]
 - [[Runa Varel]]
 
+## Figures des premiers temps humains
+
+- [[Aren — Premier Éveillé]]
+- [[Naëra — Première Éveillée]]
+- [[Eshmara]]
+- [[Sairn]]

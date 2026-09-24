@@ -1,6 +1,6 @@
 ---
 type: cosmology
-status: draft
+status: canon
 tags:
   - hollow-roads
   - monde
@@ -9,47 +9,54 @@ tags:
 ---
 # Âmes
 
-## Définition opérationnelle
+## Définition
 
-Une âme est la composante d’un être capable de persister indépendamment du fonctionnement biologique immédiat. Le terme humain recouvre toutefois plusieurs phénomènes différents.
+Une âme est la continuité profonde d'un individu capable de persister après la défaillance du corps.
 
 ## À distinguer
 
 ### Âme
-Continuité fondamentale de l’individu.
+Continuité fondamentale.
 
 ### Mémoire
-Informations et expériences. Elles peuvent être endommagées, copiées ou altérées sans nécessairement détruire l’âme.
+Ensemble d'informations et d'expériences.
 
 ### Empreinte
-Trace laissée par une personne ou un événement. Une empreinte peut reproduire un comportement sans être une personne consciente.
+Trace comportementale ou émotionnelle qui peut survivre sans conscience complète.
 
 ### Énergie spirituelle
-Énergie mobilisable par certains rites et entités. Elle n’est pas automatiquement une âme.
+Ressource surnaturelle qui n'est pas automatiquement une âme.
 
-## Mort
+## Première orientation humaine
 
-La séparation entre corps et âme n’est ni instantanée ni identique pour tous les êtres. Trauma, magie, ancre, pacte ou intervention extérieure peuvent perturber le processus.
+Lorsque les premiers humains meurent, Theon formalise la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]].
 
-## Fantômes
+## Destinations
 
-Tous les Fantômes ne représentent pas nécessairement une âme complète. Certains sont :
-- une personne persistante ;
-- une empreinte ;
-- un fragment ;
-- un assemblage de mémoire et d’énergie.
+Une âme peut :
+- atteindre le Royaume céleste ;
+- atteindre le Royaume démoniaque ;
+- rester retenue ;
+- être capturée ;
+- être détournée par pacte ;
+- produire une anomalie post-mortem.
 
-L’enquête doit déterminer lequel.
+## Liberté post-mortem
 
-## Manipulation
+La destination initiale n'est pas nécessairement une condamnation éternelle immuable.
 
-Modifier une âme est possible mais extrêmement dangereux. Les effets peuvent inclure :
-- perte d’identité ;
-- mémoire étrangère ;
-- fracture de personnalité ;
-- dépendance à une ancre ;
-- incapacité à mourir normalement.
+Certaines âmes peuvent :
+- apprendre ;
+- se repentir ;
+- être déplacées ;
+- être libérées ;
+- tomber plus bas ;
+- être capturées par une puissance.
+
+## Pactes
+
+La Foi nahrite détournée par Melekhar est un cas extrême de revendication d'âme.
 
 ## Limite
 
-Aucune institution humaine ne possède aujourd’hui une théorie complète de l’âme.
+Les institutions humaines comprennent des fragments du système, jamais sa totalité.

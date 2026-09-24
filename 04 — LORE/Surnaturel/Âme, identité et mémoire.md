@@ -1,6 +1,6 @@
 ---
 type: lore
-status: draft
+status: canon
 tags:
   - hollow-roads
   - lore
@@ -15,19 +15,20 @@ tags:
 L'existence de l'âme est confirmée par :
 - Fantômes ;
 - possessions ;
-- pratiques spirituelles ;
-- après-vie.
+- après-vie ;
+- pactes ;
+- Pesée des Choix.
 
-Sa structure exacte reste débattue.
+Sa structure exacte reste imparfaitement comprise.
 
 ## Identité
 
-Une personne n'est pas réduite à :
-- son corps ;
-- sa mémoire ;
-- son âme seule.
+Une personne n'est pas réductible à :
+- corps ;
+- mémoire ;
+- âme isolée.
 
-Les cas de Revenants, Métamorphes et possessions montrent que ces éléments peuvent diverger.
+Les Revenants, Métamorphes, possessions et hôtes montrent que ces éléments peuvent diverger.
 
 ## Mémoire
 
@@ -40,10 +41,19 @@ Une mémoire surnaturelle peut être :
 
 Une copie de souvenir n'est pas automatiquement une copie de personne.
 
+## Après-vie
+
+La [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] oriente normalement les âmes humaines.
+
+Elle ne garantit pas que les puissances qui reçoivent ensuite l'âme agiront justement.
+
+## Hôte
+
+La [[04 — LORE/Surnaturel/Loi de l’Ancrage|Loi de l'Ancrage]] distingue clairement :
+- âme native d'un corps ;
+- entité extérieure utilisant le corps ;
+- fusion ou coopération volontaire.
+
 ## Conséquence judiciaire
 
-Les institutions occultes ne disposent d'aucune méthode parfaite pour prouver qu'un être ayant tous les souvenirs d'une victime **est** cette victime.
-
-## Horreur
-
-Le doute identitaire devient particulièrement fort lorsqu'un personnage connaît des détails qu'il ne devrait pas pouvoir connaître mais se trompe sur des gestes intimes que la vraie personne faisait sans y penser.
+Aucune institution occulte ne possède une méthode parfaite pour prouver qu'un être ayant tous les souvenirs d'une victime **est** cette victime.

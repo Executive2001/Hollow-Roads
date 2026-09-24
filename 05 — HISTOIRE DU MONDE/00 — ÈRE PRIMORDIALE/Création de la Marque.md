@@ -46,6 +46,6 @@ Cette pression déforme progressivement Aurelian.
 
 ## Héritage
 
-La transmission future à [[Caïn]] ne supprime pas la prison.
+La transmission future à [[Sairn]] ne supprime pas la prison.
 
 Elle change seulement son porteur.

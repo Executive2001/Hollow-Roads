@@ -6,7 +6,7 @@ tags:
 - chroniques
 - l-age-des-monstres
 periode: vers 7200–6800 AEC — datation de travail
-protagoniste: Aren Kalem
+protagoniste: Narek Kalem
 ---
 
 # L’ÂGE DES MONSTRES
@@ -14,7 +14,7 @@ protagoniste: Aren Kalem
 ## Identité
 
 - **Période :** vers 7200–6800 AEC — datation de travail
-- **Protagoniste :** [[Aren Kalem]]
+- **Protagoniste :** [[Narek Kalem]]
 - **Nature :** Humain sans pouvoir au début
 - **Rôle :** chasseur de gibier, pisteur et membre d’un petit groupe humain — pas un Chasseur surnaturel
 - **Région :** plaines et premiers villages du bassin arqashi
@@ -85,3 +85,14 @@ Pose l’Âge des Monstres comme véritable Préhistoire surnaturelle et expliqu
 - [[06 — CHRONIQUES DES CHASSEURS/01 — L’ÂGE DES MONSTRES/Mise en scène|Mise en scène]]
 - [[06 — CHRONIQUES DES CHASSEURS/01 — L’ÂGE DES MONSTRES/Rythme et progression|Rythme et progression]]
 - [[06 — CHRONIQUES DES CHASSEURS/01 — L’ÂGE DES MONSTRES/Continuité avec les autres Chroniques|Continuité avec les autres Chroniques]]
+
+## Héritage direct de LA CHUTE DU PROTECTEUR
+
+Cette Chronique commence dans un monde déjà transformé par les événements d'Aurelian :
+
+- Eshmara a fondé plusieurs lignées humanoïdes monstrueuses ;
+- Urveth a ouvert la voie aux monstres non humanoïdes ;
+- la Pesée des Choix existe ;
+- la Loi de l'Ancrage empêche désormais les Célestes et Infernaux de rester directement sur Terre sans hôte ;
+- des démons utilisent pactes, possessions et intermédiaires humains ;
+- l'humanité reste largement une proie face à de nombreuses espèces.

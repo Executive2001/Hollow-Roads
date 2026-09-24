@@ -51,3 +51,20 @@ La transition suivante est une accélération et une organisation du savoir, pas
 ## Chronique
 
 Voir [[06 — CHRONIQUES DES CHASSEURS/01 — L’ÂGE DES MONSTRES/L’ÂGE DES MONSTRES|L’ÂGE DES MONSTRES]].
+
+## Origine biologique de l'Âge
+
+L'Âge des Monstres commence après la naissance accidentelle d'Eshmara et Urveth.
+
+Les lignées humanoïdes et non humanoïdes se diversifient progressivement.
+
+Les humains deviennent souvent :
+- proies ;
+- partenaires ;
+- serviteurs ;
+- voisins ;
+- concurrents
+
+selon l'espèce.
+
+Les Infernaux exploitent certaines communautés par pactes et cultes bien avant les grandes religions historiques.

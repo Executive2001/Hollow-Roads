@@ -15,7 +15,7 @@ Le Royaume démoniaque existe avant les Infernaux.
 
 Le Royaume démoniaque produit dès son existence des **formes proto-infernales** : manifestations et organismes démoniaques dépourvus d'une véritable civilisation consciente.
 
-Après l'emprisonnement de Noctis, l'équilibre cosmique est rompu. Le Royaume démoniaque engendre alors sa première conscience infernale souveraine : Melekhar, puis les sept Princes Archidémons.
+Après l'emprisonnement de Noctis puis la révolte et le bannissement d'Aurelian, le Royaume démoniaque atteint un nouvel état d'équilibre. Il engendre alors sa première conscience infernale souveraine : Melekhar, puis les sept Princes Archidémons.
 
 Melekhar reste le **Premier Infernal conscient** et la première autorité naturelle du Royaume démoniaque.
 
@@ -85,3 +85,13 @@ Exemples :
 - Nerezha exploite une peste biologique sans nécessairement l'avoir créée ;
 - Draevor exploite une guerre humaine sans l'avoir déclenchée ;
 - Malrhen exploite désinformation et archives sans être l'origine de tout conflit politique.
+
+## Loi de l'Ancrage
+
+Après Sairn, les Infernaux ne peuvent plus maintenir durablement leur vraie forme sur Terre sans hôte.
+
+Cette règle explique pourquoi les possessions deviennent centrales à l'époque humaine.
+
+Melekhar et les Princes restent soumis à cette loi tant qu'ils tentent d'agir dans le Monde matériel.
+
+Aurelian subit en plus un sceau personnel qui lui interdit même la solution ordinaire de l'hôte.

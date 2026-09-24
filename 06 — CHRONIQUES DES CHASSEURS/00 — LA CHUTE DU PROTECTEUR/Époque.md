@@ -1,49 +1,64 @@
 ---
 type: chronicle_era
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - primordial
-  - jurassique
 ---
 # Époque
 
-## Datation
+## Étendue
 
-La Chronique couvre des durées immenses.
+La Chronique couvre la plus longue durée diégétique de toute la série.
 
-### Phase I — Ère primordiale
-Création d'Aurelian, création des autres Princes Archontes, premières missions, construction des Royaumes et stabilisation de l'univers matériel.
+Elle commence avant la stabilisation complète de l'univers matériel et se termine aux premières générations humaines.
 
-### Phase II — Temps cosmique
-Des ellipses couvrent des millions puis des centaines de millions d'années.
+## Grandes périodes
 
-### Phase III — Terre jurassique
-Une partie majeure du jeu se déroule au Jurassique, approximativement entre 201 et 145 millions d'années avant le présent.
+### Ère primordiale
+- création d'Aurelian ;
+- création des autres Princes ;
+- Elyrion ;
+- proto-infernaux ;
+- prison de Noctis.
 
-La Terre ne contient :
-- aucun humain ;
-- aucune ruine humaine ;
-- aucun monstre connu des traditions humaines futures.
+### Jurassique
+Environ 201 à 145 millions d'années avant le présent.
 
-Elle contient des écosystèmes naturels préhistoriques : dinosaures, ptérosaures, reptiles marins, forêts de conifères, cycadales et fougères.
+Aurelian combat sur une Terre sans humains.
 
-### Phase IV — Révolte et bannissement
-Le conflit devient principalement céleste puis infernal.
+### Guerre céleste et exil
+Date exprimable seulement en temps cosmique.
 
-### Coda — Bien plus tard
-Après une ellipse couvrant l'apparition et le développement de l'humanité, Aurelian transmet la Marque à [[Caïn — Archidémon de la Marque|Caïn]]. Cette coda est non jouable afin que la campagne reste sans humains.
+Nelyrion, Melekhar et Kharoth apparaissent.
 
-## Espaces
+### Premiers Homo sapiens culturellement complexes
+Aren et Naëra sont sélectionnés par Theon au sein d'une humanité issue de l'évolution.
 
-- [[Royaume céleste]] ;
-- [[Royaume démoniaque]] ;
+### Premières générations mythiques
+Sairn reçoit la Marque.
+
+Theon crée la Loi de l'Ancrage.
+
+## Espaces jouables
+
+- Elyrion ;
+- autres secteurs du Royaume céleste ;
 - Terre jurassique ;
-- seuils cosmiques ;
-- [[La Chambre de Ténèbre]], espace psychique d'Aurelian.
+- Chambre de Ténèbre ;
+- Nelyrion ;
+- Kharoth ;
+- domaines infernaux ;
+- Sanctuaire d'Ilmar ;
+- Terre préhistorique habitée.
 
-## Mise en scène des ellipses
+## Technologie humaine
 
-Les ellipses doivent être visuelles. Un même cadrage peut montrer un monde en formation puis, après coupe, le même monde couvert de forêts jurassiques. Les entités de haut rang ne perçoivent pas le temps comme les humains.
+Pendant les Actes VII et VIII, aucune civilisation urbaine n'existe encore.
+
+Les humains utilisent :
+- pierre ;
+- bois ;
+- feu ;
+- chasse ;
+- collecte ;
+- premières structures sociales complexes.
+
+Aucun document écrit n'existe dans la Chronique.

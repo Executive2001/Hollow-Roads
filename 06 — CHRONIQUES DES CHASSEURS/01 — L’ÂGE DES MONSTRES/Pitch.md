@@ -13,7 +13,7 @@ tags:
 
 **L’ÂGE DES MONSTRES** est une Chronique de survie préhistorique, horreur de prédation, naissance de la civilisation située en **vers 7200–6800 AEC — datation de travail**.
 
-Le joueur incarne [[Aren Kalem]], chasseur de gibier, pisteur et membre d’un petit groupe humain — pas un Chasseur surnaturel.
+Le joueur incarne [[Narek Kalem]], chasseur de gibier, pisteur et membre d’un petit groupe humain — pas un Chasseur surnaturel.
 
 ## Fantaisie de jeu
 

@@ -16,7 +16,7 @@ Nom moderne donné à un corpus disparate de textes mentionnant une marque assoc
 Antiquité à époque moderne.
 
 ## Hypothèse
-Plusieurs passages peuvent conserver des souvenirs indirects de [[La Marque]] portée par Aurelian puis Caïn.
+Plusieurs passages peuvent conserver des souvenirs indirects de [[La Marque]] portée par Aurelian puis Sairn.
 
 ## Danger
 D'autres « marques » sans rapport ont été fusionnées par des occultistes modernes.

@@ -67,3 +67,11 @@ Les croyants restent victimes de la fraude de Melekhar, pas ses complices automa
 La découverte du Pacte des âmes transforme la libération de Melekhar en crise spirituelle et humanitaire mondiale.
 
 Rompre ou non ce lien devient un enjeu majeur de Hollow Roads.
+
+## Relation avec la Pesée des Choix
+
+Le Pacte nahrite de Melekhar n'est pas la règle normale de l'après-vie.
+
+Il constitue un détournement de la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] : Melekhar crée une revendication qui attire vers lui des âmes qui, sans ce pacte, auraient pu recevoir une autre destination.
+
+Les fidèles restent victimes d'une fraude cosmique, pas adorateurs conscients d'un démon.

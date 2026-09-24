@@ -13,7 +13,7 @@ tags:
 - les panthéons deviennent des institutions politiques autant que religieuses
 - les premiers savoirs de chasse sont dispersés entre cultures
 - la Marque entre dans l’histoire humaine
-- Caïn devient un acteur durable et une source de mythes contradictoires
+- Sairn devient un acteur durable et une source de mythes contradictoires
 - les premières grandes erreurs de classification sont fixées par l’écriture
 - la jalousie de Theon envers les dieux humains prépare le tournant monothéiste
 

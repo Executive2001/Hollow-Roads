@@ -69,3 +69,17 @@ La confirmation vient de plusieurs éléments impossibles à expliquer ensemble.
 Voir [[04 — LORE/Surnaturel/Exorcisme|Exorcisme]].
 
 La priorité est de sauver l'hôte lorsqu'il est encore présent.
+
+## Origine cosmologique de la possession
+
+La possession durable devient nécessaire pour de nombreux Célestes et Infernaux après la création de la [[02 — MONDE/Cosmologie/Loi de l’Ancrage|Loi de l’Ancrage]].
+
+Avant cette loi, leurs vraies formes pouvaient demeurer directement dans le Monde matériel.
+
+## Différence entre possession et incarnation
+
+- **possession :** une conscience extérieure occupe un corps déjà habité ;
+- **hôte consenti :** coopération entre deux consciences ;
+- **incarnation préparée :** corps construit ou vidé pour servir d'ancre.
+
+La priorité d'un exorcisme moderne est de déterminer quel cas est réellement présent.

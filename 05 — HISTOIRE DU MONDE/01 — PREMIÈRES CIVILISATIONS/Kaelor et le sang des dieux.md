@@ -14,7 +14,7 @@ tags:
 
 [[Kaelor]] est un demi-dieu aelyrien, fils de Varkéon et d'une générale mortelle.
 
-Sa mère descend de la lignée préhistorique d'[[Aren Kalem]].
+Sa mère descend de la lignée préhistorique d'[[Narek Kalem]].
 
 ## Chroniques
 

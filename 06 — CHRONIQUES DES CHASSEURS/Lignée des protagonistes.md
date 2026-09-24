@@ -26,7 +26,7 @@ Les noms changent avec :
 
 ## Chaîne fondatrice
 
-1. [[Aren Kalem]] appartient à une très ancienne lignée humaine.
+1. [[Narek Kalem]] appartient à une très ancienne lignée humaine.
 2. Une descendante mortelle de cette lignée devient la mère de [[Kaelor]].
 3. Kaelor, demi-dieu, a une descendance avec une humaine.
 4. Ses enfants sont humains avec une trace de sang divin.

@@ -16,7 +16,7 @@ tags:
 ## Chronologie certaine
 La Marque est liée à l'emprisonnement de [[Noctis — Ténèbre]].
 
-Elle est portée par [[Aurelian — Gardien des Enfers]], puis transmise à [[Caïn — Archidémon de la Marque]].
+Elle est portée par [[Aurelian — Gardien des Enfers]], puis transmise à [[Sairn — Archidémon de la Marque]].
 
 ## Interprétations
 Célestes : élément de sécurité.  

@@ -27,7 +27,7 @@ tags:
 11. **Évolution humaine** — Theon agit par conditions et processus naturels, puis laisse l'humanité évoluer.
 12. **Cohabitation avec le surnaturel** — monstres, esprits et Dieux païens entrent dans les cultures humaines.
 13. **Jalousie de Theon** — le culte des Dieux païens provoque le retour actif du Créateur dans l'histoire humaine.
-14. **Transfert de la Marque à Caïn** — Aurelian retrouve progressivement sa lucidité ; Caïn devient un Archidémon unique.
+14. **Transfert de la Marque à Sairn** — Aurelian retrouve progressivement sa lucidité ; Sairn devient un Archidémon unique.
 15. **Âges des alliances et révélations** — Theon tente d'imposer une relation exclusive avec certains peuples.
 
 ## Religions monothéistes
@@ -57,3 +57,15 @@ tags:
 32. **Révélation sur Noctis**.
 33. **Retour ou confrontation de Theon**.
 34. **Conflit final sur l'autonomie de la Création**.
+
+## Ajouts fondateurs
+
+- sélection d'Aren et Naëra comme Premiers Éveillés ;
+- accès au Discernement et bannissement ;
+- naissance accidentelle d'Eshmara et Urveth ;
+- premières lignées monstrueuses ;
+- création de la Pesée des Choix ;
+- création des cités d'après-vie ;
+- transfert de la Marque à Sairn ;
+- création du Sceau d'Aurelian ;
+- création de la Loi de l'Ancrage.

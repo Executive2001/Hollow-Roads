@@ -40,7 +40,7 @@ La Préhistoire surnaturelle devient l'**Âge des Monstres** :
 - les espèces ayant perdu leur conscience humaine restent principalement prédatrices ;
 - les Infernaux sont déjà actifs et peuvent être pris pour des esprits ou dieux ;
 - les premiers pactes avec les Dieux païens accélèrent la transition vers les premières civilisations ;
-- [[Aren Kalem]] apprend une forme transmissible de magie humaine.
+- [[Narek Kalem]] apprend une forme transmissible de magie humaine.
 
 ## Sang divin
 

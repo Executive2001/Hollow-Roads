@@ -32,7 +32,7 @@ La réalité matérielle n’est pas une illusion. Elle continue d’exister ind
 
 Noctis ne doit pas être assimilée au « mal ». La Ténèbre est un principe distinct de l’Infernal. Theon et les plus hauts Célestes l’enferment pour une raison dont la version officielle a été simplifiée ou falsifiée au fil des âges.
 
-La [[La Marque|Marque]] participe au système de scellement. Aurelian la porte ensuite, subit sa corruption puis la transmet à Caïn.
+La [[La Marque|Marque]] participe au système de scellement. Aurelian la porte ensuite, subit sa corruption puis la transmet à Sairn.
 
 ## Question centrale
 
@@ -63,3 +63,11 @@ Même les archives célestes doivent être traitées comme les archives d’une 
 10. émergence de l'humanité dans les conditions rendues possibles par Theon.
 
 Theon n'a donc pas créé un premier humain adulte. Son rôle se situe dans les conditions cosmologiques et la possibilité de l'évolution.
+
+## Premiers Éveillés
+
+Theon ne crée pas un premier couple humain adulte.
+
+Après l'émergence naturelle d'Homo sapiens, il sélectionne [[Aren — Premier Éveillé|Aren]] et [[Naëra — Première Éveillée|Naëra]] parmi une population existante.
+
+Les traditions ultérieures les présenteront comme premiers humains, mais cette lecture est mythologique.

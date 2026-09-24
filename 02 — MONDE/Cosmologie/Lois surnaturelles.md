@@ -91,3 +91,15 @@ Une énergie infernale peut être utilisée pour protéger. Une autorité céles
 ## 9. Les exceptions doivent avoir une cause
 
 Lorsqu’une créature contourne une règle connue, la fiche doit expliquer **pourquoi** : mutation, sous-type, artefact, pacte, âge, lignée ou événement cosmique.
+
+## 10. Loi de l'Ancrage
+
+Après le transfert de la Marque à Sairn, Theon empêche les Célestes et Infernaux de demeurer durablement sur Terre sans ancrage biologique.
+
+Voir [[02 — MONDE/Cosmologie/Loi de l’Ancrage|Loi de l’Ancrage]].
+
+## 11. Les âmes sont orientées mais peuvent être détournées
+
+La [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] détermine une destination normale.
+
+Pactes, captures et anomalies peuvent modifier cette destination.

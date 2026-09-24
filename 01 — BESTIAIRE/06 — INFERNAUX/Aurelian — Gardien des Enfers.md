@@ -30,7 +30,7 @@ Lorsque Theon décide d'emprisonner [[Noctis — Ténèbre]], Aurelian devient l
 
 ## La chute
 
-Aurelian finit par transmettre la Marque à [[Caïn — Archidémon de la Marque|Caïn]]. Une fois libéré de son influence, son esprit redevient progressivement lucide.
+Aurelian finit par transmettre la Marque à [[Sairn — Archidémon de la Marque|Sairn]]. Une fois libéré de son influence, son esprit redevient progressivement lucide.
 
 Cette lucidité n'efface pas ce qu'il a commis. Il demeure banni du Paradis.
 
@@ -106,7 +106,7 @@ L’avatar peut conserver une noblesse céleste usée. Le déploiement laisse vo
 
 ## Fonctionnement et limites à préserver
 
-La Marque a été transmise à Caïn : elle ne doit pas être représentée comme encore activement portée après cette transmission. Lucidité retrouvée, culpabilité et bannissement coexistent. Son autorité fonctionnelle sur les Enfers change au retour de Melekhar.
+La Marque a été transmise à Sairn : elle ne doit pas être représentée comme encore activement portée après cette transmission. Lucidité retrouvée, culpabilité et bannissement coexistent. Son autorité fonctionnelle sur les Enfers change au retour de Melekhar.
 
 ## Situation de rencontre proposée
 
@@ -131,3 +131,11 @@ La première scène doit éviter l'exposition totale. Un signe, une réaction du
 ### Canon
 
 Aucune descendance, seconde occurrence ou 'sous-espèce' ne doit être ajoutée sans décision explicite, puisque l'unicité est une propriété canonique.
+
+## Sceau personnel
+
+Après qu'Aurelian a transmis la Marque à Sairn, Theon crée le [[02 — MONDE/Cosmologie/Sceau d’Aurelian|Sceau d’Aurelian]].
+
+Aurelian ne peut plus quitter le Royaume démoniaque par une incarnation ou un hôte ordinaire.
+
+Cette prison explique pourquoi l'Apocalypse devient, à terme, son seul moyen réaliste de revenir physiquement sur Terre.

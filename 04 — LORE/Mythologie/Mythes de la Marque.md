@@ -13,7 +13,7 @@ tags:
 
 La [[La Marque|Marque]] est liée à la prison de Noctis.
 
-Elle est portée par [[Aurelian — Gardien des Enfers]], puis transmise à [[Caïn — Archidémon de la Marque]].
+Elle est portée par [[Aurelian — Gardien des Enfers]], puis transmise à [[Sairn — Archidémon de la Marque]].
 
 Elle altère profondément son porteur.
 

@@ -17,8 +17,8 @@ tags:
 | Rubrique | Alpha / autorité | Nature |
 |---|---|---|
 | [[MORTS, ESPRITS ET REVENANTS]] | [[Alpha — L’Outre-Mort]] | morts persistants et manifestations post-mortem |
-| [[MONSTRES HUMANOÏDES]] | [[Alpha — La Mère des Monstres]] | espèces surnaturelles à morphologie humanoïde |
-| [[MONSTRES NON HUMANOÏDES]] | [[Alpha — La Première Bête]] | espèces bestiales, draconiques et chimériques |
+| [[MONSTRES HUMANOÏDES]] | [[Eshmara — La Mère des Monstres]] | espèces surnaturelles à morphologie humanoïde |
+| [[MONSTRES NON HUMANOÏDES]] | [[Urveth — La Première Bête]] | espèces bestiales, draconiques et chimériques |
 | [[SORCELLERIE ET OCCULTISME]] | [[Alpha — Le Premier Éveillé]] | magie apprise et dons héréditaires |
 | [[DIEUX PAÏENS]] | [[Alpha — Aionor, le Premier Dieu]] | panthéons divins secondaires |
 | [[INFERNAUX]] | aucun Alpha ; [[Melekhar — Premier Infernal]] est le Premier | êtres infernaux et Cambions |

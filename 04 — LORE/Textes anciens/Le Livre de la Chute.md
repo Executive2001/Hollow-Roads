@@ -33,3 +33,18 @@ Le « livre » actuel peut être la matérialisation tardive d'un texte initiale
 ## Hollow Roads
 
 Les Vesper le découvrent pendant le jeu principal. Combiné à une relique d'Aurelian, il peut ouvrir une reconstruction jouable de LA CHUTE DU PROTECTEUR.
+
+## Sections tardives
+
+Le Livre conserve également des traditions sur :
+- Nelyrion ;
+- Kharoth ;
+- Aren et Naëra ;
+- Eshmara et Urveth ;
+- premières lignées monstrueuses ;
+- Pesée des Choix ;
+- Sairn ;
+- Sceau d'Aurelian ;
+- Loi de l'Ancrage.
+
+Ces sections sont parmi les plus contestées par les institutions célestes, car elles attribuent à la rébellion d'Aurelian des conséquences fondamentales sur la biologie et l'après-vie humaines.

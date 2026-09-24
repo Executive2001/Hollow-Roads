@@ -14,7 +14,7 @@ tags:
 - **Âge :** jeune adulte au début ; vieillissement ensuite extrêmement lent
 - **Nature :** Demi-dieu aelyrien
 - **Fonction :** guerrier et protecteur de cité, futur héros légendaire
-- **Lien familial :** Fils de Varkéon et d’une mortelle descendante d’Aren Kalem. Tous les protagonistes de la lignée humaine après Kaelor descendent de lui ou d’une branche issue de lui.
+- **Lien familial :** Fils de Varkéon et d’une mortelle descendante d’Narek Kalem. Tous les protagonistes de la lignée humaine après Kaelor descendent de lui ou d’une branche issue de lui.
 
 ## Compétence initiale
 

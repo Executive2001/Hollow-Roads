@@ -44,3 +44,12 @@ Une anomalie dimensionnelle doit avoir :
 Voir [[02 — MONDE/Dimensions/Correspondance des seuils terrestres|Correspondance des seuils terrestres]].
 
 Cette page distingue les véritables seuils des lieux seulement contaminés, hantés ou symboliquement importants.
+
+## Cités métaphysiques majeures
+
+- [[02 — MONDE/Dimensions/Elyrion|Elyrion]]
+- [[02 — MONDE/Dimensions/Nelyrion|Nelyrion]]
+- [[02 — MONDE/Dimensions/Kharoth|Kharoth]]
+- [[02 — MONDE/Dimensions/Rempart Cramoisi|Rempart Cramoisi]]
+- [[02 — MONDE/Dimensions/Sept cités princières|Sept cités princières]]
+- [[02 — MONDE/Dimensions/Domaines des Princes Archidémons|Domaines des Princes Archidémons]]

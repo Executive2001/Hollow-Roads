@@ -66,7 +66,7 @@ Plusieurs événements essentiels étaient trop courts, notamment :
 - l'usure des sceaux ;
 - la destruction d'archives de lignées ;
 - les mines avarriennes ;
-- la transformation de Caïn ;
+- la transformation de Sairn ;
 - le statut des âmes pendant le scellement de Melekhar.
 
 ### Chroniques des Chasseurs

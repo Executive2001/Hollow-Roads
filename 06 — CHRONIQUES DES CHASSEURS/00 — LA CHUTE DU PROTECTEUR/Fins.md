@@ -1,35 +1,53 @@
 ---
 type: chronicle_endings
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
 ---
 # Fins
 
-## Destination canonique
+## Pas de fins alternatives absolues
 
-Aurelian est banni et plusieurs Célestes sont expulsés ou fuient avec lui. Ils ne peuvent plus retourner librement au Royaume céleste.
+La Chronique possède des variations relationnelles mais une destination canonique unique.
 
-## Guerre infernale
+## Fin de l'Acte VI
+Aurelian survit au combat contre Melekhar.
 
-Aurelian affronte Melekhar. Il ne le détruit pas. Le combat détermine quelles portes, compagnons et reliques Aurelian parvient à conserver.
+Nelyrion subsiste.
 
-## Variations
+Kharoth subsiste.
 
-Selon les choix, certains compagnons peuvent survivre, mourir, être capturés ou devenir gardiens de reliques. Ces variations n'annulent pas la chute.
+Aurelian contrôle plusieurs seuils.
 
-## Coda — Caïn
+## Fin de l'Acte VII
+Aren et Naëra sont bannis.
 
-Après une ellipse immense, Aurelian transmet la Marque à Caïn. Les déformations reculent et sa forme redevient davantage céleste, mais la lumière reste rouge.
+Eshmara et Urveth existent.
 
-Il comprend l'influence de la Marque sans s'exonérer complètement de ses actes.
+Les premières lignées monstrueuses commencent.
 
-## Position finale
+La Pesée des Choix apparaît.
 
-Aurelian ne demande pas pardon à Theon et ne revient pas au Paradis. Il conclut que l'autorité absolue du Créateur doit être arrêtée. Cette position nourrira son projet futur d'Apocalypse.
+## Fin de l'Acte VIII
+Aurelian transfère la Marque à Sairn.
 
-## Dernière scène
+Theon scelle Aurelian dans le Royaume démoniaque et crée la Loi de l'Ancrage.
 
-Un Infernal inscrit les premières lignes du [[04 — LORE/Textes anciens/Le Livre de la Chute|Le Livre de la Chute]].
+## État final d'Aurelian
+
+Il est :
+- libéré de la Marque ;
+- lucide ;
+- responsable de ses choix ;
+- physiquement plus proche de sa forme céleste originelle ;
+- marqué par une lumière rouge permanente ;
+- convaincu que Theon reste tyrannique.
+
+## Position pour Hollow Roads
+
+Son objectif futur d'Apocalypse n'est pas une volonté de détruire le monde.
+
+Il veut provoquer la rupture des sceaux qui :
+- l'emprisonnent ;
+- maintiennent l'ordre de Theon ;
+- rendent possible le plan final du Créateur.
+
+Cette intention peut produire des conséquences catastrophiques même si sa motivation n'est pas l'anéantissement.

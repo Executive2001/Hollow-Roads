@@ -31,7 +31,7 @@ Avec ses plus hauts Célestes, il l'enferme et établit une prison maintenue par
 
 [[Aurelian — Gardien des Enfers]] porte la Marque pendant une longue période. La pression de la prison de Noctis corrompt progressivement son esprit.
 
-Aurelian finit par transmettre la Marque à [[Caïn — Archidémon de la Marque|Caïn]], puis retrouve progressivement sa lucidité tout en restant banni.
+Aurelian finit par transmettre la Marque à [[Sairn — Archidémon de la Marque|Sairn]], puis retrouve progressivement sa lucidité tout en restant banni.
 
 ## Eliam
 

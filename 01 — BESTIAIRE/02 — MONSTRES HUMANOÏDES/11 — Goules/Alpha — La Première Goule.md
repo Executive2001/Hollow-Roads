@@ -72,3 +72,7 @@ La première impression devrait être celle d'une règle de l'espèce rendue **t
 ### Éléments volontairement non verrouillés
 
 Tant que la chronologie ne les fixe pas, ne pas inventer comme faits définitifs : identité civile, date exacte de naissance, lieu d'origine, sexe, mort, captivité ou présence à l'époque contemporaine.
+
+## Origine fondatrice
+
+La Première Goule appartient à la première génération issue d'Aren et Eshmara. Son organisme stabilise une adaptation surnaturelle à la matière morte.

@@ -31,3 +31,11 @@ Contrepoids, pression, rupture, désir, conflit, transformation et potentiel non
 Theon pense pouvoir obtenir l'équilibre en séparant les forces.
 
 Mais l'existence de deux domaines opposés crée une tension que même lui n'avait pas entièrement anticipée.
+
+## Elyrion
+
+Theon ne laisse pas le Royaume céleste vide.
+
+Il crée Elyrion comme première cité fonctionnelle.
+
+Le Royaume démoniaque, au contraire, reste initialement dépourvu de civilisation construite.

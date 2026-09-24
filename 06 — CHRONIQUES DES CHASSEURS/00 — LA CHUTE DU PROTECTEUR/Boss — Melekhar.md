@@ -1,36 +1,66 @@
 ---
 type: chronicle_boss
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - melekhar
 ---
 # Boss — Melekhar
 
-## Fonction
+## Contexte
 
-Melekhar est le dernier grand boss. Le combat doit établir qu'Aurelian peut conquérir des portes et des forteresses, mais qu'il **ne possède pas les Infernaux**.
+Aurelian vient de construire Nelyrion.
 
-## Phase I — Autorité contre autorité
+Il pense pouvoir transformer une partie du Royaume démoniaque en foyer pour les Bannis.
 
-Combat dans une citadelle infernale qui semble pousser autour des combattants. Aurelian utilise vol, lumière rouge et sceaux célestes. Melekhar commande à l'environnement et aux premières cohortes.
+Melekhar apparaît comme première conscience infernale souveraine.
 
-## Phase II — Formes véritables
+Il considère Nelyrion comme une occupation étrangère.
 
-Melekhar abandonne toute stabilité : proportions changeantes, matière semblant à la fois osseuse, métallique et vivante, plusieurs foyers lumineux internes, voix provenant de directions incompatibles.
+## Kharoth
 
-Aurelian atteint simultanément son stade visuel le plus corrompu.
+Le combat commence à la frontière de Kharoth.
 
-Le duel doit donner l'impression de deux catastrophes conscientes.
+Contrairement à Nelyrion, la cité ne copie aucune architecture céleste.
 
-## Phase III — Guerre des portes
+Elle semble pousser autour de Melekhar.
 
-Plusieurs seuils s'ouvrent. Le joueur doit choisir entre poursuivre Melekhar, protéger ses compagnons, fermer les portes ou abandonner une forteresse.
+## Phase I — Intrus céleste
 
-## Résolution canonique
+Melekhar attaque les structures qui relient Nelyrion aux portes.
 
-Aurelian survit et conserve le contrôle de certains seuils. Melekhar n'est pas détruit. Les Infernaux le reconnaissent comme leur première autorité naturelle.
+Aurelian doit protéger ses compagnons en combattant.
 
-Cela explique l'histoire ultérieure : Aurelian peut garder les portes et commander certaines légions ; Melekhar reste la souveraineté profonde du Royaume démoniaque. Après le scellement de Melekhar en 632, l'autorité fonctionnelle d'Aurelian s'étend ; au retour de Melekhar, elle s'effondre.
+## Phase II — Deux catastrophes conscientes
+
+Melekhar déploie sa forme véritable.
+
+Aurelian atteint sa forme la plus proche d'un Archidémon visuel.
+
+Le duel doit montrer qu'aucun des deux n'est une créature à échelle humaine.
+
+## Phase III — Les portes
+
+Plusieurs seuils deviennent instables.
+
+Le joueur doit choisir :
+- frapper Melekhar ;
+- protéger Nelyrion ;
+- sauver un compagnon ;
+- fermer une porte.
+
+Le combat ne se résume donc pas à une barre de vie.
+
+## Résolution
+
+Aurelian ne tue pas Melekhar.
+
+Melekhar ne soumet pas Aurelian.
+
+Un équilibre territorial apparaît :
+- Aurelian conserve plusieurs portes ;
+- Melekhar reste l'autorité naturelle des Infernaux ;
+- Kharoth reste hors du contrôle d'Aurelian.
+
+## Importance future
+
+Lorsque Melekhar sera scellé des millions d'années plus tard, Aurelian pourra paraître diriger l'Enfer.
+
+Son retour démontrera que cette domination n'a jamais été totale.

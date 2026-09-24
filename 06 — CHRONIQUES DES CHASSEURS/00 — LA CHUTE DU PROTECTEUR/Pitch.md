@@ -1,35 +1,56 @@
 ---
 type: chronicle_pitch
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
 ---
 # Pitch
 
-## Promesse de jeu
+## Promesse
 
-Aurelian n'est pas un humain tentant de survivre à un monstre. Il est lui-même une présence terrifiante : premier Archonte créé, Porteur de Lumière, général et protecteur de la Création.
+Le joueur incarne Aurelian au moment où il est encore le protecteur le plus puissant de la Création.
 
-Le défi ne consiste pas à le rendre artificiellement faible. Il consiste à lui opposer des menaces capables de résister à sa puissance et des choix que la force brute ne résout pas : la volonté de Theon, la prison de Noctis, la corruption de la Marque, la guerre céleste et enfin Melekhar.
+Il ne s'agit pas d'une histoire où un héros faible gagne progressivement des pouvoirs.
 
-## Question dramatique
+Aurelian commence déjà au sommet.
 
-> Que devient un être créé pour protéger lorsqu'il est le seul à savoir qu'il pourrait choisir autrement ?
+Le drame vient de ce qu'il découvre :
+- qu'il peut choisir ;
+- que les autres Célestes ne savent pas encore nommer cette possibilité ;
+- que Theon peut avoir peur ;
+- que la Marque change autant son corps que sa manière de juger ;
+- que libérer sa propre volonté peut détruire celle des autres.
 
-## Émotions sans vocabulaire humain
+## Singularité
 
-Au début, les Célestes ne possèdent pas de culture du sentiment humain. Aurelian connaît fonction, devoir, ordre, proximité et responsabilité. Il ne possède pas encore les catégories humaines d'amour romantique, jalousie affective, désir ou couple.
+LA CHUTE DU PROTECTEUR raconte l'origine directe de :
+- la dissidence céleste ;
+- Nelyrion ;
+- Kharoth ;
+- la rivalité Aurelian/Melekhar ;
+- Eshmara ;
+- Urveth ;
+- plusieurs premiers Alphas humanoïdes ;
+- la Pesée des Choix ;
+- la hiérarchie de l'après-vie ;
+- Sairn ;
+- la Loi de l'Ancrage ;
+- la prison personnelle d'Aurelian.
 
-Le joueur voit pourtant apparaître des états qu'Aurelian ne sait pas encore nommer : doute, attachement, peur de perdre un allié, ressentiment, compassion et culpabilité.
+## Ton
 
-## Règle relationnelle
+Horreur cosmique, puissance, tragédie et responsabilité.
 
-Il n'y a **aucune romance** dans cet épisode.
+Le joueur doit ressentir deux choses simultanément :
 
-Les relations reposent sur loyauté, confiance, admiration, dette, conflit et choix partagé.
+> « Je peux détruire presque tout ce qui m'affronte. »
 
-## Place dans Hollow Roads
+et :
 
-La Chronique peut devenir une parenthèse jouable dans le jeu principal lorsque les Vesper découvrent [[04 — LORE/Textes anciens/Le Livre de la Chute|Le Livre de la Chute]] et une relique capable d'en activer la mémoire résiduelle.
+> « Ma puissance ne me permet pas de savoir si ce que je fais est juste. »
+
+## Absence de romance
+
+Aurelian ne possède aucune romance.
+
+Les Célestes et premiers Infernaux ne comprennent pas encore les sentiments humains sous leur forme mature.
+
+Les relations tardives Aren/Naëra/Eshmara appartiennent au récit, pas à un système de romance.

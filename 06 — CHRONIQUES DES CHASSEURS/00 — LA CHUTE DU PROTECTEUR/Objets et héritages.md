@@ -1,29 +1,40 @@
 ---
 type: chronicle_items
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - reliques
 ---
 # Objets et héritages
 
-## Objets majeurs
+## Marque
+Prison de Noctis.
 
-- [[La Marque]] ;
-- [[Lame de l’Aube Rouge]] ;
-- [[Armure du Premier Protecteur]] ;
-- [[Clé du Premier Seuil]] ;
-- [[Éclat du Halo Fracturé]] ;
-- [[Sceau des Bannis]] — objet collectif à définir.
+Passe d'Aurelian à Sairn.
+
+## Lame de l'Aube Rouge
+Arme céleste devenue compatible avec la lumière rouge.
+
+## Armure du Premier Protecteur
+Ensemble fragmenté après la révolte.
+
+## Clé du Premier Seuil
+Permet à Aurelian d'utiliser d'anciens passages jusqu'à ce que Theon les scelle.
+
+## Éclat du Halo Fracturé
+Preuve matérielle de la double signature céleste/infernale.
+
+## Sceau des Bannis
+Symbole volontaire des compagnons exilés.
 
 ## Le Livre de la Chute
+Archive infernale rédigée après les événements.
 
-[[04 — LORE/Textes anciens/Le Livre de la Chute|Le Livre de la Chute]] est rédigé par des Infernaux après les événements et enrichi pendant des âges. Il rapporte création d'Aurelian, libre arbitre, prison de Noctis, corruption, révolte, bannissement, apparition de Melekhar et guerre des portes.
+## Héritage immatériel
 
-## Conservation
-
-Les reliques ne restent pas ensemble. Certaines sont perdues dans le Royaume démoniaque, d'autres confiées à des bannis, d'autres abandonnées dans des seuils.
-
-Dans Hollow Roads, les Vesper peuvent retrouver plusieurs pièces indépendantes qui confirment différentes parties du Livre.
+- libre arbitre enseigné aux Célestes ;
+- Nelyrion ;
+- Célestes infernaux ;
+- Pesée des Choix ;
+- Rempart Cramoisi ;
+- Loi de l'Ancrage ;
+- Sceau d'Aurelian ;
+- lignées monstrueuses issues d'Eshmara ;
+- première branche non humanoïde issue d'Urveth.

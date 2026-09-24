@@ -17,7 +17,7 @@ Cette fiche ne conserve que les choix de Lore encore ouverts. Les lacunes struct
 - Theon est le Créateur et l'adversaire final ;
 - Noctis n'est pas intrinsèquement maléfique ;
 - Mort et le Vide sont des Primordiaux distincts ;
-- la Marque passe d'Aurelian à Caïn ;
+- la Marque passe d'Aurelian à Sairn ;
 - Eliam est l'unique Théandrin connu ;
 - Melekhar est le Premier Infernal et l'imposteur de l'événement fondateur nahrite ;
 - la Foi nahrite n'est pas un culte infernal ;

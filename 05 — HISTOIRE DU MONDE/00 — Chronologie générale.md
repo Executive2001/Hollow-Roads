@@ -33,7 +33,7 @@ tags:
 |---|---|
 | v. 300 000 ans avant le présent — travail | apparition des humains anatomiquement modernes |
 | préhistoire | cohabitation avec espèces surnaturelles et premiers cultes |
-| Néolithique ancien — date à verrouiller | Aurelian transmet la Marque à [[Caïn]] |
+| Néolithique ancien — date à verrouiller | Aurelian transmet la Marque à [[Sairn]] |
 | Néolithique / premiers États | essor des panthéons et des premières traditions locales de protection |
 | v. IVe–IIIe millénaires av. EC | grandes cités de Sahrem ; mythes du Déluge et de Qadresh |
 | 1258–1243 av. EC | [[LA PREMIÈRE ALLIANCE]] : Narel Avesh, révélation céleste et tournant monothéiste |
@@ -67,7 +67,7 @@ tags:
 Hollow Roads réunit les conséquences de tous les âges :
 - Marque ;
 - prison de Noctis ;
-- Caïn ;
+- Sairn ;
 - sept Princes Archidémons ;
 - hiérarchie céleste réduite à sept Princes actifs ;
 - absence de Theon ;
@@ -105,3 +105,14 @@ Cette chronologie est le squelette du canon. Les détails politiques et les date
 - 1962–1968 : Guerre des Archives.
 - 1977–1979 : Dernier Sceau.
 
+## Complément préhistorique
+
+Avant les premières civilisations :
+1. Aren et Naëra deviennent Premiers Éveillés ;
+2. Aurelian provoque leur bannissement ;
+3. Eshmara et Urveth apparaissent ;
+4. les premières lignées monstrueuses se développent ;
+5. Theon formalise la Pesée des Choix ;
+6. Aurelian transmet la Marque à Sairn ;
+7. Theon crée la Loi de l'Ancrage ;
+8. l'Âge des Monstres domine une grande partie de la Préhistoire.

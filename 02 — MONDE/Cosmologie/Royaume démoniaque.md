@@ -1,6 +1,6 @@
 ---
 type: plane
-status: draft
+status: canon
 tags:
   - hollow-roads
   - monde
@@ -9,56 +9,53 @@ tags:
 ---
 # Royaume démoniaque
 
-## Nom opérationnel
+## Nature originelle
 
-Les chasseurs utilisent « Enfers » pour désigner le domaine infernal. Les traditions locales possèdent de nombreux autres noms.
+Theon crée le Royaume démoniaque comme contrepoids au Royaume céleste.
 
-## Nature
+Au commencement, il contient :
+- matière infernale ;
+- reliefs ;
+- flux d'énergie ;
+- proto-infernaux.
 
-Les Enfers sont à la fois :
-- un milieu d’existence pour les Infernaux ;
-- un système de territoires et d’autorités ;
-- une prison pour certaines puissances ;
-- un espace dont les lois physiques sont moins stables que celles du Monde matériel.
+Il ne possède pas encore de civilisation organisée.
+
+## Nelyrion
+
+Après son bannissement, Aurelian construit [[02 — MONDE/Dimensions/Nelyrion|Nelyrion]] comme copie déformée d'[[02 — MONDE/Dimensions/Elyrion|Elyrion]].
+
+Les Bannis y trouvent refuge.
+
+## Kharoth
+
+Le Royaume engendre ensuite [[Melekhar — Premier Infernal|Melekhar]], première conscience infernale souveraine.
+
+Melekhar fait émerger [[02 — MONDE/Dimensions/Kharoth|Kharoth]], première cité véritablement native du plan.
+
+## Territoires
+
+L'Enfer se structure progressivement en :
+- Nelyrion ;
+- cités des Célestes infernaux ;
+- [[02 — MONDE/Dimensions/Rempart Cramoisi|Rempart Cramoisi]] ;
+- [[02 — MONDE/Dimensions/Domaines des Princes Archidémons|Domaines des Princes Archidémons]] ;
+- Kharoth.
+
+## Âmes humaines
+
+Après l'apparition de la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]], certaines âmes atteignent le Royaume démoniaque.
+
+Aurelian en protège une partie dans ses territoires.
 
 ## Autorité
 
-[[Melekhar — Premier Infernal|Melekhar]] est le Premier Infernal. Pendant son scellement, [[Aurelian — Gardien des Enfers|Aurelian]] exerce une autorité fonctionnelle sur les Enfers sans être lui-même un Infernal.
+Melekhar reste l'autorité naturelle des Infernaux.
 
-Lorsque Melekhar revient, les armées infernales cessent de reconnaître Aurelian comme autorité suprême.
+Aurelian contrôle certains seuils et territoires sans devenir leur véritable roi.
 
-## Environnement
+## Loi de l'Ancrage
 
-Les images de feu, cendre, chair, métal ou ténèbres varient selon les zones. Il ne faut pas réduire tout le plan à un paysage uniforme.
+Après Sairn, les Infernaux ne peuvent plus maintenir durablement leur vraie forme sur Terre sans hôte ou ancrage.
 
-Les structures infernales peuvent être :
-- forteresses ;
-- fosses ;
-- cités ;
-- territoires de chasse ;
-- espaces construits par pactes ;
-- zones déformées par un Prince Archidémon.
-
-## Passage vers le Monde matériel
-
-Une manifestation importante nécessite généralement :
-- invocation ;
-- possession ;
-- brèche ;
-- hôte ;
-- pacte ;
-- sceau affaibli.
-
-Cette contrainte explique pourquoi les Infernaux n’ont pas simplement envahi le monde pendant toute l’histoire humaine.
-
-## Origine verrouillée
-
-Le Royaume démoniaque est créé par Theon comme contrepoids au Royaume céleste.
-
-À l'origine, il n'est pas un « enfer moral » rempli de démons.
-
-Après l'emprisonnement de Noctis, le déséquilibre cosmique le pousse à engendrer spontanément :
-- Melekhar, Premier Infernal ;
-- sept Princes Archidémons.
-
-Le Royaume démoniaque devient ensuite progressivement le lieu où certaines âmes sont attirées, enfermées, revendiquées ou transformées selon pactes et mécanismes infernaux.
+Aurelian subit en plus son propre sceau personnel.

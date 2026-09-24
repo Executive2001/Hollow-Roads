@@ -63,7 +63,7 @@ La manifestation ne fixe pas la morale de la personne. Sa maîtrise, son histoir
 
 Kaelor est désormais le **demi-dieu fondateur de la trace divine** présente dans la lignée qui mènera aux Vesper.
 
-Sa mère mortelle descend de la lignée ancienne de [[Aren Kalem]].
+Sa mère mortelle descend de la lignée ancienne de [[Narek Kalem]].
 
 Après ses Chroniques, Kaelor a une descendance avec une humaine.
 

@@ -41,3 +41,15 @@ Son existence se construit autour d'une hostilité envers cette domination.
 Cette origine n'en fait pas un libérateur.
 
 Melekhar développe sa propre volonté de domination et utilisera les humains comme ressources.
+
+## Kharoth et la guerre des portes
+
+Melekhar ne reçoit pas une cité déjà construite.
+
+Kharoth apparaît selon une architecture propre au Royaume démoniaque.
+
+Aurelian, qui a déjà commencé Nelyrion, l'affronte pour le contrôle de plusieurs seuils.
+
+Le conflit établit durablement que :
+- Aurelian peut contrôler des portes ;
+- Melekhar reste l'autorité naturelle des Infernaux.

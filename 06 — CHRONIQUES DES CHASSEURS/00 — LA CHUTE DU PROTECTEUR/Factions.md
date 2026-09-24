@@ -1,41 +1,52 @@
 ---
 type: chronicle_factions
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - celestes
-  - infernaux
 ---
 # Factions
 
 ## Royaume céleste
 
-### Autorité de Theon
-Structure dominante. Son objectif est de maintenir l'ordre défini par le Créateur.
+### Theon
+Autorité créatrice et législative.
 
-### Huit Princes Archontes originels
-Aurelian est le premier créé. Les sept suivants sont Solvaris, Seraphyna, Maroviel, Elyndra, Oryndel, Caladrya et Judraël.
+### Huit Princes originels
+- Aurelian ;
+- Solvaris ;
+- Seraphyna ;
+- Maroviel ;
+- Elyndra ;
+- Oryndel ;
+- Caladrya ;
+- Judraël.
 
 ### Loyalistes
-Célestes qui considèrent la fonction reçue de Theon comme définition même de leur existence.
+Célestes refusant ou ne comprenant pas la dissidence.
 
-## Dissidence d'Aurelian
+## Bannis d'Aurelian
 
-Elle naît progressivement lorsque des Célestes apprennent qu'un ordre peut être refusé. Après le bannissement, ses survivants deviennent le noyau des [[Célestes infernaux]].
+Célestes ayant appris le libre arbitre puis choisi l'exil avec Aurelian.
+
+Ils deviendront les premiers Célestes infernaux.
 
 ## Royaume démoniaque
 
 ### Proto-infernaux
-Présents avant Melekhar, sans commandement politique stable.
+Faune antérieure à la civilisation infernale.
 
 ### Melekhar
-Premier Infernal conscient et première autorité naturelle du Royaume.
+Premier Infernal conscient.
 
 ### Sept Princes Archidémons
-Émergent autour de lui.
+Autorités natives après Melekhar.
 
-## Relations
+## Premiers humains
 
-Aurelian passe de protecteur du Royaume céleste à dissident puis ennemi intérieur. Dans le Royaume démoniaque, il est un intrus puissant capable de tenir des portes, mais pas de revendiquer la création des Infernaux.
+Aren et Naëra ne forment pas encore une faction politique.
+
+Ils incarnent toutefois la première population directement protégée par Theon.
+
+## Premiers monstres
+
+Eshmara ne fonde pas immédiatement une faction.
+
+Ses descendants créent des lignées qui transformeront l'équilibre écologique de la Préhistoire.

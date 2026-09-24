@@ -1,33 +1,69 @@
 ---
 type: chronicle_staging
-status: draft
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
+status: canon
 ---
 # Mise en scène
 
-## Ouverture
+## Création
 
-Noir total, puis première lumière. Aurelian prend forme avant même que le joueur sache ce qu'est un Céleste. La voix de Theon ne vient d'aucune direction. Le tutoriel commence par des ordres simples.
+Aurelian apparaît dans un espace qui n'utilise encore aucun langage architectural humain.
+
+Theon n'est jamais filmé comme un homme assis sur un trône.
+
+Sa présence doit précéder toute forme visible.
+
+## Elyrion
+
+La caméra montre une cité déjà complète avant la création des autres Princes.
+
+Cela fait d'Aurelian le premier être à l'habiter après Theon.
 
 ## Ellipses
 
-Elles doivent être monumentales mais lisibles : un monde volcanique dans un plan, le même monde devenu jurassique après coupe.
+Les transitions temporelles utilisent des lieux identiques :
+- étoile en formation → système stabilisé ;
+- Terre volcanique → Jurassique ;
+- forêt jurassique → territoire humain préhistorique.
 
 ## Noctis
 
-Lorsqu'elle apparaît dans la tête d'Aurelian, il n'y a pas de transition explicative. Elle est simplement déjà là tandis que les autres personnages continuent comme si elle n'existait pas.
+Elle peut apparaître sans transition :
+Aurelian tourne la tête et elle est simplement là.
 
-## Transformation
+Les autres continuent leur action.
 
-Aucune interface n'annonce « corruption +10 ». On montre une lueur rouge, un halo fissuré, une réaction d'allié, un reflet incorrect.
+## Nelyrion
 
-## Guerre céleste
+La création de la ville doit rappeler Elyrion sans la reproduire parfaitement.
 
-Elle doit être belle et atroce : formes lumineuses impossibles, ordres contradictoires qui déforment l'architecture, puissance à l'échelle cosmique.
+Le joueur reconnaît les volumes puis constate que chaque détail est « faux ».
 
-## Entrée de Melekhar
+## Kharoth
 
-Avant de le voir, des créatures cessent d'attaquer et se tournent toutes dans la même direction. L'autorité de Melekhar est perceptible avant son corps.
+Aucun plan d'Elyrion ne doit permettre de prédire Kharoth.
+
+Son architecture doit sembler organique et souveraine.
+
+## Aren et Naëra
+
+La mise en scène réduit volontairement l'échelle d'Aurelian.
+
+Face aux humains, un simple mouvement de sa vraie forme peut devenir dangereux.
+
+## Eshmara
+
+Sa première transformation doit éviter le cliché d'une explosion spectaculaire.
+
+Elle reste consciente pendant que son corps change lentement et qu'elle comprend que rien ne revient à la normale.
+
+## Sairn
+
+Le transfert de la Marque est l'une des scènes les plus violentes de la Chronique.
+
+Aurelian se reconstruit pendant que Sairn se désagrège puis se recompose.
+
+## Dernière scène
+
+Aurelian, enfin lucide, regarde ses mains redevenues célestes.
+
+La lumière rouge ne disparaît pas.

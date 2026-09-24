@@ -1,26 +1,35 @@
 ---
 type: chronicle_investigation
 status: canon
-tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - none
 ---
 # Enquêtes et indices
 
-## Règle
+## Aucun système d'enquête
 
-Aucun système d'enquête comparable aux Chroniques Vesper.
+Aurelian ne joue pas comme un Vesper.
 
-Aurelian ne collecte pas d'indices, ne reconstitue pas un crime et n'utilise pas de tableau de preuves.
+Il ne reconstitue pas des scènes de crime.
 
-## Découverte
+Il vit directement les événements fondateurs.
 
-Les vérités sont vécues directement par conversation, observation, visions de la Marque, comportement de Theon et expérience du Royaume démoniaque.
+## Information
 
-Le joueur peut mal interpréter ce qu'il voit, mais cette ambiguïté est narrative et non un mini-jeu d'enquête.
+Le joueur apprend par :
+- ordre ;
+- dialogue ;
+- observation ;
+- choix ;
+- mémoire ;
+- réaction d'un lieu ;
+- visions liées à la Marque.
 
-## Héritage
+## Incertitude
 
-Ce sont les Vesper modernes qui enquêteront plus tard sur ces événements à l'aide du Livre de la Chute, de reliques et de témoins survivants.
+L'absence d'enquête ne signifie pas vérité absolue.
+
+Aurelian peut mal interpréter :
+- les intentions de Theon ;
+- ce que Noctis comprend ;
+- l'effet futur de ses propres actes.
+
+Cette distinction justifie que les Vesper doivent encore enquêter des millions d'années plus tard.

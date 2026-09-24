@@ -18,7 +18,7 @@ Les figures plus anciennes sont nommées « Chasseurs » uniquement par commodit
 
 ## Précurseurs
 
-- Aren Kalem : survivant et premier transmetteur de magie structurée.
+- Narek Kalem : survivant et premier transmetteur de magie structurée.
 - Kaelor : héros demi-divin.
 - Narel Avesh : soldat et archiviste.
 - Cassian Varel : témoin et protecteur.

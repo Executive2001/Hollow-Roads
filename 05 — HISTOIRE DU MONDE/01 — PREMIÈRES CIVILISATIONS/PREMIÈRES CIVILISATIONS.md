@@ -38,8 +38,8 @@ Panthéons locaux ; lignages de mages ; premières cours royales ; communautés 
 ## Événements structurants
 - émergence des premiers cultes durables autour de Dieux païens réels
 - apparition d’archives distinguant progressivement les morts, les monstres et les puissances divines
-- transfert de la Marque d’Aurelian à Caïn au cours du Néolithique ancien — date à verrouiller
-- transformation progressive de Caïn en Archidémon de la Marque
+- transfert de la Marque d’Aurelian à Sairn au cours du Néolithique ancien — date à verrouiller
+- transformation progressive de Sairn en Archidémon de la Marque
 - catastrophes fluviales à l’origine du cycle du Déluge des Trois Fleuves
 - expériences de seuil à Qadresh donnant naissance au mythe de la Tour
 - mise en place de routes commerciales qui transportent aussi reliques, maladies et créatures
@@ -48,7 +48,7 @@ Panthéons locaux ; lignages de mages ; premières cours royales ; communautés 
 - les panthéons deviennent des institutions politiques autant que religieuses
 - les premiers savoirs de chasse sont dispersés entre cultures
 - la Marque entre dans l’histoire humaine
-- Caïn devient un acteur durable et une source de mythes contradictoires
+- Sairn devient un acteur durable et une source de mythes contradictoires
 - les premières grandes erreurs de classification sont fixées par l’écriture
 - la jalousie de Theon envers les dieux humains prépare le tournant monothéiste
 
