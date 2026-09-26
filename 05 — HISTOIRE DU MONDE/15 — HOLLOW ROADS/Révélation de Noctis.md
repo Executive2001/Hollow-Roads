@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - noctis
-  - apocalypse
+- hollow-roads
+- histoire
+- noctis
+- apocalypse
+title: Révélation de Noctis
+section: HISTOIRE DU MONDE
 ---
+
 # Révélation de Noctis
 
 ## Découverte

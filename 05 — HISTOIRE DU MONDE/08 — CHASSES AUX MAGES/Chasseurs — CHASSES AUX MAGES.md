@@ -2,10 +2,13 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - chasseurs
+- hollow-roads
+- histoire
+- chasseurs
+title: Chasseurs — CHASSES AUX MAGES
+section: HISTOIRE DU MONDE
 ---
+
 # Chasseurs — CHASSES AUX MAGES
 
 ## Rôle

@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: GUERRE OCCULTE
+section: HISTOIRE DU MONDE
 ---
+
 # GUERRE OCCULTE
 
 ## Période

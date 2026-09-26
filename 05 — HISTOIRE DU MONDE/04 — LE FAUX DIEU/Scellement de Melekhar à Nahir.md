@@ -3,12 +3,15 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - melekhar
-  - sceau
-  - nahir
+- hollow-roads
+- histoire
+- melekhar
+- sceau
+- nahir
+title: Scellement de Melekhar à Nahir
+section: HISTOIRE DU MONDE
 ---
+
 # Scellement de Melekhar à Nahir
 
 ## Lieu

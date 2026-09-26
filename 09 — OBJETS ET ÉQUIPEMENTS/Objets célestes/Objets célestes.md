@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Objets célestes
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # Objets célestes

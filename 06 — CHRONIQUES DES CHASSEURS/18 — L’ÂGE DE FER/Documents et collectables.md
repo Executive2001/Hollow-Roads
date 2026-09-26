@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - l-age-de-fer
+title: Documents et collectables
+section: CHRONIQUES DES CHASSEURS
+chronicle: L’ÂGE DE FER
 ---
 
 # Documents et collectables

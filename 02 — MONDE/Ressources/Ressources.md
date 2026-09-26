@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ressources
-  - index
+- hollow-roads
+- monde
+- ressources
+- index
+title: Ressources
+section: MONDE
 ---
+
 # Ressources
 
 ## Fonction

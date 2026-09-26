@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - apres-guerre
-  - science
+- hollow-roads
+- histoire
+- apres-guerre
+- science
+title: Après-guerre — récupération des programmes
+section: HISTOIRE DU MONDE
 ---
+
 # Après-guerre — récupération des programmes
 
 ## Victoire incomplète

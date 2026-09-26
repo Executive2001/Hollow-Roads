@@ -9,6 +9,8 @@ tags:
 origine_1: Vampire
 origine_2: Sanglier-garou
 alpha: Le Premier Gharven
+title: Gharvens
+section: BESTIAIRE
 ---
 
 # Gharvens

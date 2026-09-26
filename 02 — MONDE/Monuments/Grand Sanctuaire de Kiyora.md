@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Grand Sanctuaire de Kiyora
+section: MONDE
 ---
+
 # Grand Sanctuaire de Kiyora
 
 - **Localisation :** Kiyora, Hoshara

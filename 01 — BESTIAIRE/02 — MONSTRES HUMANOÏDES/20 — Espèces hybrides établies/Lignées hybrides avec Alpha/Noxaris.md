@@ -9,6 +9,8 @@ tags:
 origine_1: Vampire
 origine_2: Kitsune
 alpha: La Première Noxari
+title: Noxaris
+section: BESTIAIRE
 ---
 
 # Noxaris

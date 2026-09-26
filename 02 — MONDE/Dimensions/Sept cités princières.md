@@ -1,31 +1,43 @@
 ---
-type: city_network
-status: draft
-tags:
-  - hollow-roads
-  - monde
-  - royaume-celeste
+type: cities
+status: canon
+tags: [hollow-roads, celestes, princes]
+title: Sept cités princières
+section: MONDE
 ---
+
 # Sept cités princières
 
-## Fonction
+Les cités des Princes Archontes reflètent profondément leur personnalité. Elles ne sont pas de simples biomes thématiques.
 
-Après l'arrivée des âmes humaines, Theon étend le Royaume céleste autour d'Elyrion.
+## [[Solmérion]] — Solvaris
 
-Chaque Prince Archonte actif reçoit l'administration d'une grande cité.
+Géométrie presque parfaite, proportions fixes, circulation rationnelle. La beauté vient de l'ordre.
 
-## Noms de travail
+## [[Marovar]] — Maroviel
 
-- **Solvaris : Lexarion** — loi, arbitrage, cohérence.
-- **Seraphyna : Pyrélia** — purification, reconstruction.
-- **Maroviel : Vardem** — défense, mémoire des conflits.
-- **Elyndra : Mnémara** — mémoire, récit, conservation.
-- **Oryndel : Veridion** — langage, déclaration, compréhension.
-- **Caladrya : Thyralis** — passages, accueil, orientation.
-- **Judraël : Iudara** — jugement, responsabilité, réparation.
+Forteresse élégante et académie militaire. La discipline compte davantage que l'agressivité.
 
-## Statut
+## [[Judicaris]] — Judraël
 
-Les noms restent `draft`.
+Grands espaces ouverts, architecture lisible et peu de lieux totalement cachés.
 
-Le principe des sept cités princières est canon ; leur nomenclature pourra être affinée.
+## [[Calathyr]] — Caladrya
+
+Portes et ponts reliant des espaces qui ne devraient pas être adjacents. Complexité spatiale parfaitement maîtrisée.
+
+## [[Lethérys]] — Elyndra
+
+Bassins, surfaces de mémoire et jardins réagissant aux souvenirs.
+
+## [[Orélys]] — Oryndel
+
+Bibliothèques, places de transmission, murs chroniqués et institutions du récit.
+
+## [[Séraphéa]] — Seraphyna
+
+Architecture organique, eau, jardins, soins et espaces de repos.
+
+## Cités archontiques ordinaires
+
+Les cités ordinaires restent beaucoup plus uniformes et suivent la [[Trame d’Elyrion]].

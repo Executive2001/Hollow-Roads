@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-grande-guerre
+title: Antagonistes et menaces
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GRANDE GUERRE
 ---
 
 # Antagonistes et menaces

@@ -2,10 +2,13 @@
 type: language_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - langues
+- hollow-roads
+- monde
+- langues
+title: Langues véhiculaires contemporaines
+section: MONDE
 ---
+
 # Langues véhiculaires contemporaines
 
 ## Monde moderne

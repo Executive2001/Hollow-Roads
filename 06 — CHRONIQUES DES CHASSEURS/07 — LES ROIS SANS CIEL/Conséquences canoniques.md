@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-rois-sans-ciel
+title: Conséquences canoniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES ROIS SANS CIEL
 ---
 
 # Conséquences canoniques

@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - melekhar
-  - nahrite
+- hollow-roads
+- histoire
+- melekhar
+- nahrite
+title: Premières révélations de Melekhar
+section: HISTOIRE DU MONDE
 ---
+
 # Premières révélations de Melekhar
 
 ## Opportunité

@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-premiere-alliance
+title: Protagoniste
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA PREMIÈRE ALLIANCE
 ---
 
 # Protagoniste

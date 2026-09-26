@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - narel
-  - fléaux
+- hollow-roads
+- histoire
+- narel
+- fléaux
+title: Narel et les Fléaux
+section: HISTOIRE DU MONDE
 ---
+
 # Narel et les Fléaux
 
 ## Les « fléaux »

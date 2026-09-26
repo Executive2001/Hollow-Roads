@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Morts, esprits et revenants"
-espece: "Fantômes"
+categorie: Morts, esprits et revenants
+espece: Fantômes
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Porte-voix
+section: BESTIAIRE
 ---
 
 # Porte-voix

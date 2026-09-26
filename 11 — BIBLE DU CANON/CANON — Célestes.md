@@ -1,62 +1,118 @@
 ---
 type: canon
 status: locked
-tags:
-  - hollow-roads
-  - canon
-  - celestes
+tags: [hollow-roads, canon, celestes]
+title: CANON — Célestes
+section: BIBLE DU CANON
 ---
 
 # CANON — Célestes
 
 ## Nature
-Les Célestes sont des êtres issus de l'ordre créé par Theon.
+
+Les Célestes sont des êtres issus de l'ordre structuré par [[Theon]]. Leur nature ne détermine pas automatiquement leur morale.
 
 ## Hiérarchie
+
 Messagers → Lieurs → Scribes → Gardiens mineurs → Veilleurs → Miséricordieux → Puissances → Vertus → Principats → Dominations → Chérubins du Seuil → Trônes Vivants → Ardents → Porteurs du Trône → Archontes → Princes Archontes.
 
 ## Huit Princes originels
 
-À l'origine, Theon crée huit Princes :
-- Aurelian — Porteur de Lumière ;
-- Solvaris — Loi ;
-- Seraphyna — Feu sacré ;
-- Maroviel — Guerre ;
-- Elyndra — Mémoire ;
-- Oryndel — Verbe ;
-- Caladrya — Seuils ;
-- Judraël — Jugement.
+- [[Aurelian]] — Porteur de Lumière ;
+- [[Solvaris]] — Loi ;
+- [[Seraphyna]] — compassion / feu sacré ;
+- [[Maroviel]] — Guerre ;
+- [[Elyndra]] — Mémoire ;
+- [[Oryndel]] — Verbe / récit ;
+- [[Caladrya]] — Seuils ;
+- [[Judraël]] — Jugement.
 
-## Sept Princes actifs
+Aurelian est le premier Prince Archonte créé.
 
-Après la chute et le bannissement d'Aurelian, la hiérarchie du Paradis ne compte plus que sept Princes Archontes actifs :
-- Solvaris — Loi — le plus puissant des sept actifs ;
-- Seraphyna — Feu sacré ;
-- Maroviel — Guerre ;
-- Elyndra — Mémoire ;
-- Oryndel — Verbe ;
-- Caladrya — Seuils ;
-- Judraël — Jugement.
+## Libre arbitre
 
-## Aurelian
+Aurelian n'est plus défini comme « créé avec une connaissance complète du libre arbitre ».
 
-Aurelian est donc :
-- un Prince Archonte originel ;
-- le Porteur de Lumière ;
-- le premier porteur de la Marque ;
-- l'unique Déchu disposant plus tard d'une autorité fonctionnelle en Enfer.
+Il développe progressivement une compréhension consciente du choix et devient le premier à l'enseigner explicitement à d'autres Célestes.
 
-Theon lui a accordé un libre arbitre exceptionnel.
+[[Ilyraen]] accomplit le Premier Refus explicite lorsqu'il refuse de falsifier volontairement un récit officiel.
 
-## Exceptions
-Aucun Alpha.
+## Les quatre compagnons survivants
 
-Eliam n'est pas un simple Céleste : il est Théandrin.
+- [[Vaelor]] — Archonte du devoir choisi et de la défense ;
+- [[Ilyraen]] — Archonte du témoignage ;
+- [[Therael]] — Archonte de la réparation ;
+- [[Cyrane]] — Archonte des passages.
 
-## Loi de l'Ancrage
+Tous quatre survivent à la Chute.
 
-Après le transfert de la Marque à Sairn, les Célestes doivent utiliser un hôte ou une incarnation compatible pour demeurer durablement sur Terre.
+Après l'exil, ils deviennent des piliers de la civilisation des [[Célestes infernaux]].
 
-Avant cette loi, ils pouvaient s'y manifester librement sous leur vraie forme.
+## Formes célestes
 
-Aurelian n'est pas simplement soumis à cette loi : il est personnellement scellé dans le Royaume démoniaque.
+Les Célestes ne sont pas de simples humains ailés.
+
+Leur vraie forme combine :
+- matière lumineuse ;
+- structures minérales et organiques ;
+- halo fonctionnel ;
+- ailes servant au vol mais aussi à la stabilisation et au canalisation de puissance.
+
+Les Princes possèdent des anatomies distinctives reflétant leur fonction.
+
+## Cités
+
+Les cités des Princes reflètent fortement leur personnalité.
+
+Les cités d'Archontes ordinaires suivent une esthétique beaucoup plus uniforme fondée sur la [[Trame d’Elyrion]].
+
+## Loi de l’Ancrage
+
+Après Sairn, la manifestation complète dans le monde matériel devient instable sans hôte ou ancrage.
+
+Une manifestation partielle est beaucoup moins coûteuse.
+
+Une possession céleste stable nécessite un consentement réel.
+
+Aurelian subit en plus un sceau personnel.
+
+Voir [[CANON — Chute d’Aurelian et héritages]].
+
+## Possession, yeux et formes supérieures
+
+### Possession
+
+Un Céleste ne peut obtenir un ancrage stable dans un hôte humain sans consentement réel.
+
+Une intrusion forcée peut exister brièvement mais elle endommage l’hôte et le Céleste et ne constitue pas une possession stable normale.
+
+### Apparence
+
+Un hôte céleste peut conserver totalement son apparence humaine.
+
+Lorsqu’un Céleste inférieur/intermédiaire canalise activement sa puissance, ses yeux deviennent entièrement blancs.
+
+À partir du rang d’[[Archontes|Archonte]], la signature oculaire peut devenir individuelle.
+
+### Forme supérieure
+
+Les Archontes et Princes Archontes peuvent manifester volontairement une forme supérieure plus proche de leur véritable anatomie céleste.
+
+Ils ne sont jamais obligés de l’utiliser.
+
+Ils peuvent rester dans l’apparence humaine de l’hôte, même lors d’une interaction importante.
+
+### Signatures des Huit Princes
+
+- **Aurelian :** iris or clair ; après la Chute, rouge sombre mêlé à l’or.
+- **Solvaris :** yeux uniformément or pâle.
+- **Maroviel :** iris ambre profond, pupille ronde noire.
+- **Judraël :** yeux uniformément argent clair.
+- **Caladrya :** iris bleu-violet, pupille ronde.
+- **Elyndra :** iris gris perle.
+- **Oryndel :** iris bleu azur, pupille ronde sombre.
+- **Seraphyna :** iris or rosé, pupille ronde.
+
+Aucune signature oculaire céleste canonique n’utilise de rune ou motif géométrique.
+
+Voir [[04 — LORE/Surnaturel/Manifestations oculaires|Manifestations oculaires]] et [[04 — LORE/Surnaturel/Formes supérieures|Formes supérieures]].

@@ -6,9 +6,12 @@ tags:
 - bestiaire
 - hybrides
 - avec-alpha
+- espece-varkane
 origine_1: Vampire
 origine_2: Loup-garou
 alpha: Le Premier Varkane
+title: Varkanes
+section: BESTIAIRE
 ---
 
 # Varkanes

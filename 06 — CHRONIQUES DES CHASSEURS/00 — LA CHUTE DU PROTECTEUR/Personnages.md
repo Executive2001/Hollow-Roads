@@ -1,7 +1,16 @@
 ---
 type: chronicle_cast
 status: canon
+title: Personnages
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- personnages
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Personnages
 
 ## Aurelian

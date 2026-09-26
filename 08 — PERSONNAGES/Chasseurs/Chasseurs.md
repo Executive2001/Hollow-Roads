@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - personnages
+- hollow-roads
+- personnages
+title: Chasseurs
+section: PERSONNAGES
 ---
 
 # Chasseurs

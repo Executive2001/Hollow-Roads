@@ -2,11 +2,14 @@
 type: geography
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - veyra
+- hollow-roads
+- monde
+- geographie
+- veyra
+title: Géographie de Veyra
+section: MONDE
 ---
+
 # Géographie de Veyra
 
 ## Principes physiques

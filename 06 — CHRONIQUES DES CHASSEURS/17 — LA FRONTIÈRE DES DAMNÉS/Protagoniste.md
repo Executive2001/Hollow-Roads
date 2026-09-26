@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-frontiere-des-damnes
+title: Protagoniste
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA FRONTIÈRE DES DAMNÉS
 ---
 
 # Protagoniste

@@ -7,6 +7,9 @@ tags:
 - le-dernier-sceau
 periode: 1977–1979 EC
 protagoniste: Daniel Vesper
+title: LE DERNIER SCEAU
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER SCEAU
 ---
 
 # LE DERNIER SCEAU

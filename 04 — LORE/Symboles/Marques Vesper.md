@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - symboles
+- hollow-roads
+- lore
+- symboles
+title: Marques Vesper
+section: LORE
 ---
+
 # Marques Vesper
 
 

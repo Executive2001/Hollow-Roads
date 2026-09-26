@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-espece: "Vampires"
+categorie: Monstres humanoïdes
+espece: Vampires
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Vampires cendrés
+section: BESTIAIRE
 ---
 
 # Vampires cendrés

@@ -2,12 +2,15 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - enquete
-  - technologie
+- hollow-roads
+- lore
+- surnaturel
+- enquete
+- technologie
+title: Détection du surnaturel
+section: LORE
 ---
+
 # Détection du surnaturel
 
 ## Aucun détecteur universel

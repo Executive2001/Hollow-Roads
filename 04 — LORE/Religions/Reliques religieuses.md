@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - reliques
+- hollow-roads
+- lore
+- religion
+- reliques
+title: Reliques religieuses
+section: LORE
 ---
+
 # Reliques religieuses
 
 ## Catégories

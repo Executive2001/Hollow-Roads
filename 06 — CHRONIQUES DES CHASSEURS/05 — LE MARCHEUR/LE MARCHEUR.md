@@ -7,6 +7,9 @@ tags:
 - le-marcheur
 periode: 29–33 EC
 protagoniste: Cassian Varel
+title: LE MARCHEUR
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE MARCHEUR
 ---
 
 # LE MARCHEUR

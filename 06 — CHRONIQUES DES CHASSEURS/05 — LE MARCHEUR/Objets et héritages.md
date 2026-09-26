@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-marcheur
+title: Objets et héritages
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE MARCHEUR
 ---
 
 # Objets et héritages

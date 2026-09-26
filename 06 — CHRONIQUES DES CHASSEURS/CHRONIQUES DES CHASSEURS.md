@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - index
+title: CHRONIQUES DES CHASSEURS
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # CHRONIQUES DES CHASSEURS
@@ -24,7 +26,7 @@ Les protagonistes plus anciens sont des survivants, soldats, voyageurs, érudits
 ## Règles désormais verrouillées
 
 - Toutes les Chroniques humaines après [[Kaelor]] suivent sa descendance directe ou une branche collatérale.
-- Kaelor est le demi-dieu dont le sang divin, progressivement dilué, reste une trace dans la famille.
+- Kaelor est le fils direct d'[[Oryon]] et de [[Myréa]], et le demi-dieu dont le sang divin, progressivement dilué, reste une trace dans la famille.
 - Un descendant de demi-dieu avec un humain est humain, avec seulement une trace du sang divin.
 - Demi-dieu + Demi-dieu donne un demi-dieu.
 - Demi-dieu + Dieu peut donner un nouveau dieu.

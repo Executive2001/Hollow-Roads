@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-frontiere-des-damnes
+title: Compagnons et relations
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA FRONTIÈRE DES DAMNÉS
 ---
 
 # Compagnons et relations

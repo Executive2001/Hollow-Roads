@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-faux-dieu
+title: Compagnons et relations
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE FAUX DIEU
 ---
 
 # Compagnons et relations

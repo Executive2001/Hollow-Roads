@@ -2,10 +2,13 @@
 type: nation
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - nation
+- hollow-roads
+- monde
+- nation
+title: Confédération talukaise
+section: MONDE
 ---
+
 # Confédération talukaise
 
 ## Fiche rapide

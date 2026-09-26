@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-des-innocentes
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DES INNOCENTES
 ---
 
 # Présence infernale

@@ -1,7 +1,16 @@
 ---
 type: chronicle_antagonists
 status: canon
+title: Antagonistes et menaces
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- antagonistes
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Antagonistes et menaces
 
 ## Proto-infernaux

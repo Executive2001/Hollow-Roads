@@ -2,10 +2,13 @@
 type: ruin
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ruine
+- hollow-roads
+- monde
+- ruine
+title: Cité noyée de Vaoro
+section: MONDE
 ---
+
 # Cité noyée de Vaoro
 
 - **Localisation :** [[Taluk]]

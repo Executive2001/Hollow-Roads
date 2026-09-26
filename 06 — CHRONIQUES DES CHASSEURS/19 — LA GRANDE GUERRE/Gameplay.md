@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-grande-guerre
+title: Gameplay
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GRANDE GUERRE
 ---
 
 # Gameplay

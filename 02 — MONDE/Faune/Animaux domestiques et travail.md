@@ -2,10 +2,13 @@
 type: fauna_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - faune
+- hollow-roads
+- monde
+- faune
+title: Animaux domestiques et travail
+section: MONDE
 ---
+
 # Animaux domestiques et travail
 
 ## Rôle historique

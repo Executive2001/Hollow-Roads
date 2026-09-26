@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - armes
+- hollow-roads
+- lore
+- armes
+title: Traces forensiques des armes occultes
+section: LORE
 ---
+
 # Traces forensiques des armes occultes
 
 

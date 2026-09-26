@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-faux-dieu
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE FAUX DIEU
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ En 632, Azar scelle Melekhar dans le grand sanctuaire. Il échoue à détruire l
 ## Épilogue
 
 La lignée Vesper conserve des preuves fragmentaires que la fraude de Melekhar est historique sans réduire la religion humaine à cette fraude.
-

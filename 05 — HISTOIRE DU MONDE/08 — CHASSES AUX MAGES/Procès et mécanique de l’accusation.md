@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - mages
-  - proces
+- hollow-roads
+- histoire
+- mages
+- proces
+title: Procès et mécanique de l’accusation
+section: HISTOIRE DU MONDE
 ---
+
 # Procès et mécanique de l’accusation
 
 ## Comment une accusation devient condamnation

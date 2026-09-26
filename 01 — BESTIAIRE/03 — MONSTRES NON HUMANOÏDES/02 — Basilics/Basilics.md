@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres non humanoïdes"
-alpha: "[[Alpha — Le Premier Basilic]]"
+categorie: Monstres non humanoïdes
+alpha: '[[Alpha — Le Premier Basilic]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Basilics
+section: BESTIAIRE
 ---
 
 # Basilics

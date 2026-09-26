@@ -2,8 +2,15 @@
 type: event
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, histoire, daniel-vesper, dernier-sceau]
+tags:
+- hollow-roads
+- histoire
+- daniel-vesper
+- dernier-sceau
+title: Daniel et le Dossier du Dernier Sceau
+section: HISTOIRE DU MONDE
 ---
+
 # Daniel et le Dossier du Dernier Sceau
 
 ## 1977–1979

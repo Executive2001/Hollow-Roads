@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-nuit-des-rois
+title: Choix et conséquences
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA NUIT DES ROIS
 ---
 
 # Choix et conséquences

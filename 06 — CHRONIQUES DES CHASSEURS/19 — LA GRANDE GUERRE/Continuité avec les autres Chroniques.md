@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-grande-guerre
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GRANDE GUERRE
 ---
 
 # Continuité avec les autres Chroniques

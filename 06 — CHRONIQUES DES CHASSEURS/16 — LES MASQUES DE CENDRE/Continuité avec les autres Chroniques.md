@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-masques-de-cendre
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES MASQUES DE CENDRE
 ---
 
 # Continuité avec les autres Chroniques

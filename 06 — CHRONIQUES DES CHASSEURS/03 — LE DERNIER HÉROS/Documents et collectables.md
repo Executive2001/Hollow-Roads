@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-heros
+title: Documents et collectables
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER HÉROS
 ---
 
 # Documents et collectables

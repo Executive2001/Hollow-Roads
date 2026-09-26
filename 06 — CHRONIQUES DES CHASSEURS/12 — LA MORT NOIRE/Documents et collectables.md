@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mort-noire
+title: Documents et collectables
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MORT NOIRE
 ---
 
 # Documents et collectables

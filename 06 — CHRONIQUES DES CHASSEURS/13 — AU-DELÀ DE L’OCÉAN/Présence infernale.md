@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - au-dela-de-l-ocean
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: AU-DELÀ DE L’OCÉAN
 ---
 
 # Présence infernale

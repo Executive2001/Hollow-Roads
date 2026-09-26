@@ -2,10 +2,13 @@
 type: texte_ancien
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - textes
+- hollow-roads
+- lore
+- textes
+title: Livre des Sept Enceintes
+section: LORE
 ---
+
 # Livre des Sept Enceintes
 
 

@@ -9,6 +9,8 @@ tags:
 origine_1: Loup-garou
 origine_2: Kitsune
 alpha: Le Premier Veykari
+title: Veykaris
+section: BESTIAIRE
 ---
 
 # Veykaris

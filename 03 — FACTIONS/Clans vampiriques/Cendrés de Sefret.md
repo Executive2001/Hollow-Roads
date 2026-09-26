@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - clan_vampirique
+- hollow-roads
+- factions
+- clan_vampirique
+title: Cendrés de Sefret
+section: FACTIONS
 ---
+
 # Cendrés de Sefret
 
 ## Fiche rapide

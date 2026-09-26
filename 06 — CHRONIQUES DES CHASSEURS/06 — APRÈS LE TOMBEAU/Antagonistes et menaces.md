@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Antagonistes et menaces
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
 # Antagonistes et menaces

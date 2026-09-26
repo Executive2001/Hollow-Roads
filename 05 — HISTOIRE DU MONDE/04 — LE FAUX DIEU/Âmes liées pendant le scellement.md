@@ -4,11 +4,14 @@ status: canon
 canon_core: true
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - histoire
-  - ames
-  - melekhar
+- hollow-roads
+- histoire
+- ames
+- melekhar
+title: Âmes liées pendant le scellement
+section: HISTOIRE DU MONDE
 ---
+
 # Âmes liées pendant le scellement
 
 ## Règle canonique

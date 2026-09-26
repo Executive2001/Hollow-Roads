@@ -1,7 +1,16 @@
 ---
 type: chronicle_endings
 status: canon
+title: Fins
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- fins
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Fins
 
 ## Pas de fins alternatives absolues

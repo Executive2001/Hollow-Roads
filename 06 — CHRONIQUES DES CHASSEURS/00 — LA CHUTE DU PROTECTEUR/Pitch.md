@@ -1,7 +1,16 @@
 ---
 type: chronicle_pitch
 status: canon
+title: Pitch
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- pitch
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Pitch
 
 ## Promesse

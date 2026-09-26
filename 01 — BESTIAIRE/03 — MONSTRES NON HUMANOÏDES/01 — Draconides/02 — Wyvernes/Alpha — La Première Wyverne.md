@@ -5,12 +5,14 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres non humanoïdes"
-espece: "Wyvernes"
+categorie: Monstres non humanoïdes
+espece: Wyvernes
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — La Première Wyverne
+section: BESTIAIRE
 ---
 
 # Alpha — La Première Wyverne

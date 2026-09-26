@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - historiques
+- hollow-roads
+- personnage
+- historiques
+title: Mateo de Aranda
+section: PERSONNAGES
 ---
 
 # Mateo de Aranda

@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Factions
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
 # Factions

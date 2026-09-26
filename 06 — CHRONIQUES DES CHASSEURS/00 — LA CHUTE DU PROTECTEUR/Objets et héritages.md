@@ -1,7 +1,16 @@
 ---
 type: chronicle_items
 status: canon
+title: Objets et héritages
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- objets
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Objets et héritages
 
 ## Marque

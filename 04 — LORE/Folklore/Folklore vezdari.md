@@ -2,10 +2,13 @@
 type: folklore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - folklore
+- hollow-roads
+- lore
+- folklore
+title: Folklore vezdari
+section: LORE
 ---
+
 # Folklore vezdari
 
 ## Culture

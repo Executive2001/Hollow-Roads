@@ -2,10 +2,13 @@
 type: ruin
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ruine
+- hollow-roads
+- monde
+- ruine
+title: Observatoire de Sorya-Nord
+section: MONDE
 ---
+
 # Observatoire de Sorya-Nord
 
 - **Localisation :** [[Sorya]]

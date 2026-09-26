@@ -2,10 +2,13 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - cartographie
+- hollow-roads
+- monde
+- cartographie
+title: Cartographie
+section: MONDE
 ---
+
 # Cartographie
 
 ## Fonction

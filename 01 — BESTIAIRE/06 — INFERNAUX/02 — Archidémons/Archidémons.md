@@ -5,10 +5,12 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Infernaux"
+categorie: Infernaux
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Archidémons
+section: BESTIAIRE
 ---
 
 # Archidémons
@@ -41,7 +43,7 @@ Deux individus du même rang peuvent différer fortement selon :
 
 ## Cambion correspondant
 
-Une union viable avec un humain produit un Cambion du rang correspondant. Voir [[Cambions]].
+Lorsqu’il possède un humain au moment où cet hôte conçoit un enfant avec un autre humain, sa signature peut produire un Cambion du rang correspondant. Voir [[Cambions]].
 
 ## Présence contenue
 
@@ -86,3 +88,15 @@ Les signes doivent renvoyer à la **fonction** du rang et non à une apparence s
 ### Comparaison hiérarchique
 
 Un rang supérieur n'est pas automatiquement meilleur dans chaque situation : spécialisation, préparation et domaine comptent. En revanche, l'écart entre un rang ordinaire et un **Prince** doit rester immense conformément au canon.
+
+## Possession et manifestation
+
+Un Archidémon constitue le rang de référence à partir duquel une signature oculaire individuelle peut remplacer le noir uniforme des Infernaux de rang inférieur.
+
+Un Archidémon :
+- peut posséder sans consentement de l’hôte ;
+- bénéficie néanmoins d’une stabilité supérieure si l’hôte accepte ;
+- peut conserver totalement l’apparence humaine de l’hôte ;
+- peut manifester une [[04 — LORE/Surnaturel/Formes supérieures|forme supérieure]] s’il choisit d’accéder davantage à sa vraie puissance.
+
+La forme supérieure est facultative.

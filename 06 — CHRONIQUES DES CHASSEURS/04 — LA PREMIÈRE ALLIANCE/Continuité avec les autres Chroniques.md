@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-premiere-alliance
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA PREMIÈRE ALLIANCE
 ---
 
 # Continuité avec les autres Chroniques

@@ -5,11 +5,13 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Dieux païens"
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — Akar-Re
+section: BESTIAIRE
 ---
 
 # Alpha — Akar-Re
@@ -77,3 +79,13 @@ L'Alpha reste un dieu païen, donc inférieur aux Primordiaux. Il peut être tr�
 ### Traces historiques
 
 Les changements de culte, schismes, temples détruits et réinterprétations humaines peuvent masquer la place réelle de l'Alpha. Les archives doivent distinguer religion historique et vérité surnaturelle.
+
+<!-- SETARI-2026-09-26:START -->
+## Descendance humaine — Setari
+
+Akar-Re a pour fils direct [[Setari]] avec une humaine khemarie.
+
+Setari hérite naturellement de ses domaines : soleil, royauté et ordre.
+
+La guerre racontée dans LE SANG DES DIEUX l'amène à devenir le miroir et l'adversaire final de [[Kaelor]].
+<!-- SETARI-2026-09-26:END -->

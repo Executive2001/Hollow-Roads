@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: Aurelian est un gardien, pas le roi des Enfers
+section: LORE
 ---
+
 # Aurelian est un gardien, pas le roi des Enfers
 
 ## Vérité

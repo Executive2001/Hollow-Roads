@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-des-innocentes
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DES INNOCENTES
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Elle transmet aux Vesper des règles strictes sur les preuves et les accusations
 ## Épilogue
 
 Renforce l’idée qu’une institution humaine peut être aussi dangereuse qu’un monstre.
-

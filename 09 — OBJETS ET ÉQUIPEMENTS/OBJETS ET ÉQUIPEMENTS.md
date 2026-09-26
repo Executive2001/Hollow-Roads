@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: OBJETS ET ÉQUIPEMENTS
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # OBJETS ET ÉQUIPEMENTS
@@ -12,4 +14,4 @@ tags:
 
 Objets, armes, reliques et documents importants de l’univers.
 
-Voir [[00 — Index des objets]].
+Voir [[Index des objets]].

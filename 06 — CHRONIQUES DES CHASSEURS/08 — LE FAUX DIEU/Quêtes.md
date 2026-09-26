@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-faux-dieu
+title: Quêtes
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE FAUX DIEU
 ---
 
 # Quêtes

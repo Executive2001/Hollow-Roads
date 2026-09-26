@@ -2,11 +2,14 @@
 type: mythologie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - mythologie
-  - aurelian
+- hollow-roads
+- lore
+- mythologie
+- aurelian
+title: Mythes de la chute d’Aurelian
+section: LORE
 ---
+
 # Mythes de la chute d’Aurelian
 
 ## Version religieuse classique

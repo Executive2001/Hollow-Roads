@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: Mort, Outre-Mort et Cavalier de Mort sont distincts
+section: LORE
 ---
+
 # Mort, Outre-Mort et Cavalier de Mort sont distincts
 
 ## Vérité

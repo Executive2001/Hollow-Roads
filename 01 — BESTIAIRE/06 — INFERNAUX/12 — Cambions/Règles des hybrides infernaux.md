@@ -5,10 +5,12 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Infernaux"
+categorie: Infernaux
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Règles des Cambions
+section: BESTIAIRE
 ---
 
 # Règles des Cambions
@@ -19,11 +21,11 @@ Un Cambion possède une nature à la fois humaine et infernale. Il n'est ni un h
 
 ## Naissance
 
-La conception peut être biologique, rituelle ou métaphysique selon la caste infernale. Dans tous les cas, l'enfant possède un corps propre et un libre arbitre complet.
+La voie canonique d’un Cambion est une **conception entre deux humains**, dont l’un est possédé par l’Infernal qui transmet sa signature au moment de la conception. L’hôte peut être le père biologique ou la mère biologique. Dans tous les cas, l’enfant possède un corps propre, une âme propre et un libre arbitre complet.
 
 ## Ascendance
 
-Le type de Cambion dépend de la catégorie du parent infernal. L'héritage ne copie pas nécessairement tous les pouvoirs du parent : il traduit son domaine dans une physiologie hybride.
+Le type de Cambion dépend de la catégorie de l’Infernal occupant l’un des parents biologiques. Le Cambion est **toujours plus puissant que ce parent surnaturel**, tout en restant calibré par lui : une ascendance faible produit un hybride supérieur à cette ascendance mais très inférieur à un Cambion issu d’une puissance majeure.
 
 ## Moralité
 
@@ -65,3 +67,23 @@ Une règle doit produire des **indices convergents**, pas une solution automatiq
 ### Lors d’un retcon
 
 Modifier d'abord la règle supérieure, puis toutes les fiches dépendantes. Ne jamais corriger un sous-type en laissant la fiche d'espèce affirmer le contraire.
+
+## Parent humain possédé
+
+La conception canonique d’un Cambion se produit lorsque l’un des deux parents humains est l’hôte d’un Infernal au moment de la conception.
+
+La filiation doit alors être distinguée :
+- **parent biologique** : l’humain dont le corps participe à la conception ;
+- **ascendance infernale** : l’entité dont la signature imprègne la conception.
+
+L’enfant appartient à lui-même. Il n’est ni un fragment de l’Infernal ni une nouvelle possession.
+
+## Âme, ancrage et vieillissement
+
+Un Cambion né dans le monde matériel possède une âme persistante et passe par Mort puis la Pesée à son décès.
+
+Il ne dépend pas de la Loi de l’Ancrage pour demeurer sur Terre.
+
+La croissance et le vieillissement sont humains par défaut tant que la puissance individuelle ne permet pas de les contrôler. À partir d’un certain niveau, un Cambion peut **laisser son corps vieillir normalement ou bloquer consciemment son âge**. Les individus approchant la puissance d’un Archidémon peuvent, pour certains, **rajeunir ou vieillir volontairement** en restructurant réellement leur corps. Cette capacité ne modifie ni les souvenirs ni le temps vécu.
+
+Les descendants de Vezrakh à Narakh ne reçoivent pas automatiquement cette maîtrise : leur niveau de contrôle individuel doit être établi séparément. Les Valkaes et Kairnides ne sont pas concernés par ces règles hybrides.

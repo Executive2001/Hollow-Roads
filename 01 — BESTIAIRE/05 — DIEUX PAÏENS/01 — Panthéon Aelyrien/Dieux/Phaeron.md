@@ -1,15 +1,21 @@
 ---
 type: dieu_paien
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+revision_bestiaire: '2026-09-25'
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+- dieux-paiens
+- aelyriens
+- valkaes
+- pantheon-aelyrien
+title: Phaeron
+section: BESTIAIRE
 ---
 
 # Phaeron
@@ -18,7 +24,7 @@ tags:
 
 **Fêtes, ivresse, théâtre et inspiration**
 
-Phaeron incarne et influence ce domaine sans le posséder de manière absolue. Son autorité reste celle d'une divinité secondaire, très inférieure à celle d'un Primordial.
+Phaeron incarne et influence ce domaine sans le posséder de manière absolue. Il reste une divinité païenne majeure : dans des conditions neutres, il demeure individuellement moins puissant qu'un [[Archonte]] et très inférieur à un Primordial.
 
 
 ## Statut dans le panthéon
@@ -51,6 +57,20 @@ Les rites insistent sur les aspects sociaux du domaine plutôt que sur une simpl
 ## Relations avec les mortels
 
 Phaeron peut répondre par rêves, présages, avatars ou bénédictions. Les interventions directes sont rares afin d'éviter les conflits ouverts entre panthéons.
+
+## Descendance avec Eshmara
+
+Avec [[Eshmara]], Phaeron a pour fille fondatrice [[Phaeryn]], ancêtre de la Maison Valkae [[Phaérides]].
+
+La lignée hérite principalement de : **émotion, inspiration, présence et altération sensorielle**.
+
+Cette filiation est canonique :
+- Eshmara fournit la matrice eshmarienne et la stabilité corporelle ;
+- Phaeron fournit la signature divine et une partie de son domaine ;
+- plus la puissance du dieu fondateur est élevée, plus le plafond métaphysique moyen de sa lignée est important ;
+- les descendantes restent libres de refuser le dieu ancestral.
+
+Les unions de Phaeron avec des mortelles ordinaires peuvent produire des demi-dieux, mais **seule la matrice d'Eshmara fonde la lignée Valkae correspondante**.
 
 ## Demi-dieux
 

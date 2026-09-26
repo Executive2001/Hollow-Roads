@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - photographie
-  - secret
+- hollow-roads
+- histoire
+- photographie
+- secret
+title: Photographie et crise du secret
+section: HISTOIRE DU MONDE
 ---
+
 # Photographie et crise du secret
 
 ## Nouvelle preuve

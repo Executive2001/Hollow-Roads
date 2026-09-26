@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-heros
+title: Objets et héritages
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER HÉROS
 ---
 
 # Objets et héritages

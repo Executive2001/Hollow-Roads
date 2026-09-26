@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Morts, esprits et revenants"
-espece: "Feux-follets"
+categorie: Morts, esprits et revenants
+espece: Feux-follets
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Guides funéraires
+section: BESTIAIRE
 ---
 
 # Guides funéraires

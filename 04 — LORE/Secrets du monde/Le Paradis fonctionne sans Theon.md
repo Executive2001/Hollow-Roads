@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: Le Paradis fonctionne sans Theon
+section: LORE
 ---
+
 # Le Paradis fonctionne sans Theon
 
 ## Vérité

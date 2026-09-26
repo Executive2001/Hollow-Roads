@@ -1,7 +1,16 @@
 ---
 type: chronicle_collectibles
 status: canon
+title: Documents et collectables
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- collectables
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Documents et collectables
 
 ## Aucun collectible documentaire

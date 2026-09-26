@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-heros
+title: Choix et conséquences
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER HÉROS
 ---
 
 # Choix et conséquences

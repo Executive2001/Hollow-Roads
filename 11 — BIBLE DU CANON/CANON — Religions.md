@@ -2,9 +2,11 @@
 type: canon
 status: locked
 tags:
-  - hollow-roads
-  - canon
-  - religions
+- hollow-roads
+- canon
+- religions
+title: CANON — Religions
+section: BIBLE DU CANON
 ---
 
 # CANON — Religions
@@ -20,6 +22,21 @@ Elles peuvent rappeler certaines évolutions historiques, mais leurs peuples, te
 Les Dieux païens existent réellement comme divinités secondaires.
 
 Pendant les premiers âges humains, leur interaction avec les mortels est suffisamment visible pour produire des cultes durables.
+
+
+## Domaines panthéoniques
+
+Les panthéons majeurs disposent de territoires autonomes dans le Royaume céleste ou démoniaque.
+
+Ces domaines reflètent leur culture propre et ne sont pas de simples quartiers du Paradis ou de l'Enfer.
+
+Les dieux païens restent individuellement moins puissants que les Archontes dans des conditions neutres.
+
+Après la Pesée, une âme peut rejoindre volontairement un domaine compatible. Les dieux disposent d'un droit d'hospitalité, pas d'un droit de propriété automatique sur leurs fidèles.
+
+Le [[Panthéon Aelyrien]] possède [[Aelyra]] dans le Royaume céleste.
+
+Le [[Panthéon Varkhane]] possède [[Varkhara]] dans le Royaume démoniaque.
 
 ## Jalousie de Theon
 

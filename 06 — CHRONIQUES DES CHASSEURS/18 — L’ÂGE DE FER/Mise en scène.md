@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - l-age-de-fer
+title: Mise en scène
+section: CHRONIQUES DES CHASSEURS
+chronicle: L’ÂGE DE FER
 ---
 
 # Mise en scène

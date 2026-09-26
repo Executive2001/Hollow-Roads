@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - melekhar
-  - apocalypse
+- hollow-roads
+- histoire
+- melekhar
+- apocalypse
+title: Libération de Melekhar
+section: HISTOIRE DU MONDE
 ---
+
 # Libération de Melekhar
 
 ## Rupture

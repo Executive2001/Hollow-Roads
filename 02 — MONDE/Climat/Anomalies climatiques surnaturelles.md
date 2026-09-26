@@ -2,11 +2,14 @@
 type: supernatural_climate
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - climat
-  - surnaturel
+- hollow-roads
+- monde
+- climat
+- surnaturel
+title: Anomalies climatiques surnaturelles
+section: MONDE
 ---
+
 # Anomalies climatiques surnaturelles
 
 ## Définition

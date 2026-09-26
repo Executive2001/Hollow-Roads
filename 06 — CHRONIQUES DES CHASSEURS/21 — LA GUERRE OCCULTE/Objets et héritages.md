@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-guerre-occulte
+title: Objets et héritages
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE OCCULTE
 ---
 
 # Objets et héritages

@@ -2,10 +2,13 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - apocalypse
+- hollow-roads
+- factions
+- apocalypse
+title: Factions pendant l’Apocalypse
+section: FACTIONS
 ---
+
 # Factions pendant l’Apocalypse
 
 ## Effondrement du secret

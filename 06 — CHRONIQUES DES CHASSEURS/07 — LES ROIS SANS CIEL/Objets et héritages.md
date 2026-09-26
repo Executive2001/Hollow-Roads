@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-rois-sans-ciel
+title: Objets et héritages
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES ROIS SANS CIEL
 ---
 
 # Objets et héritages

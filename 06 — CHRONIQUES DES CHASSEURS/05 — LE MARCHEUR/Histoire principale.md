@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-marcheur
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE MARCHEUR
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ La résurrection révèle une nature cosmique qui dépasse les catégories de Ca
 ## Épilogue
 
 Le Journal de Cassian devient l’une des pièces majeures du patrimoine Vesper.
-

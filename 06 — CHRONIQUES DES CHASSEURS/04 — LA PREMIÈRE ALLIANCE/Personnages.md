@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-premiere-alliance
+title: Personnages
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA PREMIÈRE ALLIANCE
 ---
 
 # Personnages

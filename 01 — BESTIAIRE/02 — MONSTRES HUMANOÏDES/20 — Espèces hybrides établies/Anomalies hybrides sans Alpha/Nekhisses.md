@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Lamie
 origine_2: Goule consciente
+title: Nekhisses
+section: BESTIAIRE
 ---
 
 # Nekhisses

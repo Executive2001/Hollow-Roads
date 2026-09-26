@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-heros
+title: Personnages
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER HÉROS
 ---
 
 # Personnages

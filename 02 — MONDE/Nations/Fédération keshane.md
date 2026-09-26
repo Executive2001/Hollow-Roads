@@ -2,10 +2,13 @@
 type: nation
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - nation
+- hollow-roads
+- monde
+- nation
+title: Fédération keshane
+section: MONDE
 ---
+
 # Fédération keshane
 
 ## Fiche rapide

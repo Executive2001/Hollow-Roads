@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - l-age-de-fer
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: L’ÂGE DE FER
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Son Bestiaire devient la base de la classification moderne, tout en conservant d
 ## Épilogue
 
 Le titre historique de cette Chronique devient L’ÂGE DE FER ; l’ancien titre L’ÂGE DES MONSTRES est abandonné.
-

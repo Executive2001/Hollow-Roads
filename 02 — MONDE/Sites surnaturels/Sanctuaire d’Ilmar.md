@@ -1,50 +1,57 @@
 ---
 type: supernatural_site
 status: canon
-tags:
-  - hollow-roads
-  - monde
-  - prehistoire
-  - theon
+tags: [hollow-roads, ilmar, eveil]
+title: Sanctuaire d’Ilmar
+section: MONDE
 ---
-# Sanctuaire d'Ilmar
+
+# Sanctuaire d’Ilmar
 
 ## Nature
 
-Le Sanctuaire d'Ilmar est un territoire terrestre préhistorique protégé directement par Theon.
+Ilmar est un sanctuaire terrestre créé par [[Theon]] pour observer ce que deviennent des humains lorsque certaines pressions matérielles et surnaturelles sont fortement réduites.
 
-Il ne s'agit pas d'une cité.
+Ce n'est pas un laboratoire scientifique froid.
 
-## Habitants principaux
+Ilmar est un **laboratoire moral et culturel**.
 
-[[Aren — Premier Éveillé|Aren]] et [[Naëra — Première Éveillée|Naëra]] y vivent pendant une partie de leur vie.
+## Localisation
 
-D'autres humains existent ailleurs sur Terre.
+Il se situe dans la partie orientale d'une grande masse continentale australe de ce monde, dans une région de :
+- hauts plateaux ;
+- fractures tectoniques ;
+- vallées profondes ;
+- anciens ensembles volcaniques.
 
-## Fonction
+> [!note] Repère de conception uniquement
+> Cette région correspond approximativement à l'Afrique orientale de notre Terre. **L'Afrique n'existe pas comme continent ou nom dans l'univers de Hollow Roads.**
 
-Theon utilise le Sanctuaire comme environnement contrôlé où deux humains peuvent :
-- apprendre ;
-- observer ;
-- se développer sans prédation monstrueuse ;
-- recevoir certaines règles directement.
+## Protections
 
-## Arbre du Discernement
+Ilmar réduit ou bloque :
+- prédateurs surnaturels ;
+- intrusions planaires ;
+- maladies ;
+- catastrophes naturelles extrêmes.
 
-Le Sanctuaire contient une structure vivante ou métaphysique appelée Arbre du Discernement.
+Il ne supprime pas :
+- conflit ;
+- jalousie ;
+- peur ;
+- amour ;
+- curiosité ;
+- désaccord ;
+- choix.
 
-Elle ne donne pas l'intelligence.
+## Fonction narrative
 
-Elle rend explicite la possibilité de juger moralement une autorité et de choisir contre son ordre.
+Theon veut savoir ce que devient une communauté humaine lorsque la survie immédiate n'occupe plus l'intégralité de son existence.
 
-## Intrusion d'Aurelian
+## Arbre
 
-Aurelian franchit les protections grâce à un ancien accès.
+L'[[Arbre du Discernement]] est un organisme terrestre modifié par Theon et situé au cœur des interdits d'Ilmar.
 
-Cette intrusion provoque la décharge qui donnera naissance à Eshmara et Urveth.
+## Incident d’Aurelian
 
-## Disparition
-
-Après le bannissement d'Aren et Naëra, Theon retire ou verrouille le Sanctuaire.
-
-Son emplacement moderne est inconnu.
+Lorsque [[Aurelian]] force les protections, leur réaction avec la [[La Marque|Marque]] contribue à créer accidentellement [[Eshmara]] et [[Urveth — La Première Bête|Urveth]].

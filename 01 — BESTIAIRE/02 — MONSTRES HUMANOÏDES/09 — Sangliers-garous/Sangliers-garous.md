@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-alpha: "[[Alpha — Le Premier Sanglier]]"
+categorie: Monstres humanoïdes
+alpha: '[[Alpha — Le Premier Sanglier]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Sangliers-garous
+section: BESTIAIRE
 ---
 
 # Sangliers-garous

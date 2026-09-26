@@ -1,7 +1,16 @@
 ---
 type: chronicle_choices
 status: canon
+title: Choix et conséquences
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- choix
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Choix et conséquences
 
 ## Canon fixe

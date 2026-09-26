@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - mort
-  - primordial
+- hollow-roads
+- histoire
+- mort
+- primordial
+title: Naissance de Mort
+section: HISTOIRE DU MONDE
 ---
+
 # Naissance de Mort
 
 ## Émergence

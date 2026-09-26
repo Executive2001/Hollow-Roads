@@ -1,138 +1,87 @@
 ---
-type: biologie_espece
-status: draft
-developpement: draft
-revision_bestiaire: 2026-09-23
-espece: "[[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/15 — Valkaes/Valkaes|Valkaes]]"
-tags:
-  - hollow-roads
-  - bestiaire
-  - valkaes
-  - biologie
+type: biology
+status: canon
+tags: [hollow-roads, bestiaire, valkaes]
+title: Biologie des Valkaes
+section: BESTIAIRE
 ---
+
 # Biologie des Valkaes
 
-## Objectif
+## Base physiologique
 
-Cette fiche précise suffisamment la biologie des Valkaes pour éviter que leur hybridation repose uniquement sur « ils sont humanoïdes ».
+La physiologie combine :
+- matrice d'[[Eshmara]] ;
+- signature divine aelyrienne ;
+- génétique humaine des générations ultérieures.
 
-Les valeurs exactes restent `draft` tant que l'espèce n'a pas un rôle narratif majeur.
+## Musculature
 
-## Organisation générale
+La fibre musculaire produit davantage de force à volume comparable.
 
-Les Valkaes sont des humanoïdes vivipares dont l'anatomie de repos est suffisamment proche de celle d'un humain pour permettre :
-- alimentation ordinaire ;
-- soins médicaux de base ;
-- grossesse et naissance ;
-- vie civile sous identité humaine.
+Une Valkae peut donc paraître athlétique sans présenter une masse musculaire proportionnelle à sa force réelle.
 
-Leur différence majeure se situe dans un ensemble de tissus spécialisés autour :
-- du système cardiovasculaire ;
-- du système vestibulaire ;
-- de certains nerfs périphériques ;
-- des fascias et récepteurs de pression.
+## Squelette
 
-Ces tissus leur permettent de lire et perturber les rythmes corporels par contact.
+Les os sont :
+- plus denses ;
+- plus résistants ;
+- plus rapides à réparer.
 
-## Organe de perception
+## Régénération
 
-Il n'existe pas un « sixième sens » abstrait.
+Supérieure à l'humain mais inférieure à [[Eshmara]].
 
-Le modèle de travail suppose un réseau de récepteurs extrêmement sensibles à :
-- pulsations ;
-- microtensions ;
-- variations de pression ;
-- contractions musculaires ;
-- vibrations transmises par contact.
+Les blessures graves restent dangereuses.
 
-Un Valkae peut donc anticiper un mouvement mieux qu'un humain entraîné, mais il ne lit ni les pensées ni l'avenir.
+## Croissance postnatale
 
-## Activation
+La croissance est comprimée sur environ **quatre jours après la naissance**.
 
-Lors d'un effort surnaturel :
-- circulation périphérique augmente ;
-- réseau vasculaire devient visible ;
-- fréquence respiratoire s'élève ;
-- pupilles se contractent de manière anormale ;
-- perception temporelle subjective semble s'accélérer.
+Au terme d'environ 96 heures, une Valkae possède normalement :
+- une morphologie adulte proche de celle d'une humaine d'environ 25 ans ;
+- sa taille adulte ou quasi adulte ;
+- une ossature et une musculature pleinement fonctionnelles ;
+- une maturation neurologique structurelle adulte ;
+- une maturité reproductive.
 
-Cette activation explique à la fois leurs performances et leur vulnérabilité à la surcharge.
+Cette maturation ne crée ni souvenirs ni expérience. Les capacités cognitives sont adultes, mais les connaissances doivent être apprises.
 
-## Coût métabolique
+La phase de croissance entraîne une consommation énergétique, alimentaire et hydrique exceptionnellement élevée.
 
-Les séquences d'accélération consomment rapidement :
-- glucose ;
-- oxygène ;
-- électrolytes ;
-- réserves énergétiques.
+## Vieillissement
 
-Après usage prolongé :
-- tremblements ;
-- nausées ;
-- confusion sensorielle ;
-- arythmies ;
-- microhémorragies ;
-- perte de précision.
+Après le quatrième jour, le vieillissement devient extrêmement lent.
 
-Un Valkae ne peut donc pas rester indéfiniment en état de performance maximale.
+Le vieillissement dépend :
+- de la Maison ;
+- de l'activité surnaturelle ;
+- des blessures ;
+- de la puissance individuelle.
 
-## Reproduction
+## Fertilité
 
-La reproduction est sexuée et héréditaire.
+Descendance viable : uniquement féminine lorsque l'héritage valkae s'exprime.
 
-### Valkae + Humain
-Le descendant est Valkae conformément à la règle du bestiaire sur Humain + Monstre.
+## Signature divine
 
-### Valkae + autre monstre humanoïde conscient
-Une conception est **théoriquement possible**, mais la compatibilité doit être évaluée espèce par espèce.
+La signature de la Maison ne se dilue pas comme un simple caractère génétique.
 
-La lignée Valkae apporte notamment :
-- sensibilité physiologique ;
-- accélération ;
-- coût cardiovasculaire.
+Elle peut :
+- varier en intensité ;
+- produire des atavismes ;
+- être renforcée par un dieu ;
+- être perturbée par certains phénomènes,
 
-Un hybride qui cumulerait cela avec une régénération ou une transformation extrêmement violente pourrait souffrir de contraintes incompatibles.
+mais ne disparaît pas simplement en quelques générations.
 
-## Hybridation — statut actuel
+## Limites
 
-Aucune lignée Valkae hybride stable avec Alpha n'est canonisée.
+Les Valkaes ne sont pas immortelles au sens strict.
 
-Des individus rares peuvent être ajoutés plus tard si :
-1. le partenaire est biologiquement compatible ;
-2. les deux traits peuvent coexister sans annuler toute faiblesse ;
-3. la descendance reste humanoïde, intelligente et consciente ;
-4. le scénario justifie leur existence.
+Elles peuvent :
+- mourir de blessures ;
+- mourir d'une destruction métaphysique ;
+- subir un vieillissement extrêmement lent.
 
-## Médecine
-
-Les examens ordinaires peuvent montrer :
-- vascularisation atypique ;
-- fréquence cardiaque inhabituelle sous stress ;
-- cicatrisation normale ou légèrement supérieure, pas régénération complète ;
-- anomalies vestibulaires difficiles à interpréter.
-
-Un médecin non initié peut conclure à une combinaison de particularités rares plutôt qu'à une espèce surnaturelle.
-
-## Mortalité et vieillissement
-
-Les Valkaes vieillissent plus lentement que les humains mais ne sont pas immortels.
-
-Leur longévité exacte reste à définir. La vieillesse doit conserver :
-- perte de récupération ;
-- risque vasculaire ;
-- ralentissement sensoriel ;
-- conséquences cumulées d'anciennes surcharges.
-
-## Forme monstrueuse
-
-La Valkae n'a pas besoin d'une seconde forme gigantesque.
-
-L'horreur vient d'un corps encore humain dont :
-- les veines dessinent des réseaux impossibles ;
-- le regard suit les battements d'un autre corps ;
-- les mouvements sont trop courts, trop exacts ;
-- un contact minuscule produit une chute ou une perte de coordination.
-
-## Conséquence pour le canon
-
-Cette fiche remplace l'ancienne situation où l'espèce était trop vague pour discuter sérieusement d'hybridation. Sa **compatibilité précise avec chaque espèce reste néanmoins un sujet de validation**, pas un oui universel.
+Eshmara reste biologiquement supérieure en immortalité et plasticité.

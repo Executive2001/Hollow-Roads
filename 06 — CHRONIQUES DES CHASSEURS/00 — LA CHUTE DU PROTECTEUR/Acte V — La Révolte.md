@@ -1,39 +1,79 @@
 ---
 type: chronicle_act
 status: canon
+title: Acte V — La Révolte
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- revolte-celeste
+- chroniques
+- la-chute-du-protecteur
+- acte
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Acte V — La Révolte
 
-## Début
+## Déclenchement
 
-Theon exige que les Célestes ayant appris le libre arbitre soient isolés.
+Theon exige l'isolement des Célestes ayant appris à conceptualiser la désobéissance.
 
 Aurelian s'y oppose.
 
-Le conflit devient une guerre.
+La crise politique devient guerre civile céleste.
 
-## Ennemis
+## Les sept Princes loyalistes
 
-- gardiens célestes ;
-- Puissances ;
-- Dominations ;
-- Ardents ;
-- Archontes ;
-- confrontations avec plusieurs Princes.
+### [[Solvaris]] — Loi
+Construit la justification juridique de l'intervention.
 
-## Objectifs
+### [[Maroviel]] — Guerre
+Prend le commandement militaire principal et devient l'adversaire martial majeur.
 
-Le joueur ne gagne pas en exterminant les Célestes.
+### [[Judraël]] — Jugement
+Observe, documente et prépare la sentence.
+
+### [[Caladrya]] — Seuils
+Ferme progressivement les routes de fuite et affronte indirectement [[Cyrane]].
+
+### [[Elyndra]] — Mémoire
+Comprend qu'une révolution vaincue peut survivre par le souvenir. Elle agit donc sur la conservation, l'accessibilité et la lisibilité de certains souvenirs institutionnels.
+
+### [[Oryndel]] — Verbe
+Construit le récit officiel de la Chute à partir de faits réels privés d'une partie de leur contexte.
+
+### [[Seraphyna]] — Compassion
+Comprend mieux que les autres que la Marque a blessé Aurelian. Elle refuse cependant d'en conclure que sa cause justifie une guerre mettant toute la Création en danger.
+
+## Objectifs de jeu
+
+Le joueur ne « gagne » pas la guerre.
 
 Il doit :
-- créer un corridor de fuite ;
-- désactiver des portes ;
-- protéger les dissidents ;
-- choisir quels lieux d'Elyrion sacrifier ;
-- décider s'il épargne des adversaires loyalistes.
+- préserver des corridors ;
+- protéger des dissidents ;
+- empêcher certaines exécutions ;
+- maintenir les quatre compagnons opérationnels ;
+- choisir les quartiers ou infrastructures d'Elyrion sacrifiés ;
+- décider comment traiter les loyalistes vaincus localement.
 
-## Bannissement
+## Maroviel comme boss céleste majeur
 
-Theon ferme Elyrion aux dissidents.
+Maroviel représente la culmination militaire avant le bannissement.
 
-Aurelian et ses alliés sont précipités ou contraints à fuir vers le Royaume démoniaque.
+Solvaris demeure l'opposition politique principale.
+
+## Survie canonique
+
+[[Vaelor]], [[Ilyraen]], [[Therael]] et [[Cyrane]] survivent tous les quatre.
+
+Le joueur peut modifier leurs blessures, leurs relations et les pertes autour d'eux, jamais leur existence future.
+
+## Condamnation
+
+Après la défaite des dissidents :
+- Judraël formule la condamnation ;
+- Caladrya ferme les seuils ;
+- les survivants sont précipités ou forcés vers le Royaume démoniaque.
+
+La Chute n'est pas seulement une chute physique : c'est une expulsion politique, symbolique et métaphysique.

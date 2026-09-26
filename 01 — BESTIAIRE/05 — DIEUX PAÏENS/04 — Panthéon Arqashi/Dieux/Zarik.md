@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Zarik
+section: BESTIAIRE
 ---
 
 # Zarik
@@ -103,3 +105,66 @@ Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et r
 ### Rencontre
 
 Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+
+## Rôle dans L’ÂGE DES MONSTRES
+
+Zarik permet de comparer un véritable contrat divin à la dépendance construite par Vezrakh.
+
+Il incarne l’idée qu’un pacte n’est pas mauvais en soi.
+
+Les questions déterminantes sont :
+- les termes sont-ils connus ?
+- le refus est-il réellement possible ?
+- les obligations sont-elles réciproques ?
+- le consentement est-il informé ?
+- la dette peut-elle être acquittée ?
+
+Cette comparaison devient centrale pour comprendre pourquoi le pacte de Kharan avec Vezrakh est moralement et politiquement dangereux.
+
+<!-- ROLE-ACTE-III-2026-09-25:START -->
+## Acte III — Anatomie d’une promesse
+
+Zarik aide Narek à analyser le cas de Kharan sans lui donner une solution automatique.
+
+Il distingue :
+- ce qui a réellement été promis ;
+- ce que Kharan croyait accepter ;
+- ce qui a été caché ;
+- la possibilité réelle de refuser ;
+- la réciprocité des obligations.
+
+Sa leçon centrale est qu’**une promesse n’est pas juste parce qu’elle a été prononcée**.
+
+Cette analyse devient déterminante pour Neris : elle commence à comprendre que les habitants de Narakh ont accepté beaucoup de choses sans disposer des informations nécessaires pour évaluer réellement leur choix.
+<!-- ROLE-ACTE-III-2026-09-25:END -->
+
+<!-- ROLE-ACTE-IV-2026-09-26:START -->
+## Acte IV — garantie de l'accord
+
+Zarik participe à la formulation de l'accord entre les Kalem et le Panthéon.
+
+Son rôle est de rendre explicites :
+- ce que le Panthéon promet ;
+- ce qu'Ashkar demande ;
+- ce que Narek peut promettre en son nom ;
+- ce qui exige l'accord de la communauté.
+
+Cette scène matérialise la leçon apprise à Narakh : une obligation ne devient légitime que si ses conditions peuvent être comprises et réellement acceptées.
+<!-- ROLE-ACTE-IV-2026-09-26:END -->
+
+<!-- ACTE-V-2026-09-26:START -->
+## Acte V — magie des engagements
+
+Zarik transmet trois structures :
+
+### Témoin
+Révèle l’existence d’un engagement surnaturel.
+
+### Parole Nue
+Expose les éléments fondamentaux d’un pacte préparé : parties, conditions, contreparties, informations cachées.
+
+### Rupture
+Détruit un lien devenu invalide ou volontairement abandonné par la personne qui possède encore le droit de le rompre.
+
+Cette magie ne permet jamais à Narek de fabriquer un consentement ni d’annuler une décision à la place d’un autre.
+<!-- ACTE-V-2026-09-26:END -->

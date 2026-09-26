@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-guerre-occulte
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE OCCULTE
 ---
 
 # Continuité avec les autres Chroniques

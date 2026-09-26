@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - societe_secrete
+- hollow-roads
+- factions
+- societe_secrete
+title: Compagnie des Cartographes Aveugles
+section: FACTIONS
 ---
+
 # Compagnie des Cartographes Aveugles
 
 ## Fiche rapide

@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - l-age-de-fer
+title: Enquêtes et indices
+section: CHRONIQUES DES CHASSEURS
+chronicle: L’ÂGE DE FER
 ---
 
 # Enquêtes et indices

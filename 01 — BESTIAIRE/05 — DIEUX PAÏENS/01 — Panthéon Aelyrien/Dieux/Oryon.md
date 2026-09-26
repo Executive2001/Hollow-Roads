@@ -1,15 +1,21 @@
 ---
 type: dieu_paien
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+revision_bestiaire: '2026-09-25'
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+- dieux-paiens
+- aelyriens
+- valkaes
+- pantheon-aelyrien
+title: Oryon
+section: BESTIAIRE
 ---
 
 # Oryon
@@ -18,7 +24,7 @@ tags:
 
 **Ciel, foudre et souveraineté**
 
-Oryon incarne et influence ce domaine sans le posséder de manière absolue. Son autorité reste celle d'une divinité secondaire, très inférieure à celle d'un Primordial.
+Oryon incarne et influence ce domaine sans le posséder de manière absolue. Il reste une divinité païenne majeure : dans des conditions neutres, il demeure individuellement moins puissant qu'un [[Archonte]] et très inférieur à un Primordial.
 
 
 ## Statut dans le panthéon
@@ -52,6 +58,20 @@ Les rites insistent sur les aspects sociaux du domaine plutôt que sur une simpl
 
 Oryon peut répondre par rêves, présages, avatars ou bénédictions. Les interventions directes sont rares afin d'éviter les conflits ouverts entre panthéons.
 
+## Descendance avec Eshmara
+
+Avec [[Eshmara]], Oryon a pour fille fondatrice [[Aelthéa]], ancêtre de la Maison Valkae [[Oryonides]].
+
+La lignée hérite principalement de : **foudre, ciel et souveraineté**.
+
+Cette filiation est canonique :
+- Eshmara fournit la matrice eshmarienne et la stabilité corporelle ;
+- Oryon fournit la signature divine et une partie de son domaine ;
+- plus la puissance du dieu fondateur est élevée, plus le plafond métaphysique moyen de sa lignée est important ;
+- les descendantes restent libres de refuser le dieu ancestral.
+
+Les unions de Oryon avec des mortelles ordinaires peuvent produire des demi-dieux, mais **seule la matrice d'Eshmara fonde la lignée Valkae correspondante**.
+
 ## Demi-dieux
 
 Une union avec un mortel peut produire un demi-dieu. Le descendant hérite d'une part du domaine mais ne devient pas automatiquement une divinité complète.
@@ -76,6 +96,26 @@ Le déploiement rend le domaine sensible ; il ne donne pas automatiquement une f
 
 Une assemblée entend le tonnerre ponctuer une contestation alors que le ciel visible reste dégagé. La souveraineté invoquée doit être distinguée d’une décision humaine prise sous la peur.
 
+
+
+## Descendance humaine — Kaelor
+
+Oryon a également pour fils direct [[Kaelor]] avec l'humaine [[Myréa]] de [[Thaléa]].
+
+Lors de sa relation avec Myréa, Oryon utilise une identité humaine sous le nom **Oryn**. Myréa ignore sa véritable nature.
+
+Kaelor est un demi-dieu de première génération et hérite naturellement des domaines d'Oryon :
+- ciel ;
+- foudre ;
+- souveraineté.
+
+Oryon ne participe pas directement à l'éducation de Kaelor pendant son enfance.
+
+La découverte de cette paternité constitue un axe central de [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]].
+
+Cette filiation ne remplace pas celle d'[[Aelthéa]] :
+- Aelthéa reste la fille fondatrice obtenue avec [[Eshmara]] et l'ancêtre des [[Oryonides]] ;
+- Kaelor est un demi-dieu né d'une humaine ordinaire et ne fonde pas une Maison Valkae par sa seule naissance.
 
 <!-- REVISION-HORREUR-REALISME-V2 -->
 ## Dossier de manifestation divine
@@ -103,3 +143,26 @@ Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et r
 ### Rencontre
 
 Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+
+<!-- SANG-DES-DIEUX-ROLE-2026-09-26:START -->
+## Grande épreuve de Kaelor dans LE SANG DES DIEUX
+
+Oryon éprouve finalement Kaelor sur la souveraineté.
+
+Dans une crise où soldats, civils et autorités sont prêts à se tourner vers le fils d'Oryon, Kaelor doit savoir ne pas confisquer la décision simplement parce que sa présence lui permettrait d'être suivi.
+
+La souveraineté inclut la capacité à respecter les compétences, fonctions et responsabilités des autres.
+<!-- SANG-DES-DIEUX-ROLE-2026-09-26:END -->
+
+<!-- ORYON-COULEURS-2026-09-26:START -->
+## Couleurs tutélaires
+
+Les couleurs terrestres traditionnellement associées à Oryon sont :
+
+- **bleu d’orage** : ciel profond avant l’orage, autorité et stabilité souveraine ;
+- **or foudre** : foudre, puissance et dignité divine.
+
+Le **blanc ivoire** est fréquent dans l’architecture et les cérémonies mais ne constitue pas une troisième couleur tutélaire officielle.
+
+Le symbole canonique reste l’**éclair brisé** et l’animal sacré fréquent reste l’**aigle**.
+<!-- ORYON-COULEURS-2026-09-26:END -->

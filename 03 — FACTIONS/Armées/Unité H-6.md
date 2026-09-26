@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - unite_militaire
+- hollow-roads
+- factions
+- unite_militaire
+title: Unité H-6
+section: FACTIONS
 ---
+
 # Unité H-6
 
 ## Fiche rapide

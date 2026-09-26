@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - eliam
-  - resurrection
+- hollow-roads
+- histoire
+- eliam
+- resurrection
+title: Résurrection d’Eliam
+section: HISTOIRE DU MONDE
 ---
+
 # Résurrection d’Eliam
 
 ## Événement

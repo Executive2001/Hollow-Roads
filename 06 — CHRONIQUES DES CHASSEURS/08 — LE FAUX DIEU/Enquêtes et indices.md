@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-faux-dieu
+title: Enquêtes et indices
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE FAUX DIEU
 ---
 
 # Enquêtes et indices

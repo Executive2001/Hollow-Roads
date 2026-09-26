@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_criminelle
+- hollow-roads
+- factions
+- organisation_criminelle
+title: Syndicat des Cendres
+section: FACTIONS
 ---
+
 # Syndicat des Cendres
 
 ## Fiche rapide

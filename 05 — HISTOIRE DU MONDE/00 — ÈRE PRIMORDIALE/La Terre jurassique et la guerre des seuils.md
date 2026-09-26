@@ -1,8 +1,15 @@
 ---
 type: history_event
 status: canon
-tags: [hollow-roads, histoire, primordial, jurassique]
+tags:
+- hollow-roads
+- histoire
+- primordial
+- jurassique
+title: La Terre jurassique et la guerre des seuils
+section: HISTOIRE DU MONDE
 ---
+
 # La Terre jurassique et la guerre des seuils
 
 ## Période

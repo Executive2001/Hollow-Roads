@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - theon
-  - religion
+- hollow-roads
+- histoire
+- theon
+- religion
+title: Jalousie de Theon et tournant monothéiste
+section: HISTOIRE DU MONDE
 ---
+
 # Jalousie de Theon et tournant monothéiste
 
 ## Contexte

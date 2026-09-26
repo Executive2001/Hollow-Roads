@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Objets et héritages
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
 # Objets et héritages

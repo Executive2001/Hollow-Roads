@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - ordre_religieux
+- hollow-roads
+- factions
+- ordre_religieux
+title: Synode des Sanctuaires Anciens
+section: FACTIONS
 ---
+
 # Synode des Sanctuaires Anciens
 
 ## Fiche rapide

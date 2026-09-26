@@ -1,67 +1,44 @@
 ---
 type: chronicle_location
 status: canon
+title: La Chambre de Ténèbre
+section: CHRONIQUES DES CHASSEURS
 tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - noctis
+- hollow-roads
+- noctis
+- marque
+- chroniques
+- la-chute-du-protecteur
+- lieu
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # La Chambre de Ténèbre
 
 ## Nature
 
-La Chambre de Ténèbre n'est pas un lieu physique.
+La Chambre de Ténèbre est simultanément :
+- une construction mentale d'[[Aurelian]] ;
+- une interface produite par la [[La Marque|Marque]] ;
+- une ouverture psychique réelle vers la prison de [[Noctis]].
 
-Elle est une interface psychique née de trois éléments :
-- la conscience d'Aurelian ;
-- la Marque ;
-- la prison de Noctis.
+Aurelian génère inconsciemment la structure de base.
 
-## Accès
+Noctis peut modifier certaines parties.
 
-Aurelian ne décide pas toujours d'y entrer.
+## Limites
 
-L'espace peut apparaître :
-- pendant un repos ;
-- au milieu d'un combat suspendu par une cinématique ;
-- lorsqu'il approche d'un seuil important ;
-- lorsque la Marque atteint un nouveau stade.
+Noctis peut :
+- faire apparaître une porte ;
+- modifier une lumière ;
+- déplacer un élément ;
+- produire une silhouette ou un symbole.
 
-## Apparence
+Elle ne contrôle pas totalement la Chambre.
 
-La Chambre utilise des fragments de mémoire d'Aurelian mais les dépouille de contexte.
+Aurelian peut y découvrir quelque chose :
+- venant de Noctis ;
+- venant de son propre inconscient ;
+- venant directement de la prison.
 
-On peut y voir :
-- le Premier Trône sans Theon ;
-- une forêt jurassique sans ciel ;
-- un seuil qui n'ouvre nulle part ;
-- une version intacte de l'armure d'Aurelian alors qu'il la porte déjà endommagée.
-
-## Noctis
-
-Noctis y apparaît plus clairement que partout ailleurs.
-
-Elle ne peut pas directement prendre le contrôle d'Aurelian.
-
-Elle peut en revanche :
-- commenter ses souvenirs ;
-- contester les explications de Theon ;
-- révéler ce qu'elle perçoit depuis sa prison ;
-- refuser de répondre.
-
-## Gameplay
-
-Aucun combat.
-
-La Chambre sert à :
-- dialogue ;
-- choix relationnels ;
-- révélation ;
-- visualisation de la transformation intérieure.
-
-## Horreur
-
-Le lieu devient progressivement moins vide.
-
-À mesure que la Marque se renforce, certaines choses apparaissent dans la Chambre sans appartenir aux souvenirs d'Aurelian, laissant planer le doute sur ce qui vient de Noctis, de la prison ou de la corruption.
+Cette ambiguïté est volontaire.

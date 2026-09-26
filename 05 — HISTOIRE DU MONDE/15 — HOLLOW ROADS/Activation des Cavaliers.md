@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - cavaliers
-  - apocalypse
+- hollow-roads
+- histoire
+- cavaliers
+- apocalypse
+title: Activation des Cavaliers
+section: HISTOIRE DU MONDE
 ---
+
 # Activation des Cavaliers
 
 ## Nature

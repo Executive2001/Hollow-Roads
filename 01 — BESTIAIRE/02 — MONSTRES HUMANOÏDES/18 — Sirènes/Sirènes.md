@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-alpha: "[[Alpha — La Première Sirène]]"
+categorie: Monstres humanoïdes
+alpha: '[[Alpha — La Première Sirène]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Sirènes
+section: BESTIAIRE
 ---
 
 # Sirènes

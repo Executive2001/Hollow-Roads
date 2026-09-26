@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Choix et conséquences
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
 # Choix et conséquences

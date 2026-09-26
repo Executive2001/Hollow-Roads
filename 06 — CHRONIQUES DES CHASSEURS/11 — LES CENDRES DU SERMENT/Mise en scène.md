@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-du-serment
+title: Mise en scène
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DU SERMENT
 ---
 
 # Mise en scène

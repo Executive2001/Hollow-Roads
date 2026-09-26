@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Nécropole des Douze Portes
+section: MONDE
 ---
+
 # Nécropole des Douze Portes
 
 - **Localisation :** périphérie de Sefret, Khemar

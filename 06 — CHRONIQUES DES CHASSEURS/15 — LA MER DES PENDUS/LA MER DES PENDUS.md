@@ -7,6 +7,9 @@ tags:
 - la-mer-des-pendus
 periode: 1718–1726 EC
 protagoniste: Isabel Vesper
+title: LA MER DES PENDUS
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MER DES PENDUS
 ---
 
 # LA MER DES PENDUS

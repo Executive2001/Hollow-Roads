@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - qadresh
-  - seuil
+- hollow-roads
+- histoire
+- qadresh
+- seuil
+title: Qadresh et la Tour
+section: HISTOIRE DU MONDE
 ---
+
 # Qadresh et la Tour
 
 ## Période de travail

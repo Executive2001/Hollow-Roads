@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-guerre-occulte
+title: Conséquences canoniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE OCCULTE
 ---
 
 # Conséquences canoniques

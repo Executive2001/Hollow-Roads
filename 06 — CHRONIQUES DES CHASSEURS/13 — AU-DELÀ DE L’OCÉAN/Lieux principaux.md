@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - au-dela-de-l-ocean
+title: Lieux principaux
+section: CHRONIQUES DES CHASSEURS
+chronicle: AU-DELÀ DE L’OCÉAN
 ---
 
 # Lieux principaux

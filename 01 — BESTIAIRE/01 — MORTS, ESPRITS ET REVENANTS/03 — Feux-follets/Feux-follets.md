@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Morts, esprits et revenants"
-alpha: "[[Alpha — La Première Lueur]]"
+categorie: Morts, esprits et revenants
+alpha: '[[Alpha — La Première Lueur]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Feux-follets
+section: BESTIAIRE
 ---
 
 # Feux-follets

@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - artefact
+- hollow-roads
+- lore
+- artefact
+title: Artefacts de scellement
+section: LORE
 ---
+
 # Artefacts de scellement
 
 ## Principe

@@ -2,13 +2,27 @@
 type: rule
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - magie
-  - sources
+- hollow-roads
+- lore
+- surnaturel
+- magie
+- sources
+title: Sources de pouvoir
+section: LORE
 ---
+
 # Sources de pouvoir
+
+## Classification fonctionnelle supérieure
+
+Les sources détaillées ci-dessous sont regroupées selon quatre familles générales :
+
+1. **Éléments** — forces et états du monde matériel.
+2. **Panthéons** — pouvoir accessible par une divinité, un Panthéon ou son Domaine.
+3. **Royaumes** — énergie puisée directement dans un Royaume métaphysique.
+4. **Entités** — énergie ou autorité transitant par une entité particulière.
+
+Une source technique peut relever de plusieurs familles selon la méthode utilisée. Par exemple, une magie de feu peut être purement élémentaire, accordée par un dieu, puisée dans un Royaume ou canalisée depuis une entité.
 
 ## Sources canoniques
 

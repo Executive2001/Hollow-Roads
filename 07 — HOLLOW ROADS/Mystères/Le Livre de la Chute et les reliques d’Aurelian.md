@@ -1,8 +1,14 @@
 ---
 type: mystery
 status: draft
-tags: [hollow-roads, mystere, aurelian]
+tags:
+- hollow-roads
+- mystere
+- aurelian
+title: Le Livre de la Chute et les reliques d’Aurelian
+section: HOLLOW ROADS
 ---
+
 # Le Livre de la Chute et les reliques d’Aurelian
 
 ## Découverte

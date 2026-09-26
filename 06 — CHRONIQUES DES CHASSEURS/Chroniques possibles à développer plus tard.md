@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - idees
+title: Chroniques possibles à développer plus tard
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Chroniques possibles à développer plus tard
@@ -27,3 +29,18 @@ Toute nouvelle Chronique doit :
 - appartenir à la lignée ou à une branche, sauf exception explicitement validée ;
 - apporter une époque, un gameplay ou une vérité réellement nouvelle ;
 - intégrer une présence infernale significative.
+
+<!-- KAELOR-FILLE-VALKAE-2026-09-26:START -->
+## Projet confirmé à placer après LE MARCHEUR
+
+Une future Chronique suivra **Kaelor et sa fille Valkae** à la fin de l'Âge des Dieux.
+
+Éléments déjà fixés :
+- elle se place après [[06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR|LE MARCHEUR]] ;
+- la fille de Kaelor et d'une Valkae naît **au tout début du jeu** ;
+- Kaelor et sa fille sont les deux figures jouables ou centrales prévues ;
+- le récit doit explorer le recul des Panthéons lorsque les religions monothéistes commencent à remplacer leur domination culturelle ;
+- la relation avec la mère Valkae appartient à cette période et n'est pas développée dans LE SANG DES DIEUX ni LE DERNIER HÉROS.
+
+À définir : titre, Maison de la mère, structure du duo jouable, date exacte et place dans la numérotation des Chroniques.
+<!-- KAELOR-FILLE-VALKAE-2026-09-26:END -->

@@ -2,11 +2,14 @@
 type: creative_direction
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - horreur
-  - histoire
+- hollow-roads
+- histoire
+- horreur
+- histoire
+title: Horreur historique — FIN DU SIÈCLE
+section: HISTOIRE DU MONDE
 ---
+
 # Horreur historique — FIN DU SIÈCLE
 
 ## Direction

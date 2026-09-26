@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: ÂGE DES ORDRES
+section: HISTOIRE DU MONDE
 ---
+
 # ÂGE DES ORDRES
 
 ## Période

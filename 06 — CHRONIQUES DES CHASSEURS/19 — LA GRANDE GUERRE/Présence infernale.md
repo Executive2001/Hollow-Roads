@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-grande-guerre
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GRANDE GUERRE
 ---
 
 # Présence infernale

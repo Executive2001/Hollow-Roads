@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Disciplines magiques
+section: BESTIAIRE
 ---
 
 # Disciplines magiques
@@ -82,3 +84,15 @@ Cette fiche est volontairement conservée comme base de travail lorsqu'un détai
 
 > [!important]
 > Ne pas combler une inconnue par une précision chiffrée ou un événement historique inventé. Une inconnue clairement indiquée vaut mieux qu'un faux canon.
+
+<!-- MAGIE-NIVEAUX-2026-09-26:START -->
+## Accès et risque
+
+Une discipline n'accorde pas l'accès à la magie : elle décrit la manière dont un Mage structure une source déjà accessible.
+
+Les effets simples peuvent être sûrs et n'être limités que par leur durée et leur récupération.
+
+Pour les effets intermédiaires ou complexes, l'expérience devient une condition de sécurité. Une mauvaise préparation ou une maîtrise insuffisante peut provoquer un échec violent, une blessure ou la mort.
+
+Un sort peut être instantané ou prendre la forme d'un rituel selon sa structure.
+<!-- MAGIE-NIVEAUX-2026-09-26:END -->

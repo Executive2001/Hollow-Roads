@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-masques-de-cendre
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES MASQUES DE CENDRE
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Il sauve une partie des archives et formalise des protocoles Vesper sur la dési
 ## Épilogue
 
 Préfigure les guerres de l’information des XIXe et XXe siècles.
-

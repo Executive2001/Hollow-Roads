@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-espece: "Lions-garous"
+categorie: Monstres humanoïdes
+espece: Lions-garous
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Lions-garous royaux
+section: BESTIAIRE
 ---
 
 # Lions-garous royaux

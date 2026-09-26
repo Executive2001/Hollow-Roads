@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-grande-guerre
+title: Direction horrifique
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GRANDE GUERRE
 ---
 
 # Direction horrifique

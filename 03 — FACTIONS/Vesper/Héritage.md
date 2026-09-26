@@ -2,11 +2,14 @@
 type: faction_lore
 status: canon
 tags:
-  - hollow-roads
-  - factions
-  - vesper
-  - heritage
+- hollow-roads
+- factions
+- vesper
+- heritage
+title: Héritage
+section: FACTIONS
 ---
+
 # Héritage
 
 ## Matériel

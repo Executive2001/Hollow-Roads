@@ -6,6 +6,8 @@ tags:
 - bestiaire
 - hybrides
 - alpha
+title: Puissance des Alphas hybrides
+section: BESTIAIRE
 ---
 
 # Puissance des Alphas hybrides

@@ -2,10 +2,13 @@
 type: language_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - langues
+- hollow-roads
+- monde
+- langues
+title: Familles linguistiques
+section: MONDE
 ---
+
 # Familles linguistiques
 
 ## Carte de travail

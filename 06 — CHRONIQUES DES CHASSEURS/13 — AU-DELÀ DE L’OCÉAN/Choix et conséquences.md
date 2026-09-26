@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - au-dela-de-l-ocean
+title: Choix et conséquences
+section: CHRONIQUES DES CHASSEURS
+chronicle: AU-DELÀ DE L’OCÉAN
 ---
 
 # Choix et conséquences

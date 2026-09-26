@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-marcheur
+title: Mise en scène
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE MARCHEUR
 ---
 
 # Mise en scène

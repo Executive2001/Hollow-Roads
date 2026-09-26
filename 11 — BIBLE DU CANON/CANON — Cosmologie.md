@@ -1,110 +1,142 @@
 ---
 type: canon
 status: locked
-tags:
-  - hollow-roads
-  - canon
-  - cosmologie
+tags: [hollow-roads, canon, cosmologie]
+title: CANON — Cosmologie
+section: BIBLE DU CANON
 ---
+
 # CANON — Cosmologie
 
 ## Primordiaux
 
-Le Vide est la première entité connue.
-
-Son éveil engendre :
-- Theon, le Lumineux ;
-- Noctis, la Ténèbre.
-
-Les cycles de création de Theon et de destruction de Noctis font émerger Mort.
+Le [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]] est la première entité connue. Son éveil engendre [[Theon]] et [[Noctis]]. Les cycles de création et de destruction font émerger [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]].
 
 ## Royaumes
 
-Theon crée :
-- Royaume céleste ;
-- Royaume démoniaque.
+Theon structure le [[Royaume céleste]] et le [[Royaume démoniaque]]. Leur coexistence rend possible l'univers matériel.
 
-Leur coexistence engendre l'univers matériel.
+Le Royaume céleste est un espace d'ordre, d'institutions, de cités et de domaines. Le Royaume démoniaque possède ses propres reliefs, matières, proto-infernaux puis civilisations infernales.
 
-## Elyrion
+## Elyrion et les Princes
 
-Theon crée Elyrion comme première cité céleste avant l'humanité.
+[[Elyrion]] est la première grande cité céleste.
 
-## Huit Princes originels
+Les huit Princes Archontes originels sont :
+1. [[Aurelian]] — Porteur de Lumière ;
+2. [[Solvaris]] — Loi ;
+3. [[Seraphyna]] — compassion et feu sacré ;
+4. [[Maroviel]] — guerre ordonnée ;
+5. [[Elyndra]] — mémoire ;
+6. [[Oryndel]] — récit et Verbe ;
+7. [[Caladrya]] — seuils ;
+8. [[Judraël]] — jugement.
 
-1. Aurelian — premier Archonte, Porteur de Lumière ;
-2. Solvaris ;
-3. Seraphyna ;
-4. Maroviel ;
-5. Elyndra ;
-6. Oryndel ;
-7. Caladrya ;
-8. Judraël.
+Aurelian est le premier Prince Archonte créé. Il ne reçoit pas une compréhension achevée du libre arbitre dès sa création : cette compréhension se construit progressivement.
 
-Aurelian est le seul créé avec la connaissance consciente du libre arbitre.
+## Marque, Noctis et Chambre de Ténèbre
 
-Il peut enseigner ce concept aux autres Célestes.
+La [[La Marque|Marque]] participe à l'emprisonnement de Noctis et fait d'Aurelian une ancre vivante.
 
-## Noctis et la Marque
+Theon savait qu'une exposition prolongée pouvait endommager Aurelian, mais il en sous-estimait l'ampleur.
 
-Theon et les huit Princes enferment Noctis.
+Noctis :
+- perçoit surtout ce qu'Aurelian perçoit lorsque la Marque est active ;
+- ressent fortement ses émotions ;
+- ne lit pas toutes ses pensées ;
+- ne connaît pas l'avenir ;
+- peut mentir ou se taire volontairement.
 
-Aurelian porte la Marque.
+[[La Chambre de Ténèbre]] est une construction psychique d'Aurelian reliée à la prison réelle de Noctis.
 
-Noctis devient une présence psychique dans son esprit.
+## Révolte et Premier Refus
 
-## Révolte
+Aurelian fait comprendre à d'autres Célestes qu'un ordre peut être refusé.
 
-Aurelian enseigne le libre arbitre.
+[[Ilyraen]] accomplit le Premier Refus conscient lorsqu'il refuse d'inscrire une version officielle qu'il sait fausse.
 
-Plusieurs Célestes le suivent.
+[[Vaelor]], Ilyraen, [[Therael]] et [[Cyrane]] suivent Aurelian et survivent tous les quatre.
 
-Ils sont bannis et deviennent progressivement les premiers Célestes infernaux.
+## Exil
 
-## Nelyrion et Kharoth
+Les Bannis deviennent les [[Célestes infernaux]].
 
-Aurelian construit Nelyrion comme copie déformée d'Elyrion.
+Aurelian fonde [[Nelyrion]], une cité de style fondamentalement céleste construite avec des matériaux adaptés au Royaume démoniaque.
 
-Melekhar apparaît comme premier Infernal conscient et fait émerger Kharoth selon une architecture native du Royaume démoniaque.
+Les quatre compagnons administrent ensuite [[Vhariel]], [[Mnemoriel]], [[Thaelune]] et [[Cyrathis]].
 
-## Humanité
+## Melekhar
 
-L'humanité apparaît par évolution.
+[[Melekhar]] est le Premier Infernal conscient et l'autorité native majeure du Royaume démoniaque.
 
-Theon choisit Aren et Naëra comme Premiers Éveillés ; ils ne sont pas les deux premiers Homo sapiens biologiques.
+Sa puissance globale est comparable à celle d'Aurelian **affaibli par la Chute**. Aurelian intact lui est supérieur.
 
-Aurelian les pousse à questionner l'interdit du Discernement.
+[[Kharoth]] est sa cité, totalement étrangère à l'architecture céleste.
 
-Theon les bannit.
+## Âme humaine persistante
 
-## Naissance des monstres terrestres
+Homo sapiens apparaît par évolution.
 
-Le passage d'Aurelian à travers les protections terrestres provoque accidentellement :
-- Eshmara, première matrice monstrueuse humanoïde ;
-- Urveth, premier monstre non humanoïde stable.
+Les humains antérieurs à l'Éveil possèdent conscience et spiritualité, mais leur identité métaphysique se résorbe dans le cycle naturel après la mort.
 
-Aren et Eshmara produisent plusieurs premières lignées Alpha humanoïdes.
+Theon stabilise pour la première fois une âme individuelle persistante chez [[Aren — Premier Éveillé|Aren]] et [[Naëra — Première Éveillée|Naëra]].
 
-## Âmes
+Cette propriété se diffuse ensuite progressivement à l'humanité.
 
-Theon formalise la Pesée des Choix.
+## Pesée
 
-Il crée des cités célestes pour les âmes.
+La [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] examine notamment :
+- intention ;
+- connaissance ;
+- liberté réelle ;
+- conséquences ;
+- répétition ;
+- capacité à reconnaître ses propres actes.
 
-Aurelian protège certaines âmes dans Nelyrion.
+Une âme peut évoluer après la mort.
+
+[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] ne décide jamais de la destination morale : elle rend la séparation corps/âme irréversible.
+
+## Eshmara et Urveth
+
+Le passage forcé d'Aurelian près des protections d'Ilmar provoque accidentellement :
+- [[Eshmara]], matrice humanoïde surnaturelle ;
+- [[Urveth — La Première Bête|Urveth]], Alpha de la grande branche non humanoïde.
+
+Eshmara est biologiquement immortelle face au vieillissement, possède la matrice complète des capacités humanoïdes issues d'elle sans leurs faiblesses structurelles, et peut modeler son apparence.
+
+## Panthéons païens
+
+Les [[01 — BESTIAIRE/05 — DIEUX PAÏENS/DIEUX PAÏENS|Dieux païens]] possèdent des domaines autonomes à l'intérieur des Royaumes céleste ou démoniaque.
+
+Un dieu païen majeur reste individuellement moins puissant qu'un Archonte, mais son propre domaine augmente fortement son influence.
+
+Les âmes peuvent rejoindre volontairement certains domaines après la Pesée.
+
+## Valkaes et Kairnides
+
+Les [[Valkaes]] dérivent d'Eshmara et des dieux masculins du [[Panthéon Aelyrien]].
+
+Les [[Kairnides]] dérivent d'Eshmara et des dieux masculins du [[Panthéon Varkhane]].
+
+Chaque lignée hérite d'une signature et de pouvoirs liés au dieu père. Plus le dieu est puissant, plus le potentiel de sa descendance est élevé.
+
+Valkaes et Kairnides partagent une croissance postnatale anormalement rapide : **maturité biologique adulte en environ quatre jours**. Cette maturation concerne le corps et l'architecture neurologique, pas l'expérience acquise.
 
 ## Sairn
 
-Aurelian transfère la Marque à Sairn.
+Aurelian transfère volontairement la Marque à [[Sairn]] à travers un consentement manipulé et incomplet.
 
 Sairn devient l'Archidémon de la Marque.
 
-Aurelian retrouve une morphologie archontique plus stable mais conserve une lumière rouge.
+Le transfert rend à Aurelian une partie de sa stabilité céleste mais l'oblige à reconnaître que toutes ses fautes ne provenaient pas de Noctis.
 
-## Sceau et Ancrage
+## Ancrage et Sceau
 
-En réaction, Theon :
-- enferme personnellement Aurelian dans le Royaume démoniaque ;
-- crée la Loi de l'Ancrage.
+Après Sairn :
+- les Célestes et Infernaux doivent utiliser un ancrage, hôte ou incarnation compatible pour demeurer durablement dans le monde matériel ;
+- Aurelian subit en plus un [[Sceau d’Aurelian|sceau personnel]].
 
-Célestes et Infernaux doivent désormais utiliser un hôte ou un ancrage pour rester durablement sur Terre.
+Le sceau combine le refus des anciens seuils célestes et une incompatibilité spécifique entre la signature d'Aurelian et la Terre.
+
+Voir aussi [[CANON — Chute d’Aurelian et héritages]].

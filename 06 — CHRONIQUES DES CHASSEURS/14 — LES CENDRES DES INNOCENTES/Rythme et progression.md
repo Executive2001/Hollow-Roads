@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-des-innocentes
+title: Rythme et progression
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DES INNOCENTES
 ---
 
 # Rythme et progression

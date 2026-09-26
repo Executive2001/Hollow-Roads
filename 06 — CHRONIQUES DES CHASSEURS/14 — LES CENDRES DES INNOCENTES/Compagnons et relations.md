@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-des-innocentes
+title: Compagnons et relations
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DES INNOCENTES
 ---
 
 # Compagnons et relations

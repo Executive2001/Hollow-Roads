@@ -1,30 +1,90 @@
 ---
 type: chronicle_pacing
-status: draft
+status: canon
 tags:
+- canon-finalise
 - hollow-roads
 - chroniques
 - l-age-des-monstres
+- rythme
+title: Rythme et progression
+section: CHRONIQUES DES CHASSEURS
+chronicle: L’ÂGE DES MONSTRES
 ---
 
 # Rythme et progression
 
-## Progression narrative
+## Cible de durée
 
-- **Segment 1 :** Aren survit à une saison où plusieurs prédateurs convergent vers les mêmes points d’eau. Il apprend que chaque créature doit être comprise selon son alimentation et son comportement.
-- **Segment 2 :** Un village voisin prospère grâce à un « esprit du feu » qui est en réalité un Infernal mineur. La corruption se voit d’abord dans les décisions humaines avant de produire des manifestations physiques.
-- **Segment 3 :** Les survivants cherchent la protection du Panthéon Arqashi. Les dieux exigent des obligations différentes : sanctuaires, serments, entretien des canaux, mémoire des morts et interdits territoriaux.
-- **Segment 4 :** Les premières connaissances structurantes sont transmises : irrigation, stockage, mesure, observation du ciel, écriture embryonnaire et techniques rituelles. Elles accélèrent des inventions humaines déjà en cours au lieu de les créer ex nihilo.
-- **Segment 5 :** Aren reçoit les principes de la magie apprenable. Il comprend qu’un humain ordinaire peut reproduire certains effets par discipline, notation et coût, sans sang spécial.
+- **Histoire principale :** environ 17 à 18 heures.
+- **Partie très complète :** environ 23 à 25 heures.
 
-## Courbe de connaissance
+## Répartition proposée
 
-Le protagoniste doit d'abord identifier **le problème**, puis **la nature du surnaturel**, puis **l'intérêt des factions**, avant de comprendre la dimension infernale complète.
+### Acte I — 4 h
 
-## Progression de puissance
+Survival horror pur structuré autour de sept missions principales, de Tirak à la destruction du Long-Affamé.
 
-L'augmentation de puissance reste secondaire à :
-- l'accès à de meilleures informations ;
-- des alliés ;
-- des outils adaptés ;
-- l'expérience du joueur.
+Très peu de réponses.
+
+Pas de magie.
+
+### Acte II — 3 h 30
+
+Horreur sociale à Narakh : faux dieu, sacrifices, possession, Cambions et première mention de Melekhar.
+
+Toujours pas de magie.
+
+### Acte III — 3 h
+
+Expansion du monde surnaturel : Sanctuaire des Hautes-Pierres, Ashkar, Teshra, Zarik, Saraq, Kadar, Eresh, Sahel et Crochet-de-Rive.
+
+Toujours pas de magie utilisable par Narek. L’Acte se termine au moment précis où l’apprentissage pratique va commencer.
+
+### Acte IV — 3 h
+
+Découverte expérimentale de la magie humaine.
+
+Progression :
+- premier sort ;
+- découverte de la rareté naturelle ;
+- six effets simples ;
+- premier accident ;
+- reconnaissance de Narakh ;
+- échec face à Azrak/Vezrakh ;
+- pacte politique avec le Panthéon ;
+- début d'Ashkarim.
+
+La magie panthéonique elle-même reste réservée à l'Acte V.
+
+### Acte V — 3 h 30 à 4 h
+
+Synthèse de toutes les mécaniques :
+- enseignement panthéonique ;
+- sauvetage d’Orvek ;
+- rupture de Sarya avec Vezrakh ;
+- analyse des serments ;
+- assaut du foyer ;
+- boss Azrak ;
+- neutralisation des traces des sacrifices ;
+- boss final Kharan / Vezrakh ;
+- retour à Ashkarim ;
+- naissance des premières institutions et de la première archive.
+
+Le dernier tiers doit alterner tension de guerre, décisions morales et sensation de construction historique plutôt qu’un simple enchaînement de boss.
+
+## Courbe émotionnelle
+
+1. peur ;
+2. soulagement ;
+3. malaise ;
+4. doute ;
+5. découverte ;
+6. première maîtrise ;
+7. responsabilité.
+
+## Règle
+
+La magie doit arriver assez tard pour que le joueur ait réellement ressenti pendant plusieurs heures la fragilité humaine.
+
+Elle doit constituer un changement de possibilités et non une simple augmentation de puissance.

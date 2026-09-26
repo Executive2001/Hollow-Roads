@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-premiere-alliance
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA PREMIÈRE ALLIANCE
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ La Première Alliance se forme pour survivre politiquement et surnaturellement ;
 ## Épilogue
 
 Les archives de Narel seront réinterprétées des siècles plus tard par les premiers Chasseurs.
-

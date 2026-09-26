@@ -2,10 +2,13 @@
 type: event_index
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - evenements
+- hollow-roads
+- histoire
+- evenements
+title: Événements majeurs — RÉVOLUTION INDUSTRIELLE
+section: HISTOIRE DU MONDE
 ---
+
 # Événements majeurs — RÉVOLUTION INDUSTRIELLE
 
 ## Liste

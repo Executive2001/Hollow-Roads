@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - avesh
-  - antiquite
+- hollow-roads
+- histoire
+- avesh
+- antiquite
+title: Confédération des Juges aveshiques
+section: HISTOIRE DU MONDE
 ---
+
 # Confédération des Juges aveshiques
 
 ## Période de travail

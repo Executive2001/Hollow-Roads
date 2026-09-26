@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: Theon est l’ennemi final
+section: LORE
 ---
+
 # Theon est l’ennemi final
 
 ## Vérité

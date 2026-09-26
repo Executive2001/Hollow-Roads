@@ -2,10 +2,13 @@
 type: event_index
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - evenements
+- hollow-roads
+- histoire
+- evenements
+title: Événements majeurs — CHASSES AUX MAGES
+section: HISTOIRE DU MONDE
 ---
+
 # Événements majeurs — CHASSES AUX MAGES
 
 ## Liste

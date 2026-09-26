@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_celeste
+- hollow-roads
+- factions
+- organisation_celeste
+title: Archives d’Elyndra
+section: FACTIONS
 ---
+
 # Archives d’Elyndra
 
 ## Fiche rapide

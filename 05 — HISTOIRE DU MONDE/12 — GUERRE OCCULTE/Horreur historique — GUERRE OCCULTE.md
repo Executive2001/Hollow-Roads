@@ -2,11 +2,14 @@
 type: creative_direction
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - horreur
-  - histoire
+- hollow-roads
+- histoire
+- horreur
+- histoire
+title: Horreur historique — GUERRE OCCULTE
+section: HISTOIRE DU MONDE
 ---
+
 # Horreur historique — GUERRE OCCULTE
 
 ## Direction

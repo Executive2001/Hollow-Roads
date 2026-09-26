@@ -1,7 +1,16 @@
 ---
 type: chronicle_system
 status: canon
+title: Transformation d'Aurelian
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- systeme
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Transformation d'Aurelian
 
 ## Stade 0 — Création

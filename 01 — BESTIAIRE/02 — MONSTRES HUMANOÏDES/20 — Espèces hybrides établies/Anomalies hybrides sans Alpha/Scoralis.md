@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Girtablilu
 origine_2: Sirène
+title: Scoralis
+section: BESTIAIRE
 ---
 
 # Scoralis

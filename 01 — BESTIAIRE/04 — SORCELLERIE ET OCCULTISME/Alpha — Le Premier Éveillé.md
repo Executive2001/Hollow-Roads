@@ -7,8 +7,10 @@ direction_horrifique: true
 couche_realiste: true
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — Le Premier Éveillé
+section: BESTIAIRE
 ---
 
 # Alpha — Le Premier Éveillé

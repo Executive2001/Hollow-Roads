@@ -1,13 +1,15 @@
 ---
 type: faction
 status: draft
-founded:
-dissolved:
-leader:
-headquarters:
+founded: null
+dissolved: null
+leader: null
+headquarters: null
 tags:
-  - hollow-roads
-  - faction
+- hollow-roads
+- faction
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

@@ -3,11 +3,14 @@ type: lore_reference
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - lore
-  - religions
-  - schismes
+- hollow-roads
+- lore
+- religions
+- schismes
+title: Schismes et courants institutionnels
+section: LORE
 ---
+
 # Schismes et courants institutionnels
 
 ## Principe

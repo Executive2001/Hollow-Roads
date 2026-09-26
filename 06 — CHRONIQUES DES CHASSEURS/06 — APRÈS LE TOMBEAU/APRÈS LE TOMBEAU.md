@@ -7,6 +7,9 @@ tags:
 - apres-le-tombeau
 periode: 33–41 EC
 protagoniste: Cassian Varel
+title: APRÈS LE TOMBEAU
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
 # APRÈS LE TOMBEAU

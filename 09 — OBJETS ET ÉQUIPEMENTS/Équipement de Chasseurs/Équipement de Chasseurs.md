@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Équipement de Chasseurs
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # Équipement de Chasseurs

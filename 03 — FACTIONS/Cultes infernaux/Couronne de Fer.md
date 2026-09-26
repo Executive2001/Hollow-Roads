@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - culte_infernal
+- hollow-roads
+- factions
+- culte_infernal
+title: Couronne de Fer
+section: FACTIONS
 ---
+
 # Couronne de Fer
 
 ## Fiche rapide

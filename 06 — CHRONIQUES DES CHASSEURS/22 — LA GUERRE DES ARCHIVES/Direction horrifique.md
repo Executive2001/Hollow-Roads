@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-guerre-des-archives
+title: Direction horrifique
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE DES ARCHIVES
 ---
 
 # Direction horrifique

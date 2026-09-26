@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - peste
-  - medecine
+- hollow-roads
+- histoire
+- peste
+- medecine
+title: La pandémie est biologique
+section: HISTOIRE DU MONDE
 ---
+
 # La pandémie est biologique
 
 ## Règle canonique

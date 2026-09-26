@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-heros
+title: Quêtes
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER HÉROS
 ---
 
 # Quêtes

@@ -1,20 +1,120 @@
 {
-	"nodes":[
-		{"id":"n0","type":"file","file":"05 — HISTOIRE DU MONDE/00 — Chronologie générale.md","x":0,"y":0,"width":500,"height":300},
-		{"id":"n1","type":"file","file":"06 — CHRONIQUES DES CHASSEURS/01 — LA PREMIÈRE ALLIANCE/LA PREMIÈRE ALLIANCE.md","x":600,"y":-500,"width":420,"height":260},
-		{"id":"n2","type":"file","file":"06 — CHRONIQUES DES CHASSEURS/02 — LE MARCHEUR/LE MARCHEUR.md","x":600,"y":-150,"width":420,"height":260},
-		{"id":"n3","type":"file","file":"06 — CHRONIQUES DES CHASSEURS/03 — LE FAUX DIEU/LE FAUX DIEU.md","x":600,"y":200,"width":420,"height":260},
-		{"id":"n4","type":"file","file":"06 — CHRONIQUES DES CHASSEURS/04 — LA GUERRE DES ORDRES/LA GUERRE DES ORDRES.md","x":600,"y":550,"width":420,"height":260},
-		{"id":"n5","type":"file","file":"07 — HOLLOW ROADS/00 — HOLLOW ROADS — MASTER.md","x":1200,"y":200,"width":450,"height":280}
-	],
-	"edges":[
-		{"id":"e0","fromNode":"n0","toNode":"n1","fromSide":"top","toSide":"bottom"},
-		{"id":"e1","fromNode":"n0","toNode":"n2","fromSide":"right","toSide":"left"},
-		{"id":"e2","fromNode":"n0","toNode":"n3","fromSide":"right","toSide":"left"},
-		{"id":"e3","fromNode":"n0","toNode":"n4","fromSide":"bottom","toSide":"top"},
-		{"id":"e4","fromNode":"n1","toNode":"n5","label":"héritage","fromSide":"bottom","toSide":"top"},
-		{"id":"e5","fromNode":"n2","toNode":"n5","label":"héritage","fromSide":"right","toSide":"left"},
-		{"id":"e6","fromNode":"n3","toNode":"n5","label":"héritage","fromSide":"right","toSide":"left"},
-		{"id":"e7","fromNode":"n4","toNode":"n5","label":"héritage","fromSide":"right","toSide":"left"}
-	]
+  "nodes": [
+    {
+      "id": "n0",
+      "type": "file",
+      "file": "05 — HISTOIRE DU MONDE/Chronologie générale.md",
+      "x": 0,
+      "y": 0,
+      "width": 500,
+      "height": 300
+    },
+    {
+      "id": "n1",
+      "type": "file",
+      "file": "06 — CHRONIQUES DES CHASSEURS/01 — LA PREMIÈRE ALLIANCE/LA PREMIÈRE ALLIANCE.md",
+      "x": 600,
+      "y": -500,
+      "width": 420,
+      "height": 260
+    },
+    {
+      "id": "n2",
+      "type": "file",
+      "file": "06 — CHRONIQUES DES CHASSEURS/02 — LE MARCHEUR/LE MARCHEUR.md",
+      "x": 600,
+      "y": -150,
+      "width": 420,
+      "height": 260
+    },
+    {
+      "id": "n3",
+      "type": "file",
+      "file": "06 — CHRONIQUES DES CHASSEURS/03 — LE FAUX DIEU/LE FAUX DIEU.md",
+      "x": 600,
+      "y": 200,
+      "width": 420,
+      "height": 260
+    },
+    {
+      "id": "n4",
+      "type": "file",
+      "file": "06 — CHRONIQUES DES CHASSEURS/04 — LA GUERRE DES ORDRES/LA GUERRE DES ORDRES.md",
+      "x": 600,
+      "y": 550,
+      "width": 420,
+      "height": 260
+    },
+    {
+      "id": "n5",
+      "type": "file",
+      "file": "07 — HOLLOW ROADS/HOLLOW ROADS — MASTER.md",
+      "x": 1200,
+      "y": 200,
+      "width": 450,
+      "height": 280
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "n0",
+      "toNode": "n1",
+      "fromSide": "top",
+      "toSide": "bottom"
+    },
+    {
+      "id": "e1",
+      "fromNode": "n0",
+      "toNode": "n2",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n0",
+      "toNode": "n3",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n0",
+      "toNode": "n4",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n1",
+      "toNode": "n5",
+      "label": "héritage",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n2",
+      "toNode": "n5",
+      "label": "héritage",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e6",
+      "fromNode": "n3",
+      "toNode": "n5",
+      "label": "héritage",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e7",
+      "fromNode": "n4",
+      "toNode": "n5",
+      "label": "héritage",
+      "fromSide": "right",
+      "toSide": "left"
+    }
+  ]
 }

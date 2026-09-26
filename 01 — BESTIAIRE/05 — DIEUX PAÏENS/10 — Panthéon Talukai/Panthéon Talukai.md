@@ -5,11 +5,13 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Dieux païens"
-alpha: "[[Alpha — Tangaro]]"
+categorie: Dieux païens
+alpha: '[[Alpha — Tangaro]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Panthéon Talukai
+section: BESTIAIRE
 ---
 
 # Panthéon Talukai

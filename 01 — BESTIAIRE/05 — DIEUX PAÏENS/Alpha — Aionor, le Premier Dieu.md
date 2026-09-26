@@ -7,8 +7,10 @@ direction_horrifique: true
 couche_realiste: true
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — Aionor, le Premier Dieu
+section: BESTIAIRE
 ---
 
 # Alpha — Aionor, le Premier Dieu

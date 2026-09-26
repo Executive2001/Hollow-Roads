@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - meute_garoue
+- hollow-roads
+- factions
+- meute_garoue
+title: Écailles de Qaret
+section: FACTIONS
 ---
+
 # Écailles de Qaret
 
 ## Fiche rapide

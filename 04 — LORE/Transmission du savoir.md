@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - savoir
-  - archives
+- hollow-roads
+- lore
+- savoir
+- archives
+title: Transmission du savoir
+section: LORE
 ---
+
 # Transmission du savoir
 
 ## Avant l'imprimerie

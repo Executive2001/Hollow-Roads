@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-rois-sans-ciel
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES ROIS SANS CIEL
 ---
 
 # Présence infernale

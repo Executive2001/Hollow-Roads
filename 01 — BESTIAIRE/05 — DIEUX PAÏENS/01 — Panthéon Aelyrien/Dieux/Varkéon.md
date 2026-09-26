@@ -1,15 +1,21 @@
 ---
 type: dieu_paien
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+revision_bestiaire: '2026-09-25'
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+- dieux-paiens
+- aelyriens
+- valkaes
+- pantheon-aelyrien
+title: Varkéon
+section: BESTIAIRE
 ---
 
 # Varkéon
@@ -18,7 +24,7 @@ tags:
 
 **Guerre, courage et victoire**
 
-Varkéon incarne et influence ce domaine sans le posséder de manière absolue. Son autorité reste celle d'une divinité secondaire, très inférieure à celle d'un Primordial.
+Varkéon incarne et influence ce domaine sans le posséder de manière absolue. Il reste une divinité païenne majeure : dans des conditions neutres, il demeure individuellement moins puissant qu'un [[Archonte]] et très inférieur à un Primordial.
 
 
 ## Statut dans le panthéon
@@ -51,6 +57,20 @@ Les rites insistent sur les aspects sociaux du domaine plutôt que sur une simpl
 ## Relations avec les mortels
 
 Varkéon peut répondre par rêves, présages, avatars ou bénédictions. Les interventions directes sont rares afin d'éviter les conflits ouverts entre panthéons.
+
+## Descendance avec Eshmara
+
+Avec [[Eshmara]], Varkéon a pour fille fondatrice [[Kalyra]], ancêtre de la Maison Valkae [[Varkéides]].
+
+La lignée hérite principalement de : **guerre, courage et puissance martiale**.
+
+Cette filiation est canonique :
+- Eshmara fournit la matrice eshmarienne et la stabilité corporelle ;
+- Varkéon fournit la signature divine et une partie de son domaine ;
+- plus la puissance du dieu fondateur est élevée, plus le plafond métaphysique moyen de sa lignée est important ;
+- les descendantes restent libres de refuser le dieu ancestral.
+
+Les unions de Varkéon avec des mortelles ordinaires peuvent produire des demi-dieux, mais **seule la matrice d'Eshmara fonde la lignée Valkae correspondante**.
 
 ## Demi-dieux
 
@@ -103,3 +123,13 @@ Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et r
 ### Rencontre
 
 Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+
+<!-- SANG-DES-DIEUX-ROLE-2026-09-26:START -->
+## Rôle dans LE SANG DES DIEUX
+
+Varkéon éprouve Kaelor sur le courage pendant la guerre khemarie.
+
+Son épreuve retenue impose à Kaelor de tenir une position le temps d'évacuer civils, blessés et réserves, puis d'ordonner une retraite au lieu de mourir pour une position perdue.
+
+La leçon : le courage ne se confond pas avec le refus de reculer.
+<!-- SANG-DES-DIEUX-ROLE-2026-09-26:END -->

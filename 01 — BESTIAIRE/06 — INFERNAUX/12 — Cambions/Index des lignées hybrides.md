@@ -5,17 +5,19 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Infernaux"
+categorie: Infernaux
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Index des Cambions
+section: BESTIAIRE
 ---
 
 # Index des Cambions
 
 ## Définition
 
-Les Cambions sont les descendants d'une union entre un Infernal et un humain.
+Les Cambions sont des descendants hybrides d'une lignée humaine et d'une signature infernale. Une conception peut être directe ou passer par un humain possédé de manière stable, qui reste le parent biologique tandis que l'Infernal fournit l'ascendance métaphysique.
 
 ## Classification par ascendance
 
@@ -75,3 +77,12 @@ Cette fiche est volontairement conservée comme base de travail lorsqu'un détai
 
 > [!important]
 > Ne pas combler une inconnue par une précision chiffrée ou un événement historique inventé. Une inconnue clairement indiquée vaut mieux qu'un faux canon.
+
+## Première lignée historique documentée dans les Chroniques
+
+La descendance de Kharan et de la signature de Vezrakh à [[02 — MONDE/Villages/Narakh|Narakh]] constitue un cas fondateur de [[Cambion de Possesseur]].
+
+Individus connus :
+- [[Azrak]] ;
+- [[Sarya]] ;
+- [[Orvek]].

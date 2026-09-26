@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - indices
+title: Système d’indices et vérité historique
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Système d’indices et vérité historique
@@ -23,9 +25,9 @@ Ce que les archives ultérieures révéleront.
 ## Exemple
 
 Dans L’ÂGE DES MONSTRES :
-- fait : un homme parle avec une voix inconnue et exige des sacrifices ;
-- interprétation : esprit protecteur ;
-- vérité ultérieure : Infernal mineur.
+- fait : Kharan ne vieillit pas, accomplit des phénomènes surnaturels et ses yeux deviennent noirs lorsqu’une autre puissance agit à travers lui ;
+- interprétation d’époque : chef choisi ou devenu divin ;
+- vérité : Kharan est l’hôte possédé de Vezrakh, un Infernal ayant stabilisé son ancrage par un pacte initial.
 
 ## Transmission
 

@@ -1,7 +1,16 @@
 ---
 type: chronicle_investigation
 status: canon
+title: Enquêtes et indices
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- enquete
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Enquêtes et indices
 
 ## Aucun système d'enquête

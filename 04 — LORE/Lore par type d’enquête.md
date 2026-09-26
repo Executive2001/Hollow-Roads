@@ -2,11 +2,14 @@
 type: reference
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - enquete
-  - navigation
+- hollow-roads
+- lore
+- enquete
+- navigation
+title: Lore par type d’enquête
+section: LORE
 ---
+
 # Lore par type d’enquête
 
 ## Hantise ou mort

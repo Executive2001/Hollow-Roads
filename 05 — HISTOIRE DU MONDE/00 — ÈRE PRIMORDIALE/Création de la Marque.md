@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - marque
-  - aurelian
+- hollow-roads
+- histoire
+- marque
+- aurelian
+title: Création de la Marque
+section: HISTOIRE DU MONDE
 ---
+
 # Création de la Marque
 
 ## Nature
@@ -29,7 +32,7 @@ Theon conçoit donc un verrou capable de :
 - résister ;
 - s'adapter.
 
-Aurelian est le seul Céleste à disposer du niveau de libre arbitre requis.
+Aurelian est choisi en raison de son rang, de sa puissance, de sa stabilité, de sa fonction protectrice et de sa capacité d'adaptation. Sa compréhension consciente du libre arbitre n'est pas encore achevée au moment de la création de la Marque.
 
 ## Effet sur Aurelian
 

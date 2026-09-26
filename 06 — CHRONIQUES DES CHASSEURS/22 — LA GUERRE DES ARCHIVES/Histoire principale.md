@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-guerre-des-archives
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE DES ARCHIVES
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Mara établit qu’une partie des archives de Cassian est authentique et que le 
 ## Épilogue
 
 Prépare directement les soupçons cosmologiques du Dernier Sceau.
-

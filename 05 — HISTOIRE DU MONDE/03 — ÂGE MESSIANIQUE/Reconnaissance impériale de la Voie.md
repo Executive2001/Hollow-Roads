@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - eliam
-  - empire
+- hollow-roads
+- histoire
+- eliam
+- empire
+title: Reconnaissance impériale de la Voie
+section: HISTOIRE DU MONDE
 ---
+
 # Reconnaissance impériale de la Voie
 
 ## Période

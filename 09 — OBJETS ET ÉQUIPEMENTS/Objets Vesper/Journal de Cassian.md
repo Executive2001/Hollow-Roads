@@ -2,9 +2,12 @@
 type: object
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Journal de Cassian
+section: OBJETS ET ÉQUIPEMENTS
 ---
+
 # Journal de Cassian
 
 ## Auteur

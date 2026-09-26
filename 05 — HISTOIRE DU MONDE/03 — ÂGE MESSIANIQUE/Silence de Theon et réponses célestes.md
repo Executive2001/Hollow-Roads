@@ -3,11 +3,14 @@ type: era_detail
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - theon
-  - celestes
+- hollow-roads
+- histoire
+- theon
+- celestes
+title: Silence de Theon et réponses célestes
+section: HISTOIRE DU MONDE
 ---
+
 # Silence de Theon et réponses célestes
 
 ## Le problème secret

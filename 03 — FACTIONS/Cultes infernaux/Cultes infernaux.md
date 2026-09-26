@@ -2,10 +2,13 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - cultes-infernaux
+- hollow-roads
+- factions
+- cultes-infernaux
+title: Cultes infernaux
+section: FACTIONS
 ---
+
 # Cultes infernaux
 
 ## Résumé

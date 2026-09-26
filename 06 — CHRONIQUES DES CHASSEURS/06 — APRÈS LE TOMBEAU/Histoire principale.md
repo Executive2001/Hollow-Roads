@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Il choisit comment disperser ses archives afin qu’aucune institution ne puisse
 ## Épilogue
 
 Fournit une partie de la preuve que l’absence de Theon n’est pas récente.
-

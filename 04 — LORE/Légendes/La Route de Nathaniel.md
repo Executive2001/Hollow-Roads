@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: La Route de Nathaniel
+section: LORE
 ---
+
 # La Route de Nathaniel
 
 ## Région

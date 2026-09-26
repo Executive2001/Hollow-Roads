@@ -5,11 +5,13 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Dieux païens"
-alpha: "[[Alpha — Vargan]]"
+categorie: Dieux païens
+alpha: '[[Alpha — Vargan]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Panthéon Skeldren
+section: BESTIAIRE
 ---
 
 # Panthéon Skeldren

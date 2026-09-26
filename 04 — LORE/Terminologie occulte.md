@@ -2,10 +2,13 @@
 type: reference
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - terminologie
+- hollow-roads
+- lore
+- terminologie
+title: Terminologie occulte
+section: LORE
 ---
+
 # Terminologie occulte
 
 ## Objectif

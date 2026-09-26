@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - infernaux
+- hollow-roads
+- personnage
+- infernaux
+title: Varkhaz
+section: PERSONNAGES
 ---
 
 # Varkhaz

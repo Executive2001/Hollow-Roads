@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - ysabeau
-  - vesper
+- hollow-roads
+- histoire
+- ysabeau
+- vesper
+title: Ysabeau et la médecine de crise
+section: HISTOIRE DU MONDE
 ---
+
 # Ysabeau et la médecine de crise
 
 ## Évolution de la chasse

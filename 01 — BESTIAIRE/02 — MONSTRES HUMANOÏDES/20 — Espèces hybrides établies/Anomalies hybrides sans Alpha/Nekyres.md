@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Kitsune
 origine_2: Goule consciente
+title: Nekyres
+section: BESTIAIRE
 ---
 
 # Nekyres

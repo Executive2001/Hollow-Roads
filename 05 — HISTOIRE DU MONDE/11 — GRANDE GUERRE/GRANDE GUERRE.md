@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: GRANDE GUERRE
+section: HISTOIRE DU MONDE
 ---
+
 # GRANDE GUERRE
 
 ## Période

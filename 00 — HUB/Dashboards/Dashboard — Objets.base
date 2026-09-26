@@ -1,0 +1,16 @@
+filters:
+  and:
+    - 'file.inFolder("09 — OBJETS ET ÉQUIPEMENTS")'
+views:
+  - type: table
+    name: Objets
+    order:
+      - title
+      - type
+      - status
+      - file.path
+    sort:
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC

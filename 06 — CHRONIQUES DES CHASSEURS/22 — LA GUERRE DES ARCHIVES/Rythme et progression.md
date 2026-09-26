@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-guerre-des-archives
+title: Rythme et progression
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE DES ARCHIVES
 ---
 
 # Rythme et progression

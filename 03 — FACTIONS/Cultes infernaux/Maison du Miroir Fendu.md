@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - culte_infernal
+- hollow-roads
+- factions
+- culte_infernal
+title: Maison du Miroir Fendu
+section: FACTIONS
 ---
+
 # Maison du Miroir Fendu
 
 ## Fiche rapide

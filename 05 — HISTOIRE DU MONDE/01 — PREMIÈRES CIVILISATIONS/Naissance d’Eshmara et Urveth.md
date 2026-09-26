@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - monstres
+- hollow-roads
+- histoire
+- monstres
+title: Naissance d'Eshmara et Urveth
+section: HISTOIRE DU MONDE
 ---
+
 # Naissance d'Eshmara et Urveth
 
 ## Cause

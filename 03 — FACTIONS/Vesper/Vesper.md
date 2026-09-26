@@ -2,10 +2,13 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - factions
-  - vesper
+- hollow-roads
+- factions
+- vesper
+title: Vesper
+section: FACTIONS
 ---
+
 # Vesper
 
 ## Résumé

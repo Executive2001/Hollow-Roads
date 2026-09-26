@@ -2,11 +2,14 @@
 type: continent
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - continent
-  - edria
+- hollow-roads
+- monde
+- continent
+- edria
+title: Edria
+section: MONDE
 ---
+
 # Edria
 
 ## Présentation

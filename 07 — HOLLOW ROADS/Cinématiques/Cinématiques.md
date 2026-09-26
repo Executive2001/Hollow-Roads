@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - projet-principal
+- hollow-roads
+- projet-principal
+title: Cinématiques
+section: HOLLOW ROADS
 ---
 
 # Cinématiques

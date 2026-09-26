@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - avesh
-  - alliance
+- hollow-roads
+- histoire
+- avesh
+- alliance
+title: Alliance aveshite — événement fondateur
+section: HISTOIRE DU MONDE
 ---
+
 # Alliance aveshite — événement fondateur
 
 ## Nature

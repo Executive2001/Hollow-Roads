@@ -2,11 +2,14 @@
 type: religion
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - avesh
+- hollow-roads
+- lore
+- religion
+- avesh
+title: Alliance aveshite
+section: LORE
 ---
+
 # Alliance aveshite
 
 ## Origine historique

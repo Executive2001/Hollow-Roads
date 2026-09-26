@@ -2,12 +2,15 @@
 type: mythologie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - mythologie
-  - mort
-  - vide
+- hollow-roads
+- lore
+- mythologie
+- mort
+- vide
+title: Mythes de Mort et du Vide
+section: LORE
 ---
+
 # Mythes de Mort et du Vide
 
 ## Confusion fréquente

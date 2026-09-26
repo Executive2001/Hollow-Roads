@@ -3,11 +3,14 @@ type: faction_rule
 status: canon
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - factions
-  - organisation
-  - ressources
+- hollow-roads
+- factions
+- organisation
+- ressources
+title: Échelle organisationnelle et ressources
+section: FACTIONS
 ---
+
 # Échelle organisationnelle et ressources
 
 ## Fonction

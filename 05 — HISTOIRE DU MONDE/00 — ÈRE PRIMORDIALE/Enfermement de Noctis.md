@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - noctis
-  - marque
+- hollow-roads
+- histoire
+- noctis
+- marque
+title: Enfermement de Noctis
+section: HISTOIRE DU MONDE
 ---
+
 # Enfermement de Noctis
 
 ## Coalition

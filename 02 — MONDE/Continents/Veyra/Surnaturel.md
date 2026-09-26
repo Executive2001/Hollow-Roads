@@ -2,11 +2,14 @@
 type: supernatural_geography
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - surnaturel
-  - veyra
+- hollow-roads
+- monde
+- surnaturel
+- veyra
+title: Surnaturel en Veyra
+section: MONDE
 ---
+
 # Surnaturel en Veyra
 
 ## Principe

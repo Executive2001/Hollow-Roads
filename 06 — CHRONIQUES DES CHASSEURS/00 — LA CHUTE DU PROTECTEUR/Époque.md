@@ -1,7 +1,16 @@
 ---
 type: chronicle_era
 status: canon
+title: Époque
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- epoque
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Époque
 
 ## Étendue

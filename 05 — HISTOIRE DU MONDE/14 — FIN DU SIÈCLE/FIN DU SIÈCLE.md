@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: FIN DU SIÈCLE
+section: HISTOIRE DU MONDE
 ---
+
 # FIN DU SIÈCLE
 
 ## Période

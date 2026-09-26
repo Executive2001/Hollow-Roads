@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: Le secret surnaturel est institutionnel
+section: LORE
 ---
+
 # Le secret surnaturel est institutionnel
 
 ## Vérité

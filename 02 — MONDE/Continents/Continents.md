@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - continents
-  - index
+- hollow-roads
+- monde
+- continents
+- index
+title: Continents
+section: MONDE
 ---
+
 # Continents
 
 ## Vue générale

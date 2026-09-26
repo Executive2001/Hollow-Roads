@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - eliam
-  - religion
+- hollow-roads
+- histoire
+- eliam
+- religion
+title: 33–100 — Premières communautés eliamites
+section: HISTOIRE DU MONDE
 ---
+
 # 33–100 — Premières communautés eliamites
 
 ## Après le départ

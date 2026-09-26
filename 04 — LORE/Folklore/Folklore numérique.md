@@ -2,10 +2,13 @@
 type: folklore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - folklore
+- hollow-roads
+- lore
+- folklore
+title: Folklore numérique
+section: LORE
 ---
+
 # Folklore numérique
 
 ## Culture

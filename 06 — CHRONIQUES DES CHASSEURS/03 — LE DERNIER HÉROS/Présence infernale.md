@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-heros
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER HÉROS
 ---
 
 # Présence infernale

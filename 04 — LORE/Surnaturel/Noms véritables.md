@@ -2,12 +2,15 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - identite
-  - magie
+- hollow-roads
+- lore
+- surnaturel
+- identite
+- magie
+title: Noms véritables
+section: LORE
 ---
+
 # Noms véritables
 
 ## Concept

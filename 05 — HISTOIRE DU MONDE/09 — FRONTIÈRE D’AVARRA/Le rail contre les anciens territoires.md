@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - rail
-  - avarra
+- hollow-roads
+- histoire
+- rail
+- avarra
+title: Le rail contre les anciens territoires
+section: HISTOIRE DU MONDE
 ---
+
 # Le rail contre les anciens territoires
 
 ## Infrastructure

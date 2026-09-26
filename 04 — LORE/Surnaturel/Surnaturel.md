@@ -2,18 +2,21 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - index
+- hollow-roads
+- lore
+- surnaturel
+- index
+title: Surnaturel
+section: LORE
 ---
+
 # Surnaturel
 
 ## Fonction
 
 Cette section décrit les mécanismes qui traversent plusieurs espèces, traditions et époques.
 
-Elle ne remplace pas les fiches biologiques du [[BESTIAIRE]]. Elle décrit les règles communes qui permettent de comprendre :
+Elle ne remplace pas les fiches biologiques du [[01 — BESTIAIRE/BESTIAIRE|BESTIAIRE]]. Elle décrit les règles communes qui permettent de comprendre :
 - comment la magie agit ;
 - comment elle laisse des traces ;
 - comment les sceaux et pactes fonctionnent ;

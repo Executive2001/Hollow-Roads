@@ -6,13 +6,15 @@ tags:
 - chroniques
 - demi-dieux
 - vesper
+title: Sang divin de la lignée Vesper
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Sang divin de la lignée Vesper
 
 ## Origine
 
-Le sang divin entre dans la lignée avec [[Kaelor]], demi-dieu aelyrien.
+Le sang divin entre dans la lignée avec [[Kaelor]], fils direct d'[[Oryon]] et de l'humaine [[Myréa]].
 
 ## Transmission
 
@@ -49,3 +51,11 @@ Une compétence Vesper vient d'abord de :
 - les choix.
 
 Le sang divin ne doit jamais remplacer la compétence.
+
+<!-- MAGIE-2026-09-26:START -->
+## Conséquence magique
+
+Le lien divin historique de la lignée garantit un accès potentiel à la magie chez ses descendants tant que cette ascendance reste métaphysiquement active.
+
+Cela ne signifie ni maîtrise automatique ni puissance uniforme : chaque génération doit encore apprendre les techniques et peut présenter des différences importantes de potentiel.
+<!-- MAGIE-2026-09-26:END -->

@@ -2,11 +2,14 @@
 type: geography_index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - avarra
+- hollow-roads
+- monde
+- geographie
+- avarra
+title: Régions de Avarra
+section: MONDE
 ---
+
 # Régions de Avarra
 
 ## Découpage de travail

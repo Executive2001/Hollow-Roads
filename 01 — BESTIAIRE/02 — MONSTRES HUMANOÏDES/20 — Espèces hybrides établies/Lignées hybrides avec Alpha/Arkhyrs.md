@@ -9,6 +9,8 @@ tags:
 origine_1: Vampire
 origine_2: Tigre-garou
 alpha: Le Premier Arkhyr
+title: Arkhyrs
+section: BESTIAIRE
 ---
 
 # Arkhyrs

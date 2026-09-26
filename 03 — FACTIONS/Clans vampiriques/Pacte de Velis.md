@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - clan_vampirique
+- hollow-roads
+- factions
+- clan_vampirique
+title: Pacte de Velis
+section: FACTIONS
 ---
+
 # Pacte de Velis
 
 ## Fiche rapide

@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - histoire
 - precurseurs
+title: Précurseurs — PREMIÈRE RÉVÉLATION
+section: HISTOIRE DU MONDE
 ---
 
 # Précurseurs — PREMIÈRE RÉVÉLATION

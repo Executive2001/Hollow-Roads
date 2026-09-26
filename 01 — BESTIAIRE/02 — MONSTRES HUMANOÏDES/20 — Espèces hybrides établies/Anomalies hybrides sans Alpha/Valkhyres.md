@@ -1,47 +1,68 @@
 ---
 type: hybrid_anomaly
-status: draft
+status: canon
 tags:
 - hollow-roads
 - bestiaire
 - hybrides
 - sans-alpha
+- reproduction
+- valkaes
 origine_1: Valkae
 origine_2: autre espèce compatible
+title: Valkhyres
+section: BESTIAIRE
+developpement: draft
+revision_bestiaire: '2026-09-25'
 ---
 
 # Valkhyres
 
 ## Origines
 
-**Valkae × autre espèce compatible**
+Désignation de terrain pour des descendantes issues d'une **Valkae et d'un partenaire masculin surnaturel compatible**, lorsque l'enfant exprime simultanément des traits secondaires du père sans perdre la transmission valkae fondamentale.
 
 ## Statut
 
-Hybride rare **sans Alpha connu**.
+Catégorie hybride rare **sans Alpha propre connu**.
 
-Le nom est une désignation de terrain et ne prouve pas l'existence d'une espèce stable.
+La descendante reste toujours :
+- féminine ;
+- rattachée à la Maison de Sang de sa mère ;
+- porteuse de la signature valkae matrilinéaire.
 
-## Pourquoi aucun Alpha
+« Valkhyre » décrit donc une combinaison atypique, pas une nouvelle espèce remplaçant les Valkaes.
 
-Nom de travail tant que la biologie reproductive des Valkaes n'est pas verrouillée.
+## Limites
 
-Les individus connus ou théoriques ne forment pas encore une lignée reproductivement stable.
+- un père [[Kairnides|Kairnide]] est exclu : l'union Valkae/Kairnide est naturellement incompatible dans le canon actuel ;
+- toutes les espèces surnaturelles ne sont pas biologiquement compatibles ;
+- les pouvoirs paternels ne se transmettent pas automatiquement dans leur intégralité ;
+- la signature divine de la Maison Valkae reste structurellement dominante pour la filiation.
 
 ## Apparence
 
-Aucune apparence canonique ne doit être fixée avant la définition complète des Valkaes.
+L'apparence demeure majoritairement valkae et humaine.
+
+Des traits secondaires peuvent révéler l'autre ascendance selon l'espèce du père, mais aucune forme monstrueuse universelle n'est imposée.
 
 ## Transmission
 
-Les descendants éventuels peuvent :
-- perdre l'un des ensembles de traits ;
-- présenter une combinaison différente ;
-- être infertiles ;
-- revenir vers l'une des espèces parentes.
+Une Valkhyre qui donne à son tour naissance transmet d'abord sa **Maison de Sang Valkae** à ses filles lorsque la signature valkae s'exprime.
+
+Les traits hybrides secondaires peuvent :
+- persister ;
+- s'atténuer ;
+- réapparaître par atavisme ;
+- ne pas être transmis.
 
 ## Danger
 
-L'instabilité ne signifie pas automatiquement agressivité.
+L'hybridité ne détermine ni agressivité ni moralité.
 
-Le risque vient surtout des besoins physiologiques, de transformations imprévisibles et des réactions des autres factions.
+Les difficultés viennent surtout de la compatibilité entre besoins physiologiques, pouvoirs hérités et structures sociales des lignées concernées.
+
+
+## Croissance
+
+Lorsque la signature Valkae reste structurellement dominante, elle conserve la règle de croissance de la lignée mère : **maturité biologique adulte en environ quatre jours après la naissance**. La maturation neurologique structurelle est accélérée, mais l'expérience et les compétences doivent toujours être acquises.

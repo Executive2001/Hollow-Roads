@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: FRONTIÈRE D’AVARRA
+section: HISTOIRE DU MONDE
 ---
+
 # FRONTIÈRE D’AVARRA
 
 ## Période

@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - horreur
+title: Direction horrifique des Chroniques
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Direction horrifique des Chroniques

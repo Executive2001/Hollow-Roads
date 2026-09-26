@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - ames
+- hollow-roads
+- histoire
+- ames
+title: Création de la Pesée des Choix
+section: HISTOIRE DU MONDE
 ---
+
 # Création de la Pesée des Choix
 
 ## Problème

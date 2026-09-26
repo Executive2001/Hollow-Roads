@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-frontiere-des-damnes
+title: Antagonistes et menaces
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA FRONTIÈRE DES DAMNÉS
 ---
 
 # Antagonistes et menaces

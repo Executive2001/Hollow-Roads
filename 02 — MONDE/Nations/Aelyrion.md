@@ -2,16 +2,20 @@
 type: nation
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - nation
+- hollow-roads
+- monde
+- nation
+title: Aelyrion
+section: MONDE
 ---
+
 # Aelyrion
 
 ## Fiche rapide
 
 - **Continent :** [[Edria]]
-- **Capitale :** [[Asteron]]
+- **Capitale actuelle :** [[Asteron]]
+- **Capitale à l’Âge des Dieux :** [[Oryssia]]
 - **Population de travail :** environ 36 millions
 - **Régime :** république confédérale de régions et d’îles
 - **Cultures principales :** [[Aelyriens]]
@@ -29,7 +33,13 @@ Les réseaux d’eau, d’électricité, de transport et de télécommunication 
 
 ## Histoire
 
-Héritier de plusieurs cités aelyriennes antiques. L’unification politique est récente par rapport à la continuité culturelle.
+Le nom **Aelyrion** possède une continuité historique beaucoup plus ancienne que sa forme politique moderne.
+
+À l’époque de [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]], Aelyrion est déjà le pays des Aelyriens. Sa capitale est [[Oryssia]], cité tutélaire d’[[Oryon]].
+
+Le pays est structuré autour de plusieurs territoires civiques associés aux grandes cités et à leurs dieux tutélaires. La capitale coordonne le cadre commun sans effacer l’identité des autres territoires.
+
+Les formes politiques, les capitales et les frontières changent ensuite de nombreuses fois. L’[[Asteron]] moderne devient la capitale d’une république confédérale beaucoup plus tardive ; elle ne doit pas être projetée rétroactivement sur l’Âge des Dieux.
 
 ## Politique surnaturelle
 

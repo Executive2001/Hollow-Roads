@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-serment-de-fer
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SERMENT DE FER
 ---
 
 # Présence infernale

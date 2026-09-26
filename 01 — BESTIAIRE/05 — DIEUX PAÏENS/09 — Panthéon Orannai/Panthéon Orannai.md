@@ -5,11 +5,13 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Dieux païens"
-alpha: "[[Alpha — Oloran]]"
+categorie: Dieux païens
+alpha: '[[Alpha — Oloran]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Panthéon Orannai
+section: BESTIAIRE
 ---
 
 # Panthéon Orannai

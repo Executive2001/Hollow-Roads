@@ -2,52 +2,52 @@
 type: character
 status: canon
 tags:
-  - hollow-roads
-  - historique
-  - sairn
+- hollow-roads
+- historique
+- sairn
+- marque
+title: Sairn
+section: PERSONNAGES
 ---
+
 # Sairn
 
-## Nature initiale
+## Identité
 
-Humain.
+Humain de la grande lignée issue des Premiers Éveillés, futur **Archidémon de la Marque**.
 
-## Époque
+## Personnalité
 
-Premières générations après Aren et Naëra.
+Intense, impatient et profondément hostile à toute forme de domination qu'il juge illégitime.
 
-## Crime fondateur
+## Oran
 
-Sairn commet un meurtre volontaire majeur.
+Son frère [[Oran]] est plus conciliant et apprécié.
 
-Cet acte devient l'un des premiers cas humains observés dans un système où la Pesée des Choix existe désormais.
+Sairn finit par croire qu'Oran exerce un pouvoir social sans reconnaître qu'il le fait.
 
-## Rencontre avec Aurelian
+Le conflit devient familial et politique.
 
-Aurelian cherche à se débarrasser de la Marque.
+Sairn tue Oran de sa propre volonté.
 
-Il choisit Sairn parce qu'il le juge capable de survivre à son transfert.
-
-Ce jugement est intéressé et moralement discutable.
+Aucun démon ne contrôle son geste.
 
 ## Marque
 
-Le transfert transforme Sairn.
+[[Aurelian]] identifie sa compatibilité exceptionnelle avec la [[La Marque|Marque]].
 
-Son corps humain ne peut contenir normalement une prison faite pour une Primordiale.
+Il lui présente le transfert comme une manière de ne plus jamais être dominé.
 
-Il devient progressivement l'[[Sairn — Archidémon de la Marque|Archidémon de la Marque]].
+Il explique qu'il s'agit d'un fardeau mais dissimule la fonction complète de verrou lié à [[Noctis]].
 
-## Relation à Aurelian
+Sairn consent donc réellement mais sans être pleinement informé.
 
-Sairn peut considérer Aurelian comme :
-- libérateur ;
-- corrupteur ;
-- bourreau ;
-- créateur involontaire de sa seconde nature.
+## Transformation
 
-## Statut
+La Marque lui confère :
+- longévité quasi illimitée ;
+- puissance surnaturelle ;
+- signes noirs corporels ;
+- statut d'Archidémon unique, non créé par [[Melekhar]].
 
-Sairn n'est pas un Infernal né du Royaume démoniaque.
-
-Il reste une entité unique issue d'un humain transformé.
+Sairn devient la nouvelle serrure vivante de Noctis.

@@ -2,11 +2,14 @@
 type: geography
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - avarra
+- hollow-roads
+- monde
+- geographie
+- avarra
+title: Géographie de Avarra
+section: MONDE
 ---
+
 # Géographie de Avarra
 
 ## Principes physiques

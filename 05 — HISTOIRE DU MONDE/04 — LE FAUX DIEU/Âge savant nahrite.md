@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - nahrite
-  - culture
+- hollow-roads
+- histoire
+- nahrite
+- culture
+title: Âge savant nahrite
+section: HISTOIRE DU MONDE
 ---
+
 # Âge savant nahrite
 
 ## Développement

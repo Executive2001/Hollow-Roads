@@ -2,11 +2,14 @@
 type: supernatural_site
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - site-surnaturel
-  - horreur
+- hollow-roads
+- monde
+- site-surnaturel
+- horreur
+title: Balise 41
+section: MONDE
 ---
+
 # Balise 41
 
 - **Localisation :** Océan d’Occident

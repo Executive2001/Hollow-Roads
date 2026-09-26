@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: RÉVOLUTION INDUSTRIELLE
+section: HISTOIRE DU MONDE
 ---
+
 # RÉVOLUTION INDUSTRIELLE
 
 ## Période

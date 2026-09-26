@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - unite_militaire
+- hollow-roads
+- factions
+- unite_militaire
+title: Garde des Sept Enceintes
+section: FACTIONS
 ---
+
 # Garde des Sept Enceintes
 
 ## Fiche rapide

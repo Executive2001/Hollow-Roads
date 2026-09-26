@@ -2,11 +2,14 @@
 type: cosmology
 status: canon
 tags:
-  - hollow-roads
-  - monde
-  - cosmologie
-  - mort
+- hollow-roads
+- monde
+- cosmologie
+- mort
+title: Mort et après-vie
+section: MONDE
 ---
+
 # Mort et après-vie
 
 ## Entités distinctes

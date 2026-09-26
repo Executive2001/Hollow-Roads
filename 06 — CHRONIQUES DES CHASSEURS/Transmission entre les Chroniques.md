@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - heritage
+title: Transmission entre les Chroniques
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Transmission entre les Chroniques

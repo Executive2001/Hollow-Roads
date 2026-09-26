@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - magie
+- hollow-roads
+- lore
+- surnaturel
+- magie
+title: Invocation et évocation
+section: LORE
 ---
+
 # Invocation et évocation
 
 ## Invocation

@@ -5,15 +5,18 @@ developpement: draft
 revision_bestiaire: 2026-09-23
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres humanoïdes"
-espece: "Kitsunes"
+categorie: Monstres humanoïdes
+espece: Kitsunes
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
-  - kitsune
-  - alpha
+- hollow-roads
+- bestiaire
+- kitsune
+- alpha
+title: Alpha — Le Premier Réceptacle
+section: BESTIAIRE
 ---
+
 # Alpha — Le Premier Réceptacle
 
 ## Classification

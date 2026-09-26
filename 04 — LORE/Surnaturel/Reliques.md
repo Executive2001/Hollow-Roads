@@ -2,11 +2,14 @@
 type: rule
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - reliques
+- hollow-roads
+- lore
+- surnaturel
+- reliques
+title: Reliques
+section: LORE
 ---
+
 # Reliques
 
 ## Définition

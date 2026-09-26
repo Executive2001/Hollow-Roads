@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres non humanoïdes"
-alpha: "[[Alpha — Le Premier Dragon]]"
+categorie: Monstres non humanoïdes
+alpha: '[[Alpha — Le Premier Dragon]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Dragons
+section: BESTIAIRE
 ---
 
 # Dragons
@@ -35,7 +37,7 @@ Quatre membres locomoteurs, deux ailes, cou mobile, queue lourde, écailles et c
 - vol puissant malgré une masse élevée.
 - résistance magique.
 - intelligence et mémoire exceptionnelles.
-- longévité pluriséculaire.
+- longévité approximativement cohérente avec une très grande physiologie reptilienne, sauf Alpha ou exception explicitement canonisée.
 
 ## Faiblesses et limites
 

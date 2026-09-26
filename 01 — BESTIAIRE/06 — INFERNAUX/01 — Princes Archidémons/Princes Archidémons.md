@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Princes Archidémons
+section: BESTIAIRE
 ---
 
 # Princes Archidémons
@@ -63,3 +65,18 @@ Les signes doivent renvoyer à la **fonction** du rang et non à une apparence s
 ### Comparaison hiérarchique
 
 Un rang supérieur n'est pas automatiquement meilleur dans chaque situation : spécialisation, préparation et domaine comptent. En revanche, l'écart entre un rang ordinaire et un **Prince** doit rester immense conformément au canon.
+
+## Signatures oculaires et formes supérieures
+
+Chaque Prince Archidémon possède une signature oculaire unique.
+
+Les couleurs exactes restent à verrouiller individuellement.
+
+Règle commune :
+- œil uniforme ou iris + pupille ronde ;
+- aucun symbole ;
+- aucune géométrie artificielle.
+
+Un Prince peut déployer une forme supérieure extrêmement puissante ou rester dans l’apparence humaine de son hôte et ne révéler que ses yeux.
+
+Voir [[04 — LORE/Surnaturel/Manifestations oculaires|Manifestations oculaires]].

@@ -5,12 +5,14 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres non humanoïdes"
-espece: "Serpents géants"
+categorie: Monstres non humanoïdes
+espece: Serpents géants
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — Le Premier Serpent
+section: BESTIAIRE
 ---
 
 # Alpha — Le Premier Serpent

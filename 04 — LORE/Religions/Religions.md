@@ -2,11 +2,14 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - index
+- hollow-roads
+- lore
+- religion
+- index
+title: Religions
+section: LORE
 ---
+
 # Religions
 
 ## Principe général

@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Sanctuaire de la Première Parole
+section: MONDE
 ---
+
 # Sanctuaire de la Première Parole
 
 - **Localisation :** Nahir, Nahrim

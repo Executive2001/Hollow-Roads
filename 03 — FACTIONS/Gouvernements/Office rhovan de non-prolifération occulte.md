@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - agence_gouvernementale
+- hollow-roads
+- factions
+- agence_gouvernementale
+title: Office rhovan de non-prolifération occulte
+section: FACTIONS
 ---
+
 # Office rhovan de non-prolifération occulte
 
 ## Fiche rapide

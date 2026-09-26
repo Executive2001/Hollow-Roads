@@ -1,12 +1,14 @@
 ---
 type: historical_event
 status: draft
-start:
-end:
-location:
+start: null
+end: null
+location: null
 tags:
-  - hollow-roads
-  - histoire
+- hollow-roads
+- histoire
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

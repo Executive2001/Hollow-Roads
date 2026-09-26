@@ -1,11 +1,13 @@
 ---
 type: location
 status: draft
-region:
-danger:
+region: null
+danger: null
 tags:
-  - hollow-roads
-  - lieu
+- hollow-roads
+- lieu
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

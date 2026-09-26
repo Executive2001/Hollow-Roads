@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - au-dela-de-l-ocean
+title: Direction horrifique
+section: CHRONIQUES DES CHASSEURS
+chronicle: AU-DELÀ DE L’OCÉAN
 ---
 
 # Direction horrifique

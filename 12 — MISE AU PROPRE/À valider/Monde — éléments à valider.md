@@ -2,10 +2,13 @@
 type: review
 status: draft
 tags:
-  - hollow-roads
-  - validation
-  - monde
+- hollow-roads
+- validation
+- monde
+title: Monde — éléments à valider
+section: MISE AU PROPRE
 ---
+
 # Monde — éléments à valider
 
 ## État après audit

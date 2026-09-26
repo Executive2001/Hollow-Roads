@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Lamie
 origine_2: Kitsune
+title: Vulssares
+section: BESTIAIRE
 ---
 
 # Vulssares

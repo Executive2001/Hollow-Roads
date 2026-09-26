@@ -6,6 +6,8 @@ tags:
 - lore
 - mythologie
 - prehistoire
+title: Âge des Monstres
+section: LORE
 ---
 
 # Âge des Monstres
@@ -47,3 +49,17 @@ Des mythes ultérieurs transforment cette période en :
 - monde avant les dieux.
 
 Chaque culture en conserve une version différente.
+
+## Narek et la mémoire transmissible
+
+La fin symbolique de l’Âge des Monstres est associée à des figures humaines comme [[08 — PERSONNAGES/Historiques/Narek Kalem|Narek Kalem]].
+
+Les humains ne deviennent pas soudainement plus puissants que les monstres.
+
+Ils deviennent capables de conserver :
+- comportement ;
+- faiblesse ;
+- méthode ;
+- avertissement.
+
+Cette transformation intellectuelle explique pourquoi les monstres restent présents alors même que l’Âge des Monstres finit historiquement par céder la place à des sociétés plus organisées.

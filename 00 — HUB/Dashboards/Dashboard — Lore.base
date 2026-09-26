@@ -1,0 +1,16 @@
+filters:
+  and:
+    - 'file.inFolder("04 — LORE")'
+views:
+  - type: table
+    name: Lore
+    order:
+      - title
+      - type
+      - status
+      - file.path
+    sort:
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC

@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: La Dame du Bois de Morneval
+section: LORE
 ---
+
 # La Dame du Bois de Morneval
 
 ## Région

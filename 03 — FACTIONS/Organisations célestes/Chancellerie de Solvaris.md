@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_celeste
+- hollow-roads
+- factions
+- organisation_celeste
+title: Chancellerie de Solvaris
+section: FACTIONS
 ---
+
 # Chancellerie de Solvaris
 
 ## Fiche rapide
@@ -83,7 +86,7 @@ Les archives les plus anciennes en comptent huit.
 
 Aurelian, Porteur de Lumière, appartenait au rang princier avant sa chute.
 
-Cette information n'est pas nécessairement secrète parmi les Célestes, mais sa signification politique l'est : le premier être auquel Theon accorda un libre arbitre exceptionnel devint aussi le porteur de la prison de Noctis.
+Cette information n'est pas nécessairement secrète parmi les Célestes, mais sa signification politique l'est : le premier Archonte créé devint aussi le porteur de la prison de Noctis, puis le premier Céleste à formaliser consciemment la possibilité du refus. La Chancellerie débat encore de la part respective de la Marque, de Noctis et des choix propres d'Aurelian dans cette évolution.
 
 ## Échelle opérationnelle
 

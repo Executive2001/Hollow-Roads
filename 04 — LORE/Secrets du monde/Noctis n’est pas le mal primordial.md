@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: Noctis n’est pas le mal primordial
+section: LORE
 ---
+
 # Noctis n’est pas le mal primordial
 
 ## Vérité

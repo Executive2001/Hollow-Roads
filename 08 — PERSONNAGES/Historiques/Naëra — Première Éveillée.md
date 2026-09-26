@@ -1,43 +1,36 @@
 ---
 type: character
 status: canon
-tags:
-  - hollow-roads
-  - historique
-  - premiere-eveillee
+tags: [hollow-roads, historique, premiere-eveillee]
+title: Naëra — Première Éveillée
+section: PERSONNAGES
 ---
+
 # Naëra — Première Éveillée
 
-## Nature
+## Identité
 
-Humaine.
+Naëra est l'une des deux premières humaines dont l'âme individuelle devient durablement persistante.
 
-## Statut
+En documentation de production, son phénotype est caucasien.
 
-Naëra est sélectionnée avec Aren parmi une population humaine issue de l'évolution.
+## Personnalité
 
-Elle n'est pas la première femme biologique.
+Pragmatique, attentive aux conséquences et moins fascinée qu'Aren par les abstractions.
 
 ## Discernement
 
-Aurelian lui révèle qu'un ordre peut être évalué indépendamment de l'autorité qui le donne.
+Naëra ne suit pas simplement Aren.
 
-Naëra choisit elle-même d'accéder au Discernement.
+Elle refuse d'abord, observe, réfléchit puis choisit indépendamment.
 
-Elle ne doit jamais être écrite comme simple victime passive d'Aren ou d'Aurelian.
-
-## Bannissement
-
-Theon exile Aren et Naëra du Sanctuaire d'Ilmar.
-
-Naëra participe ensuite à la transmission de connaissances entre communautés humaines.
+Sa décision est donc un second acte de volonté autonome.
 
 ## Eshmara
 
-Elle connaît l'existence de la relation entre Aren et Eshmara.
+Naëra peut ressentir une réelle insécurité face à [[Eshmara]] :
+- beauté surnaturelle ;
+- immortalité biologique ;
+- contrôle du corps.
 
-Les détails affectifs précis restent `draft`, mais Naëra ne doit pas être réduite à une jalousie stéréotypée.
-
-## Héritage
-
-Les traditions ultérieures transforment son histoire en récit de première femme, faute originelle ou tentation selon les cultures.
+Cette émotion n'est pas son identité entière. Leur relation peut évoluer vers du respect, de la solidarité et une compréhension mutuelle.

@@ -2,9 +2,12 @@
 type: object
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Cartes de Nathaniel
+section: OBJETS ET ÉQUIPEMENTS
 ---
+
 # Cartes de Nathaniel
 
 ## Auteur

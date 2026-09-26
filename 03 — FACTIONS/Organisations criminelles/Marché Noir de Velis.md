@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_criminelle
+- hollow-roads
+- factions
+- organisation_criminelle
+title: Marché Noir de Velis
+section: FACTIONS
 ---
+
 # Marché Noir de Velis
 
 ## Fiche rapide

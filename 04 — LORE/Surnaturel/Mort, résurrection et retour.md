@@ -2,11 +2,14 @@
 type: rule
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - mort
+- hollow-roads
+- lore
+- surnaturel
+- mort
+title: Mort, résurrection et retour
+section: LORE
 ---
+
 # Mort, résurrection et retour
 
 ## Trois concepts à ne jamais confondre

@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: PRIMORDIAUX ET ENTITÉS COSMIQUES
+section: BESTIAIRE
 ---
 
 # PRIMORDIAUX ET ENTITÉS COSMIQUES
@@ -39,7 +41,7 @@ Cette rubrique rassemble les êtres dont la nature dépasse la biologie surnatur
 - [[Éclipsar — Céleste + Infernal]]
 - [[Noxéen — Ténèbre + Humain]]
 - [[Théandrin — Dieu + Humain]]
-- [[Cambion — Infernal + Humain]]
+- [[Cambion — Conception via hôte humain]]
 
 
 <!-- REVISION-HORREUR-REALISME-V2 -->

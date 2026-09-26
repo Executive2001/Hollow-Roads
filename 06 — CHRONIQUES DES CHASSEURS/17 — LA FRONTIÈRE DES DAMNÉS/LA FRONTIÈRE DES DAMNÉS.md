@@ -7,6 +7,9 @@ tags:
 - la-frontiere-des-damnes
 periode: 1873–1879 EC
 protagoniste: Nathaniel Vesper
+title: LA FRONTIÈRE DES DAMNÉS
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA FRONTIÈRE DES DAMNÉS
 ---
 
 # LA FRONTIÈRE DES DAMNÉS

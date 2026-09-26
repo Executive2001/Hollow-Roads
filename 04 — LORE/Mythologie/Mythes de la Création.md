@@ -2,11 +2,14 @@
 type: mythologie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - mythologie
-  - creation
+- hollow-roads
+- lore
+- mythologie
+- creation
+title: Mythes de la Création
+section: LORE
 ---
+
 # Mythes de la Création
 
 ## Noyau commun

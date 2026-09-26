@@ -1,38 +1,100 @@
 ---
 type: chronicle_character
-status: draft
+status: canon
 tags:
+- canon-finalise
 - hollow-roads
 - chroniques
 - l-age-des-monstres
+title: Protagoniste
+section: CHRONIQUES DES CHASSEURS
+chronicle: L’ÂGE DES MONSTRES
 ---
 
 # Protagoniste
 
-## [[Narek Kalem]]
+## [[08 — PERSONNAGES/Historiques/Narek Kalem|Narek Kalem]]
 
-- **Âge :** environ 30 ans
-- **Nature :** Humain sans pouvoir au début
-- **Fonction :** chasseur de gibier, pisteur et membre d’un petit groupe humain — pas un Chasseur surnaturel
-- **Lien familial :** Ancêtre préhistorique de la lignée mortelle qui donnera plus tard naissance à Kaelor puis aux Vesper.
+- **Âge :** environ 30 ans.
+- **Nature :** Humain.
+- **Fonction :** pisteur, chasseur et membre utile d’une petite communauté du bassin arqashi.
+- **Pouvoir initial :** aucun.
+- **Lien familial :** ancêtre préhistorique de la lignée mortelle menant plus tard à Kaelor puis aux Vesper.
 
-## Compétence initiale
+## Principe
 
-Le protagoniste commence avec les compétences correspondant réellement à son milieu et à sa formation. Il ne reçoit pas automatiquement le savoir des Chroniques précédentes.
+Narek n’est pas un élu.
+
+Il ne possède :
+- ni prophétie personnelle ;
+- ni sang divin connu ;
+- ni don magique inné ;
+- ni révélation lui donnant toutes les réponses.
+
+Son talent principal est son aptitude à reconnaître les répétitions et à comparer des expériences.
+
+## Personnalité
+
+Narek est :
+- observateur ;
+- pragmatique ;
+- méfiant ;
+- responsable ;
+- plus à l’aise avec un problème concret qu’avec une vérité abstraite.
+
+Il accepte la fuite comme une stratégie rationnelle.
+
+Il cherche souvent à comprendre avant d’agir, ce qui constitue à la fois sa plus grande qualité et l’une de ses faiblesses.
+
+## Compétences de départ
+
+- pistage ;
+- chasse ;
+- taille et entretien d’outils ;
+- lecture des traces ;
+- connaissance des saisons ;
+- organisation de déplacements ;
+- compréhension des réactions animales ;
+- survie collective.
 
 ## Vulnérabilité
 
-Même lorsque le protagoniste est surnaturel ou demi-divin, la Chronique doit lui conserver :
-- blessures crédibles ;
-- proches vulnérables ;
-- limites matérielles ;
-- coûts d'utilisation de pouvoirs ;
-- erreurs d'interprétation possibles.
+Narek reste humain.
+
+Une morsure, une fracture, une hémorragie, une infection ou le froid peuvent suffire à le tuer.
+
+La Chronique doit préserver cette fragilité même après l’apparition de la magie.
 
 ## Arc
 
-Le protagoniste commence face à la question suivante :
+### Début
 
-> l’humanité cesse d’être seulement une proie lorsqu’elle transforme la mémoire en savoir transmissible
+Le surnaturel est pour lui une composante dangereuse de l’environnement.
 
-Son évolution doit modifier sa manière d'utiliser le savoir familial plutôt que produire seulement une augmentation de puissance.
+### Après le Wendigo
+
+Il comprend qu’une créature surnaturelle peut posséder une règle exploitable.
+
+### Face à Kharan
+
+Il comprend que puissance et divinité ne sont pas synonymes.
+
+### Face aux Dieux Arqashi
+
+Il comprend que le surnaturel comporte également des structures politiques, morales et contractuelles.
+
+### Acte IV
+
+Il comprend que la magie peut être méthodiquement reproduite par un humain ordinaire.
+
+### Fin
+
+Il comprend que la découverte la plus importante n’est utile à l’humanité que si elle peut survivre à son découvreur.
+
+## Romances possibles
+
+- [[08 — PERSONNAGES/Historiques/Sera|Sera]] ;
+- [[08 — PERSONNAGES/Historiques/Neris|Neris]] ;
+- aucune relation amoureuse.
+
+Aucune route n’est définie comme canon supérieur aux autres.

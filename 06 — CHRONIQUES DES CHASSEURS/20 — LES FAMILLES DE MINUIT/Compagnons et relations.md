@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-familles-de-minuit
+title: Compagnons et relations
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES FAMILLES DE MINUIT
 ---
 
 # Compagnons et relations

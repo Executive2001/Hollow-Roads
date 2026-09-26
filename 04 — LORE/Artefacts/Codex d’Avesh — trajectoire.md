@@ -2,11 +2,14 @@
 type: artefact_lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - artefact
-  - histoire
+- hollow-roads
+- lore
+- artefact
+- histoire
+title: Codex d’Avesh — trajectoire
+section: LORE
 ---
+
 # Codex d’Avesh — trajectoire
 
 

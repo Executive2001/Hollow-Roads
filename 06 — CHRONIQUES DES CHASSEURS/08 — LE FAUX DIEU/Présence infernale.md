@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-faux-dieu
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE FAUX DIEU
 ---
 
 # Présence infernale

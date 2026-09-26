@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-rois-sans-ciel
+title: Gameplay
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES ROIS SANS CIEL
 ---
 
 # Gameplay

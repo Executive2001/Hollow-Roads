@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-grande-guerre
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GRANDE GUERRE
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Il sauve des archives qui prouveront plus tard que certains programmes ont surv�
 ## Épilogue
 
 Prépare la criminalisation occulte de l’entre-deux-guerres et les programmes de la Guerre Occulte.
-

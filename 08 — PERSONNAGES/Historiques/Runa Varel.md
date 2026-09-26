@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - personnage
 - chroniques
+title: Runa Varel
+section: PERSONNAGES
 ---
 
 # Runa Varel

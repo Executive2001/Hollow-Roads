@@ -2,18 +2,20 @@
 type: dashboard
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - navigation
+- hollow-roads
+- histoire
+- navigation
+title: 📚 HISTOIRE — NAVIGATION
+section: HUB
 ---
 
 # 📚 HISTOIRE — NAVIGATION
 
 ## Commencer ici
 - [[HISTOIRE DU MONDE]]
-- [[00 — Chronologie générale]]
-- [[00 — Événements fondateurs]]
-- [[00 — Méthode historique et fiabilité]]
+- [[Chronologie générale]]
+- [[Événements fondateurs]]
+- [[Méthode historique et fiabilité]]
 
 ## Origines
 - [[ÈRE PRIMORDIALE]]
@@ -65,19 +67,19 @@ tags:
 - [[Confrontation avec Theon]]
 
 ## Histoires transversales
-- [[00 — Histoire du secret surnaturel]]
-- [[00 — Histoire des panthéons et monothéismes]]
-- [[00 — Histoire du Paradis]]
-- [[00 — Histoire des Enfers]]
-- [[00 — Histoire de la magie humaine]]
-- [[00 — Histoire des chasseurs]]
-- [[00 — Histoire des rapports humains-surnaturels]]
-- [[00 — Histoire des âmes]]
-- [[00 — Histoire de la science occulte]]
-- [[00 — Histoire des espèces surnaturelles]]
+- [[Histoire du secret surnaturel]]
+- [[Histoire des panthéons et monothéismes]]
+- [[Histoire du Paradis]]
+- [[Histoire des Enfers]]
+- [[Histoire de la magie humaine]]
+- [[Histoire des chasseurs]]
+- [[Histoire des rapports humains-surnaturels]]
+- [[Histoire des âmes]]
+- [[Histoire de la science occulte]]
+- [[Histoire des espèces surnaturelles]]
 
 ## Contrôle de cohérence
 - [[Histoire — éléments à valider]]
 - [[CANON — Chronologie]]
 - [[CANON — Cosmologie]]
-- [[RETCONS]]
+- [[11 — BIBLE DU CANON/RETCONS|RETCONS]]

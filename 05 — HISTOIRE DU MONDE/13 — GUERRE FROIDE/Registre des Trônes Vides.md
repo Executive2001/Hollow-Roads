@@ -3,12 +3,15 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - theon
-  - celestes
-  - mara
+- hollow-roads
+- histoire
+- theon
+- celestes
+- mara
+title: Registre des Trônes Vides
+section: HISTOIRE DU MONDE
 ---
+
 # Registre des Trônes Vides
 
 ## Nature

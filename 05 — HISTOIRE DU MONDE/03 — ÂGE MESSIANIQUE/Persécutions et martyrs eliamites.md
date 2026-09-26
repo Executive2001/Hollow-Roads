@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - eliam
-  - empire
+- hollow-roads
+- histoire
+- eliam
+- empire
+title: Persécutions et martyrs eliamites
+section: HISTOIRE DU MONDE
 ---
+
 # Persécutions et martyrs eliamites
 
 ## Pas une persécution uniforme

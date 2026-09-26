@@ -2,11 +2,14 @@
 type: history_theme
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - avesh
-  - bestiaire
+- hollow-roads
+- histoire
+- avesh
+- bestiaire
+title: Monstres et figures des textes aveshiques
+section: HISTOIRE DU MONDE
 ---
+
 # Monstres et figures des textes aveshiques
 
 ## Problème de lecture

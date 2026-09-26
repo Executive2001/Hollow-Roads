@@ -2,11 +2,14 @@
 type: dimension_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - dimensions
-  - horreur
+- hollow-roads
+- monde
+- dimensions
+- horreur
+title: Brèches et poches impossibles
+section: MONDE
 ---
+
 # Brèches et poches impossibles
 
 ## Brèche

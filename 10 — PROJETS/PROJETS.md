@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - projets
+- hollow-roads
+- projets
+title: PROJETS
+section: PROJETS
 ---
 
 # PROJETS
@@ -12,4 +14,4 @@ tags:
 
 Dossier de gestion des productions concrètes utilisant l’univers.
 
-Voir [[00 — Index des projets]].
+Voir [[Index des projets]].

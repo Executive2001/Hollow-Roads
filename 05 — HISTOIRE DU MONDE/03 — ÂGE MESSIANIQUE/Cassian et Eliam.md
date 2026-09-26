@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - cassian
-  - eliam
+- hollow-roads
+- histoire
+- cassian
+- eliam
+title: Cassian et Eliam
+section: HISTOIRE DU MONDE
 ---
+
 # Cassian et Eliam
 
 ## Relation

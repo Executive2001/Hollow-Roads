@@ -3,12 +3,15 @@ type: production_report
 status: canon
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - hub
-  - chroniques
-  - hybrides
-  - refonte
+- hollow-roads
+- hub
+- chroniques
+- hybrides
+- refonte
+title: 🧾 REFONTE — CHRONIQUES ET HYBRIDES — 2026-09-23
+section: HUB
 ---
+
 # 🧾 REFONTE — CHRONIQUES ET HYBRIDES — 2026-09-23
 
 ## Objet

@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - symboles
-  - index
+- hollow-roads
+- lore
+- symboles
+- index
+title: Symboles
+section: LORE
 ---
+
 # Symboles
 
 ## Principe

@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-heros
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER HÉROS
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Kaelor choisit de disparaître de la vie publique. Son destin final peut varier,
 ## Épilogue
 
 Explique pourquoi plusieurs folklores ultérieurs contiennent des versions incompatibles d’un même héros et pourquoi certaines reliques Vesper sont liées à l’Aelyrion archaïque.
-

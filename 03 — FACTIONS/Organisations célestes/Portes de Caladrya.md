@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_celeste
+- hollow-roads
+- factions
+- organisation_celeste
+title: Portes de Caladrya
+section: FACTIONS
 ---
+
 # Portes de Caladrya
 
 ## Fiche rapide

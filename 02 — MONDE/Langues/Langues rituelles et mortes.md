@@ -2,11 +2,14 @@
 type: language_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - langues
-  - rituel
+- hollow-roads
+- monde
+- langues
+- rituel
+title: Langues rituelles et mortes
+section: MONDE
 ---
+
 # Langues rituelles et mortes
 
 ## Langues mortes

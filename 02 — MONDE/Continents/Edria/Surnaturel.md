@@ -2,11 +2,14 @@
 type: supernatural_geography
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - surnaturel
-  - edria
+- hollow-roads
+- monde
+- surnaturel
+- edria
+title: Surnaturel en Edria
+section: MONDE
 ---
+
 # Surnaturel en Edria
 
 ## Principe

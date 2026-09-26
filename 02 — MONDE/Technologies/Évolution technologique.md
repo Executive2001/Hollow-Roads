@@ -2,11 +2,14 @@
 type: technology
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - technologie
-  - chronologie
+- hollow-roads
+- monde
+- technologie
+- chronologie
+title: Évolution technologique
+section: MONDE
 ---
+
 # Évolution technologique
 
 ## Antiquité — avant et autour de Narel

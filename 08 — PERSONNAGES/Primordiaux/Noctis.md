@@ -1,45 +1,43 @@
 ---
 type: character
-status: draft
-tags:
-  - hollow-roads
-  - personnage
-  - primordiaux
+status: canon
+tags: [hollow-roads, primordial, noctis]
+title: Noctis
+section: PERSONNAGES
 ---
 
 # Noctis
 
-## Identité
-- **Nom :** Noctis
-- **Nature :** Primordiale — Ténèbre
-- **Période principale :** hors chronologie
-- **Âge :** sans âge
-- **Origine / nationalité :** primordiale
+## Nature
 
-## Rôle
-Sœur de Theon. Associée à la Ténèbre, pas au Mal.
+Primordiale liée à la Ténèbre et enfermée par un système dont la [[La Marque|Marque]] constitue une ancre vivante.
 
-## Personnalité
-Ne comprend pas pourquoi Theon a voulu créer. Peut éprouver curiosité et attachement envers certaines créatures.
+## Connexion avec Aurelian
 
-## Héritage / importance
-Emprisonnée par Theon et les Archanges. Sa prison est liée à la Marque.
+Noctis ne voit pas constamment à travers [[Aurelian]].
 
-## Connaissances
-À distinguer de la vérité du canon. Cette section doit être complétée avec ce que le personnage sait réellement à chaque étape de son histoire.
+Lorsque la Marque est active, elle peut surtout :
+- recevoir des fragments de ses perceptions ;
+- sentir fortement ses émotions ;
+- comprendre rapidement les sentiments qu'il découvre.
 
-## Relations
-À compléter par liens vers les autres personnages.
+Elle ne peut pas :
+- lire absolument toutes ses pensées ;
+- connaître automatiquement tous ses souvenirs ;
+- voir l'avenir.
 
-## Capacités
-À détailler selon la nature, l’entraînement, la magie et l’époque.
+Elle peut :
+- mentir ;
+- dissimuler ;
+- provoquer ;
+- rester silencieuse volontairement.
 
-## Faiblesses
-Inclure limites physiques, psychologiques, morales, politiques et surnaturelles.
+## Chambre de Ténèbre
 
-## Statut
-Les détails non explicitement verrouillés restent `draft`.
+[[La Chambre de Ténèbre]] est une interface psychique qu'elle peut partiellement modifier depuis sa prison.
 
-## Présence dans l'esprit d'Aurelian
+## Rôle moral
 
-La Marque crée une liaison psychique entre Noctis et Aurelian. Dans LA CHUTE DU PROTECTEUR, elle devient une voix et une présence visuelle que lui seul perçoit. Elle ne prend pas directement le contrôle de son corps.
+Noctis influence Aurelian sans absorber son agence.
+
+Elle peut même être celle qui souligne avec le plus de violence certaines contradictions de son discours sur le libre arbitre.

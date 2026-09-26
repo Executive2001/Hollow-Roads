@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - célestes
+- hollow-roads
+- personnage
+- celestes
+title: Eliam
+section: PERSONNAGES
 ---
 
 # Eliam

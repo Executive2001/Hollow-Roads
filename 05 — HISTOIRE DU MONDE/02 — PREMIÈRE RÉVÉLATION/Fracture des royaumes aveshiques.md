@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - avesh
-  - schisme
+- hollow-roads
+- histoire
+- avesh
+- schisme
+title: Fracture des royaumes aveshiques
+section: HISTOIRE DU MONDE
 ---
+
 # Fracture des royaumes aveshiques
 
 ## Période de travail

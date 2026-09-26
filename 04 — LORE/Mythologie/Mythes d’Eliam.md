@@ -2,11 +2,14 @@
 type: mythologie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - mythologie
-  - eliam
+- hollow-roads
+- lore
+- mythologie
+- eliam
+title: Mythes d’Eliam
+section: LORE
 ---
+
 # Mythes d’Eliam
 
 ## Sources proches

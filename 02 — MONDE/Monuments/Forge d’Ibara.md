@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Forge d’Ibara
+section: MONDE
 ---
+
 # Forge d’Ibara
 
 - **Localisation :** Ibara, Oranna

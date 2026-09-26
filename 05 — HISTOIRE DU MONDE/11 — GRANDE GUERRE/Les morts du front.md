@@ -3,12 +3,15 @@ type: event
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - histoire
-  - revenants
-  - guerre
-  - front
+- hollow-roads
+- histoire
+- revenants
+- guerre
+- front
+title: Les morts du front
+section: HISTOIRE DU MONDE
 ---
+
 # Les morts du front
 
 ## Saturation humaine

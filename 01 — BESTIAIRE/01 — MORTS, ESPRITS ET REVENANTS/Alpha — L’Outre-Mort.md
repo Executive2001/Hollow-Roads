@@ -7,8 +7,10 @@ direction_horrifique: true
 couche_realiste: true
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — L’Outre-Mort
+section: BESTIAIRE
 ---
 
 # Alpha — L’Outre-Mort

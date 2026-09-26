@@ -5,10 +5,12 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-espece: "Feux-follets"
+espece: Feux-follets
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — La Première Lueur
+section: BESTIAIRE
 ---
 
 # Alpha — La Première Lueur

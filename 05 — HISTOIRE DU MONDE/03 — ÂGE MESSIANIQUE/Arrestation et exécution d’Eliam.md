@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - eliam
-  - execution
+- hollow-roads
+- histoire
+- eliam
+- execution
+title: Arrestation et exécution d’Eliam
+section: HISTOIRE DU MONDE
 ---
+
 # Arrestation et exécution d’Eliam
 
 ## Cause humaine

@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - nahrite
-  - expansion
+- hollow-roads
+- histoire
+- nahrite
+- expansion
+title: 632–800 — Expansion de la Foi nahrite
+section: HISTOIRE DU MONDE
 ---
+
 # 632–800 — Expansion de la Foi nahrite
 
 ## Après Azar

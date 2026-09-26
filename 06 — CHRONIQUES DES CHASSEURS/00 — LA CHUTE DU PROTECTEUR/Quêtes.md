@@ -1,7 +1,16 @@
 ---
 type: chronicle_quests
 status: draft
+title: Quêtes
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- quetes
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Quêtes
 
 ## Principe

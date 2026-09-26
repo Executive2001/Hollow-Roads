@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Morts, esprits et revenants"
-alpha: "[[Alpha — Le Premier Revenu]]"
+categorie: Morts, esprits et revenants
+alpha: '[[Alpha — Le Premier Revenu]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Revenants
+section: BESTIAIRE
 ---
 
 # Revenants

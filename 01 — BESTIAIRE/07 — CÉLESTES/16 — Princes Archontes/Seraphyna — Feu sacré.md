@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Célestes"
+categorie: Célestes
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Seraphyna — Feu sacré
+section: BESTIAIRE
 ---
 
 # Seraphyna — Feu sacré
@@ -44,7 +46,7 @@ Sa réaction à l'absence du Créateur devient un élément politique majeur du 
 
 ## Descendance
 
-Une union avec un humain peut produire un [[Néphilim de Prince Archonte]], événement extrêmement rare.
+Lorsqu’il possède un humain au moment où cet hôte conçoit un enfant avec un autre humain, sa signature peut produire un [[Néphilim de Prince Archonte]], événement extrêmement rare ; l’hybride est par nature plus puissant que son parent surnaturel, avec une échelle déterminée par cette ascendance.
 
 ## Présence et manifestation horrifique
 
@@ -81,3 +83,13 @@ Même un Prince n'est pas omnipotent. Son domaine, ses serments, son rang, la pr
 ### Présence dans le monde réaliste
 
 Une venue directe doit laisser des conséquences : témoins affectés, systèmes institutionnels perturbés, traces magiques, lieux interdits, phénomènes physiques ou décisions collectives anormales. Plus la manifestation est complète, moins elle peut être traitée comme un incident isolé sans couverture.
+
+## Signature oculaire
+
+Iris **or rosé** avec pupille ronde.
+
+Cette signature est unique au Prince.
+
+Elle reste anatomiquement simple : aucune rune, forme géométrique ou pupille artificielle.
+
+Le Prince peut conserver une apparence humaine d’hôte ou déployer volontairement une forme supérieure.

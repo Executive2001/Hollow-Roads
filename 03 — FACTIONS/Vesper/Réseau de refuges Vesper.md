@@ -2,11 +2,14 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - vesper
-  - logistique
+- hollow-roads
+- factions
+- vesper
+- logistique
+title: Réseau de refuges Vesper
+section: FACTIONS
 ---
+
 # Réseau de refuges Vesper
 
 ## Types de refuges

@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - colonisation
-  - avarra
+- hollow-roads
+- histoire
+- colonisation
+- avarra
+title: Colonisation et surnaturel
+section: HISTOIRE DU MONDE
 ---
+
 # Colonisation et surnaturel
 
 ## Expansion

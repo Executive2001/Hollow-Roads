@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: La Cloche de Nahir
+section: LORE
 ---
+
 # La Cloche de Nahir
 
 ## Région

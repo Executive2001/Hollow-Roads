@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - continuite
+title: Règles de continuité
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Règles de continuité

@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: PREMIÈRES CIVILISATIONS
+section: HISTOIRE DU MONDE
 ---
+
 # PREMIÈRES CIVILISATIONS
 
 ## Période

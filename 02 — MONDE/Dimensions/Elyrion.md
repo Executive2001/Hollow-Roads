@@ -2,10 +2,13 @@
 type: city_plane
 status: canon
 tags:
-  - hollow-roads
-  - monde
-  - royaume-celeste
+- hollow-roads
+- monde
+- royaume-celeste
+title: Elyrion
+section: MONDE
 ---
+
 # Elyrion
 
 ## Définition

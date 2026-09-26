@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Kadar
+section: BESTIAIRE
 ---
 
 # Kadar
@@ -103,3 +105,70 @@ Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et r
 ### Rencontre
 
 Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+
+## Rôle dans L’ÂGE DES MONSTRES
+
+Kadar joue un rôle majeur dans l’Acte IV.
+
+Il ne donne pas magiquement des pouvoirs à Narek.
+
+Il oriente plutôt Narek vers la compréhension de cinq composantes permettant de structurer une pratique humaine :
+- intention ;
+- structure/signe ;
+- support ;
+- vecteur ;
+- coût.
+
+Narek et ses compagnons doivent expérimenter eux-mêmes.
+
+Kadar facilite donc la formalisation du savoir sans retirer aux humains la responsabilité de la découverte.
+
+<!-- ROLE-ACTE-III-2026-09-25:START -->
+## Acte III — La méthode avant le pouvoir
+
+Kadar reconnaît chez Narek une habitude rare : raconter ce qui a échoué aussi précisément que ce qui a réussi.
+
+Il refuse de lui fournir immédiatement une arme contre Vezrakh. Il lui impose plutôt des phénomènes à comparer et à reproduire, afin que Narek apprenne à distinguer ressemblance et cause commune.
+
+Kadar remarque également les dessins d’Iri. Il lui pose une question simple : **une personne qui n’a pas vu l’événement peut-elle comprendre grâce au signe ?** Il pousse ainsi Iri à passer de la représentation à l’instruction.
+
+La fin de l’Acte III voit Kadar placer devant Narek un signe et un matériau, puis lui demander d’essayer. La magie ne fonctionne réellement qu’à l’Acte IV.
+<!-- ROLE-ACTE-III-2026-09-25:END -->
+
+<!-- ROLE-ACTE-IV-2026-09-26:START -->
+## Acte IV — découverte puis transmission
+
+Kadar ne donne pas immédiatement un catalogue de sorts à Narek.
+
+Il lui laisse un signe, un support et une consigne : essayer.
+
+Narek échoue, ajuste son intention et finit par renforcer une flamme. Cette première réussite devient **Braise**.
+
+Kadar refuse ensuite de lui livrer les autres réponses. Narek doit découvrir seul les premières structures afin de comprendre la différence entre reproduire une formule et comprendre pourquoi elle fonctionne.
+
+Lorsque Narek revient après son échec face à Azrak et Vezrakh, la situation change.
+
+L'accord avec le Panthéon ayant été accepté et la fondation d'Ashkarim ayant commencé, Kadar peut enfin transmettre des connaissances panthéoniques déjà structurées.
+
+La phrase qui clôt l'Acte IV est conceptuellement :
+
+> « Maintenant, apprends. »
+
+La magie panthéonique elle-même appartient à l'Acte V.
+<!-- ROLE-ACTE-IV-2026-09-26:END -->
+
+<!-- ACTE-V-2026-09-26:START -->
+## Acte V — transmission directe
+
+La phrase « Maintenant, apprends » marque le moment où Kadar cesse volontairement de forcer Narek à tout redécouvrir seul.
+
+Il lui transmet deux outils essentiels :
+
+### Lecture
+Perception des connexions, flux et points de tension d’une structure magique.
+
+### Déliaison
+Perturbation ciblée d’un lien compris après analyse.
+
+Kadar insiste sur une limite : percevoir une structure ne signifie pas automatiquement la comprendre. Le jugement de Narek reste nécessaire.
+<!-- ACTE-V-2026-09-26:END -->

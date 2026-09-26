@@ -2,8 +2,14 @@
 type: history_sources
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, histoire, fin-du-siecle]
+tags:
+- hollow-roads
+- histoire
+- fin-du-siecle
+title: Sources et mémoire — FIN DU SIÈCLE
+section: HISTOIRE DU MONDE
 ---
+
 # Sources et mémoire — FIN DU SIÈCLE
 
 ## Sources dominantes

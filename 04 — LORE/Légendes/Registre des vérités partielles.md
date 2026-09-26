@@ -3,11 +3,14 @@ type: lore_registry
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - lore
-  - legendes
-  - enquete
+- hollow-roads
+- lore
+- legendes
+- enquete
+title: Registre des vérités partielles
+section: LORE
 ---
+
 # Registre des vérités partielles
 
 ## Fonction

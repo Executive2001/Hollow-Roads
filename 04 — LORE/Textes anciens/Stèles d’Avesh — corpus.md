@@ -2,10 +2,13 @@
 type: texte_ancien
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - textes
+- hollow-roads
+- lore
+- textes
+title: Stèles d’Avesh — corpus
+section: LORE
 ---
+
 # Stèles d’Avesh — corpus
 
 

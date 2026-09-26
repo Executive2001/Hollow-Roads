@@ -2,11 +2,14 @@
 type: religion
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - eliam
+- hollow-roads
+- lore
+- religion
+- eliam
+title: Voie d’Eliam
+section: LORE
 ---
+
 # Voie d’Eliam
 
 ## Origine

@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - vesper
-  - fondation
+- hollow-roads
+- histoire
+- vesper
+- fondation
+title: Naissance de la tradition Vesper
+section: HISTOIRE DU MONDE
 ---
+
 # Naissance de la tradition Vesper
 
 ## Pas une fondation en une nuit

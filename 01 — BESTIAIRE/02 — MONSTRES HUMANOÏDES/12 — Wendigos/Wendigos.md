@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-alpha: "[[Alpha — Le Premier Affamé]]"
+categorie: Monstres humanoïdes
+alpha: '[[Alpha — Le Premier Affamé]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Wendigos
+section: BESTIAIRE
 ---
 
 # Wendigos
@@ -38,8 +40,8 @@ Humanoïde émacié, membres longs, température corporelle basse et traits de p
 
 - faim impossible à satisfaire.
 - comportement prédateur exploitable.
-- chaleur et feu perturbent certaines lignées.
-- rituels de rupture de malédiction dans les cas récents.
+- le feu constitue la méthode confirmée de destruction définitive d’un corps wendigo dont la régénération est pleinement stabilisée : il faut brûler assez complètement les tissus pour empêcher toute reconstruction ;
+- les cas récents issus d’une transformation ou malédiction peuvent encore relever d’un rituel de rupture avant stabilisation complète.
 
 ## Reproduction
 
@@ -146,3 +148,8 @@ Disparitions en série, poursuites longues, consommation de victimes vivantes ou
 **Impossible.** Le Wendigo n'a plus la conscience humaine nécessaire à une relation reproductive hybride. Face à une autre créature surnaturelle, il réagit comme prédateur : il cherche à la tuer et à la consommer.
 
 Il est donc exclu de [[Critères de parenté hybride]].
+
+## Cas historique — le Long-Affamé
+
+Le premier Wendigo majeur de L’ÂGE DES MONSTRES est [[Le Long-Affamé]]. Sa destruction par combustion complète fournit à Narek l’une des premières règles surnaturelles humainement documentées.
+

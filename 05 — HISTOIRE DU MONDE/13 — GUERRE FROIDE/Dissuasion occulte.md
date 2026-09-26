@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - dissuasion
-  - guerre-froide
+- hollow-roads
+- histoire
+- dissuasion
+- guerre-froide
+title: Dissuasion occulte
+section: HISTOIRE DU MONDE
 ---
+
 # Dissuasion occulte
 
 ## Principe

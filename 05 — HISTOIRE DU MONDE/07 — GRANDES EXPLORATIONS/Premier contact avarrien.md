@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - avarra
-  - contact
+- hollow-roads
+- histoire
+- avarra
+- contact
+title: Premier contact avarrien
+section: HISTOIRE DU MONDE
 ---
+
 # Premier contact avarrien
 
 ## Perspective

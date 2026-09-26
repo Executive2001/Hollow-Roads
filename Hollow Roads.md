@@ -2,8 +2,10 @@
 type: vault_index
 status: canon
 tags:
-  - hollow-roads
-  - index
+- hollow-roads
+- index
+title: Hollow Roads
+section: Hollow Roads.md
 ---
 
 # Hollow Roads
@@ -14,14 +16,14 @@ Ce vault contient la bible de travail complète de l’univers *Hollow Roads*.
 
 ## Structure
 - [[HUB]]
-- [[BESTIAIRE]]
+- [[01 — BESTIAIRE/BESTIAIRE|BESTIAIRE]]
 - [[MONDE]]
-- [[FACTIONS]]
+- [[03 — FACTIONS/FACTIONS|FACTIONS]]
 - [[LORE]]
 - [[HISTOIRE DU MONDE]]
 - [[CHRONIQUES DES CHASSEURS]]
 - [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]
-- [[PERSONNAGES]]
+- [[08 — PERSONNAGES/PERSONNAGES|PERSONNAGES]]
 - [[OBJETS ET ÉQUIPEMENTS]]
 - [[PROJETS]]
 - [[BIBLE DU CANON]]

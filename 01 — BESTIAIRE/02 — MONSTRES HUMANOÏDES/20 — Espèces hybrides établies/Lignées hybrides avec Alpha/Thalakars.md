@@ -9,6 +9,8 @@ tags:
 origine_1: Sirène
 origine_2: Crocodile-garou
 alpha: Le Premier Thalakar
+title: Thalakars
+section: BESTIAIRE
 ---
 
 # Thalakars

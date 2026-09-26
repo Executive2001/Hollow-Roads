@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - meute_garoue
+- hollow-roads
+- factions
+- meute_garoue
+title: Meute de Morneval
+section: FACTIONS
 ---
+
 # Meute de Morneval
 
 ## Fiche rapide

@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - aldric
-  - vesper
+- hollow-roads
+- histoire
+- aldric
+- vesper
+title: Rupture d’Aldric avec les ordres
+section: HISTOIRE DU MONDE
 ---
+
 # Rupture d’Aldric avec les ordres
 
 ## Point de départ

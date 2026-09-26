@@ -2,11 +2,14 @@
 type: resource
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ressources
-  - energie
+- hollow-roads
+- monde
+- ressources
+- energie
+title: Ressources énergétiques
+section: MONDE
 ---
+
 # Ressources énergétiques
 
 ## Histoire

@@ -6,6 +6,8 @@ tags:
 - factions
 - chasseurs
 - origine
+title: Origine des chasseurs
+section: FACTIONS
 ---
 
 # Origine des chasseurs

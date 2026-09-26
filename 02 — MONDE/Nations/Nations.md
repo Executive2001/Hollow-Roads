@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - nations
-  - index
+- hollow-roads
+- monde
+- nations
+- index
+title: Nations
+section: MONDE
 ---
+
 # Nations
 
 ## Fonction

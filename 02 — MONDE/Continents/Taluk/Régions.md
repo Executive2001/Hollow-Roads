@@ -2,11 +2,14 @@
 type: geography_index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - taluk
+- hollow-roads
+- monde
+- geographie
+- taluk
+title: Régions de Taluk
+section: MONDE
 ---
+
 # Régions de Taluk
 
 ## Découpage de travail

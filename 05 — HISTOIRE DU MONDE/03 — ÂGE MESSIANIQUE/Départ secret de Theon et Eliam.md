@@ -3,12 +3,15 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - theon
-  - eliam
-  - paradis
+- hollow-roads
+- histoire
+- theon
+- eliam
+- paradis
+title: Départ secret de Theon et Eliam
+section: HISTOIRE DU MONDE
 ---
+
 # Départ secret de Theon et Eliam
 
 ## Après la résurrection

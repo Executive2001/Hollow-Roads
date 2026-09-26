@@ -2,11 +2,14 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - rhovanie
-  - dictature
+- hollow-roads
+- histoire
+- rhovanie
+- dictature
+title: Le dictateur-mage rhovan
+section: HISTOIRE DU MONDE
 ---
+
 # Le dictateur-mage rhovan
 
 ## Principe

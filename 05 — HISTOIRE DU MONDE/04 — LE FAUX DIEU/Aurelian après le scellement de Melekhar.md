@@ -3,11 +3,14 @@ type: era_detail
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - aurelian
-  - enfers
+- hollow-roads
+- histoire
+- aurelian
+- enfers
+title: Aurelian après le scellement de Melekhar
+section: HISTOIRE DU MONDE
 ---
+
 # Aurelian après le scellement de Melekhar
 
 ## Vide d'autorité

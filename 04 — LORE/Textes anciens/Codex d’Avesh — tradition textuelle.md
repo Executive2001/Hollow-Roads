@@ -2,10 +2,13 @@
 type: texte_ancien
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - textes
+- hollow-roads
+- lore
+- textes
+title: Codex d’Avesh — tradition textuelle
+section: LORE
 ---
+
 # Codex d’Avesh — tradition textuelle
 
 

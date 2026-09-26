@@ -3,11 +3,15 @@ type: faction_society
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - factions
-  - hybrides
-  - varkanes
+- hollow-roads
+- factions
+- hybrides
+- varkanes
+- espece-varkane
+title: Varkanes — structure sociale
+section: FACTIONS
 ---
+
 # Varkanes — structure sociale
 
 ## Statut

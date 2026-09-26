@@ -2,11 +2,14 @@
 type: ecology
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - faune
-  - surnaturel
+- hollow-roads
+- monde
+- faune
+- surnaturel
+title: Faune et surnaturel
+section: MONDE
 ---
+
 # Faune et surnaturel
 
 ## Interaction écologique

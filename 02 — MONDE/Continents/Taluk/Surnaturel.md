@@ -2,11 +2,14 @@
 type: supernatural_geography
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - surnaturel
-  - taluk
+- hollow-roads
+- monde
+- surnaturel
+- taluk
+title: Surnaturel en Taluk
+section: MONDE
 ---
+
 # Surnaturel en Taluk
 
 ## Principe

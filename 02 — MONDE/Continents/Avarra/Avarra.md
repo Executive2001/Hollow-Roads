@@ -2,11 +2,14 @@
 type: continent
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - continent
-  - avarra
+- hollow-roads
+- monde
+- continent
+- avarra
+title: Avarra
+section: MONDE
 ---
+
 # Avarra
 
 ## Présentation

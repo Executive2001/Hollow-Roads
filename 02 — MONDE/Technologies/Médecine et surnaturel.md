@@ -2,11 +2,14 @@
 type: technology
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - technologie
-  - medecine
+- hollow-roads
+- monde
+- technologie
+- medecine
+title: Médecine et surnaturel
+section: MONDE
 ---
+
 # Médecine et surnaturel
 
 ## Règle

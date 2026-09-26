@@ -2,10 +2,13 @@
 type: cosmology_rule
 status: canon
 tags:
-  - hollow-roads
-  - cosmologie
-  - aurelian
+- hollow-roads
+- cosmologie
+- aurelian
+title: Sceau d'Aurelian
+section: MONDE
 ---
+
 # Sceau d'Aurelian
 
 ## Définition

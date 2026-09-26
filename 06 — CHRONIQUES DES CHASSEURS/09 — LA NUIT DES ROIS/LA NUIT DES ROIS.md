@@ -7,6 +7,9 @@ tags:
 - la-nuit-des-rois
 periode: 872–889 EC
 protagoniste: Runa Varel
+title: LA NUIT DES ROIS
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA NUIT DES ROIS
 ---
 
 # LA NUIT DES ROIS

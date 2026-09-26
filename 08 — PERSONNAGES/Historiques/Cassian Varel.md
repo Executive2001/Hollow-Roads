@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - historiques
+- hollow-roads
+- personnage
+- historiques
+title: Cassian Varel
+section: PERSONNAGES
 ---
 
 # Cassian Varel

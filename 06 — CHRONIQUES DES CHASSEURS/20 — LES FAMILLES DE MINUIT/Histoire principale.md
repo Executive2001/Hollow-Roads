@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-familles-de-minuit
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES FAMILLES DE MINUIT
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Il quitte ou transforme sa famille selon la fin personnelle, mais les accords co
 ## Épilogue
 
 Établit les réseaux criminels et hybrides que les Vesper pourront encore rencontrer au milieu du XXe siècle et dans Hollow Roads.
-

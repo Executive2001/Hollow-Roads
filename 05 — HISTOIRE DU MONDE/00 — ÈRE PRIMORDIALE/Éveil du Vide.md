@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - vide
-  - primordial
+- hollow-roads
+- histoire
+- vide
+- primordial
+title: Éveil du Vide
+section: HISTOIRE DU MONDE
 ---
+
 # Éveil du Vide
 
 ## Événement

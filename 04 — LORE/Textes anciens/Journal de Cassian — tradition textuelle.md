@@ -2,10 +2,13 @@
 type: texte_ancien
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - textes
+- hollow-roads
+- lore
+- textes
+title: Journal de Cassian — tradition textuelle
+section: LORE
 ---
+
 # Journal de Cassian — tradition textuelle
 
 

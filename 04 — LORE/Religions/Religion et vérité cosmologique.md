@@ -2,11 +2,14 @@
 type: lore
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - cosmologie
+- hollow-roads
+- lore
+- religion
+- cosmologie
+title: Religion et vérité cosmologique
+section: LORE
 ---
+
 # Religion et vérité cosmologique
 
 ## Principe

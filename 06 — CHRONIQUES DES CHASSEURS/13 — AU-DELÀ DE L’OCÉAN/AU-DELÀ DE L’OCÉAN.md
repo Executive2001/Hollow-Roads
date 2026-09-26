@@ -7,6 +7,9 @@ tags:
 - au-dela-de-l-ocean
 periode: 1492–1498 EC
 protagoniste: Mateo de Aranda
+title: AU-DELÀ DE L’OCÉAN
+section: CHRONIQUES DES CHASSEURS
+chronicle: AU-DELÀ DE L’OCÉAN
 ---
 
 # AU-DELÀ DE L’OCÉAN

@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - revenants
-  - goules
+- hollow-roads
+- histoire
+- revenants
+- goules
+title: Crise des charniers
+section: HISTOIRE DU MONDE
 ---
+
 # Crise des charniers
 
 ## Effondrement funéraire

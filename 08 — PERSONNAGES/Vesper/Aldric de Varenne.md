@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - vesper
+- hollow-roads
+- personnage
+- vesper
+title: Aldric de Varenne
+section: PERSONNAGES
 ---
 
 # Aldric de Varenne

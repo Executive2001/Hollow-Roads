@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - theon
-  - noctis
+- hollow-roads
+- histoire
+- theon
+- noctis
+title: Naissance du Lumineux et de la Ténèbre
+section: HISTOIRE DU MONDE
 ---
+
 # Naissance du Lumineux et de la Ténèbre
 
 ## Le Lumineux

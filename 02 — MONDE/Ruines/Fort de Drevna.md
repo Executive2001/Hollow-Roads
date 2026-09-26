@@ -2,10 +2,13 @@
 type: ruin
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ruine
+- hollow-roads
+- monde
+- ruine
+title: Fort de Drevna
+section: MONDE
 ---
+
 # Fort de Drevna
 
 - **Localisation :** [[Vezdaria]]

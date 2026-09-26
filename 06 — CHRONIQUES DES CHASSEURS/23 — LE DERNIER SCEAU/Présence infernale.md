@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-sceau
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER SCEAU
 ---
 
 # Présence infernale

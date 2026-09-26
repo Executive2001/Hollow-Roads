@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Armes
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # Armes

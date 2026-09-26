@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Stèles d’Avesh
+section: MONDE
 ---
+
 # Stèles d’Avesh
 
 - **Localisation :** proche de Nereth, Avesh

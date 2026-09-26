@@ -6,6 +6,8 @@ tags:
 - bestiaire
 - hybrides
 - kitsune
+title: Transmission héréditaire Kitsune
+section: BESTIAIRE
 ---
 
 # Transmission héréditaire Kitsune

@@ -1,58 +1,50 @@
 ---
 type: plane
 status: canon
-tags:
-  - hollow-roads
-  - monde
-  - cosmologie
-  - celestes
+tags: [hollow-roads, monde, cosmologie, celestes]
+title: Royaume céleste
+section: MONDE
 ---
+
 # Royaume céleste
 
 ## Nature
 
-Le Royaume céleste est le domaine institutionnel et métaphysique créé par Theon avant l'univers matériel.
+Le Royaume céleste est un plan institutionnel et métaphysique structuré par [[Theon]].
 
 Il n'est pas moralement parfait par définition.
 
 ## Elyrion
 
-[[02 — MONDE/Dimensions/Elyrion|Elyrion]] est sa première cité.
+[[Elyrion]] est sa première grande cité.
 
-Elle existe avant l'humanité et sert d'abord exclusivement aux Célestes.
+## Cités
 
-## Huit Princes originels
+Les cités des Princes Archontes reflètent leur personnalité.
 
-Aurelian est le premier Archonte créé.
+Voir [[Sept cités princières]].
 
-Sept autres Princes suivent :
-Solvaris, Seraphyna, Maroviel, Elyndra, Oryndel, Caladrya et Judraël.
+Les cités d'Archontes ordinaires suivent une trame beaucoup plus uniforme : [[Trame d’Elyrion]].
 
-Après la chute d'Aurelian, sept Princes restent actifs au Royaume céleste.
+## Domaines païens
 
-## Arrivée des âmes humaines
+Des [[01 — BESTIAIRE/05 — DIEUX PAÏENS/DIEUX PAÏENS|Dieux païens]] peuvent posséder des domaines autonomes à l'intérieur du Royaume céleste.
 
-Lorsque les premières âmes humaines doivent être accueillies, Theon étend le Royaume céleste.
+Ces domaines ne sont pas des quartiers d'Elyrion : ils disposent de leur propre paysage, architecture, culture et administration.
 
-Il crée :
-- nombreuses cités archontiques ;
-- [[02 — MONDE/Dimensions/Sept cités princières|Sept cités princières]] ;
-- Elyrion comme niveau supérieur.
+Le [[Panthéon Aelyrien]] possède ainsi [[Aelyra]].
 
-La destination dépend de la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] et de l'histoire propre de l'âme.
+## Puissance
 
-## Architecture
+Un dieu païen majeur reste individuellement inférieur à un Archonte dans des conditions neutres.
 
-Les formes humaines « palais », « rues » ou « bibliothèques » sont des traductions perceptives de structures plus complexes.
+Dans son propre domaine, un dieu bénéficie cependant d'un avantage considérable.
 
-## Loi de l'Ancrage
+## Âmes
 
-Après Sairn, les Célestes ne peuvent plus demeurer durablement sur Terre sans hôte ou incarnation compatible.
+Après la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]], certaines âmes peuvent vivre dans :
+- cités archontiques ;
+- cités princières ;
+- domaines païens compatibles.
 
-## Après 33 EC
-
-Après la résurrection d'Eliam :
-- Theon disparaît ;
-- les Célestes ne parviennent pas à le retrouver ;
-- Solvaris devient l'autorité fonctionnelle principale ;
-- Elyrion continue de fonctionner sans son Créateur.
+Aucune âme n'appartient automatiquement à un dieu.

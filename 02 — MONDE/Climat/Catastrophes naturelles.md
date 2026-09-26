@@ -2,11 +2,14 @@
 type: climate_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - climat
-  - catastrophes
+- hollow-roads
+- monde
+- climat
+- catastrophes
+title: Catastrophes naturelles
+section: MONDE
 ---
+
 # Catastrophes naturelles
 
 ## Principe

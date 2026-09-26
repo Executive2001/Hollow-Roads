@@ -5,10 +5,12 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres non humanoïdes"
+categorie: Monstres non humanoïdes
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Draconides
+section: BESTIAIRE
 ---
 
 # Draconides

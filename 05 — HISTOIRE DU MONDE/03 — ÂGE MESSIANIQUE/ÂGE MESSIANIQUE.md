@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: ÂGE MESSIANIQUE
+section: HISTOIRE DU MONDE
 ---
+
 # ÂGE MESSIANIQUE
 
 ## Période

@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - azar
-  - melekhar
+- hollow-roads
+- histoire
+- azar
+- melekhar
+title: Enquête d’Azar Nahir
+section: HISTOIRE DU MONDE
 ---
+
 # Enquête d’Azar Nahir
 
 ## Départ

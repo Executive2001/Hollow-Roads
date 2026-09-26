@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres non humanoïdes"
+categorie: Monstres non humanoïdes
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Kraken
+section: BESTIAIRE
 ---
 
 # Kraken
@@ -20,7 +22,7 @@ tags:
 
 ## Nature
 
-Le Kraken est un unique organisme marin colossal dont l'anatomie rappelle un céphalopode, mais dont la taille, la longévité et la physiologie dépassent toute espèce naturelle.
+Le Kraken est un unique organisme marin colossal dont l'anatomie rappelle un céphalopode, mais dont la taille et la physiologie dépassent toute espèce naturelle. Sa durée de vie reste approximativement rattachée à celle d’un grand céphalopode, sauf exception future explicitement canonisée.
 
 ## Anatomie
 

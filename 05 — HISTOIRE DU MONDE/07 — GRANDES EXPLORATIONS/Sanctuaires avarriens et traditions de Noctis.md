@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - noctis
-  - avarra
+- hollow-roads
+- histoire
+- noctis
+- avarra
+title: Sanctuaires avarriens et traditions de Noctis
+section: HISTOIRE DU MONDE
 ---
+
 # Sanctuaires avarriens et traditions de Noctis
 
 ## Découverte de Mateo

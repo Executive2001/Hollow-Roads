@@ -2,11 +2,14 @@
 type: technology
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - technologie
-  - contemporain
+- hollow-roads
+- monde
+- technologie
+- contemporain
+title: Technologie contemporaine
+section: MONDE
 ---
+
 # Technologie contemporaine
 
 ## Niveau public

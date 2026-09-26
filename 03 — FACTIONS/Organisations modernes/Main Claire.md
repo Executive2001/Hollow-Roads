@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_moderne
+- hollow-roads
+- factions
+- organisation_moderne
+title: Main Claire
+section: FACTIONS
 ---
+
 # Main Claire
 
 ## Fiche rapide

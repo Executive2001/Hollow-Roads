@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - coven
+- hollow-roads
+- factions
+- coven
+title: Conclave de Qadresh
+section: FACTIONS
 ---
+
 # Conclave de Qadresh
 
 ## Fiche rapide

@@ -2,11 +2,14 @@
 type: technology_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - dimensions
-  - exploration
+- hollow-roads
+- monde
+- dimensions
+- exploration
+title: Exploration dimensionnelle
+section: MONDE
 ---
+
 # Exploration dimensionnelle
 
 ## État contemporain

@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - fins
+title: Fins compatibles avec le canon
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Fins compatibles avec le canon

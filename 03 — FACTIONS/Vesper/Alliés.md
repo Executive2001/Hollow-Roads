@@ -2,11 +2,14 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - vesper
-  - relations
+- hollow-roads
+- factions
+- vesper
+- relations
+title: Alliés
+section: FACTIONS
 ---
+
 # Alliés
 
 ## Alliances structurelles

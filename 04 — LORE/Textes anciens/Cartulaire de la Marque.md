@@ -2,10 +2,13 @@
 type: texte_ancien
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - textes
+- hollow-roads
+- lore
+- textes
+title: Cartulaire de la Marque
+section: LORE
 ---
+
 # Cartulaire de la Marque
 
 

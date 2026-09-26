@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: BESTIAIRE
+section: BESTIAIRE
 ---
 
 # BESTIAIRE
@@ -22,9 +24,9 @@ tags:
 - [[MONSTRES HUMANOÏDES]] — espèces dont la morphologie principale reste humanoïde.
 - [[MONSTRES NON HUMANOÏDES]] — bêtes, chimères et espèces à anatomie non humanoïde.
 - [[SORCELLERIE ET OCCULTISME]] — utilisateurs de magie, sources, disciplines et dons héréditaires.
-- [[DIEUX PAÏENS]] — divinités secondaires organisées en panthéons.
-- [[INFERNAUX]] — hiérarchie des Enfers, Melekhar, Aurelian, Princes Archidémons et Cambions.
-- [[CÉLESTES]] — hiérarchie du Paradis, Princes Archontes et Néphilim.
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/DIEUX PAÏENS|DIEUX PAÏENS]] — divinités secondaires organisées en panthéons.
+- [[01 — BESTIAIRE/06 — INFERNAUX/INFERNAUX|INFERNAUX]] — hiérarchie des Enfers, Melekhar, Aurelian, Princes Archidémons et Cambions.
+- [[01 — BESTIAIRE/07 — CÉLESTES/CÉLESTES|CÉLESTES]] — hiérarchie du Paradis, Princes Archontes et Néphilim.
 - [[ENTITÉS APOCALYPTIQUES]] — les quatre Cavaliers.
 - [[PRIMORDIAUX ET ENTITÉS COSMIQUES]] — Theon, Noctis, Mort, le Vide, Eliam et les unions exceptionnelles.
 
@@ -36,7 +38,7 @@ tags:
 4. Une entité unique comme le [[Kraken]] ou le [[Léviathan]] n'est pas une espèce.
 5. Un enfant **Humain + Monstre** est directement membre de l'espèce monstrueuse : il n'existe pas de demi-monstre.
 6. Un croisement viable **Monstre + Monstre** crée une nouvelle espèce ou une lignée hybride distincte.
-7. **Céleste + Humain** donne un [[Néphilim]] ; **Infernal + Humain** donne un [[Cambions|Cambion]].
+7. Un [[Néphilim]] ou un [[Cambions|Cambion]] naît de deux humains lorsque l’un des deux est possédé au moment de la conception par la puissance correspondante ; l’hôte reste le parent biologique et transmet avec l’autre humain le corps de l’enfant, tandis que la présence surnaturelle fournit la signature métaphysique.
 8. **Céleste + Infernal** peut donner un [[Éclipsar — Céleste + Infernal|Éclipsar]], mais aucun cas n'existe avant les événements de Hollow Roads.
 9. **Noctis + Humain** peut donner un [[Noxéen — Ténèbre + Humain|Noxéen]] selon certaines branches de Hollow Roads.
 10. **Theon + Humain** donne un [[Théandrin — Dieu + Humain|Théandrin]] ; [[Eliam — Théandrin|Eliam]] est l'unique cas connu.

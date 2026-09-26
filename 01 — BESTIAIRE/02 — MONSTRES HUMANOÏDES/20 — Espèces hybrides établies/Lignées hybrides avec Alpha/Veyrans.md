@@ -9,6 +9,8 @@ tags:
 origine_1: Vampire
 origine_2: Coyote-garou
 alpha: Le Premier Veyran
+title: Veyrans
+section: BESTIAIRE
 ---
 
 # Veyrans

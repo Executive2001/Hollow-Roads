@@ -1,7 +1,16 @@
 ---
 type: chronicle_horror
 status: canon
+title: Direction horrifique
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- horreur
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Direction horrifique
 
 ## Avant la Loi de l'Ancrage

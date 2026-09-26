@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_criminelle
+- hollow-roads
+- factions
+- organisation_criminelle
+title: Passeurs de Seuil
+section: FACTIONS
 ---
+
 # Passeurs de Seuil
 
 ## Fiche rapide

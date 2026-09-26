@@ -3,11 +3,14 @@ type: reference
 status: draft
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
-  - factions
+- hollow-roads
+- lore
+- secrets
+- factions
+title: Matrice de connaissance des secrets
+section: LORE
 ---
+
 # Matrice de connaissance des secrets
 
 ## Légende

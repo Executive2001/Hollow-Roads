@@ -2,10 +2,13 @@
 type: resource
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ressources
+- hollow-roads
+- monde
+- ressources
+title: Métaux et minéraux
+section: MONDE
 ---
+
 # Métaux et minéraux
 
 ## Fer

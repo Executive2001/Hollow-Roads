@@ -2,11 +2,14 @@
 type: geography_index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - veyra
+- hollow-roads
+- monde
+- geographie
+- veyra
+title: Régions de Veyra
+section: MONDE
 ---
+
 # Régions de Veyra
 
 ## Découpage de travail

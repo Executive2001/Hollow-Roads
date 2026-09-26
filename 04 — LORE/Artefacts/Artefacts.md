@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - artefact
-  - index
+- hollow-roads
+- lore
+- artefact
+- index
+title: Artefacts
+section: LORE
 ---
+
 # Artefacts
 
 ## Définition

@@ -2,11 +2,14 @@
 type: fauna_region
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - faune
-  - taluk
+- hollow-roads
+- monde
+- faune
+- taluk
+title: Faune de Taluk
+section: MONDE
 ---
+
 # Faune de Taluk
 
 ## Vue générale

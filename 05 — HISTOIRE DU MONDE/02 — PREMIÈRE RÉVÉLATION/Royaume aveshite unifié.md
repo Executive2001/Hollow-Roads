@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - avesh
-  - royaume
+- hollow-roads
+- histoire
+- avesh
+- royaume
+title: Royaume aveshite unifié
+section: HISTOIRE DU MONDE
 ---
+
 # Royaume aveshite unifié
 
 ## Période de travail

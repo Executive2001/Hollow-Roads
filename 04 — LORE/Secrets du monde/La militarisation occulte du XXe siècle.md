@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: La militarisation occulte du XXe siècle
+section: LORE
 ---
+
 # La militarisation occulte du XXe siècle
 
 ## Vérité

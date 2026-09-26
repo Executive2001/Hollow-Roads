@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - agence_gouvernementale
+- hollow-roads
+- factions
+- agence_gouvernementale
+title: Direction nahrie de protection des sites sacrés
+section: FACTIONS
 ---
+
 # Direction nahrie de protection des sites sacrés
 
 ## Fiche rapide

@@ -2,10 +2,13 @@
 type: language_family
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - langues
+- hollow-roads
+- monde
+- langues
+title: Famille arqashique
+section: MONDE
 ---
+
 # Famille arqashique
 
 ## Aire
@@ -27,3 +30,26 @@ La forme contemporaine ne doit pas être projetée telle quelle dans les Chroniq
 ## Traduction et surnaturel
 
 Les termes occultes posent un problème particulier : un mot traduit par « démon » peut historiquement désigner un esprit, un dieu local ou un Infernal véritable. Les fiches de lore doivent conserver le terme original lorsqu’une ambiguïté influence l’enquête.
+
+<!-- ORIGINE-ANCIENNE-2026-09-26:START -->
+## Origine ancienne
+
+La famille arqashique ne naît pas sous une forme unifiée.
+
+Autour d’Ashkarim, plusieurs dialectes commencent à converger grâce :
+- au commerce ;
+- aux sanctuaires ;
+- aux institutions ;
+- aux mariages ;
+- à la circulation entre communautés.
+
+Cette langue véhiculaire devient progressivement l’**arqashi ancien**.
+
+## Écriture
+
+La plus ancienne étape structurée connue est celle des [[02 — MONDE/Langues/Signes d’Arqash|Signes d’Arqash]].
+
+Le système commence comme combinaison de pictogrammes, marques de quantité, symboles de danger et signes d’instruction. Des valeurs plus abstraites puis phonétiques apparaissent sur plusieurs générations.
+
+Il ne faut donc jamais présenter Iri comme l’inventrice solitaire d’une écriture complète : elle est l’une des figures qui transforme la représentation en système transmissible.
+<!-- ORIGINE-ANCIENNE-2026-09-26:END -->

@@ -2,10 +2,13 @@
 type: ruin
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ruine
+- hollow-roads
+- monde
+- ruine
+title: Fort Aranda
+section: MONDE
 ---
+
 # Fort Aranda
 
 - **Localisation :** [[Union avarrienne]]

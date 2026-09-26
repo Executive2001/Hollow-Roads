@@ -1,49 +1,33 @@
 ---
 type: character
 status: canon
-tags:
-  - hollow-roads
-  - historique
-  - premier-eveille
+tags: [hollow-roads, historique, premier-eveille]
+title: Aren — Premier Éveillé
+section: PERSONNAGES
 ---
+
 # Aren — Premier Éveillé
 
-## Nature
+## Identité
 
-Humain.
+Aren est l'un des deux premiers humains chez lesquels [[Theon]] stabilise une âme individuelle persistante.
 
-## Statut
+Il n'est pas le premier Homo sapiens.
 
-Aren n'est pas le premier Homo sapiens biologique.
+En documentation de production, son phénotype est caucasien.
 
-Il est l'un des deux premiers humains sélectionnés par Theon pour vivre sous protection directe dans le Sanctuaire d'Ilmar.
+## Personnalité
 
-## Naëra
+Curieux, analytique, attiré par les mécanismes et les réponses interdites.
 
-Naëra est sa partenaire principale.
+## Discernement
 
-Ils partagent :
-- survie ;
-- apprentissage ;
-- exil ;
-- descendance.
+Aren choisit le fruit de l'[[Arbre du Discernement]] après qu'[[Aurelian]] lui a révélé qu'un refus est possible.
 
-## Aurelian
-
-Aurelian introduit auprès d'eux le concept de désobéissance consciente à Theon.
-
-Aren choisit d'accéder au Discernement.
+Son choix reste imparfaitement informé parce qu'Aurelian lui cache certaines conséquences.
 
 ## Eshmara
 
-Après l'exil, Aren développe également une relation avec Eshmara.
+Après l'exil d'Ilmar, Aren développe avec [[Eshmara]] une relation consentie et durable.
 
-Le modèle familial ne correspond pas aux normes monogames de sociétés beaucoup plus tardives.
-
-Aren et Eshmara deviennent parents de plusieurs premières lignées monstrueuses humanoïdes.
-
-## Héritage
-
-Les mythes futurs simplifieront Aren en « premier homme ».
-
-Historiquement, il appartient à une humanité déjà existante.
+Leur descendance participe à l'apparition de plusieurs premières lignées humanoïdes surnaturelles.

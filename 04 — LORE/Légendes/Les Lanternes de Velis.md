@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: Les Lanternes de Velis
+section: LORE
 ---
+
 # Les Lanternes de Velis
 
 ## Région

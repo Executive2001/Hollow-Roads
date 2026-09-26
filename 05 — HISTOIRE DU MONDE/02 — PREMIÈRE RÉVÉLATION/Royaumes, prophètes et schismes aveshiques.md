@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - avesh
-  - royaumes
+- hollow-roads
+- histoire
+- avesh
+- royaumes
+title: Royaumes, prophètes et schismes aveshiques
+section: HISTOIRE DU MONDE
 ---
+
 # Royaumes, prophètes et schismes aveshiques
 
 ## Après 1243 av. EC

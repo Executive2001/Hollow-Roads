@@ -7,6 +7,9 @@ tags:
 - la-premiere-alliance
 periode: 1258–1243 AEC
 protagoniste: Narel Avesh
+title: LA PREMIÈRE ALLIANCE
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA PREMIÈRE ALLIANCE
 ---
 
 # LA PREMIÈRE ALLIANCE

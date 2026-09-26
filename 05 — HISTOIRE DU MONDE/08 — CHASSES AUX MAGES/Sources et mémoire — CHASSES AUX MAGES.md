@@ -2,11 +2,14 @@
 type: source_dossier
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - sources
-  - memoire
+- hollow-roads
+- histoire
+- sources
+- memoire
+title: Sources et mémoire — CHASSES AUX MAGES
+section: HISTOIRE DU MONDE
 ---
+
 # Sources et mémoire — CHASSES AUX MAGES
 
 ## Corpus

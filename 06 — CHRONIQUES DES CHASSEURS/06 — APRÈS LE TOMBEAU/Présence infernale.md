@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
 # Présence infernale

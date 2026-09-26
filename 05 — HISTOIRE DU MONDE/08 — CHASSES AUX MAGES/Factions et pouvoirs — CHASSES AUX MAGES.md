@@ -2,10 +2,13 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - factions
+- hollow-roads
+- histoire
+- factions
+title: Factions et pouvoirs — CHASSES AUX MAGES
+section: HISTOIRE DU MONDE
 ---
+
 # Factions et pouvoirs — CHASSES AUX MAGES
 
 ## Acteurs principaux

@@ -3,11 +3,14 @@ type: era_detail
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - eliam
-  - miracles
+- hollow-roads
+- histoire
+- eliam
+- miracles
+title: Miracles et enquêtes d’Eliam
+section: HISTOIRE DU MONDE
 ---
+
 # Miracles et enquêtes d’Eliam
 
 ## Miracles

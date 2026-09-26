@@ -2,13 +2,16 @@
 type: correction_report
 status: canon
 date: 2026-09-23
-scope: "00 — HUB à 06 — CHRONIQUES DES CHASSEURS"
+scope: 00 — HUB à 06 — CHRONIQUES DES CHASSEURS
 tags:
-  - hollow-roads
-  - hub
-  - audit
-  - corrections
+- hollow-roads
+- hub
+- audit
+- corrections
+title: ✅ CORRECTIONS DE L’AUDIT — 2026-09-23
+section: HUB
 ---
+
 # ✅ CORRECTIONS DE L’AUDIT — 2026-09-23
 
 ## Objet
@@ -85,7 +88,7 @@ Les événements historiquement sous-développés ont reçu contexte, causalité
 
 Le scellement de Melekhar utilise désormais **632 EC comme date de travail**. Le fait qu'Azar scelle Melekhar est canon ; l'année exacte reste `draft` tant qu'elle n'est pas explicitement verrouillée.
 
-Une page de [[05 — HISTOIRE DU MONDE/00 — Transitions entre les ères|Transitions entre les ères]] relie désormais les évolutions politiques, économiques, techniques et occultes.
+Une page de [[05 — HISTOIRE DU MONDE/Transitions entre les ères|Transitions entre les ères]] relie désormais les évolutions politiques, économiques, techniques et occultes.
 
 # 7 — CHRONIQUES DES CHASSEURS
 

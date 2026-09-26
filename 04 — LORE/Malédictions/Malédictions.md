@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - malediction
-  - index
+- hollow-roads
+- lore
+- malediction
+- index
+title: Malédictions
+section: LORE
 ---
+
 # Malédictions
 
 ## Définition

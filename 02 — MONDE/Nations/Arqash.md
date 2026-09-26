@@ -2,10 +2,13 @@
 type: nation
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - nation
+- hollow-roads
+- monde
+- nation
+title: Arqash
+section: MONDE
 ---
+
 # Arqash
 
 ## Fiche rapide
@@ -48,3 +51,13 @@ Carrefour entre Sahrem et Veyra. Maintient des relations commerciales fortes ave
 ## Statut canonique
 
 Nom, frontières, régime et chiffres restent `draft` jusqu’à validation. Les événements déjà présents dans [[CANON — Chronologie]] restent prioritaires.
+
+<!-- CONTINUITE-ANCIENNE-2026-09-26:START -->
+## Continuité avec la civilisation ancienne
+
+L’État moderne d’Arqash ne doit pas être confondu avec la totalité de la civilisation arqashie historique.
+
+L’identité arqashie apparaît autour d’Ashkarim puis de plusieurs cités liées au Panthéon. Elle dépasse rapidement les frontières d’un seul territoire politique.
+
+La culture moderne des [[02 — MONDE/Cultures/Arqashites|Arqashites]] hérite de cette longue histoire mais résulte aussi de millénaires de migrations, conquêtes, transformations religieuses et changements linguistiques.
+<!-- CONTINUITE-ANCIENNE-2026-09-26:END -->

@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Infernaux"
+categorie: Infernaux
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Othmara — Désespoir
+section: BESTIAIRE
 ---
 
 # Othmara — Désespoir
@@ -48,7 +50,7 @@ La présence du Premier Infernal réactive une loyauté ou soumission plus ancie
 
 ## Descendance
 
-Une union avec un humain peut produire un [[Cambion de Prince Archidémon]], extrêmement rare et potentiellement capable de rivaliser avec de nombreuses créatures majeures.
+Lorsqu’il possède un humain au moment où cet hôte conçoit un enfant avec un autre humain, sa signature peut produire un [[Cambion de Prince Archidémon]], événement extrêmement rare ; l’hybride est par nature plus puissant que son parent surnaturel, avec une échelle déterminée par cette ascendance.
 
 ## Présence et manifestation horrifique
 

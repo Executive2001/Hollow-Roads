@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Anneau des Ancêtres
+section: MONDE
 ---
+
 # Anneau des Ancêtres
 
 - **Localisation :** Matare, Taluk

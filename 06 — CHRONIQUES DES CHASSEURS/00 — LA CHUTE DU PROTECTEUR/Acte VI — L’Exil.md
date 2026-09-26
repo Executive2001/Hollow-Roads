@@ -1,41 +1,91 @@
 ---
 type: chronicle_act
 status: canon
+title: Acte VI — L'Exil
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- exil
+- nelyrion
+- melekhar
+- chroniques
+- la-chute-du-protecteur
+- acte
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Acte VI — L'Exil
 
 ## Royaume démoniaque
 
-Aurelian découvre un domaine immense mais dépourvu de civilisation structurée.
-
-Les proto-infernaux y vivent comme une faune surnaturelle.
+Les Bannis découvrent un plan déjà rempli de matières, reliefs et [[Proto-infernaux]], mais sans civilisation comparable à Elyrion.
 
 ## Nelyrion
 
-Aurelian tente de reproduire ce qu'il connaît.
+Aurelian ne construit pas une « ville démoniaque ».
 
-Il bâtit [[02 — MONDE/Dimensions/Nelyrion|Nelyrion]], copie déformée d'[[02 — MONDE/Dimensions/Elyrion|Elyrion]].
+Il tente d'abord de reproduire une civilisation céleste avec des matériaux locaux.
 
-L'architecture céleste y est reconstruite avec une matière infernale qui refuse l'ordre parfait.
+[[Nelyrion]] devient progressivement un **gothique céleste** adapté au Royaume démoniaque.
+
+Matériaux majeurs :
+- [[Pierre d’Aube Cendrée]] ;
+- [[Aurichalque noir]] ;
+- [[Verre sidéral]] ;
+- [[Cristal de Seuil]].
 
 ## Célestes infernaux
 
-Les Bannis changent progressivement.
+Les Bannis restent de nature céleste.
 
-Leur noyau reste céleste, mais le Royaume démoniaque altère leurs formes et signatures.
+Le Royaume altère :
+- couleurs ;
+- matières ;
+- halos ;
+- signatures ;
+- capacités de régénération,
 
-## Melekhar et Kharoth
+mais ne les transforme pas en Infernaux.
 
-Le déséquilibre de la Création aboutit à l'émergence de [[Melekhar — Premier Infernal]].
+## Les quatre cités
 
-Melekhar fait émerger [[02 — MONDE/Dimensions/Kharoth|Kharoth]], cité qui n'imite rien.
+Au cours de la consolidation de la civilisation bannie :
+- [[Vaelor]] fonde [[Vhariel]] ;
+- [[Ilyraen]] fonde [[Mnemoriel]] ;
+- [[Therael]] fonde [[Thaelune]] ;
+- [[Cyrane]] fonde [[Cyrathis]].
 
-Les Sept Princes Archidémons apparaissent à leur tour.
+Elles sont alliées à Nelyrion sans être de simples colonies.
+
+## Melekhar
+
+[[Melekhar]] devient la grande souveraineté infernale native.
+
+Sa puissance globale correspond approximativement à celle d'Aurelian **affaibli par la Chute**.
+
+Aurelian intact lui aurait été supérieur.
+
+## Kharoth
+
+[[Kharoth]] n'imite rien de céleste.
+
+Son architecture est native :
+- basalte ;
+- obsidienne ;
+- métal sombre ;
+- reliefs ;
+- structures osseuses.
 
 ## Guerre des portes
 
-Melekhar considère Aurelian comme un colon céleste.
+Melekhar voit Aurelian comme un colon céleste.
 
-Aurelian considère Nelyrion comme le seul refuge possible pour ses alliés.
+Aurelian voit ses territoires comme le seul foyer possible de ses survivants.
 
-Le combat final établit qu'Aurelian peut conserver des portes sans devenir le souverain naturel des Infernaux.
+Le conflit produit :
+- frontières ;
+- routes disputées ;
+- [[Rempart Cramoisi]] ;
+- reconnaissance de deux puissances politiques concurrentes.
+
+Aurelian ne devient jamais l'autorité naturelle des Infernaux.

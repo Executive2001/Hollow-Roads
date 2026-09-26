@@ -1,15 +1,20 @@
 ---
 type: dieu_paien
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+revision_bestiaire: '2026-09-25'
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+- dieux-paiens
+- aelyriens
+- pantheon-aelyrien
+title: Nymera
+section: BESTIAIRE
 ---
 
 # Nymera
@@ -18,7 +23,7 @@ tags:
 
 **Lune, chasse et animaux nocturnes**
 
-Nymera incarne et influence ce domaine sans le posséder de manière absolue. Son autorité reste celle d'une divinité secondaire, très inférieure à celle d'un Primordial.
+Nymera incarne et influence ce domaine sans le posséder de manière absolue. Elle reste une divinité païenne majeure : dans des conditions neutres, cette divinité demeure individuellement moins puissante qu'un [[Archonte]] et très inférieure à un Primordial.
 
 
 ## Statut dans le panthéon

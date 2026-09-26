@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - projet-principal
-  - mysteres
+- hollow-roads
+- lore
+- projet-principal
+- mysteres
+title: Mystères
+section: HOLLOW ROADS
 ---
+
 # Mystères
 
 ## Fonction

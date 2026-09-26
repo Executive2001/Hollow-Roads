@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Sirène
 origine_2: Garou terrestre
+title: Maragars
+section: BESTIAIRE
 ---
 
 # Maragars

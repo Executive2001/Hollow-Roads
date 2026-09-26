@@ -2,10 +2,13 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - surnaturel
+- hollow-roads
+- histoire
+- surnaturel
+title: Surnaturel — PREMIÈRES CIVILISATIONS
+section: HISTOIRE DU MONDE
 ---
+
 # Surnaturel — PREMIÈRES CIVILISATIONS
 
 ## Situation
@@ -13,7 +16,7 @@ Le surnaturel n’est pas secret. Les humains cohabitent avec esprits, monstres,
 
 ## Niveau de connaissance
 
-Les catégories modernes du [[BESTIAIRE]] ne doivent pas être projetées artificiellement dans le passé.
+Les catégories modernes du [[01 — BESTIAIRE/BESTIAIRE|BESTIAIRE]] ne doivent pas être projetées artificiellement dans le passé.
 
 Les témoins disposent de mots locaux.
 

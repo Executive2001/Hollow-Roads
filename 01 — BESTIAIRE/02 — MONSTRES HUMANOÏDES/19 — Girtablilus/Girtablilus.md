@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-alpha: "[[Alpha — Le Premier Girtablilu]]"
+categorie: Monstres humanoïdes
+alpha: '[[Alpha — Le Premier Girtablilu]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Girtablilus
+section: BESTIAIRE
 ---
 
 # Girtablilus
@@ -43,7 +45,7 @@ Torse humanoïde combiné à une anatomie scorpionide : plaques, pinces ou membr
 
 ## Reproduction
 
-Héréditaire ; développement lent et longévité supérieure à l'humain.
+Héréditaire ; développement progressif et durée de vie normalement comparable à celle d’un humain.
 
 ## Société
 
@@ -77,7 +79,7 @@ Le déploiement est postural : queue relevée, écartement des appuis, pinces pr
 
 ## Physiologie et contraintes quotidiennes
 
-Le développement lent et la longévité favorisent des missions durables et des cultures de seuil. Portes, sols et lieux de repos sont aménagés pour les appuis et le rayon de la queue. La garde immobile économise l'énergie, mais les poursuites prolongées et les sols qui brouillent les vibrations réduisent l'avantage.
+La transmission générationnelle et la discipline collective favorisent des missions durables et des cultures de seuil. Portes, sols et lieux de repos sont aménagés pour les appuis et le rayon de la queue. La garde immobile économise l'énergie, mais les poursuites prolongées et les sols qui brouillent les vibrations réduisent l'avantage.
 
 ## Signes de présence et enquête
 

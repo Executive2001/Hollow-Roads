@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - validation
+title: Chroniques — éléments à valider
+section: MISE AU PROPRE
 ---
 
 # Chroniques — éléments à valider

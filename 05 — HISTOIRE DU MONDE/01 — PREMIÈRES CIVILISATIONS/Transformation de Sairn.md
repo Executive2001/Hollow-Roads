@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - sairn
+- hollow-roads
+- histoire
+- sairn
+title: Transformation de Sairn
+section: HISTOIRE DU MONDE
 ---
+
 # Transformation de Sairn
 
 ## Transformation progressive

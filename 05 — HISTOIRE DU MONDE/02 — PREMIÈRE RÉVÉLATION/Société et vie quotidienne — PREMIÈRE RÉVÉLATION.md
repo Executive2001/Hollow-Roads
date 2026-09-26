@@ -2,11 +2,14 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - societe
-  - quotidien
+- hollow-roads
+- histoire
+- societe
+- quotidien
+title: Société et vie quotidienne — PREMIÈRE RÉVÉLATION
+section: HISTOIRE DU MONDE
 ---
+
 # Société et vie quotidienne — PREMIÈRE RÉVÉLATION
 
 ## Vie ordinaire

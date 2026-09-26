@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - avesh
-  - exil
+- hollow-roads
+- histoire
+- avesh
+- exil
+title: Exils et retours aveshiques
+section: HISTOIRE DU MONDE
 ---
+
 # Exils et retours aveshiques
 
 ## Cycles politiques

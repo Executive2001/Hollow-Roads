@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - textes
-  - index
+- hollow-roads
+- lore
+- textes
+- index
+title: Textes anciens
+section: LORE
 ---
+
 # Textes anciens
 
 ## Fonction

@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - societe_secrete
+- hollow-roads
+- factions
+- societe_secrete
+title: Société du Verre Noir
+section: FACTIONS
 ---
+
 # Société du Verre Noir
 
 ## Fiche rapide

@@ -2,11 +2,14 @@
 type: geography_index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - sahrem
+- hollow-roads
+- monde
+- geographie
+- sahrem
+title: Régions de Sahrem
+section: MONDE
 ---
+
 # Régions de Sahrem
 
 ## Découpage de travail

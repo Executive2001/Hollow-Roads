@@ -1,7 +1,16 @@
 ---
 type: chronicle_infernal
 status: canon
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- infernal
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Présence infernale
 
 ## Avant Melekhar

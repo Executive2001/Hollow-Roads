@@ -2,8 +2,14 @@
 type: index
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, factions, crime]
+tags:
+- hollow-roads
+- factions
+- crime
+title: Organisations criminelles
+section: FACTIONS
 ---
+
 # Organisations criminelles
 
 ## Définition

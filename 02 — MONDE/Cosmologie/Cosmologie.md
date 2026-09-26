@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - cosmologie
-  - index
+- hollow-roads
+- monde
+- cosmologie
+- index
+title: Cosmologie
+section: MONDE
 ---
+
 # Cosmologie
 
 ## Fonction

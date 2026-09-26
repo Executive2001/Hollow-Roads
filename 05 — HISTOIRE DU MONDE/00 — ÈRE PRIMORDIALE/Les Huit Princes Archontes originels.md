@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - celestes
-  - archontes
+- hollow-roads
+- histoire
+- celestes
+- archontes
+title: Les Huit Princes Archontes originels
+section: HISTOIRE DU MONDE
 ---
+
 # Les Huit Princes Archontes originels
 
 ## Création

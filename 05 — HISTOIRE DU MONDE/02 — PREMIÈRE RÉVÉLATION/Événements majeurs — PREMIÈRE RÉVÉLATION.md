@@ -2,10 +2,13 @@
 type: event_index
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - evenements
+- hollow-roads
+- histoire
+- evenements
+title: Événements majeurs — PREMIÈRE RÉVÉLATION
+section: HISTOIRE DU MONDE
 ---
+
 # Événements majeurs — PREMIÈRE RÉVÉLATION
 
 ## Liste

@@ -2,11 +2,14 @@
 type: geography_index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - edria
+- hollow-roads
+- monde
+- geographie
+- edria
+title: Régions de Edria
+section: MONDE
 ---
+
 # Régions de Edria
 
 ## Découpage de travail

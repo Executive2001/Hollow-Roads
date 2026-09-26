@@ -3,11 +3,14 @@ type: world_reference
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - monde
-  - cartographie
-  - transport
+- hollow-roads
+- monde
+- cartographie
+- transport
+title: Axes, frontières et ruptures de continuité
+section: MONDE
 ---
+
 # Axes, frontières et ruptures de continuité
 
 ## Axes edriens

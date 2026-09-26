@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Girtablilu
 origine_2: Garou
+title: Skarnyx
+section: BESTIAIRE
 ---
 
 # Skarnyx

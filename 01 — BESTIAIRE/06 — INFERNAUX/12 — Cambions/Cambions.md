@@ -5,17 +5,19 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Infernaux"
+categorie: Infernaux
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Cambions
+section: BESTIAIRE
 ---
 
 # Cambions
 
 ## Définition
 
-Les **Cambions** sont les descendants d'une union entre un Infernal et un humain.
+Les **Cambions** sont des descendants hybrides conçus par **deux parents humains**, dont l’un est possédé par l’Infernal qui transmet sa signature surnaturelle au moment de la conception. L’Infernal peut occuper aussi bien la mère biologique que le père biologique.
 
 Comme les [[Néphilim]] chez les Célestes, ils sont classés selon la catégorie du parent surnaturel. Un Cambion de Démon mineur et un Cambion de Prince Archidémon ne possèdent pas le même potentiel.
 
@@ -25,13 +27,9 @@ Le Cambion est réellement hybride : contrairement aux unions Humain + Monstre, 
 
 ## Conception
 
-Selon la caste infernale, l'union peut être :
-- biologique ;
-- gestationnelle ;
-- rituelle ;
-- spirituelle puis incarnée.
+La conception est biologique entre deux humains. L’un des deux est possédé au moment de la conception ; son corps reste le véritable parent biologique tandis que l’entité qui l’occupe ajoute l’ascendance surnaturelle.
 
-La nature hybride reste la même.
+Le Cambion n’est jamais une possession : il naît avec son propre corps, sa propre âme et sa propre signature hybride.
 
 ## Traits communs
 
@@ -74,3 +72,11 @@ Un Cambion peut avoir famille, profession, documents, logement et relations huma
 ### Identification
 
 Aucun test physique banal ne suffit. L'enquête doit établir une manifestation surnaturelle, une lignée ou une signature énergétique fiable avant de classer quelqu'un comme Cambion.
+
+## Puissance et contrôle de l’âge
+
+Un Cambion est **toujours plus puissant que l’Infernal dont il hérite la signature**, mais l’échelle de cette supériorité dépend directement de la puissance du parent surnaturel. L’enfant d’une entité faible reste très inférieur à un hybride issu d’une puissance majeure.
+
+Cette supériorité ne signifie pas maîtrise instantanée : un enfant ou un individu inexpérimenté peut ne pas savoir mobiliser son potentiel.
+
+Le vieillissement reste humain tant que l’individu n’a pas atteint le niveau permettant de contrôler consciemment sa propre biologie. À partir d’un certain seuil, certains Cambions peuvent alterner entre vieillissement normal et **âge bloqué**. À une puissance proche de celle des Archidémons, certains peuvent réellement **rajeunir ou vieillir à volonté**, sans effacer leur mémoire ni le temps vécu.

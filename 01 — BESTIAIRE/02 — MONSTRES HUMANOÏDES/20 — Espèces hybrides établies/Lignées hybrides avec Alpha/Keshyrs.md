@@ -9,6 +9,8 @@ tags:
 origine_1: Kitsune
 origine_2: Métamorphe
 alpha: La Première Keshyr
+title: Keshyrs
+section: BESTIAIRE
 ---
 
 # Keshyrs

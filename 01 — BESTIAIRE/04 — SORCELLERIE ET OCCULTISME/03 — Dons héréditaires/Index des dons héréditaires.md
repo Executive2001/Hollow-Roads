@@ -6,11 +6,14 @@ revision_bestiaire: 2026-09-23
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
-  - magie
-  - heredite
+- hollow-roads
+- bestiaire
+- magie
+- heredite
+title: Index des dons héréditaires
+section: BESTIAIRE
 ---
+
 # Index des dons héréditaires
 
 ## Fonction

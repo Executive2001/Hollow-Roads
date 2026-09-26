@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - ordre_de_chasseurs
+- hollow-roads
+- factions
+- ordre_de_chasseurs
+title: Ordre de la Cendre Blanche
+section: FACTIONS
 ---
+
 # Ordre de la Cendre Blanche
 
 ## Fiche rapide

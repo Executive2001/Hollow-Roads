@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - militaire
-  - grande-guerre
+- hollow-roads
+- histoire
+- militaire
+- grande-guerre
+title: Programmes militaires surnaturels de 1916
+section: HISTOIRE DU MONDE
 ---
+
 # Programmes militaires surnaturels de 1916
 
 ## Changement d'échelle

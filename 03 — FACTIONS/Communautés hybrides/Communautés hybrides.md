@@ -3,10 +3,13 @@ type: index
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - factions
-  - hybrides
+- hollow-roads
+- factions
+- hybrides
+title: Communautés hybrides
+section: FACTIONS
 ---
+
 # Communautés hybrides
 
 ## Principe

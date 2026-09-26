@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - projet-principal
 - personnages
+title: Personnages
+section: HOLLOW ROADS
 ---
 
 # Personnages

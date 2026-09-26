@@ -3,11 +3,14 @@ type: world_rule
 status: canon
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - monde
-  - voyage
-  - cartographie
+- hollow-roads
+- monde
+- voyage
+- cartographie
+title: Distances et temps de trajet
+section: MONDE
 ---
+
 # Distances et temps de trajet
 
 ## Principe

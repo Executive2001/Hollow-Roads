@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - cartographie
-  - secret
+- hollow-roads
+- histoire
+- cartographie
+- secret
+title: Territoires retirés des cartes
+section: HISTOIRE DU MONDE
 ---
+
 # Territoires retirés des cartes
 
 ## Stratégie

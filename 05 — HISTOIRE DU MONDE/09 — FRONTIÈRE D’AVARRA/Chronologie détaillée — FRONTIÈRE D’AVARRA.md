@@ -2,11 +2,14 @@
 type: timeline
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
-  - chronologie
+- hollow-roads
+- histoire
+- epoque
+- chronologie
+title: Chronologie détaillée — FRONTIÈRE D’AVARRA
+section: HISTOIRE DU MONDE
 ---
+
 # Chronologie détaillée — FRONTIÈRE D’AVARRA
 
 ## Période couverte

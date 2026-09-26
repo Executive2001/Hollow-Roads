@@ -5,12 +5,14 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres humanoïdes"
-espece: "Vampires"
+categorie: Monstres humanoïdes
+espece: Vampires
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — Le Premier Vampire
+section: BESTIAIRE
 ---
 
 # Alpha — Le Premier Vampire

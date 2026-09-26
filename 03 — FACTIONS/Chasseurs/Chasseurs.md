@@ -2,10 +2,13 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - factions
-  - chasseurs
+- hollow-roads
+- factions
+- chasseurs
+title: Chasseurs
+section: FACTIONS
 ---
+
 # Chasseurs
 
 ## Définition

@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - primordiaux
+- hollow-roads
+- personnage
+- primordiaux
+title: Mort
+section: PERSONNAGES
 ---
 
 # Mort

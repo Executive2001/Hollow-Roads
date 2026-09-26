@@ -2,10 +2,13 @@
 type: validation
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - validation
+- hollow-roads
+- lore
+- validation
+title: Lore — éléments à valider
+section: MISE AU PROPRE
 ---
+
 # Lore — éléments à valider
 
 ## Fonction

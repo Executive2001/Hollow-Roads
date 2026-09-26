@@ -2,8 +2,14 @@
 type: index
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, factions, vampires]
+tags:
+- hollow-roads
+- factions
+- vampires
+title: Clans vampiriques
+section: FACTIONS
 ---
+
 # Clans vampiriques
 
 ## Définition

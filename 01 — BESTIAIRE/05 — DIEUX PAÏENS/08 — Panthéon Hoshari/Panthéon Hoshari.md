@@ -5,11 +5,13 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Dieux païens"
-alpha: "[[Alpha — Amateran]]"
+categorie: Dieux païens
+alpha: '[[Alpha — Amateran]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Panthéon Hoshari
+section: BESTIAIRE
 ---
 
 # Panthéon Hoshari

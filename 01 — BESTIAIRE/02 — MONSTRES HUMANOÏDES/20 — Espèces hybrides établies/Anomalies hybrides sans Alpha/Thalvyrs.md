@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Vampire
 origine_2: Sirène
+title: Thalvyrs
+section: BESTIAIRE
 ---
 
 # Thalvyrs

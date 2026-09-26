@@ -7,6 +7,9 @@ tags:
 - les-masques-de-cendre
 periode: 1787–1794 EC
 protagoniste: Adrien Vesper
+title: LES MASQUES DE CENDRE
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES MASQUES DE CENDRE
 ---
 
 # LES MASQUES DE CENDRE

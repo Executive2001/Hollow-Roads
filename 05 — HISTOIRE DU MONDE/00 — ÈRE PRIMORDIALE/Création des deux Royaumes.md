@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - royaumes
-  - cosmologie
+- hollow-roads
+- histoire
+- royaumes
+- cosmologie
+title: Création des deux Royaumes
+section: HISTOIRE DU MONDE
 ---
+
 # Création des deux Royaumes
 
 ## Motif de Theon

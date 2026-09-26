@@ -2,11 +2,14 @@
 type: continent
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - continent
-  - veyra
+- hollow-roads
+- monde
+- continent
+- veyra
+title: Veyra
+section: MONDE
 ---
+
 # Veyra
 
 ## Présentation

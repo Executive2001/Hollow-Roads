@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - structure
+title: Structure standard d’une Chronique
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Structure standard d’une Chronique

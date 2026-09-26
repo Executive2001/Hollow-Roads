@@ -2,10 +2,13 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - projet-principal
-  - lieux
+- hollow-roads
+- projet-principal
+- lieux
+title: Lieux
+section: HOLLOW ROADS
 ---
+
 # Lieux
 
 ## Principe

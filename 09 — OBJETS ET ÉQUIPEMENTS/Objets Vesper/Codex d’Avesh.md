@@ -2,9 +2,12 @@
 type: object
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Codex d’Avesh
+section: OBJETS ET ÉQUIPEMENTS
 ---
+
 # Codex d’Avesh
 
 ## Nature

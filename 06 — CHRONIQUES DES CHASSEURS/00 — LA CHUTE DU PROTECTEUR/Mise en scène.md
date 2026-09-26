@@ -1,7 +1,16 @@
 ---
 type: chronicle_staging
 status: canon
+title: Mise en scène
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- mise-en-scene
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Mise en scène
 
 ## Création

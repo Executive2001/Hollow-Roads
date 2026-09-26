@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - avesh
-  - migration
+- hollow-roads
+- histoire
+- avesh
+- migration
+title: Exode d’Avesh
+section: HISTOIRE DU MONDE
 ---
+
 # Exode d’Avesh
 
 ## Période

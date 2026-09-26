@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-des-innocentes
+title: Époque
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DES INNOCENTES
 ---
 
 # Époque
@@ -20,7 +23,7 @@ Edria occidentale, petites villes et tribunaux
 ## Contexte historique
 
 - Les chasses aux mages mêlent peurs religieuses, règlements de comptes, misogynie, politique locale et quelques véritables incidents surnaturels.
-- Tout humain peut théoriquement apprendre la magie ; la plupart des accusés n’en pratiquent pourtant aucune.
+- Environ 10 % des humains possèdent naturellement l’accès à la magie ; d’autres peuvent l’obtenir par pacte ou lignée divine, mais la plupart des accusés n’en pratiquent aucune.
 - Les démons exploitent les procès pour produire peur et pactes.
 
 ## Vie quotidienne

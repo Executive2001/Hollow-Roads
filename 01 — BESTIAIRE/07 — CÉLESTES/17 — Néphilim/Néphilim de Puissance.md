@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Célestes"
-espece: "Néphilim"
+categorie: Célestes
+espece: Néphilim
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Néphilim de Puissance
+section: BESTIAIRE
 ---
 
 # Néphilim de Puissance
@@ -74,7 +76,7 @@ L'apparence au repos peut être entièrement humaine. L'héritage se manifeste p
 
 ### Expression de l’héritage céleste
 
-Le potentiel dépend du **rang du parent céleste**, mais l'individu ne naît pas avec la maîtrise adulte de ce parent. L'enfance, l'entraînement, les traumatismes, la magie étudiée et les choix personnels déterminent ce qui devient réellement accessible.
+La puissance de l’hybride dépend du **rang du Céleste dont provient sa signature**. À maturité de sa nature, il est toujours plus puissant que ce parent surnaturel, sans recevoir automatiquement sa maîtrise : l’enfance, l’entraînement, les traumatismes, la magie étudiée et les choix personnels déterminent ce qu’il sait réellement mobiliser.
 
 ### Forme monstrueuse ou déploiement
 

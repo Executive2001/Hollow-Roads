@@ -3,11 +3,14 @@ type: matrix
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - monde
-  - dimensions
-  - seuils
+- hollow-roads
+- monde
+- dimensions
+- seuils
+title: Correspondance des seuils terrestres
+section: MONDE
 ---
+
 # Correspondance des seuils terrestres
 
 ## Principe

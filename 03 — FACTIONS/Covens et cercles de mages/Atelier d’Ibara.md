@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - coven
+- hollow-roads
+- factions
+- coven
+title: Atelier d’Ibara
+section: FACTIONS
 ---
+
 # Atelier d’Ibara
 
 ## Fiche rapide

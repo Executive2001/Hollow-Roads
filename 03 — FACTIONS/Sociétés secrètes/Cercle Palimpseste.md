@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - societe_secrete
+- hollow-roads
+- factions
+- societe_secrete
+title: Cercle Palimpseste
+section: FACTIONS
 ---
+
 # Cercle Palimpseste
 
 ## Fiche rapide

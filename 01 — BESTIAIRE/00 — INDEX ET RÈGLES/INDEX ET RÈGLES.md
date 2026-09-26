@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: INDEX ET RÈGLES
+section: BESTIAIRE
 ---
 
 # INDEX ET RÈGLES
@@ -16,7 +18,7 @@ Ce dossier contient les règles qui priment sur les fiches individuelles lorsqu'
 
 ## Navigation
 
-- [[00 — Index du bestiaire]]
+- [[Index du bestiaire]]
 - [[Classification du bestiaire]]
 - [[Règles des Alphas]]
 - [[Règles de reproduction]]

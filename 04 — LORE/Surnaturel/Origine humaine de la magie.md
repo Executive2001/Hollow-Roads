@@ -6,15 +6,21 @@ tags:
 - lore
 - magie
 - prehistoire
+title: Origine humaine de la magie
+section: LORE
 ---
 
 # Origine humaine de la magie
 
 ## Principe
 
-La magie humaine n'est pas réservée à une espèce particulière.
+La magie humaine ne constitue pas une espèce particulière, mais son **accès naturel est rare**.
 
-Tout humain peut théoriquement l'apprendre si les conditions de connaissance, pratique, source, coût et discipline sont réunies.
+Environ 10 % des humains possèdent spontanément la faculté nécessaire.
+
+Les autres ne peuvent pas l'obtenir par la seule étude mais peuvent recevoir un canal par pacte, bénédiction ou autre lien surnaturel capable de donner cet accès.
+
+Toute véritable descendance divine possède également l'accès à la magie grâce au lien avec son Panthéon.
 
 ## Préhistoire
 
@@ -40,17 +46,19 @@ Ils accélèrent :
 
 ## Narek Kalem
 
-[[Narek Kalem]] est le premier ancêtre Vesper connu à recevoir et transmettre une forme structurée de magie apprenable.
+[[Narek Kalem]] est le premier ancêtre Vesper connu à formaliser et transmettre une méthode structurée de magie humaine.
 
-Il n'obtient pas un « sang magique ».
+Il possède naturellement le potentiel magique depuis sa naissance ; Kadar ne crée pas cette faculté.
 
-Il apprend une méthode.
+Son apport historique est la **méthode**, pas l'apparition biologique du don.
 
 ## Conséquence
 
-Les Mages restent humains.
+Les Mages humains restent humains.
 
-La magie ne constitue pas une espèce et n'est pas automatiquement héréditaire, sauf dons particuliers explicitement classés comme tels.
+La magie ne constitue pas une espèce.
+
+L'aptitude naturelle ordinaire n'est pas garantie à tous les descendants d'un Mage. En revanche, une véritable ascendance divine garantit l'accès magique tant que le lien divin persiste.
 
 ## Distinction avec Aren, Premier Éveillé
 

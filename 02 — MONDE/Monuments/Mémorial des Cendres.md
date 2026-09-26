@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Mémorial des Cendres
+section: MONDE
 ---
+
 # Mémorial des Cendres
 
 - **Localisation :** Karsen, Rhovanie

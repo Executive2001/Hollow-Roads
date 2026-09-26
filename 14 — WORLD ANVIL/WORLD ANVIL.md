@@ -2,8 +2,10 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - world-anvil
+- hollow-roads
+- world-anvil
+title: WORLD ANVIL
+section: WORLD ANVIL
 ---
 
 # WORLD ANVIL
@@ -12,4 +14,4 @@ tags:
 
 Dossier de préparation et suivi de la publication sur World Anvil.
 
-Voir [[00 — Index export]] et [[Correspondance Obsidian ↔ World Anvil]].
+Voir [[Index export]] et [[Correspondance Obsidian ↔ World Anvil]].

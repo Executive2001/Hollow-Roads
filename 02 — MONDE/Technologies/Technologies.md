@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - technologie
-  - index
+- hollow-roads
+- monde
+- technologie
+- index
+title: Technologies
+section: MONDE
 ---
+
 # Technologies
 
 ## Principe

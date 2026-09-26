@@ -2,11 +2,14 @@
 type: continent
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - continent
-  - sahrem
+- hollow-roads
+- monde
+- continent
+- sahrem
+title: Sahrem
+section: MONDE
 ---
+
 # Sahrem
 
 ## Présentation

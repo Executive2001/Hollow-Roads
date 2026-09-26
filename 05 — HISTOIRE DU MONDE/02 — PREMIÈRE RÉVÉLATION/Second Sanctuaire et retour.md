@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - avesh
-  - sanctuaire
+- hollow-roads
+- histoire
+- avesh
+- sanctuaire
+title: Second Sanctuaire et retour
+section: HISTOIRE DU MONDE
 ---
+
 # Second Sanctuaire et retour
 
 ## Retour

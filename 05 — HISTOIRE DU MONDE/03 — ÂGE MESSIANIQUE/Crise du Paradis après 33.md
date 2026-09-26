@@ -3,11 +3,14 @@ type: era_detail
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - paradis
-  - celestes
+- hollow-roads
+- histoire
+- paradis
+- celestes
+title: Crise du Paradis après 33
+section: HISTOIRE DU MONDE
 ---
+
 # Crise du Paradis après 33
 
 ## Problème

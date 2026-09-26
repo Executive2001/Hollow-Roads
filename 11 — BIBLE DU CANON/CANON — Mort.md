@@ -2,9 +2,11 @@
 type: canon
 status: locked
 tags:
-  - hollow-roads
-  - canon
-  - mort
+- hollow-roads
+- canon
+- mort
+title: CANON — Mort
+section: BIBLE DU CANON
 ---
 
 # CANON — Mort

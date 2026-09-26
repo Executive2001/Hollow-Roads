@@ -1,7 +1,16 @@
 ---
 type: chronicle_structure
 status: canon
+title: Structure des actes
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- structure
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Structure des actes
 
 | Partie | Époque | Fonction dramatique | Menace dominante | État d'Aurelian |

@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: LE FAUX DIEU
+section: HISTOIRE DU MONDE
 ---
+
 # LE FAUX DIEU
 
 ## Période

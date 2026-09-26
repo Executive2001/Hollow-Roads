@@ -2,11 +2,14 @@
 type: mythologie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - mythologie
-  - noctis
+- hollow-roads
+- lore
+- mythologie
+- noctis
+title: Mythes de Noctis
+section: LORE
 ---
+
 # Mythes de Noctis
 
 ## Problème historique

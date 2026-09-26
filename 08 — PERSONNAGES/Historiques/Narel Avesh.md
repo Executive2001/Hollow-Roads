@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - historiques
+- hollow-roads
+- personnage
+- historiques
+title: Narel Avesh
+section: PERSONNAGES
 ---
 
 # Narel Avesh

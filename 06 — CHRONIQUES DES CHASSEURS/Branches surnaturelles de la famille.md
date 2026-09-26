@@ -6,6 +6,8 @@ tags:
 - chroniques
 - vesper
 - surnaturel
+title: Branches surnaturelles de la famille
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Branches surnaturelles de la famille

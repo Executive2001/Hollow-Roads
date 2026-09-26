@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - prehistoire
+- hollow-roads
+- histoire
+- prehistoire
+title: Aren et Naëra — les Premiers Éveillés
+section: HISTOIRE DU MONDE
 ---
+
 # Aren et Naëra — les Premiers Éveillés
 
 ## Contexte

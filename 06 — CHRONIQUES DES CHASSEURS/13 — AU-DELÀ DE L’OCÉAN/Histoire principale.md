@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - au-dela-de-l-ocean
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: AU-DELÀ DE L’OCÉAN
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Ses cartes et témoignages survivent, mais ne suffisent pas à empêcher la colo
 ## Épilogue
 
 Donne aux Vesper des alliés et des cartes d’Avarra bien avant l’époque contemporaine.
-

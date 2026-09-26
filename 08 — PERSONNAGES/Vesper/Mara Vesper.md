@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - vesper
+- hollow-roads
+- personnage
+- vesper
+title: Mara Vesper
+section: PERSONNAGES
 ---
 
 # Mara Vesper

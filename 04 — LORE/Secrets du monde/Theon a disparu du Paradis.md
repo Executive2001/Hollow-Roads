@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: Theon a disparu du Paradis
+section: LORE
 ---
+
 # Theon a disparu du Paradis
 
 ## Vérité

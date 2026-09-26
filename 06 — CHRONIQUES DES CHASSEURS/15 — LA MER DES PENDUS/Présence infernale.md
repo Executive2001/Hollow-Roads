@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mer-des-pendus
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MER DES PENDUS
 ---
 
 # Présence infernale

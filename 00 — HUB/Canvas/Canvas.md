@@ -2,10 +2,13 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - hub
-  - canvas
+- hollow-roads
+- hub
+- canvas
+title: Canvas
+section: HUB
 ---
+
 # Canvas
 
 ## Fonction

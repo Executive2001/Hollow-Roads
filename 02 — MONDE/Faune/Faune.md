@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - faune
-  - index
+- hollow-roads
+- monde
+- faune
+- index
+title: Faune
+section: MONDE
 ---
+
 # Faune
 
 ## Principe

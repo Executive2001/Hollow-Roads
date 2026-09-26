@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-masques-de-cendre
+title: Antagonistes et menaces
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES MASQUES DE CENDRE
 ---
 
 # Antagonistes et menaces

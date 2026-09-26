@@ -2,11 +2,14 @@
 type: mythologie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - mythologie
-  - dieux-païens
+- hollow-roads
+- lore
+- mythologie
+- dieux-paiens
+title: Mythes des Dieux païens
+section: LORE
 ---
+
 # Mythes des Dieux païens
 
 ## Réalité

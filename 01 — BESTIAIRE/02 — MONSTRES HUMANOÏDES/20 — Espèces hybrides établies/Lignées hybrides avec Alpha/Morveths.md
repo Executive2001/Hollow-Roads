@@ -9,6 +9,8 @@ tags:
 origine_1: Vampire
 origine_2: Métamorphe
 alpha: Le Premier Morveth
+title: Morveths
+section: BESTIAIRE
 ---
 
 # Morveths

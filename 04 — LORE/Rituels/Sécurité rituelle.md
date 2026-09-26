@@ -2,10 +2,13 @@
 type: rituel
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - rituel
+- hollow-roads
+- lore
+- rituel
+title: Sécurité rituelle
+section: LORE
 ---
+
 # Sécurité rituelle
 
 

@@ -6,6 +6,8 @@ tags:
 - bestiaire
 - hybrides
 - biologie
+title: Critères de parenté hybride
+section: BESTIAIRE
 ---
 
 # Critères de parenté hybride

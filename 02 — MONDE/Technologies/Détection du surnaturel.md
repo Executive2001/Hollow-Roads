@@ -2,11 +2,14 @@
 type: technology
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - technologie
-  - detection
+- hollow-roads
+- monde
+- technologie
+- detection
+title: Détection du surnaturel
+section: MONDE
 ---
+
 # Détection du surnaturel
 
 ## Principe

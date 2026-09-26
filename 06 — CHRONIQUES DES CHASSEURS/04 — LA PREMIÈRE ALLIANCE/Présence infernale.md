@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-premiere-alliance
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA PREMIÈRE ALLIANCE
 ---
 
 # Présence infernale

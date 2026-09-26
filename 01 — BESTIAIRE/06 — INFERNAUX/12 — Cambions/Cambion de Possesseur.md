@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Infernaux"
-espece: "Cambions"
+categorie: Infernaux
+espece: Cambions
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Cambion de Possesseur
+section: BESTIAIRE
 ---
 
 # Cambion de Possesseur
@@ -69,7 +71,7 @@ L'apparence au repos peut être entièrement humaine. L'héritage se manifeste p
 
 ### Expression de l’héritage infernal
 
-Le potentiel dépend du **rang du parent infernal**, mais l'individu ne naît pas avec la maîtrise adulte de ce parent. L'enfance, l'entraînement, les traumatismes, la magie étudiée et les choix personnels déterminent ce qui devient réellement accessible.
+La puissance de l’hybride dépend du **rang de l’Infernal dont provient sa signature**. À maturité de sa nature, il est toujours plus puissant que ce parent surnaturel, sans recevoir automatiquement sa maîtrise : l’enfance, l’entraînement, les traumatismes, la magie étudiée et les choix personnels déterminent ce qu’il sait réellement mobiliser.
 
 ### Forme monstrueuse ou déploiement
 
@@ -86,3 +88,13 @@ Un Cambion peut avoir famille, profession, documents, logement et relations huma
 ### Identification
 
 Aucun test physique banal ne suffit. L'enquête doit établir une manifestation surnaturelle, une lignée ou une signature énergétique fiable avant de classer quelqu'un comme Cambion.
+
+## Cas de Narakh
+
+[[Azrak]], [[Sarya]] et [[Orvek]] sont les premiers exemples historiques détaillés de cette lignée dans le canon actuel.
+
+Leur père biologique est [[Kharan]], possédé de manière stable par [[08 — PERSONNAGES/Infernaux/Vezrakh — Le Brûlé-des-Foyers|Vezrakh]] au moment des conceptions.
+
+Leur héritage ne les rend pas capables d’une possession complète. Il se manifeste notamment par résistance, perception émotionnelle, récupération et pression psychologique variables selon l’individu.
+
+Lors d’une utilisation active, leur iris peut devenir rouge très sombre avec pupille ronde ; il ne devient pas le noir intégral caractéristique d’un Infernal canalisant à travers un hôte.

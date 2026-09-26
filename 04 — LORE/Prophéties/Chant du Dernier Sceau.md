@@ -2,12 +2,15 @@
 type: prophetie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - prophetie
-  - melekhar
-  - sceau
+- hollow-roads
+- lore
+- prophetie
+- melekhar
+- sceau
+title: Chant du Dernier Sceau
+section: LORE
 ---
+
 # Chant du Dernier Sceau
 
 ## Origine

@@ -3,12 +3,15 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - theon
-  - celestes
-  - mara
+- hollow-roads
+- histoire
+- theon
+- celestes
+- mara
+title: Mara obtient le Registre des Trônes Vides
+section: HISTOIRE DU MONDE
 ---
+
 # Mara obtient le Registre des Trônes Vides
 
 ## Nature

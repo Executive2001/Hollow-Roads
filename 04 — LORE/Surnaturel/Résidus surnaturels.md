@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - enquete
+- hollow-roads
+- lore
+- surnaturel
+- enquete
+title: Résidus surnaturels
+section: LORE
 ---
+
 # Résidus surnaturels
 
 ## Définition

@@ -2,10 +2,13 @@
 type: language_family
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - langues
+- hollow-roads
+- monde
+- langues
+title: Famille tzalarie
+section: MONDE
 ---
+
 # Famille tzalarie
 
 ## Aire

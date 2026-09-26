@@ -2,8 +2,10 @@
 type: index
 status: locked
 tags:
-  - hollow-roads
-  - canon
+- hollow-roads
+- canon
+title: BIBLE DU CANON
+section: BIBLE DU CANON
 ---
 
 # BIBLE DU CANON

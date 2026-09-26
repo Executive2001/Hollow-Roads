@@ -2,13 +2,16 @@
 type: audit
 status: resolved
 date: 2026-09-23
-scope: "00 — HUB à 06 — CHRONIQUES DES CHASSEURS"
+scope: 00 — HUB à 06 — CHRONIQUES DES CHASSEURS
 tags:
-  - hollow-roads
-  - hub
-  - audit
-  - coherence
+- hollow-roads
+- hub
+- audit
+- coherence
+title: 🔎 AUDIT — HUB À CHRONIQUES — 2026-09-23
+section: HUB
 ---
+
 # 🔎 AUDIT — HUB À CHRONIQUES — 2026-09-23
 
 ## Statut de ce rapport

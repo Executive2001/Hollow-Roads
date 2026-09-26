@@ -1,50 +1,94 @@
 ---
 type: ancient_text
 status: canon
-tags:
-  - hollow-roads
-  - lore
-  - texte-ancien
-  - aurelian
-  - infernaux
+tags: [hollow-roads, lore, texte-ancien, aurelian, infernaux]
+title: Le Livre de la Chute
+section: LORE
 ---
+
 # Le Livre de la Chute
 
 ## Nature
 
-Archive infernale consacrée aux événements ayant conduit au bannissement d'Aurelian. Il n'est pas écrit par Aurelian.
+Le Livre de la Chute est le meilleur corpus historique connu concernant la Révolte d'[[Aurelian]], sans être un document parfaitement fiable.
 
-## Origine
+Il n'est pas écrit par Aurelian.
 
-Les premières sections sont rédigées peu après le conflit entre Aurelian et Melekhar. Le texte est enrichi au cours d'époques immenses par des témoins infernaux et parfois des Célestes infernaux.
+## Premier auteur connu
 
-## Contenu
+La première strate identifiable est attribuée à **Kezhar**, scribe infernal de [[Kharoth]].
 
-Création d'Aurelian, création des autres Princes, libre arbitre, peur de Theon envers Noctis, Marque, corruption, révolte, bannissement, naissance de Melekhar, bataille des portes et existence des Célestes infernaux.
+Kezhar cherche à comprendre :
+- l'arrivée des Bannis ;
+- la guerre des portes ;
+- la nature d'Aurelian ;
+- les différences entre Célestes infernaux et Infernaux natifs.
+
+Son regard n'est donc pas céleste.
+
+## Intervention d’Ilyraen
+
+[[Ilyraen]] découvre plus tard une version du texte et ajoute clandestinement :
+- corrections ;
+- souvenirs ;
+- contradictions ;
+- annotations sur le récit officiel d'[[Oryndel]].
+
+Ces ajouts expliquent pourquoi le Livre possède une connaissance exceptionnellement précise des deux camps.
+
+## Auteurs ultérieurs
+
+Au fil des âges, le corpus reçoit :
+- copies ;
+- gloses ;
+- fragments ;
+- témoignages ;
+- faux possibles ;
+- passages anonymes.
+
+Le « livre » moderne est donc une compilation.
 
 ## Fiabilité
 
-Le Livre échappe au récit officiel du Paradis mais n'est pas parfaitement neutre. Les passages infernaux possèdent leur propre vocabulaire et leur propre hostilité. Les Vesper doivent comparer ses affirmations à des reliques et témoins.
+Le Livre est **la meilleure version disponible**, pas la vérité absolue.
 
-## Forme
+Les problèmes incluent :
+- contradictions internes ;
+- copie imparfaite ;
+- hostilité de certains auteurs ;
+- sections probablement modifiées ;
+- faux passages attribués à Ilyraen.
 
-Le « livre » actuel peut être la matérialisation tardive d'un texte initialement gravé dans une matière infernale.
+## Méthode Vesper
 
-## Hollow Roads
+Dans [[07 — HOLLOW ROADS/HOLLOW ROADS|Hollow Roads]], les Vesper doivent comparer :
+- Livre ;
+- reliques ;
+- témoins encore vivants ;
+- archives célestes ;
+- traces matérielles.
 
-Les Vesper le découvrent pendant le jeu principal. Combiné à une relique d'Aurelian, il peut ouvrir une reconstruction jouable de LA CHUTE DU PROTECTEUR.
+## Contenu majeur
 
-## Sections tardives
+- création et fonction originelle d'Aurelian ;
+- Marque ;
+- [[Noctis]] ;
+- [[Premier Refus]] ;
+- Révolte ;
+- rôle des sept Princes ;
+- bannissement ;
+- [[Nelyrion]] ;
+- [[Melekhar]] ;
+- [[Kharoth]] ;
+- premières âmes ;
+- [[Eshmara]] ;
+- [[Urveth — La Première Bête|Urveth]] ;
+- [[Sairn]] ;
+- [[Sceau d’Aurelian]] ;
+- [[02 — MONDE/Cosmologie/Loi de l’Ancrage|Loi de l’Ancrage]].
 
-Le Livre conserve également des traditions sur :
-- Nelyrion ;
-- Kharoth ;
-- Aren et Naëra ;
-- Eshmara et Urveth ;
-- premières lignées monstrueuses ;
-- Pesée des Choix ;
-- Sairn ;
-- Sceau d'Aurelian ;
-- Loi de l'Ancrage.
+## Fonction narrative
 
-Ces sections sont parmi les plus contestées par les institutions célestes, car elles attribuent à la rébellion d'Aurelian des conséquences fondamentales sur la biologie et l'après-vie humaines.
+Le Livre ne doit jamais remplacer l'enquête.
+
+Sa valeur vient précisément du fait qu'il est exceptionnellement informé mais encore contestable.

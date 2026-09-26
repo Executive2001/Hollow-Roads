@@ -2,11 +2,14 @@
 type: supernatural_geography
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - surnaturel
-  - sahrem
+- hollow-roads
+- monde
+- surnaturel
+- sahrem
+title: Surnaturel en Sahrem
+section: MONDE
 ---
+
 # Surnaturel en Sahrem
 
 ## Principe

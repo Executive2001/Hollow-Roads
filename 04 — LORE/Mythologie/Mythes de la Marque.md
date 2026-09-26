@@ -2,11 +2,14 @@
 type: mythologie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - mythologie
-  - marque
+- hollow-roads
+- lore
+- mythologie
+- marque
+title: Mythes de la Marque
+section: LORE
 ---
+
 # Mythes de la Marque
 
 ## Canon connu

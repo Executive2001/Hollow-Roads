@@ -2,11 +2,14 @@
 type: rule
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - verite
-  - methode
+- hollow-roads
+- lore
+- verite
+- methode
+title: Niveaux de vérité
+section: LORE
 ---
+
 # Niveaux de vérité
 
 ## Objectif

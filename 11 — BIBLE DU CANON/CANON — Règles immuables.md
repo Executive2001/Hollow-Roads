@@ -2,8 +2,10 @@
 type: canon
 status: locked
 tags:
-  - hollow-roads
-  - canon
+- hollow-roads
+- canon
+title: CANON — Règles immuables
+section: BIBLE DU CANON
 ---
 
 # CANON — Règles immuables
@@ -26,7 +28,7 @@ tags:
 
 12. Theon crée huit Princes Archontes originels.
 13. Aurelian est le premier des huit Princes Archontes créés et porte le titre de Porteur de Lumière.
-14. Aurelian est le seul Céleste créé avec la connaissance consciente du libre arbitre ; il peut enseigner ce concept à d'autres Célestes.
+14. Aurelian est le premier Céleste à développer puis formaliser une compréhension consciente du libre arbitre ; il peut ensuite enseigner ce concept à d'autres Célestes.
 15. Theon et les huit Princes emprisonnent Noctis.
 16. La Marque est l'ancre vivante de cette prison.
 17. Aurelian est le premier porteur de la Marque.
@@ -75,11 +77,11 @@ tags:
 
 49. Humain + Monstre donne directement un enfant membre de l'espèce monstrueuse.
 50. Monstre + Monstre peut créer une nouvelle espèce.
-51. Céleste + Humain donne un Néphilim.
-52. Infernal + Humain donne un Cambion.
+51. Un Néphilim naît de deux humains lorsque l’un d’eux est possédé par un Céleste au moment de la conception ; l’hôte reste le parent biologique et le Céleste fournit l’ascendance métaphysique.
+52. Un Cambion naît de deux humains lorsque l’un d’eux est possédé par un Infernal au moment de la conception ; l’hôte reste le parent biologique et l’Infernal fournit l’ascendance métaphysique.
 53. Céleste + Infernal peut donner un Éclipsar uniquement à partir de Hollow Roads.
 54. Noctis + Humain peut donner un Noxéen uniquement selon certaines branches.
-55. Tous les utilisateurs de magie peuvent théoriquement apprendre toutes les sources, hors dons héréditaires.
+55. Environ 10 % des humains possèdent naturellement l’accès à la magie ; un humain sans ce potentiel ne peut pas obtenir cet accès par la seule étude, mais peut recevoir un canal extérieur par pacte, bénédiction ou autre lien surnaturel.
 56. La nature surnaturelle ne détermine pas automatiquement la morale.
 
 ## Hybrides monstrueux — règles verrouillées
@@ -101,8 +103,9 @@ tags:
 68. Les démons sont déjà présents à cette époque et peuvent être vénérés ou pactiser avec des humains.
 69. Les premières grandes civilisations émergent notamment lorsque des humains obtiennent la protection de Dieux païens en échange d'obligations propres à chaque panthéon.
 70. Les Dieux païens accélèrent, organisent ou transmettent des connaissances ; ils ne rendent pas l'humanité intelligente et ne remplacent pas ses inventions ordinaires.
-71. Tout humain peut apprendre la magie si les conditions d'accès, d'étude et de coût sont réunies.
-72. [[Kaelor]] est le demi-dieu ancestral dont descend la lignée familiale postérieure des Chroniques.
+71. Toute véritable descendance divine possède un accès naturel à la magie ; les demi-dieux et leurs descendants conservent ce lien même lorsque la part divine se dilue.
+71a. Un demi-dieu de première génération contrôle naturellement la magie divine liée aux domaines de son parent : cette magie ne demande normalement ni rituel, ni composant, ni pacte, ni sacrifice, ni contrepartie intrinsèque ; sa limite initiale principale est la maîtrise.
+72. [[Kaelor]] est le fils direct d'[[Oryon]] et de l'humaine [[Myréa]] ; il est le demi-dieu ancestral dont descend la lignée familiale postérieure des Chroniques.
 73. Demi-dieu + Humain donne un enfant humain avec sang divin dilué.
 74. Demi-dieu + Demi-dieu donne un demi-dieu.
 75. Demi-dieu + Dieu peut donner un nouveau Dieu.
@@ -120,7 +123,7 @@ tags:
 ## Ajouts — Chute du Protecteur
 
 - Elyrion est la première cité céleste.
-- Nelyrion est une copie déformée d'Elyrion construite par Aurelian.
+- Nelyrion est une cité fondamentalement céleste construite par Aurelian dans le Royaume démoniaque. Sa première architecture cherche à préserver certains principes d'Elyrion, puis développe une identité propre : gothique céleste, verticalité, défense et adaptation aux matériaux infernaux.
 - Kharoth est la cité native de Melekhar.
 - Aren et Naëra sont des Premiers Éveillés, pas les premiers Homo sapiens biologiques.
 - Aurelian participe à leur désobéissance.
@@ -131,3 +134,91 @@ tags:
 - Aurelian transmet la Marque à Sairn.
 - Theon crée ensuite le Sceau d'Aurelian et la Loi de l'Ancrage.
 - Un Céleste ou Infernal doit utiliser un hôte/ancrage pour demeurer durablement sur Terre après cette loi.
+
+## Verrouillage supplémentaire — 2026-09-25
+
+86. Aurelian développe progressivement la compréhension consciente du libre arbitre ; il n'est plus défini comme ayant reçu cette compréhension achevée à sa création.
+87. Ilyraen accomplit le Premier Refus explicitement conscient parmi les Célestes convaincus par Aurelian.
+88. Vaelor, Ilyraen, Therael et Cyrane survivent tous les quatre à la Chute.
+89. Ils fondent respectivement Vhariel, Mnemoriel, Thaelune et Cyrathis.
+90. Melekhar possède une puissance globale comparable à Aurelian affaibli par la Chute ; Aurelian intact est supérieur.
+91. Eshmara est immortelle face au vieillissement biologique.
+92. Eshmara possède la matrice fondamentale des lignées humanoïdes issues d'elle sans leurs faiblesses de spécialisation.
+93. Les pouvoirs ajoutés par une ascendance divine ne deviennent pas rétroactivement des pouvoirs d'Eshmara.
+94. Les Valkaes sont des lignées exclusivement féminines issues d'Eshmara et des dieux masculins majeurs du Panthéon Aelyrien.
+95. Les Kairnides sont des lignées exclusivement masculines issues d'Eshmara et des dieux masculins majeurs du Panthéon Varkhane.
+96. Plus le dieu père est puissant, plus le plafond de puissance moyen de sa lignée Valkae ou Kairnide est élevé.
+97. Chaque lignée Valkae ou Kairnide hérite de pouvoirs correspondant au domaine du dieu fondateur.
+98. Les Valkaes ne donnent naissance qu'à des filles lorsque leur signature surnaturelle s'exprime.
+99. Les Kairnides transmettent leur signature par les fils lorsque celle-ci s'exprime.
+100. Une union Valkae/Kairnide ne produit normalement aucune descendance naturelle viable.
+101. Les noms Afrique, Asie orientale et Proche-Orient ancien ne sont pas des noms diégétiques du monde de Hollow Roads.
+102. Kaïren et le Bassin de Namar sont les repères canoniques correspondants pour les zones concernées.
+103. Les dieux païens possèdent des Domaines autonomes dans les Royaumes céleste ou démoniaque.
+104. Un dieu païen majeur reste individuellement inférieur à un Archonte dans des conditions neutres.
+105. Une âme peut rejoindre un Domaine païen après la Pesée seulement si elle est compatible, consentante et acceptée par le Domaine.
+106. Les cités des Princes Archontes et Princes Archidémons reflètent leur personnalité ; les cités ordinaires restent plus uniformes.
+107. Nelyrion est une cité fondamentalement céleste construite dans le Royaume démoniaque.
+108. Les Valkaes et les Kairnides atteignent une maturité biologique adulte complète environ quatre jours après leur naissance.
+109. Cette croissance accélérée comprend la maturation neurologique structurelle mais n'accorde ni souvenirs, ni expérience, ni compétences acquises ; après maturité, leur vieillissement devient extrêmement lent selon les règles propres à chaque lignée.
+
+## Verrouillage — Possession et manifestations
+
+110. Un Infernal n’a pas besoin du consentement de l’hôte pour forcer une possession.
+111. Une possession infernale consentie est généralement plus stable, plus durable et moins coûteuse qu’une possession forcée.
+112. Un Céleste a besoin d’un consentement réel de l’hôte pour obtenir une possession stable.
+113. Une intrusion céleste forcée ne peut être qu’une solution brève, instable et dommageable ; elle ne constitue pas un ancrage stable normal.
+114. Une possession suffisamment stable suspend le vieillissement biologique naturel de l’hôte tant qu’elle perdure.
+115. Cette suspension ne rend pas l’hôte indestructible : blessures, mutilations et mort restent possibles.
+116. Une possession contenue peut conserver intégralement l’apparence humaine de l’hôte.
+117. Lors d’une canalisation active, un Céleste inférieur ou intermédiaire manifeste normalement des yeux entièrement blancs.
+118. Lors d’une canalisation active, un Infernal inférieur ou intermédiaire manifeste normalement des yeux entièrement noirs.
+119. À partir du rang d’Archonte ou d’Archidémon, la signature oculaire peut devenir individuelle.
+120. Les manifestations oculaires sont soit uniformes, soit constituées d’un iris surnaturel et d’une pupille ronde ; elles ne comportent pas de runes, motifs géométriques ou symboles artificiels.
+121. Les huit Princes Archontes originels possèdent chacun une signature oculaire unique.
+122. Les sept Princes Archidémons possèdent chacun une signature oculaire unique ; leurs couleurs individuelles doivent être définies dans leurs fiches propres.
+123. À partir du rang d’Archonte/Archidémon, une entité peut normalement manifester une forme supérieure plus proche de sa véritable essence à travers un hôte ou une incarnation.
+124. L’utilisation d’une forme supérieure reste facultative ; une entité de haut rang peut conserver l’apparence humaine de son hôte et ne révéler que sa signature oculaire.
+125. Les formes supérieures célestes et infernales peuvent être monstrueuses sans être identiques : elles reflètent la nature, le domaine et la signature de l’individu.
+
+## Verrouillage — Cambions de Narakh
+
+126. Un Cambion conçu via un humain possédé possède un parent biologique humain et une ascendance infernale métaphysique distincte.
+127. Un Cambion est né dans le monde matériel avec son propre corps, sa propre âme et son libre arbitre ; il n'est pas une possession et ne peut pas être exorcisé de sa nature.
+128. Les Cambions ne dépendent pas de la Loi de l'Ancrage pour demeurer sur Terre.
+129. Melekhar connaît et autorise l'expérience de Vezrakh à Narakh pendant L'ÂGE DES MONSTRES parce qu'elle produit des Cambions viables, une implantation infernale durable et des âmes susceptibles par leurs propres choix de rejoindre les sociétés infernales.
+130. Melekhar ne possède pas automatiquement l'âme ou la volonté des Cambions ; leur loyauté doit être construite.
+131. Kharan est le père biologique d'Azrak, Sarya et Orvek ; Vezrakh fournit leur ascendance infernale métaphysique.
+
+<!-- VERROUILLAGE-BIOLOGIE-ACTE-III-2026-09-25:START -->
+## Verrouillage — Biologie monstrueuse, Vampires et hybrides
+
+132. Sauf exception explicitement canonisée et hors Alphas, un monstre humanoïde possède une durée de vie biologique comparable à celle d’un humain.
+133. Les Valkaes et Kairnides sont exclus de cette règle générale et conservent leur croissance en quatre jours ainsi que leurs règles propres de vieillissement.
+134. Sauf exception explicitement canonisée et hors Alpha, un monstre non humanoïde possède une durée de vie approximativement comparable à celle de l’animal ou des animaux servant de base à sa physiologie.
+135. Un Vampire né naturellement grandit normalement jusqu’à environ vingt-cinq ans ou jusqu’à sa mort biologique si celle-ci survient avant ; le premier de ces deux seuils déclenche l’éveil vampirique et l’arrêt du vieillissement à l’âge physique atteint.
+136. Un humain devient Vampire lorsqu’il boit le sang d’un Vampire ; l’apparition des pouvoirs arrête alors immédiatement son vieillissement à l’âge de la transformation.
+137. Le sexe de l’hôte utilisé pour engendrer un Cambion ou un Néphilim n’a pas d’importance : la puissance surnaturelle peut occuper la mère biologique ou le père biologique.
+138. Cambions et Néphilim possèdent leur propre âme, leur propre corps et leur libre arbitre ; ils ne sont pas des possessions.
+139. À maturité de leur nature, Cambions et Néphilim sont toujours plus puissants que le parent surnaturel dont provient leur signature, mais leur échelle absolue de puissance est déterminée par celle de ce parent.
+140. Les Cambions et Néphilim vieillissent normalement tant qu’ils ne possèdent pas la puissance suffisante pour contrôler leur propre âge.
+141. À partir d’un certain seuil de puissance, certains Cambions et Néphilim peuvent choisir de laisser leur corps vieillir normalement ou de bloquer leur âge.
+142. À une puissance proche de celle des Archontes ou Archidémons, certains peuvent réellement rajeunir ou vieillir à volonté ; ce changement corporel n’efface ni les souvenirs ni le temps vécu.
+143. Dans L’ÂGE DES MONSTRES, l’humanité ne redécouvre pas l’existence des Célestes et ne reçoit aucune exposition sur leur nature ou leur organisation. Cette redécouverte est réservée à une Chronique future fondée sur les événements correspondant à l’Ancien Testament.
+144. Dans L’ÂGE DES MONSTRES, aucune taxonomie démoniaque générale n’est exposée aux humains. Vezrakh est identifié individuellement et le nom de Melekhar peut être entendu sans explication de sa nature, de son rang ou de son royaume.
+<!-- VERROUILLAGE-BIOLOGIE-ACTE-III-2026-09-25:END -->
+
+<!-- MAGIE-2026-09-26:START -->
+## Verrouillage supplémentaire — Magie 2026-09-26
+
+- La magie humaine naturelle concerne environ **10 %** de la population.
+- Posséder ce potentiel ne donne ni sorts ni maîtrise : la plupart des humains naturellement aptes ne deviennent jamais sorciers sans transmission ou expérimentation.
+- Un humain sans potentiel naturel peut recevoir un accès magique par pacte ou canal accordé par une puissance extérieure.
+- La magie peut être puisée dans les **éléments**, les **Panthéons**, les **Royaumes** ou les **entités**, avec des sous-sources spécialisées.
+- Les sorts simples correctement maîtrisés peuvent n'avoir pour contraintes que leur **durée** et leur **temps de récupération**.
+- Les sorts intermédiaires et complexes peuvent provoquer accidents, blessures ou mort si leur préparation ou leur maîtrise est insuffisante.
+- Les sorts peuvent être instantanés ou rituels.
+- Certaines créatures surnaturelles intelligentes peuvent utiliser des magies liées à leur espèce ; cet accès n'est pas universel.
+- Les Célestes et les Infernaux peuvent utiliser de la magie, mais cette information n'est pas révélée aux humains dans L’ÂGE DES MONSTRES.
+- Un humain extrêmement avancé peut utiliser la magie pour bloquer son vieillissement sans devenir invulnérable.
+<!-- MAGIE-2026-09-26:END -->

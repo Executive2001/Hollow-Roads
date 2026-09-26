@@ -3,11 +3,14 @@ type: era
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - cosmologie
-  - primordial
+- hollow-roads
+- histoire
+- cosmologie
+- primordial
+title: ÈRE PRIMORDIALE
+section: HISTOIRE DU MONDE
 ---
+
 # ÈRE PRIMORDIALE
 
 ## Période
@@ -28,7 +31,7 @@ Pendant une durée traduite plus tard comme des milliards d'années, Theon crée
 
 Theon construit ensuite le [[Royaume céleste]] et le [[Royaume démoniaque]] afin de stabiliser l'équilibre. Leur coexistence produit l'univers matériel.
 
-Theon crée huit Princes Archontes originels et accorde à Aurelian un libre arbitre particulier.
+Theon crée d'abord Aurelian, premier Archonte et Porteur de Lumière, puis sept autres Princes Archontes. Aurelian est le premier Céleste à développer puis formaliser une compréhension consciente du libre arbitre.
 
 Craignant Noctis, Theon l'emprisonne avec l'aide des huit Princes. La prison est ancrée dans la [[La Marque|Marque]], portée par Aurelian.
 
@@ -41,7 +44,7 @@ Cette action rompt l'équilibre du Royaume démoniaque, qui engendre alors [[Mel
 - Mort est une conséquence émergente de la création et de la destruction.
 - les Enfers ne sont pas créés à l'origine comme lieu du mal ;
 - Melekhar naît **après** l'emprisonnement de Noctis ;
-- Aurelian est le huitième Prince Archonte originel ;
+- Aurelian est le premier Archonte créé et le premier des huit Princes Archontes originels ;
 - les « Sept Princes Archontes » désignent les sept restés dans la hiérarchie active après sa chute.
 
 ## Pages

@@ -9,6 +9,8 @@ tags:
 origine_1: Vampire
 origine_2: Ours-garou
 alpha: Le Premier Dravhen
+title: Dravhens
+section: BESTIAIRE
 ---
 
 # Dravhens

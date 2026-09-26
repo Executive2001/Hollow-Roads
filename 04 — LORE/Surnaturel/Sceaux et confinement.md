@@ -2,12 +2,15 @@
 type: rule
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - sceaux
-  - confinement
+- hollow-roads
+- lore
+- surnaturel
+- sceaux
+- confinement
+title: Sceaux et confinement
+section: LORE
 ---
+
 # Sceaux et confinement
 
 ## Définition

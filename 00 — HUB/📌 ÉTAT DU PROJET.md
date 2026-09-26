@@ -1,83 +1,67 @@
 ---
 type: status
 status: canon
-updated: '2026-09-23'
+updated: 2026-09-24
 tags:
 - hollow-roads
 - hub
 - production
+title: 📌 ÉTAT DU PROJET
+section: HUB
 ---
 
 # 📌 ÉTAT DU PROJET
 
 ## Phase active
 
-**Refonte et consolidation de `06 — CHRONIQUES DES CHASSEURS` terminée ; validation avant entrée complète dans `07 — HOLLOW ROADS`.**
+**Consolidation du vault pour Obsidian et développement détaillé des Chroniques avant la production complète de `07 — HOLLOW ROADS`.**
+
+La Chronique la plus avancée est actuellement [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]].
 
 ## État par dossier
 
-| Dossier | État | Usage |
+| Dossier | État | Priorité actuelle |
 |---|---|---|
-| `01 — BESTIAIRE` | base dynamique | hybrides renommés et règles consolidées |
-| `02 — MONDE` | base détaillée | ancrage des Chroniques et futur jeu |
-| `03 — FACTIONS` | base détaillée | origine réelle des Chasseurs corrigée |
-| `04 — LORE` | base détaillée | Âge des Monstres, magie humaine et sang divin ajoutés |
-| `05 — HISTOIRE DU MONDE` | base détaillée à réaligner progressivement | nouvelle Préhistoire, Âge des Dieux, naissance des Chasseurs, mafia |
-| `06 — CHRONIQUES DES CHASSEURS` | **seconde génération détaillée** | 24 Chroniques jusqu'en 1979 |
-| `07 — HOLLOW ROADS` | préproduction | fratrie Vesper confirmée, détails à définir |
+| `00 — HUB` | opérationnel | navigation, Bases et suivi du canon |
+| `01 — BESTIAIRE` | base dynamique détaillée | propager les besoins des Chroniques |
+| `02 — MONDE` | base détaillée | préciser lieux réellement jouables |
+| `03 — FACTIONS` | base détaillée | développer les factions utiles aux Chroniques |
+| `04 — LORE` | base détaillée | consolider les mécanismes révélés par les Chroniques |
+| `05 — HISTOIRE DU MONDE` | base détaillée | réaligner chaque période avec les Chroniques développées |
+| `06 — CHRONIQUES DES CHASSEURS` | **24 Chroniques** | développement une par une |
+| `07 — HOLLOW ROADS` | préproduction | attendre que les fondations historiques prioritaires soient stables |
 
-## Refonte des Chroniques
+## Canon récent majeur
 
-La nouvelle structure contient notamment :
-- LA CHUTE DU PROTECTEUR ;
-- L’ÂGE DES MONSTRES ;
-- LE SANG DES DIEUX ;
-- LE DERNIER HÉROS ;
-- LA PREMIÈRE ALLIANCE ;
-- LE MARCHEUR ;
-- APRÈS LE TOMBEAU ;
-- LES ROIS SANS CIEL ;
-- LE FAUX DIEU ;
-- LA NUIT DES ROIS ;
-- LE SERMENT DE FER ;
-- LES CENDRES DU SERMENT ;
-- LA MORT NOIRE ;
-- AU-DELÀ DE L’OCÉAN ;
-- LES CENDRES DES INNOCENTES ;
-- LA MER DES PENDUS ;
-- LES MASQUES DE CENDRE ;
-- LA FRONTIÈRE DES DAMNÉS ;
-- L’ÂGE DE FER ;
-- LA GRANDE GUERRE ;
-- LES FAMILLES DE MINUIT ;
-- LA GUERRE OCCULTE ;
-- LA GUERRE DES ARCHIVES ;
-- LE DERNIER SCEAU.
+- Aurelian est le premier Archonte créé.
+- Il est le premier Céleste à développer puis formaliser une compréhension consciente du libre arbitre.
+- Elyrion, Nelyrion et Kharoth structurent les Royaumes.
+- Aren et Naëra sont les Premiers Éveillés, pas les premiers humains biologiques.
+- Eshmara et Urveth apparaissent accidentellement lors du passage d'Aurelian.
+- Sairn reçoit la Marque.
+- Theon crée ensuite le Sceau d'Aurelian et la Loi de l'Ancrage.
+- LA CHUTE DU PROTECTEUR devient un axe majeur de la vérité cosmologique découverte dans Hollow Roads.
 
-## Changements structurants
+## Convention de fichiers
 
-- L’ÂGE DES MONSTRES désigne désormais la Préhistoire.
-- La Chronique de Miriam devient L’ÂGE DE FER.
-- Kaelor devient l'ancêtre demi-divin de la lignée des protagonistes postérieurs.
-- le sang demi-divin se dilue dans les descendants humains.
-- aucun vrai Chasseur indépendant n'existe avant la purge de 1307–1315.
-- la Veille est le premier ordre de Chasseurs indépendant.
-- les démons sont présents dans toutes les Chroniques sans expliquer automatiquement les événements humains.
-- LE DERNIER SCEAU se déroule en 1977–1979.
-- aucune Chronique actuelle ne dépasse 1979.
-- la future fratrie jouable naît dans les années 1980 avec quatre ans d'écart.
-- les fichiers Markdown des Chroniques n'ont plus de préfixes numériques.
+Les **dossiers** conservent leurs préfixes numériques de tri.
 
-## Prochaine validation utile
+Les **fichiers Markdown** n'utilisent plus de préfixes `00 —`, `01 —`, etc. lorsqu'ils ne servent qu'au tri.
 
-Avant une grosse passe sur Hollow Roads, les décisions les plus utiles sont :
-- noms et sexes de la fratrie ;
-- années de naissance exactes ;
-- relation avec Daniel Vesper ;
-- chroniques définitivement considérées comme jeux potentiels ;
-- lignées hybrides réellement présentes à l'époque contemporaine ;
-- destin contemporain de Runa Varel.
+Voir [[00 — HUB/🧭 CONVENTIONS OBSIDIAN|🧭 CONVENTIONS OBSIDIAN]].
 
-## Rapport de refonte
 
-- [[🧾 REFONTE — CHRONIQUES ET HYBRIDES — 2026-09-23]] — rapport de la seconde génération.
+## Mise à jour majeure du 25 septembre 2026
+
+La refonte de `LA CHUTE DU PROTECTEUR` est désormais intégrée.
+
+Références prioritaires :
+- [[CANON — Chute d’Aurelian et héritages]]
+- [[LA CHUTE DU PROTECTEUR]]
+- [[Eshmara — La Mère des Monstres]]
+- [[Valkaes]]
+- [[Kairnides]]
+- [[Panthéon Aelyrien]]
+- [[Panthéon Varkhane]]
+
+Les anciennes formulations sur le libre arbitre inné d'Aurelian et les anciennes versions des Valkaes/Kairnides sont obsolètes.

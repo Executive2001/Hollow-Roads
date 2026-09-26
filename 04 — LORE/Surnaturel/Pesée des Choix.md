@@ -2,10 +2,13 @@
 type: lore
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - ames
+- hollow-roads
+- lore
+- ames
+title: Pesée des Choix
+section: LORE
 ---
+
 # Pesée des Choix
 
 ## Principe

@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - religions
-  - relations
+- hollow-roads
+- histoire
+- religions
+- relations
+title: Relations entre Voie d’Eliam et Foi nahrite
+section: HISTOIRE DU MONDE
 ---
+
 # Relations entre Voie d’Eliam et Foi nahrite
 
 ## Concurrence

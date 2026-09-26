@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_moderne
+- hollow-roads
+- factions
+- organisation_moderne
+title: Helix Nadir Biotechnologies
+section: FACTIONS
 ---
+
 # Helix Nadir Biotechnologies
 
 ## Fiche rapide

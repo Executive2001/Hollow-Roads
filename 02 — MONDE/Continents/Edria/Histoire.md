@@ -2,11 +2,14 @@
 type: history
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - histoire
-  - edria
+- hollow-roads
+- monde
+- histoire
+- edria
+title: Histoire de Edria
+section: MONDE
 ---
+
 # Histoire de Edria
 
 ### Antiquité

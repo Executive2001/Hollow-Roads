@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - culte_infernal
+- hollow-roads
+- factions
+- culte_infernal
+title: Veilleurs du Puits
+section: FACTIONS
 ---
+
 # Veilleurs du Puits
 
 ## Fiche rapide

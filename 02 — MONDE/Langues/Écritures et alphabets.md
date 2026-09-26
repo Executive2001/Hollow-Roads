@@ -2,11 +2,14 @@
 type: language_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - langues
-  - ecriture
+- hollow-roads
+- monde
+- langues
+- ecriture
+title: Écritures et alphabets
+section: MONDE
 ---
+
 # Écritures et alphabets
 
 ## Principes

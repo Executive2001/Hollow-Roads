@@ -5,13 +5,15 @@ tags:
 - hollow-roads
 - chroniques
 - chronologie
+title: Chronologie des Chroniques
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Chronologie des Chroniques
 
 - **ère primordiale — avant l’univers matériel** — [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]] — [[Aurelian]]
 - **vers 7200–6800 AEC — datation de travail** — [[06 — CHRONIQUES DES CHASSEURS/01 — L’ÂGE DES MONSTRES/L’ÂGE DES MONSTRES|L’ÂGE DES MONSTRES]] — [[Narek Kalem]]
-- **vers 1750–1690 AEC — datation de travail** — [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]] — [[Kaelor]]
+- **vers 1750–1743 AEC — datation de travail à verrouiller** — [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]] — [[Kaelor]] (15 à 22 ans)
 - **vers 1600–1540 AEC — datation de travail** — [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/LE DERNIER HÉROS|LE DERNIER HÉROS]] — [[Kaelor]]
 - **1258–1243 AEC** — [[06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/LA PREMIÈRE ALLIANCE|LA PREMIÈRE ALLIANCE]] — [[Narel Avesh]]
 - **29–33 EC** — [[06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR|LE MARCHEUR]] — [[Cassian Varel]]

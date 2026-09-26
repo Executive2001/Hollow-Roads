@@ -1,13 +1,18 @@
 ---
 type: rule
 status: canon
-developpement: draft
-revision_bestiaire: 2026-09-22
+developpement: locked
+revision_bestiaire: '2026-09-25'
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+- reproduction
+- valkaes
+- kairnides
+title: Règles de reproduction
+section: BESTIAIRE
 ---
 
 # Règles de reproduction
@@ -20,13 +25,51 @@ La reproduction surnaturelle se divise entre **transmission d'espèce**, **trans
 
 Il n'existe pas de demi-monstre.
 
-Un enfant viable né d'un humain et d'un monstre appartient directement à l'espèce surnaturelle :
+Un enfant viable né d'un humain et d'un monstre appartient généralement directement à l'espèce surnaturelle lorsque la signature de cette espèce s'exprime :
 - Humain + Vampire → Vampire ;
-- Humain + Loup-garou → Loup-garou ;
-- Humain + Valkae → Valkae ;
-- Humain + Kairnide → Kairnide.
+- Humain + Loup-garou → Loup-garou.
 
-La part humaine peut influencer l'apparence, le tempérament et certains dons de lignée, mais pas créer une catégorie hybride.
+Les Valkaes et Kairnides obéissent à une règle sexuelle et généalogique plus précise détaillée ci-dessous.
+
+La part humaine peut influencer l'apparence, le tempérament et certains dons de lignée, mais elle ne crée pas à elle seule une catégorie hybride.
+
+## Valkaes et Kairnides
+
+### Valkae + partenaire masculin compatible
+
+La transmission [[Valkaes|Valkae]] est **matrilinéaire**.
+
+Lorsqu'une conception viable exprime la signature Valkae :
+- l'enfant est toujours une fille ;
+- la fille appartient à la Maison de Sang de sa mère ;
+- un père humain peut transmettre des traits individuels sans remplacer la signature divine de la Maison.
+
+### Kairnide + partenaire féminine compatible
+
+La transmission [[Kairnides|Kairnide]] est **patrilinéaire**.
+
+Lorsqu'une conception viable exprime la signature Kairnide :
+- l'enfant est toujours un garçon ;
+- le fils appartient au Clan de Sang de son père ;
+- une mère humaine peut transmettre des traits individuels sans remplacer la signature divine du Clan.
+
+### Valkae + Kairnide
+
+Les deux signatures imposent des logiques de transmission contradictoires.
+
+Aucune descendance naturelle viable Valkae/Kairnide n'est connue dans le canon actuel.
+
+Cette incompatibilité ne constitue ni une hostilité biologique ni une justification morale : elle décrit uniquement une limite reproductive.
+
+### Croissance des descendants Valkaes et Kairnides
+
+Lorsque la signature Valkae ou Kairnide s'exprime pleinement, elle impose également une **croissance postnatale accélérée** :
+- maturité biologique adulte atteinte en environ **quatre jours** ;
+- maturation corporelle et neurologique structurelle accélérées conjointement ;
+- absence de transfert automatique de souvenirs, d'expérience ou de compétences ;
+- besoins énergétiques extrêmes pendant la phase de croissance.
+
+Cette règle s'applique également aux cas atypiques [[Valkhyres]] et [[Kairvans]] lorsque la signature Valkae ou Kairnide reste structurellement dominante.
 
 ## Monstre + Monstre
 
@@ -37,14 +80,16 @@ Une telle espèce peut être :
 - limitée à une famille ou une meute ;
 - rarissime et sans Alpha.
 
-## Céleste + Humain
+## Néphilim — conception via un hôte humain
 
-Produit un [[Néphilim]]. Le potentiel dépend du rang du parent céleste, mais l'expression réelle dépend également de l'individu.
+Un [[Néphilim]] naît de **deux humains** lorsque l’un des deux est possédé par un Céleste au moment de la conception. Le Céleste peut occuper la mère ou le père biologique. L’hôte reste le parent biologique ; le Céleste ajoute la signature métaphysique.
 
-## Infernal + Humain
+À maturité de sa nature, le Néphilim est toujours plus puissant que ce parent surnaturel, sur une échelle déterminée par le rang et la puissance de celui-ci.
+## Cambion — conception via un hôte humain
 
-Produit un [[Cambions|Cambion]]. Chaque rang infernal donne un type de Cambion de potentiel différent, selon une logique parallèle aux Néphilim.
+Un [[Cambions|Cambion]] naît de **deux humains** lorsque l’un des deux est possédé par un Infernal au moment de la conception. L’Infernal peut occuper la mère ou le père biologique. L’hôte reste le parent biologique ; l’Infernal ajoute la signature métaphysique.
 
+À maturité de sa nature, le Cambion est toujours plus puissant que ce parent surnaturel, sur une échelle déterminée par le rang et la puissance de celui-ci. Le cas Kharan/Vezrakh durant L’ÂGE DES MONSTRES constitue la première application historique actuellement verrouillée de cette règle.
 ## Céleste + Infernal
 
 Produit potentiellement un [[Éclipsar — Céleste + Infernal|Éclipsar]]. Aucun Éclipsar n'existe avant Hollow Roads. La naissance suppose une union exceptionnelle fondée sur une capacité réciproque à aimer et sur des choix précis.

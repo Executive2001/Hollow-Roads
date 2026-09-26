@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mort-noire
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MORT NOIRE
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Elle documente que Nerezha exploite la peste sans l’avoir créée.
 ## Épilogue
 
 Fonde l’exigence Vesper de vérifier l’hypothèse ordinaire avant d’accuser le surnaturel.
-

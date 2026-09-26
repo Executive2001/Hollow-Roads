@@ -1,88 +1,167 @@
 ---
 type: demi_dieu
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+revision_bestiaire: 2026-09-26
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+- demi-dieux
+- khemaris
+- pantheon-khemari
+- le-sang-des-dieux
+title: Setari
+section: BESTIAIRE
 ---
 
 # Setari
 
 ## Nature
 
-Setari est un **demi-dieu** du Panthéon Khemari.
+Setari est un **demi-dieu de première génération** du [[Panthéon Khemari]] et le **fils direct** d’[[Akar-Re]].
 
-## Origine
+## Parents
 
-Guerrier solaire de la lignée d'akar-re.
+- **Père divin :** [[Akar-Re]], Alpha du Panthéon Khemari.
+- **Mère :** humaine khemarie, identité à définir.
+
+Sa filiation divine est connue publiquement depuis longtemps, contrairement à celle de [[Kaelor]].
+
+## Âge pendant LE SANG DES DIEUX
+
+Lorsque Kaelor atteint vingt-deux ans, Setari a environ **vingt-sept à trente ans**.
+
+Il possède donc davantage d'expérience pratique de sa nature demi-divine.
 
 ## Héritage divin
 
-Un demi-dieu possède une nature mortelle stabilisée par une fraction réelle de puissance divine. Il ne bénéficie pas de l'autorité complète d'un dieu et reste beaucoup plus vulnérable.
+Setari hérite naturellement des domaines d'Akar-Re :
+- soleil ;
+- royauté ;
+- ordre.
 
-## Capacités
+Comme tout demi-dieu, cette magie fait partie de sa nature et n'exige pas de rituel, composant, pacte ou sacrifice.
 
-Les capacités de Setari dérivent principalement de son parent divin et se manifestent sous une forme adaptée à son histoire héroïque :
-- physique ou sens supérieurs à ceux d'un humain ;
-- résistance accrue aux influences relevant du domaine parental ;
-- aptitude surnaturelle emblématique ;
-- longévité parfois supérieure sans immortalité garantie.
+## Soleil
 
-## Limites
+Setari peut notamment développer :
+- chaleur ;
+- lumière intense ;
+- énergie solaire concentrée ;
+- résistance très élevée aux températures et manifestations proches de son propre domaine.
 
-- peut être blessé ou tué ;
-- ne contrôle pas un domaine cosmique ;
-- les pouvoirs s'épuisent ;
-- les serments et tabous du panthéon peuvent le contraindre.
+Il ne devient pas une étoile miniature et ne contrôle pas le Soleil lui-même.
 
-## Place dans la culture Khemaris
+## Ordre
 
-Les récits sur Setari servent de pont entre les mortels et les dieux. Certains demi-dieux deviennent fondateurs de lignées, protecteurs locaux ou modèles religieux ; d'autres disparaissent après leur époque héroïque.
+Sa présence et son pouvoir favorisent la cohésion d'un groupe qui accepte son commandement.
 
-## Statut actuel
+Il peut ressentir intuitivement :
+- ruptures de formation ;
+- désorganisation ;
+- points faibles d'une ligne.
 
-À préciser dans la chronologie du monde : vivant, mort, divinisé, disparu ou scellé.
+Il ne contrôle pas mentalement ses soldats.
 
-## Apparence humaine et manifestation de l’héritage
+## Royauté
 
-Des marques solaires se concentrent autour d’un geste guerrier. Le visage humain demeure visible dans un éclat qu’il ne peut pas maintenir sans effort.
+Setari possède une présence surnaturelle qui donne du poids à sa parole et à son autorité.
 
-## Expression concrète et limites individuelles
+Elle ne force pas une personne libre à obéir, mais rend sa présence difficile à ignorer.
 
-La lignée d’Akar-Re ne lui donne ni royauté universelle ni invulnérabilité. L’emploi du pouvoir doit rester lié à une action précise et à ses conséquences.
+## Personnalité
 
-La manifestation ne fixe pas la morale de la personne. Sa maîtrise, son histoire et ses besoins de récupération doivent être établis pour la rencontre ; l’apparence au repos peut rester entièrement humaine. Les détails proposés ne fixent pas une nouvelle date, un parent supplémentaire ou un statut contemporain.
+Discipliné, fier, compétent et sincèrement protecteur envers les Khemaris.
 
+Il considère l'ordre politique comme une force stabilisatrice et voit souvent la fragmentation des cités aelyriennes comme dangereuse.
 
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Dossier de manifestation divine
+Il n'est pas écrit comme un antagoniste moral absolu.
 
-### Domaine et logique de présence
+## Miroir de Kaelor
 
-Domaine indiqué : **à préciser**. Un demi-dieu doit transformer la scène selon ce domaine avant même d'être physiquement révélé.
+Kaelor a vécu quinze années comme humain avant de découvrir sa filiation.
 
-### Avatar
+Setari a grandi en sachant qu'il était le fils d'Akar-Re et en portant immédiatement les attentes liées à ce rôle.
 
-Un avatar peut paraître humain ou culturellement familier. Il sert à dialoguer, négocier, observer ou accomplir une fonction sans déployer toute la présence divine. Détruire un avatar n'est pas automatiquement tuer la divinité.
+Setari peut donc envier une liberté identitaire que Kaelor n'a jamais considéré comme un privilège.
 
-### Manifestation horrifique
+## Guerre aelyrio-khemarie
 
-Pour cette divinité, privilégier **des phénomènes cohérents avec son domaine plutôt qu'un assortiment générique de lumière, tonnerre et tremblements**. La peur vient de la disproportion entre une force mythique et un lieu banal ; elle n'indique pas que la divinité est mauvaise.
+Setari intervient dans la guerre après son escalade panthéonique.
 
-### Limites
+Il rencontre Kaelor avant leur duel final. Les deux peuvent comprendre qu'ils défendent des camarades, des familles et un foyer réels.
 
-Le domaine n'accorde pas un contrôle absolu de tout ce qui lui ressemble. Un dieu de guerre n'ordonne pas toutes les armées du monde ; un dieu de mer ne contrôle pas chaque goutte d'eau. Les pactes, territoires, cultes, rivalités et lois supérieures bornent l'action.
+## Duel final
 
-### Traces dans les sociétés humaines
+À vingt-deux ans, Kaelor affronte Setari.
 
-Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et récits contradictoires peuvent survivre bien après une apparition réelle. Ces traces culturelles sont importantes mais ne prouvent pas qu'une manifestation est actuellement présente.
+Setari possède initialement l'avantage dans un affrontement purement fondé sur la maîtrise de la puissance divine.
 
-### Rencontre
+Kaelor finit par l'emporter en combinant :
+- sa magie héritée d'Oryon ;
+- ses armes humaines ;
+- sa formation à la lance, au bouclier et à l'épée ;
+- son sens du terrain et du rythme.
 
-Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+**Canon : Kaelor vainc Setari.**
+
+Le destin de Setari reste variable :
+- mort ;
+- épargné ;
+- duel interrompu après reconnaissance de la défaite ou disparition de l'objectif militaire.
+
+## Statut ultérieur
+
+Dépend de la variable précédente et pourra devenir important dans [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/LE DERNIER HÉROS|LE DERNIER HÉROS]].
+
+<!-- SANG-DES-DIEUX-18-22-2026-09-26:START -->
+## Rôle détaillé dans LE SANG DES DIEUX
+
+### Première rencontre
+
+Setari rencontre Kaelor pendant une trêve temporaire provoquée par une Hydre qui menace simultanément des forces aelyriennes et khemaries.
+
+Ils coopèrent parce que poursuivre la bataille humaine pendant l'attaque de la créature serait suicidaire.
+
+Setari utilise notamment sa chaleur solaire pour limiter la régénération des cous tandis que Kaelor mobilise foudre, mobilité et formation humaine.
+
+Cette rencontre leur permet de comprendre que l'autre défend des personnes réelles et pas une abstraction culturelle.
+
+### Deuxième rencontre
+
+Vers les vingt-et-un ans de Kaelor, un échange ou une négociation les place de nouveau face à face.
+
+Setari révèle alors le contraste entre leurs enfances :
+- il a toujours connu Akar-Re et sa propre place ;
+- Kaelor a vécu quinze années sans statut divin public.
+
+Setari peut envier cette liberté tout en jugeant le système aelyrien dangereusement fragmenté.
+
+### Duel final
+
+Setari domine d'abord lorsque Kaelor essaie de répondre par la puissance divine seule.
+
+Kaelor prend l'avantage lorsqu'il transforme son héritage d'Oryon en outil tactique au service de son apprentissage militaire humain.
+
+Canon :
+**Kaelor vainc Setari.**
+
+La survie de Setari reste variable.
+<!-- SANG-DES-DIEUX-18-22-2026-09-26:END -->
+
+<!-- SETARI-VARIABLE-FINALE-2026-09-26:START -->
+## Conséquences variables
+
+Kaelor vainc toujours Setari à la [[Bataille d’Argéon]].
+
+Trois états sont transmis à LE DERNIER HÉROS :
+- Setari meurt ;
+- Setari est épargné ;
+- Setari reste vivant après reconnaissance de la défaite ou disparition de l’objectif militaire.
+
+S’il survit, il peut redevenir adversaire politique, allié ponctuel ou interlocuteur selon les circonstances ; Kaelor ne possède jamais sa vie comme une dette servile.
+<!-- SETARI-VARIABLE-FINALE-2026-09-26:END -->

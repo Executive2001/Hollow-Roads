@@ -2,8 +2,10 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - archives
+- hollow-roads
+- archives
+title: Concepts abandonnés
+section: ARCHIVES
 ---
 
 # Concepts abandonnés

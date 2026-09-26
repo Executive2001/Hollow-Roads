@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: PREMIÈRE RÉVÉLATION
+section: HISTOIRE DU MONDE
 ---
+
 # PREMIÈRE RÉVÉLATION
 
 ## Période

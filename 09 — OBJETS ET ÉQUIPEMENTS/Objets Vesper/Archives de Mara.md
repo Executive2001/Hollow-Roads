@@ -2,9 +2,12 @@
 type: object
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Archives de Mara
+section: OBJETS ET ÉQUIPEMENTS
 ---
+
 # Archives de Mara
 
 ## Auteure

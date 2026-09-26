@@ -2,11 +2,14 @@
 type: etat_celeste
 status: canon
 tags:
-  - hollow-roads
-  - bestiaire
-  - celeste
-  - infernalise
+- hollow-roads
+- bestiaire
+- celeste
+- infernalise
+title: Célestes infernaux
+section: BESTIAIRE
 ---
+
 # Célestes infernaux
 
 ## Définition
@@ -21,7 +24,7 @@ Les premiers apparaissent dans [[LA CHUTE DU PROTECTEUR]]. Aurelian leur enseign
 
 Ils conservent une géométrie céleste mais développent lumière rouge ou sombre, halo fracturé, asymétries, matière infernale incorporée et traces d'exposition au Royaume démoniaque.
 
-Aucun hôte humain n'est nécessaire.
+Dans le Royaume démoniaque ou le Royaume céleste, aucun hôte humain n'est nécessaire à leur forme véritable. **Après la Loi de l'Ancrage**, un Céleste infernal doit en revanche utiliser un hôte ou un ancrage compatible pour demeurer durablement sur Terre, comme les autres êtres d'origine céleste ou infernale.
 
 ## Capacités
 

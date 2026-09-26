@@ -5,10 +5,12 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-alpha: "[[Urveth — La Première Bête]]"
+alpha: '[[Urveth — La Première Bête]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: MONSTRES NON HUMANOÏDES
+section: BESTIAIRE
 ---
 
 # MONSTRES NON HUMANOÏDES
@@ -84,3 +86,13 @@ Toute nouvelle fiche de cette catégorie doit préciser :
 [[Urveth — La Première Bête|Urveth]] constitue la première architecture monstrueuse non humanoïde stable apparue sur Terre.
 
 Il naît accidentellement lors du passage d'Aurelian à travers les protections terrestres.
+
+<!-- CANON-DUREE-VIE-2026-09-25:START -->
+## Durée de vie — règle canonique générale
+
+Sauf exception explicitement canonisée ou cas d’Alpha, la durée de vie d’un monstre non humanoïde suit **approximativement celle de l’animal ou des animaux dont sa biologie est principalement inspirée**.
+
+La taille ou la puissance surnaturelle ne produit pas automatiquement une longévité de plusieurs siècles.
+
+Pour une créature composite, la fiche d’espèce doit choisir une approximation cohérente avec sa physiologie dominante. Les Alphas et les exceptions explicitement verrouillées gardent leurs règles particulières.
+<!-- CANON-DUREE-VIE-2026-09-25:END -->

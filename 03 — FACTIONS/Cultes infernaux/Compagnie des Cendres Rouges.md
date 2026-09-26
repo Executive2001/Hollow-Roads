@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - culte_infernal
+- hollow-roads
+- factions
+- culte_infernal
+title: Compagnie des Cendres Rouges
+section: FACTIONS
 ---
+
 # Compagnie des Cendres Rouges
 
 ## Fiche rapide

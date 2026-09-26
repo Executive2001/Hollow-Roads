@@ -1,7 +1,16 @@
 ---
 type: chronicle_act
 status: canon
+title: Prologue — Le Premier Archonte
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- acte
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Prologue — Le Premier Archonte
 
 ## Ouverture
@@ -13,7 +22,7 @@ Aurelian reçoit :
 - une fonction de protection ;
 - la lumière blanche ;
 - l'autorité sur certains seuils ;
-- la connaissance consciente qu'un ordre peut théoriquement être refusé.
+- une personnalité, un jugement propre et une capacité d'interprétation, sans compréhension encore achevée du libre arbitre.
 
 Theon lui présente cette connaissance comme une preuve de confiance.
 
@@ -34,7 +43,7 @@ Aurelian assiste à la création de Solvaris, Seraphyna, Maroviel, Elyndra, Oryn
 
 Ils comprennent leur fonction immédiatement.
 
-Ils ne possèdent pas encore le concept explicite de libre arbitre.
+Comme Aurelian à ce stade, ils ne possèdent pas encore de concept explicite et doctrinal du libre arbitre, même s'ils ne sont pas des automates.
 
 ## Gameplay
 

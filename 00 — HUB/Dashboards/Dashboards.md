@@ -2,10 +2,13 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - hub
-  - dashboard
+- hollow-roads
+- hub
+- dashboard
+title: Dashboards
+section: HUB
 ---
+
 # Dashboards
 
 ## Fonction

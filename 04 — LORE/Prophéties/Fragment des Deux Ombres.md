@@ -2,12 +2,15 @@
 type: prophetie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - prophetie
-  - avesh
-  - noctis
+- hollow-roads
+- lore
+- prophetie
+- avesh
+- noctis
+title: Fragment des Deux Ombres
+section: LORE
 ---
+
 # Fragment des Deux Ombres
 
 ## Provenance

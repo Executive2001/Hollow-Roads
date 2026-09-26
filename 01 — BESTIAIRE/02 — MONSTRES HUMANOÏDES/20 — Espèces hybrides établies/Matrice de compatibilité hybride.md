@@ -6,6 +6,8 @@ tags:
 - bestiaire
 - hybrides
 - compatibilite
+title: Matrice de compatibilité hybride
+section: BESTIAIRE
 ---
 
 # Matrice de compatibilité hybride
@@ -48,11 +50,14 @@ tags:
 | Girtablilu | Sirène | [[Scoralis]] | Sans Alpha | stabilité insuffisante |
 | Lamie | Kitsune | [[Vulssares]] | Sans Alpha | stabilité insuffisante |
 | Sirène | Kitsune | [[Kairynes]] | Sans Alpha | stabilité insuffisante |
-| Valkae | autre espèce compatible | [[Valkhyres]] | Sans Alpha | stabilité insuffisante |
-| Kairnide | autre espèce compatible | [[Kairvans]] | Sans Alpha | stabilité insuffisante |
+| Valkae | partenaire masculin compatible non-Kairnide | [[Valkhyres]] | Cas atypiques ; la signature Valkae reste matrilinéaire | pas d'Alpha établi |
+| Kairnide | partenaire féminine compatible non-Valkae | [[Kairvans]] | Cas atypiques ; la signature Kairnide reste patrilinéaire | pas d'Alpha établi |
+| Valkae | Kairnide | — | **Incompatible naturellement dans le canon actuel** | — |
 
 ## Lecture
 
-La matrice décrit les combinaisons actuellement retenues comme possibles.
+La matrice décrit les combinaisons actuellement retenues comme possibles ou explicitement impossibles.
 
-Elle ne signifie pas que toutes les lignées existent déjà avec une grande population.
+Les lignes Valkae et Kairnide ne doivent jamais être lues comme une transmission neutre indépendante du sexe du parent : voir [[01 — BESTIAIRE/00 — INDEX ET RÈGLES/Règles de reproduction|Règles de reproduction]].
+
+Elle ne signifie pas que toutes les lignées possibles existent déjà avec une grande population.

@@ -6,17 +6,32 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Sources magiques
+section: BESTIAIRE
 ---
 
 # Sources magiques
 
 ## Règle centrale
 
-À l'exception des [[01 — BESTIAIRE/00 — INDEX ET RÈGLES/Dons héréditaires|Dons héréditaires]], tous les utilisateurs de magie peuvent théoriquement apprendre à exploiter toutes les sources. Ils se spécialisent surtout selon leur caractère, leur alignement, leur culture, leur éducation et les risques qu'ils acceptent.
+L'accès à une source suppose d'abord que le pratiquant **puisse utiliser la magie**.
+
+Chez l'humain, cet accès est naturel chez environ 10 % de la population, garanti par une véritable ascendance divine, ou obtenu artificiellement par pacte / canal extérieur.
+
+Une fois l'accès acquis, un Mage peut apprendre plusieurs sources si leur méthode et leurs conditions sont compatibles avec lui. Certaines sources exigent toutefois un pacte, un lieu, une entité ou un lien spécifique et ne sont donc pas ouvertes par la seule étude.
 
 Une source n'est jamais moralement bonne ou mauvaise par elle-même.
+
+## Quatre familles fonctionnelles
+
+- **Éléments** — forces du monde matériel.
+- **Panthéons** — pouvoir transitant par une divinité, un Panthéon ou son Domaine.
+- **Royaumes** — puissance puisée dans un Royaume ou plan métaphysique.
+- **Entités** — énergie, autorité ou pouvoir transmis directement par une entité.
+
+Les sources techniques ci-dessous peuvent appartenir à une ou plusieurs de ces familles selon leur usage.
 
 ## Sources reconnues
 

@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - unite_militaire
+- hollow-roads
+- factions
+- unite_militaire
+title: Groupement 17 Cendre
+section: FACTIONS
 ---
+
 # Groupement 17 Cendre
 
 ## Fiche rapide

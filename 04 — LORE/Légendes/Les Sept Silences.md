@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: Les Sept Silences
+section: LORE
 ---
+
 # Les Sept Silences
 
 ## Région

@@ -3,11 +3,14 @@ type: era_detail
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - nahrite
-  - religion
+- hollow-roads
+- histoire
+- nahrite
+- religion
+title: Après 632 — la religion sans Melekhar
+section: HISTOIRE DU MONDE
 ---
+
 # Après 632 — la religion sans Melekhar
 
 ## Changement fondamental

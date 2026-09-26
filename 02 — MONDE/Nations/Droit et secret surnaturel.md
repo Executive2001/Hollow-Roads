@@ -2,11 +2,14 @@
 type: law_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - droit
-  - surnaturel
+- hollow-roads
+- monde
+- droit
+- surnaturel
+title: Droit et secret surnaturel
+section: MONDE
 ---
+
 # Droit et secret surnaturel
 
 ## Problème juridique

@@ -1,7 +1,16 @@
 ---
 type: chronicle_factions
 status: canon
+title: Factions
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- factions
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Factions
 
 ## Royaume céleste

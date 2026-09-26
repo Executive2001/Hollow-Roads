@@ -1,11 +1,13 @@
 ---
 type: religion
 status: draft
-origin:
-founder:
+origin: null
+founder: null
 tags:
-  - hollow-roads
-  - religion
+- hollow-roads
+- religion
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

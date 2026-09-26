@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Demi-dieux
+section: BESTIAIRE
 ---
 
 # Demi-dieux
@@ -17,10 +19,19 @@ Les demi-dieux du [[Panthéon Aelyrien]] naissent d'une union entre une divinit�
 Ils ne sont pas des Alphas, sauf cas exceptionnel où une nouvelle espèce indépendante naîtrait de leur descendance — aucun cas n'est établi ici.
 
 ## Connus
-- [[Kaelor]] — héros des murailles, fils de Varkéon et d'une générale mortelle.
+- [[Kaelor]] — fils direct d'[[Oryon]] et de [[Myréa]], futur Héros des Dieux.
 - [[Lysara]] — navigatrice inspirée par Thalerya, capable de sentir les tempêtes.
 - [[Thérian]] — chasseur lunaire lié à Nymera.
 - [[Melios]] — artisan demi-divin de la lignée de Damaros.
+
+
+## Magie héréditaire
+
+Les demi-dieux de première génération utilisent naturellement la magie divine correspondant aux domaines de leur parent.
+
+Cette magie n'obéit pas aux contraintes ordinaires d'un sort humain appris : elle est innée et sa difficulté principale est le contrôle.
+
+Voir [[Règles des demi-dieux]].
 
 ## Transmission du sang divin
 

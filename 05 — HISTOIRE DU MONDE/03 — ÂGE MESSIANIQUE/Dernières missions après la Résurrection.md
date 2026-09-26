@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - apocalypse
-  - missions
+- hollow-roads
+- histoire
+- apocalypse
+- missions
+title: Dernières missions après la Résurrection
+section: HISTOIRE DU MONDE
 ---
+
 # Dernières missions après la Résurrection
 
 ## Theon

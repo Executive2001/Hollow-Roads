@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - prophetie
-  - index
+- hollow-roads
+- lore
+- prophetie
+- index
+title: Prophéties
+section: LORE
 ---
+
 # Prophéties
 
 ## Définition

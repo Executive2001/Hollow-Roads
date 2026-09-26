@@ -2,11 +2,14 @@
 type: geography
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - ocean
+- hollow-roads
+- monde
+- geographie
+- ocean
+title: Mers et océans
+section: MONDE
 ---
+
 # Mers et océans
 
 ## Mer d’Aster

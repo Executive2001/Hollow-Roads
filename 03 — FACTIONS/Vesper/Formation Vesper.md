@@ -2,11 +2,14 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - vesper
-  - formation
+- hollow-roads
+- factions
+- vesper
+- formation
+title: Formation Vesper
+section: FACTIONS
 ---
+
 # Formation Vesper
 
 ## Fondamentaux

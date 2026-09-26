@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ruines
-  - index
+- hollow-roads
+- monde
+- ruines
+- index
+title: Ruines
+section: MONDE
 ---
+
 # Ruines
 
 ## Principe

@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - humanite
-  - evolution
+- hollow-roads
+- histoire
+- humanite
+- evolution
+title: Évolution humaine et intervention de Theon
+section: HISTOIRE DU MONDE
 ---
+
 # Évolution humaine et intervention de Theon
 
 ## Canon

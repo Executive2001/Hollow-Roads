@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - coven
+- hollow-roads
+- factions
+- coven
+title: Réseau Verre-Lune
+section: FACTIONS
 ---
+
 # Réseau Verre-Lune
 
 ## Fiche rapide

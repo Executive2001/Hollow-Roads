@@ -2,10 +2,13 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisations-célestes
+- hollow-roads
+- factions
+- organisations-célestes
+title: Organisations célestes
+section: FACTIONS
 ---
+
 # Organisations célestes
 
 ## Résumé

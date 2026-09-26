@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - reliques
-  - guerre
+- hollow-roads
+- histoire
+- reliques
+- guerre
+title: Guerre des reliques
+section: HISTOIRE DU MONDE
 ---
+
 # Guerre des reliques
 
 ## Derrière les objectifs religieux

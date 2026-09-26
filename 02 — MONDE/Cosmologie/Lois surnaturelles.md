@@ -2,11 +2,14 @@
 type: cosmology_rules
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - cosmologie
-  - regles
+- hollow-roads
+- monde
+- cosmologie
+- regles
+title: Lois surnaturelles
+section: MONDE
 ---
+
 # Lois surnaturelles
 
 ## Principe

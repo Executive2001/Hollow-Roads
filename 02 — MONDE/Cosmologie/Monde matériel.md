@@ -2,10 +2,13 @@
 type: plane
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - cosmologie
+- hollow-roads
+- monde
+- cosmologie
+title: Monde matériel
+section: MONDE
 ---
+
 # Monde matériel
 
 ## Définition

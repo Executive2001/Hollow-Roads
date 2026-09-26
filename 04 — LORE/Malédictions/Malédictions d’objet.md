@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - malediction
+- hollow-roads
+- lore
+- malediction
+title: Malédictions d’objet
+section: LORE
 ---
+
 # Malédictions d’objet
 
 

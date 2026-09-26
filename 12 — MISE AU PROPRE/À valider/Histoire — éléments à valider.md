@@ -2,10 +2,13 @@
 type: validation
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - validation
+- hollow-roads
+- histoire
+- validation
+title: Histoire — éléments à valider
+section: MISE AU PROPRE
 ---
+
 # Histoire — éléments à valider
 
 ## Objectif
@@ -69,4 +72,4 @@ Voir [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Scellement de Melekhar — d
 
 ## Ce qui a été corrigé
 
-Les événements auparavant trop courts disposent maintenant d'un contexte, d'une causalité et de conséquences. Une page transversale, [[05 — HISTOIRE DU MONDE/00 — Transitions entre les ères|Transitions entre les ères]], relie les évolutions économiques, politiques, techniques et occultes.
+Les événements auparavant trop courts disposent maintenant d'un contexte, d'une causalité et de conséquences. Une page transversale, [[05 — HISTOIRE DU MONDE/Transitions entre les ères|Transitions entre les ères]], relie les évolutions économiques, politiques, techniques et occultes.

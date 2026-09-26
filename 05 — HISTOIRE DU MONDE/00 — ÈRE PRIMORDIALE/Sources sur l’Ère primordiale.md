@@ -2,11 +2,14 @@
 type: source_dossier
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - sources
-  - primordial
+- hollow-roads
+- histoire
+- sources
+- primordial
+title: Sources sur l’Ère primordiale
+section: HISTOIRE DU MONDE
 ---
+
 # Sources sur l’Ère primordiale
 
 ## Aucun témoin humain

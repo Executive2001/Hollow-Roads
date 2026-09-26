@@ -2,11 +2,14 @@
 type: lore
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - secret
-  - societe
+- hollow-roads
+- lore
+- secret
+- societe
+title: Secret surnaturel
+section: LORE
 ---
+
 # Secret surnaturel
 
 ## Il n'existe pas de voile universel

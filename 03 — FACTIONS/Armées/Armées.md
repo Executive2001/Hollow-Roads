@@ -2,8 +2,14 @@
 type: index
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, factions, armees]
+tags:
+- hollow-roads
+- factions
+- armees
+title: Armées
+section: FACTIONS
 ---
+
 # Armées
 
 ## Fonction
@@ -53,3 +59,15 @@ Le conflit vient plutôt de différences de mission :
 ## Échelle
 
 Voir [[03 — FACTIONS/Échelle organisationnelle et ressources|Échelle organisationnelle et ressources]].
+
+<!-- PRECEDENT-ARQASHI-2026-09-26:START -->
+## Précédent historique
+
+- [[03 — FACTIONS/Armées/Garde d’Ashkarim|Garde d’Ashkarim]] — organisation urbaine embryonnaire née pendant la fondation de la première cité.
+<!-- PRECEDENT-ARQASHI-2026-09-26:END -->
+
+<!-- ORYSSIA-2026-09-26:START -->
+## Âge des Dieux
+
+- [[Armée d’Oryssia]] — armée humaine masculine de la cité d'Oryon, développée dans LE SANG DES DIEUX.
+<!-- ORYSSIA-2026-09-26:END -->

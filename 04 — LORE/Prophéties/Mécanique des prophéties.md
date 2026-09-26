@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - prophetie
-  - magie
+- hollow-roads
+- lore
+- prophetie
+- magie
+title: Mécanique des prophéties
+section: LORE
 ---
+
 # Mécanique des prophéties
 
 ## Sources possibles

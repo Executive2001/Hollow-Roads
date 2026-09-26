@@ -1,38 +1,33 @@
 ---
 type: planar_structure
 status: canon
-tags:
-  - hollow-roads
-  - monde
-  - enfer
+tags: [hollow-roads, rempart, infernal]
+title: Rempart Cramoisi
+section: MONDE
 ---
+
 # Rempart Cramoisi
 
-## Nature
+## Fonction
 
-Le Rempart Cramoisi est une frontière métaphysique et matérielle construite autour des territoires les plus directement protégés par Aurelian.
+Le Rempart Cramoisi sépare les territoires contrôlés par [[Aurelian]] et ses alliés d'une partie des territoires dominés par [[Melekhar]] et les Princes Archidémons.
 
-## Rôle
+Il n'est **pas absolument infranchissable**.
 
-Il sépare :
-- Nelyrion et les cités des Célestes infernaux ;
-- les domaines des Princes Archidémons et de Melekhar.
+Il sert surtout à empêcher :
+- invasion massive ;
+- passage simultané de légions ;
+- migration forcée d'âmes ;
+- percée rapide de grandes entités.
 
-## Âmes
+## Passage
 
-Une âme située à l'intérieur du Rempart n'est pas automatiquement libre.
+Un individu puissant peut parfois traverser.
 
-Elle bénéficie cependant de règles interdisant certaines formes de prédation infernale.
+Un petit groupe peut utiliser des routes, brèches ou portes.
 
-## Franchissement
+Une armée déclenche les défenses et doit ouvrir, détruire ou contourner une porte majeure.
 
-Le passage dépend de :
-- statut de l'âme ;
-- pactes ;
-- escorte ;
-- autorisation d'Aurelian ou d'un gardien ;
-- rupture du Rempart.
+## Importance
 
-## Apocalypse
-
-Une rupture du Rempart libérerait autant des prédateurs vers Nelyrion que des âmes protégées vers les territoires infernaux.
+Le Rempart transforme l'autorité d'Aurelian en réalité géopolitique sans faire de lui le roi de tout l'Enfer.

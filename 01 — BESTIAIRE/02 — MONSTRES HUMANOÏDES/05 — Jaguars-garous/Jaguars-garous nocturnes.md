@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-espece: "Jaguars-garous"
+categorie: Monstres humanoïdes
+espece: Jaguars-garous
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Jaguars-garous nocturnes
+section: BESTIAIRE
 ---
 
 # Jaguars-garous nocturnes

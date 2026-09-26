@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-guerre-occulte
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE OCCULTE
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Elias détruit ou disperse plusieurs archives, mais certaines alimenteront la Gu
 ## Épilogue
 
 Explique les arsenaux, bunkers et rivalités occultes de la Guerre froide.
-

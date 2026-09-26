@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - theon
-  - noctis
+- hollow-roads
+- histoire
+- theon
+- noctis
+title: Peur de Theon
+section: HISTOIRE DU MONDE
 ---
+
 # Peur de Theon
 
 ## Origine

@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - images
+- hollow-roads
+- images
+title: IMAGES
+section: IMAGES
 ---
 
 # IMAGES
@@ -12,4 +14,4 @@ tags:
 
 Pipeline de création visuelle : prompts → références → brouillons → images finales.
 
-Voir [[00 — Direction artistique]].
+Voir [[Direction artistique]].

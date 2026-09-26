@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - personnage
 - chroniques
+title: Livia Varel
+section: PERSONNAGES
 ---
 
 # Livia Varel

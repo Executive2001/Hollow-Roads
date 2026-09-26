@@ -2,11 +2,14 @@
 type: flora_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - flore
-  - medecine
+- hollow-roads
+- monde
+- flore
+- medecine
+title: Plantes médicinales et toxiques
+section: MONDE
 ---
+
 # Plantes médicinales et toxiques
 
 ## Règle

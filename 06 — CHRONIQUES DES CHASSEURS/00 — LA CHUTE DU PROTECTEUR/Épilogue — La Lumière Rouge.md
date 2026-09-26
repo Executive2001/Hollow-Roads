@@ -1,43 +1,55 @@
 ---
 type: chronicle_act
 status: canon
+title: Épilogue — La Lumière Rouge
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- aurelian
+- epilogue
+- chroniques
+- la-chute-du-protecteur
+- acte
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Épilogue — La Lumière Rouge
 
-## Nelyrion
+Aurelian vient de transférer la [[La Marque|Marque]] à [[Sairn]].
 
-Aurelian revient dans le Royaume démoniaque mais ne peut plus repartir.
+Pour la première fois depuis des âges, [[Noctis]] ne parle plus dans son esprit.
 
-Le [[02 — MONDE/Cosmologie/Sceau d’Aurelian|Sceau d’Aurelian]] ferme les anciens passages.
+[[La Chambre de Ténèbre]] disparaît.
 
-## Apparence
+Son corps commence à retrouver :
+- une stabilité céleste ;
+- une lumière plus proche de son état originel ;
+- certains fragments d'un halo régénéré.
 
-Il ressemble de nouveau à un Archonte.
+Toutes les fractures ne disparaissent pas.
 
-Mais :
-- sa lumière est rouge ;
-- son halo porte des fractures permanentes ;
-- sa signature conserve des traces infernales.
+Le silence lui impose une conclusion qu'il évitait depuis longtemps :
 
-## Idéologie
+la Marque l'a influencé ;  
+Noctis l'a manipulé ;  
+Theon l'a utilisé ;  
 
-La disparition de la Marque ne le réconcilie pas avec Theon.
+mais **toutes ses décisions n'appartenaient pas aux autres**.
 
-Au contraire, sa lucidité confirme trois convictions :
+Il regarde Nelyrion, les quatre cités, l'héritage humain, les premières lignées monstrueuses et le nouveau porteur de la Marque.
 
-1. Theon a peur de toute volonté qu'il ne contrôle pas.
-2. la Création peut survivre sans obéissance absolue.
-3. les lois imposées par Theon peuvent être injustes même lorsqu'elles stabilisent le monde.
+Il ne demande pas pardon à Theon.
 
-## Futur
+Il ne renonce pas au libre arbitre.
 
-Aurelian commence à penser qu'un effondrement contrôlé des sceaux — l'Apocalypse — pourrait être la seule occasion de :
-- sortir du Royaume démoniaque ;
-- empêcher Theon d'achever son plan ;
-- rendre aux autres êtres la capacité de choisir.
+Son idée finale est :
 
-## Dernier plan
+> **J'avais raison sur le choix. J'avais tort sur ce que j'en ai fait.**
 
-Dans Kharoth, des Infernaux consignent une version des événements.
+Il lève les yeux vers la direction d'Elyrion.
 
-Le document deviendra [[04 — LORE/Textes anciens/Le Livre de la Chute|Le Livre de la Chute]].
+Pas pour rentrer.
+
+Pour la première fois depuis la Chute, il peut simplement regarder sans entendre Noctis.
+
+Noir.

@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - melekhar
-  - infernal
+- hollow-roads
+- histoire
+- melekhar
+- infernal
+title: Naissance de Melekhar
+section: HISTOIRE DU MONDE
 ---
+
 # Naissance de Melekhar
 
 ## Cause

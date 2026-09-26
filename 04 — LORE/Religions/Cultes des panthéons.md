@@ -2,12 +2,15 @@
 type: religion
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - paganisme
-  - dieux
+- hollow-roads
+- lore
+- religion
+- paganisme
+- dieux
+title: Cultes des panthéons
+section: LORE
 ---
+
 # Cultes des panthéons
 
 ## Principe

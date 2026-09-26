@@ -2,8 +2,15 @@
 type: event
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, histoire, communication, secret]
+tags:
+- hollow-roads
+- histoire
+- communication
+- secret
+title: Télécommunications et fin du secret local
+section: HISTOIRE DU MONDE
 ---
+
 # Télécommunications et fin du secret local
 
 ## Avant la révolution numérique

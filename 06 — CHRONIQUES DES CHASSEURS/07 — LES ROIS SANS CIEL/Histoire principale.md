@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-rois-sans-ciel
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES ROIS SANS CIEL
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Elle sauve une partie de la bibliothèque familiale et la transmet à ses descen
 ## Épilogue
 
 Montre pourquoi les Vesper apprennent très tôt que les catastrophes humaines ne doivent pas être attribuées mécaniquement aux monstres.
-

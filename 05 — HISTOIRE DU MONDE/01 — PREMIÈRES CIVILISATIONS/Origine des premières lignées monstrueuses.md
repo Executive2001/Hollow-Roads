@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - bestiaire
+- hollow-roads
+- histoire
+- bestiaire
+title: Origine des premières lignées monstrueuses
+section: HISTOIRE DU MONDE
 ---
+
 # Origine des premières lignées monstrueuses
 
 ## Aren et Eshmara

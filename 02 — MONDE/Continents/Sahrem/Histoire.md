@@ -2,11 +2,14 @@
 type: history
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - histoire
-  - sahrem
+- hollow-roads
+- monde
+- histoire
+- sahrem
+title: Histoire de Sahrem
+section: MONDE
 ---
+
 # Histoire de Sahrem
 
 ### Premières civilisations

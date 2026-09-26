@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Palais des Tablettes
+section: MONDE
 ---
+
 # Palais des Tablettes
 
 - **Localisation :** Qarash, Arqash

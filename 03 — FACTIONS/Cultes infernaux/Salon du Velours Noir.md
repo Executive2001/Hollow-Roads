@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - culte_infernal
+- hollow-roads
+- factions
+- culte_infernal
+title: Salon du Velours Noir
+section: FACTIONS
 ---
+
 # Salon du Velours Noir
 
 ## Fiche rapide

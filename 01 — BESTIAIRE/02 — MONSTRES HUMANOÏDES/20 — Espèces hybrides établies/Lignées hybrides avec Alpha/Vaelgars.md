@@ -9,6 +9,8 @@ tags:
 origine_1: Garou
 origine_2: Métamorphe
 alpha: Le Premier Vaelgar
+title: Vaelgars
+section: BESTIAIRE
 ---
 
 # Vaelgars

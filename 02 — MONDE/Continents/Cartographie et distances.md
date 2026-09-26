@@ -2,11 +2,14 @@
 type: geography_rules
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - cartographie
+- hollow-roads
+- monde
+- geographie
+- cartographie
+title: Cartographie et distances
+section: MONDE
 ---
+
 # Cartographie et distances
 
 ## Échelle de travail

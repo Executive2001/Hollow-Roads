@@ -1,7 +1,16 @@
 ---
 type: chronicle_pacing
 status: draft
+title: Rythme et progression
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- rythme
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Rythme et progression
 
 ## Phase 1 — Domination

@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - agence_gouvernementale
+- hollow-roads
+- factions
+- agence_gouvernementale
+title: Direction fédérale des phénomènes atypiques
+section: FACTIONS
 ---
+
 # Direction fédérale des phénomènes atypiques
 
 ## Fiche rapide

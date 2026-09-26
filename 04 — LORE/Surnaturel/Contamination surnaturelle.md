@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - contamination
+- hollow-roads
+- lore
+- surnaturel
+- contamination
+title: Contamination surnaturelle
+section: LORE
 ---
+
 # Contamination surnaturelle
 
 ## Définition

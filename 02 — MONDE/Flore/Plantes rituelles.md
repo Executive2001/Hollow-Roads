@@ -2,11 +2,14 @@
 type: flora_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - flore
-  - magie
+- hollow-roads
+- monde
+- flore
+- magie
+title: Plantes rituelles
+section: MONDE
 ---
+
 # Plantes rituelles
 
 ## Pourquoi une plante peut compter

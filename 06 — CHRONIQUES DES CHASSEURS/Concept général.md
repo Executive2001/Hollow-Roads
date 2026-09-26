@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - concept
+title: Concept général
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Concept général

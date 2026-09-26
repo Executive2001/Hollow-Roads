@@ -2,10 +2,13 @@
 type: cosmology
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - cosmologie
+- hollow-roads
+- monde
+- cosmologie
+title: Plans d'existence
+section: MONDE
 ---
+
 # Plans d'existence
 
 ## Plans confirmés

@@ -2,8 +2,10 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - mise-au-propre
+- hollow-roads
+- mise-au-propre
+title: MISE AU PROPRE
+section: MISE AU PROPRE
 ---
 
 # MISE AU PROPRE

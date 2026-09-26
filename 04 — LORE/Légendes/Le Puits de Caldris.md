@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: Le Puits de Caldris
+section: LORE
 ---
+
 # Le Puits de Caldris
 
 ## Région

@@ -1,7 +1,16 @@
 ---
 type: chronicle_locations
 status: canon
+title: Lieux principaux
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- lieux
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Lieux principaux
 
 ## Royaume céleste

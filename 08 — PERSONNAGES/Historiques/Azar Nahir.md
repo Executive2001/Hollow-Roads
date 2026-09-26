@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - historiques
+- hollow-roads
+- personnage
+- historiques
+title: Azar Nahir
+section: PERSONNAGES
 ---
 
 # Azar Nahir

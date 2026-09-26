@@ -2,10 +2,13 @@
 type: cosmology_rule
 status: canon
 tags:
-  - hollow-roads
-  - cosmologie
-  - ames
+- hollow-roads
+- cosmologie
+- ames
+title: Pesée des Choix
+section: MONDE
 ---
+
 # Pesée des Choix
 
 ## Définition

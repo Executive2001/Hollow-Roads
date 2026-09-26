@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Reliques
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # Reliques
@@ -21,3 +23,8 @@ Objets dont le pouvoir provient d’un événement, d’une personne, d’un cul
 - contre-mesures ;
 - propriétaires ;
 - chronologie.
+
+## Objets canoniques ajoutés — L’ÂGE DES MONSTRES
+
+- [[Tablette du Long-Affamé]]
+- [[Pierre du Pacte Brisé]]

@@ -2,11 +2,14 @@
 type: prophetie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - prophetie
-  - dimensions
+- hollow-roads
+- lore
+- prophetie
+- dimensions
+title: Oracle de la Porte Fendue
+section: LORE
 ---
+
 # Oracle de la Porte Fendue
 
 ## Origine

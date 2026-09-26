@@ -2,12 +2,15 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - avesh
-  - arqash
-  - exil
+- hollow-roads
+- histoire
+- avesh
+- arqash
+- exil
+title: Exil arqashite
+section: HISTOIRE DU MONDE
 ---
+
 # Exil arqashite
 
 ## Période de travail

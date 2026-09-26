@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - loi-cosmique
+- hollow-roads
+- histoire
+- loi-cosmique
+title: Création de la Loi de l'Ancrage
+section: HISTOIRE DU MONDE
 ---
+
 # Création de la Loi de l'Ancrage
 
 ## Déclencheur

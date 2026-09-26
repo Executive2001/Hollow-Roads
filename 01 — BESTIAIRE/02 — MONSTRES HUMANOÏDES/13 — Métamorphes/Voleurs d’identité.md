@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-espece: "Métamorphes"
+categorie: Monstres humanoïdes
+espece: Métamorphes
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Voleurs d’identité
+section: BESTIAIRE
 ---
 
 # Voleurs d’identité

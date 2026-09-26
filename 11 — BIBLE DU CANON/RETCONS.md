@@ -2,9 +2,11 @@
 type: retcon_log
 status: canon
 tags:
-  - hollow-roads
-  - canon
-  - retcon
+- hollow-roads
+- canon
+- retcon
+title: RETCONS
+section: BIBLE DU CANON
 ---
 
 # RETCONS
@@ -52,7 +54,7 @@ Fusionnés comme sous-types génériques de Fantômes ou Revenants.
 
 ### Huit Princes Archontes originels — 2026-09-23
 - **Ancienne version :** sept Princes Archontes présentés comme totalité originelle.
-- **Nouvelle version :** huit Princes originels, Aurelian étant le huitième ; sept restent actifs après sa chute.
+- **Nouvelle version :** huit Princes originels ; Aurelian est le **premier Archonte créé**, puis Theon crée les sept autres. Sept restent actifs au Paradis après sa chute.
 - **Raison :** réconcilier le rôle originel d'Aurelian avec la hiérarchie actuelle.
 - **Fichiers impactés :** Célestes, Histoire, Aurelian, Princes Archontes.
 
@@ -111,3 +113,68 @@ Fusionnés comme sous-types génériques de Fantômes ou Revenants.
 - **Nouvelle version :** Sairn remplace le nom Caïn.
 - **Nouvelle version :** le transfert de la Marque à Sairn provoque la Loi de l'Ancrage et le Sceau d'Aurelian.
 - **Nouvelle version :** Elyrion, Nelyrion et Kharoth structurent désormais les deux Royaumes.
+
+### Aurelian premier Archonte et libre arbitre conscient — 2026-09-24
+- **Ancienne formulation :** Aurelian parfois décrit comme « huitième Prince » ou comme recevant simplement un libre arbitre plus puissant.
+- **Nouvelle version :** Aurelian est le premier Archonte créé et le premier des huit Princes originels. Il est le premier Céleste à développer puis formaliser une compréhension consciente du libre arbitre et peut ensuite enseigner ce concept à d'autres Célestes.
+- **Fichiers impactés :** Célestes, Princes Archontes, Chancellerie de Solvaris, Marque, Ère primordiale, Chroniques.
+
+### Royaumes, Premiers Éveillés et Loi de l'Ancrage — 2026-09-24
+- **Version du 2026-09-24, désormais supersédée pour Nelyrion :** Elyrion est la cité originelle du Royaume céleste ; Aurelian bâtit d'abord Nelyrion en reprenant certains principes d'Elyrion ; Melekhar fait émerger Kharoth selon une architecture infernale native. Depuis le retcon du 2026-09-25, Nelyrion n'est plus définie comme une « copie déformée » mais comme une cité céleste d'exil ayant développé une architecture propre.
+- **Nouvelle version :** Aren et Naëra sont des Homo sapiens choisis par Theon, pas les premiers humains biologiques.
+- **Nouvelle version :** le passage d'Aurelian engendre accidentellement Eshmara et Urveth.
+- **Nouvelle version :** Sairn reçoit la Marque ; Theon crée ensuite le Sceau d'Aurelian et la Loi de l'Ancrage.
+- **Fichiers impactés :** Bestiaire, Monde, Histoire, Lore, Chroniques, Objets, Bible du Canon.
+
+## Retcon majeur — Chute d’Aurelian, Eshmara et lignées divines — 2026-09-25
+
+### Libre arbitre d’Aurelian
+- **Ancienne version :** Aurelian créé avec une connaissance consciente achevée du libre arbitre.
+- **Nouvelle version :** Aurelian développe progressivement cette compréhension sous l'effet de la Marque, de Noctis, du monde matériel et de ses propres décisions. Il devient le premier à la formaliser et à l'enseigner.
+- **Conséquence :** Ilyraen accomplit le Premier Refus explicitement conscient.
+
+### Quatre compagnons
+- Vaelor, Ilyraen, Therael et Cyrane survivent tous les quatre.
+- Ils fondent respectivement Vhariel, Mnemoriel, Thaelune et Cyrathis.
+
+### Eshmara
+- **Ancienne version :** matrice monstrueuse importante mais aux capacités encore ouvertes.
+- **Nouvelle version :** immortelle face au vieillissement, contrôle morphique supérieur, matrice complète des lignées humanoïdes issues d'elle, pouvoirs fondamentaux de ses descendants sans leurs faiblesses de spécialisation.
+- Les pouvoirs ajoutés par une ascendance divine ne lui appartiennent pas rétroactivement.
+- Eshmara devient l'être d'origine humaine capable de présenter l'apparence humaine la plus magnifique connue.
+
+### Valkaes
+- **Ancienne version :** espèce humanoïde prédatrice liée aux rythmes vitaux.
+- **Nouvelle version :** lignées exclusivement féminines issues d'Eshmara et des dieux masculins majeurs du Panthéon Aelyrien.
+- Taille moyenne ~1,75 m.
+- Croissance postnatale accélérée : maturité biologique adulte en ~4 jours, avec apparence d'environ 25 ans au terme de cette phase ; vieillissement presque arrêté ensuite.
+- Descendance uniquement féminine lorsque la signature valkae s'exprime.
+- Pouvoirs hérités du dieu père ; puissance potentielle corrélée à la puissance du dieu fondateur.
+
+### Kairnides
+- **Ancienne version :** lignées à minéralisation corporelle.
+- **Nouvelle version :** lignées exclusivement masculines issues d'Eshmara et du Panthéon Varkhane.
+- Croissance postnatale accélérée : maturité biologique adulte en ~4 jours ; maturation neurologique structurelle accélérée sans expérience acquise automatiquement.
+- Taille moyenne ~2,10 m.
+- Forme de Guerre monstrueuse consciente.
+- Descendance masculine lorsque la signature kairnide s'exprime.
+- Pouvoirs hérités du dieu père.
+### Géographie
+- « Afrique », « Asie orientale » et « Proche-Orient ancien » ne sont pas des noms diégétiques.
+- Kaïren remplace le repère « Asie orientale ».
+- Bassin de Namar remplace le repère « Proche-Orient ancien ».
+- La zone d'Ilmar correspond seulement, en documentation d'auteur, à l'Afrique orientale terrestre.
+
+### Melekhar
+- Melekhar ressemble aux représentations de Satan amplifiées en bestialité et puissance.
+- Sa puissance globale équivaut à Aurelian affaibli par la Chute.
+- Aurelian intact lui reste supérieur.
+
+### Architecture
+- Nelyrion devient une cité fondamentalement céleste adaptée aux matériaux infernaux.
+- Les cités de Princes reflètent la personnalité de leur souverain.
+- Les cités archontiques et archidémoniaques ordinaires restent beaucoup plus uniformes.
+
+### Référence
+Voir [[CANON — Chute d’Aurelian et héritages]].
+

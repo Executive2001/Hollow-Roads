@@ -6,6 +6,8 @@ tags:
 - chroniques
 - chasseurs
 - histoire
+title: Avant les Chasseurs
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Avant les Chasseurs

@@ -2,11 +2,14 @@
 type: continent
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - continent
-  - taluk
+- hollow-roads
+- monde
+- continent
+- taluk
+title: Taluk
+section: MONDE
 ---
+
 # Taluk
 
 ## Présentation

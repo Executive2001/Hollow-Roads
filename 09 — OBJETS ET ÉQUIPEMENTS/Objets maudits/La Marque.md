@@ -2,9 +2,12 @@
 type: object
 status: canon
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: La Marque
+section: OBJETS ET ÉQUIPEMENTS
 ---
+
 # La Marque
 
 ## Nature

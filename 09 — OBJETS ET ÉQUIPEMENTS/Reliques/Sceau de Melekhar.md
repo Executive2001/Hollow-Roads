@@ -2,9 +2,12 @@
 type: object
 status: canon
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Sceau de Melekhar
+section: OBJETS ET ÉQUIPEMENTS
 ---
+
 # Sceau de Melekhar
 
 ## Nature

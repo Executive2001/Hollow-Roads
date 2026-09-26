@@ -9,6 +9,8 @@ tags:
 origine_1: Vampire
 origine_2: Lion-garou
 alpha: Le Premier Seradon
+title: Seradons
+section: BESTIAIRE
 ---
 
 # Seradons

@@ -7,6 +7,9 @@ tags:
 - le-dernier-heros
 periode: vers 1600–1540 AEC — datation de travail
 protagoniste: Kaelor
+title: LE DERNIER HÉROS
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER HÉROS
 ---
 
 # LE DERNIER HÉROS
@@ -84,3 +87,26 @@ Explique pourquoi plusieurs folklores ultérieurs contiennent des versions incom
 - [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/Mise en scène|Mise en scène]]
 - [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/Rythme et progression|Rythme et progression]]
 - [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/Continuité avec les autres Chroniques|Continuité avec les autres Chroniques]]
+
+<!-- CONTINUITE-VALKAE-2026-09-26:START -->
+## Continuité romantique de Kaelor
+
+Cette Chronique ne raconte pas encore sa relation avec la future mère Valkae de sa fille.
+
+Cette relation est réservée à une Chronique ultérieure située après LE MARCHEUR, dont l'ouverture comportera la naissance de leur fille Valkae.
+<!-- CONTINUITE-VALKAE-2026-09-26:END -->
+
+<!-- ODYSEE-AELYRION-2026-09-26:START -->
+## Odyssée aelyrienne
+
+Contrairement à LE SANG DES DIEUX, cette Chronique doit véritablement ouvrir le monde aelyrien.
+
+Kaelor voyage à travers :
+- plusieurs territoires civiques d’[[Aelyrion]] ;
+- leurs grandes cités divines ;
+- les régions voisines et routes maritimes.
+
+Chaque territoire aelyrien possède une identité immédiatement reconnaissable fondée sur les **couleurs de son dieu tutélaire**, ses symboles, ses rites et ses institutions.
+
+LE SANG DES DIEUX aura principalement montré les couleurs d’[[Oryon]] autour d’[[Oryssia]]. LE DERNIER HÉROS doit utiliser le passage d’une cité divine à l’autre comme une composante majeure de son identité visuelle et culturelle.
+<!-- ODYSEE-AELYRION-2026-09-26:END -->

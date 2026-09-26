@@ -2,11 +2,14 @@
 type: reference
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - chronologie
-  - navigation
+- hollow-roads
+- lore
+- chronologie
+- navigation
+title: Lore par époque
+section: LORE
 ---
+
 # Lore par époque
 
 

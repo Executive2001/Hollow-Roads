@@ -7,6 +7,9 @@ tags:
 - le-serment-de-fer
 periode: 1187–1193 EC
 protagoniste: Aldric de Varenne
+title: LE SERMENT DE FER
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SERMENT DE FER
 ---
 
 # LE SERMENT DE FER

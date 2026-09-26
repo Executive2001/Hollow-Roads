@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - unite_militaire
+- hollow-roads
+- factions
+- unite_militaire
+title: Groupe fédéral Nightglass
+section: FACTIONS
 ---
+
 # Groupe fédéral Nightglass
 
 ## Fiche rapide

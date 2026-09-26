@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - eliam
-  - theologie
+- hollow-roads
+- histoire
+- eliam
+- theologie
+title: Conciles et nature d’Eliam
+section: HISTOIRE DU MONDE
 ---
+
 # Conciles et nature d’Eliam
 
 ## Question centrale

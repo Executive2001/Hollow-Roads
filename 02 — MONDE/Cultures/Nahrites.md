@@ -2,10 +2,13 @@
 type: culture
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - culture
+- hollow-roads
+- monde
+- culture
+title: Nahrites
+section: MONDE
 ---
+
 # Nahrites
 
 ## Aire principale

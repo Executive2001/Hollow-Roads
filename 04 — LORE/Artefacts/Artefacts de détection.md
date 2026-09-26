@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - artefact
+- hollow-roads
+- lore
+- artefact
+title: Artefacts de détection
+section: LORE
 ---
+
 # Artefacts de détection
 
 ## Principe

@@ -4,7 +4,9 @@ status: canon
 tags:
 - hollow-roads
 - histoire
-- dieux-païens
+- dieux-paiens
+title: Transition vers l’Âge des Dieux
+section: HISTOIRE DU MONDE
 ---
 
 # Transition vers l’Âge des Dieux

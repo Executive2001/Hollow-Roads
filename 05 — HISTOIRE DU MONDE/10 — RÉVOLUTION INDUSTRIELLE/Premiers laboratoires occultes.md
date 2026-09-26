@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - laboratoires
-  - science
+- hollow-roads
+- histoire
+- laboratoires
+- science
+title: Premiers laboratoires occultes
+section: HISTOIRE DU MONDE
 ---
+
 # Premiers laboratoires occultes
 
 ## Transition

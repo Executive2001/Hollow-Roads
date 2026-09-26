@@ -2,11 +2,14 @@
 type: faction
 status: canon
 tags:
-  - hollow-roads
-  - factions
-  - celestes
-  - aurelian
+- hollow-roads
+- factions
+- celestes
+- aurelian
+title: Les Bannis d’Aurelian
+section: FACTIONS
 ---
+
 # Les Bannis d’Aurelian
 
 ## Nature

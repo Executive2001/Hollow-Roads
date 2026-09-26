@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Espèces hybrides de monstres
+section: BESTIAIRE
 ---
 
 # Espèces hybrides de monstres

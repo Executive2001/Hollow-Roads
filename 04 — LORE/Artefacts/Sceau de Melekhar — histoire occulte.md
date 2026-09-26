@@ -2,11 +2,14 @@
 type: artefact_lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - artefact
-  - histoire
+- hollow-roads
+- lore
+- artefact
+- histoire
+title: Sceau de Melekhar — histoire occulte
+section: LORE
 ---
+
 # Sceau de Melekhar — histoire occulte
 
 

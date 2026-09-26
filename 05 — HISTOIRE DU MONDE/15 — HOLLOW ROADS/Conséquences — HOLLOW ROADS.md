@@ -2,10 +2,13 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - consequences
+- hollow-roads
+- histoire
+- consequences
+title: Conséquences — HOLLOW ROADS
+section: HISTOIRE DU MONDE
 ---
+
 # Conséquences — HOLLOW ROADS
 
 ## Héritage direct
