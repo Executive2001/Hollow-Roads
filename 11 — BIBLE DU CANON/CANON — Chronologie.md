@@ -113,6 +113,7 @@ Pendant **L’ÂGE DES MONSTRES**, l’humanité ne redécouvre pas encore l’e
 
 Cette redécouverte est réservée à une Chronique ultérieure fondée sur les événements correspondant à l’**Ancien Testament**. Les scènes antérieures doivent donc éviter toute exposition prématurée permettant aux humains d’identifier clairement les Célestes comme catégorie cosmologique.
 <!-- REDECOUVERTE-CELESTES-2026-09-25:END -->
+<<<<<<< HEAD
 
 ## Après la résurrection : la fondation humaine et le départ différé
 
@@ -131,3 +132,5 @@ En **412 EC**, dans un intervalle de **quelques semaines**, la fille Valkae de [
 
 L'effondrement plus large se poursuit dans [[LES ROIS SANS CIEL]] de **412 à 439 EC**. La chronologie des affrontements Varnek/Maeron (418–419), le prénom « Thaelys », « Ilysera » et le foyer proposé vers 420 restent en `draft`.
 <!-- CANON-412-2026-10-21:END -->
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

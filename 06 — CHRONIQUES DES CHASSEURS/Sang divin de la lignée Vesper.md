@@ -59,6 +59,7 @@ Le lien divin historique de la lignée garantit un accès potentiel à la magie 
 
 Cela ne signifie ni maîtrise automatique ni puissance uniforme : chaque génération doit encore apprendre les techniques et peut présenter des différences importantes de potentiel.
 <!-- MAGIE-2026-09-26:END -->
+<<<<<<< HEAD
 
 ## Rupture Vesper contemporaine
 
@@ -74,3 +75,5 @@ Ils ne deviennent pas pour autant :
 Cette canalisation se distingue d’une possession ou d’un simple usage d’artefact.
 
 La rupture s’appuie sur leur **convergence unique de toutes les marques divines**, avec résonance céleste pour l’aîné (Solvaris) et infernale pour le cadet (Aurelian). Le mécanisme exact d’activation, de canalisation et d’accueil demeure à développer dans HOLLOW ROADS. Voir [[CANON — Marques divines et filiations composites]].
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

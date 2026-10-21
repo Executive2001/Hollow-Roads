@@ -1,7 +1,15 @@
 ---
 type: chronicle_story
+<<<<<<< HEAD
 status: canon
 tags: [hollow-roads, chroniques, la-premiere-alliance]
+=======
+status: draft
+tags:
+- hollow-roads
+- chroniques
+- la-premiere-alliance
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Histoire principale
 section: CHRONIQUES DES CHASSEURS
 chronicle: LA PREMIÈRE ALLIANCE
@@ -98,6 +106,7 @@ Le Créateur répond :
 
 ## Épilogue
 
+<<<<<<< HEAD
 Sairiel part. Narel organise Paroles, Actes, Lois, Incidents et Noms.
 
 Les archives finales rassemblent les objets, dossiers et corrections accumulés et montrent ce que la première génération transmet réellement.
@@ -107,3 +116,6 @@ Dernière justification :
 > **« Parce qu'un jour quelqu'un aura besoin de savoir ce qui s'est vraiment passé. »**
 
 <!-- HISTOIRE-ACTES-III-IV-DETAIL-2026-10-08:START -->
+=======
+Les archives de Narel seront réinterprétées des siècles plus tard par les premiers Chasseurs.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

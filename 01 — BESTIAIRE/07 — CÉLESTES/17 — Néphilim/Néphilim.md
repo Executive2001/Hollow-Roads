@@ -71,13 +71,18 @@ Aucun test physique banal ne suffit. L'enquête doit établir une manifestation 
 
 ## Conception canonique
 
+<<<<<<< HEAD
 La voie de conception initialement décrite est biologique entre deux humains, dont l’un sert d’hôte à un Céleste au moment de la conception (mère ou père). **Elle reste valide mais n’est pas exclusive :** une ascendance biologique de monstre humanoïde intelligent et compatible peut exceptionnellement participer à une conception Néphilim. Voir [[CANON — Marques divines et filiations composites]] pour les règles de rareté et de transmission des pouvoirs composites.
+=======
+La conception est biologique entre deux humains. L’un sert d’hôte au Céleste au moment de la conception. Le sexe de l’hôte n’importe pas : le Céleste peut occuper la mère ou le père. Le second parent est un autre humain.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Puissance et contrôle de l’âge
 
 Un Néphilim dépasse toujours en puissance le Céleste dont il hérite la signature, sans devenir automatiquement supérieur à tous les Célestes. Sa puissance reste basée sur le rang et la force du parent surnaturel.
 
 Le vieillissement est humain par défaut. À partir d’un certain niveau de puissance, certains Néphilim peuvent choisir de **vieillir normalement ou de bloquer leur âge**. Les individus approchant la puissance d’un Archonte peuvent, pour certains, **rajeunir ou vieillir volontairement**, par transformation biologique réelle et non par illusion. Leurs souvenirs et le temps vécu restent inchangés.
+<<<<<<< HEAD
 
 ## Sous-types documentés
 
@@ -97,3 +102,5 @@ Le vieillissement est humain par défaut. À partir d’un certain niveau de pui
 - [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Vertu|Néphilim de Vertu]]
 - [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim d’Archonte|Néphilim d’Archonte]]
 - [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim d’Ardent|Néphilim d’Ardent]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

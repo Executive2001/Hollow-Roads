@@ -1,7 +1,14 @@
 ---
 type: history_detail
 status: draft
+<<<<<<< HEAD
 tags: [hollow-roads, histoire, surnaturel]
+=======
+tags:
+- hollow-roads
+- histoire
+- surnaturel
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Surnaturel — PREMIÈRE RÉVÉLATION
 section: HISTOIRE DU MONDE
 ---
@@ -12,7 +19,11 @@ section: HISTOIRE DU MONDE
 
 Les Célestes se manifestent plus ouvertement qu’aux périodes ultérieures.
 
+<<<<<<< HEAD
 Le Créateur exige une fidélité exclusive alors que plusieurs Dieux païens répondent réellement aux communautés humaines.
+=======
+Les catégories modernes du [[01 — BESTIAIRE/BESTIAIRE|BESTIAIRE]] ne doivent pas être projetées artificiellement dans le passé.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 Le tournant n’est donc pas d’abord :
 

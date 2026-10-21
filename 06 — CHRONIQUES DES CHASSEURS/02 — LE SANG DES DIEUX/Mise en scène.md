@@ -84,7 +84,11 @@ Cette différence explique pourquoi Kaelor pourra plus tard regarder avec méfia
 
 Dans cette Chronique, les signes civiques et militaires aelyriens vus régulièrement sont ceux du territoire d’[[Oryssia]] et portent donc les couleurs d’[[Oryon]].
 
+<<<<<<< HEAD
 Le joueur ne doit pas encore être saturé par toutes les palettes du Panthéon : la découverte visuelle des autres cités est réservée à L’ODYSSÉE DU TONNERRE.
+=======
+Le joueur ne doit pas encore être saturé par toutes les palettes du Panthéon : la découverte visuelle des autres cités est réservée à LE DERNIER HÉROS.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Hors des cités
 

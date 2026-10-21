@@ -1,7 +1,15 @@
 ---
 type: history_detail
 status: draft
+<<<<<<< HEAD
 tags: [hollow-roads, histoire, horreur]
+=======
+tags:
+- hollow-roads
+- histoire
+- horreur
+- histoire
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Horreur historique — PREMIÈRE RÉVÉLATION
 section: HISTOIRE DU MONDE
 ---

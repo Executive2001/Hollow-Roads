@@ -1,7 +1,15 @@
 ---
 type: timeline
 status: draft
+<<<<<<< HEAD
 tags: [hollow-roads, histoire, epoque, chronologie]
+=======
+tags:
+- hollow-roads
+- histoire
+- epoque
+- chronologie
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Chronologie détaillée — PREMIÈRE RÉVÉLATION
 section: HISTOIRE DU MONDE
 ---

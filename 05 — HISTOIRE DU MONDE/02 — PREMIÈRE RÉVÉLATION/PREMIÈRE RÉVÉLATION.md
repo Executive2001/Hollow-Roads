@@ -1,7 +1,14 @@
 ---
 type: era
 status: draft
+<<<<<<< HEAD
 tags: [hollow-roads, histoire, epoque]
+=======
+tags:
+- hollow-roads
+- histoire
+- epoque
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: PREMIÈRE RÉVÉLATION
 section: HISTOIRE DU MONDE
 ---

@@ -44,6 +44,7 @@ Oren survit à la Chronique. Autour de quarante ans à la fin du conflit, il con
 
 Il ne devient pas une célébrité nationale, mais une partie de la doctrine militaire transmise aux générations suivantes provient indirectement de ses enseignements.
 <!-- SANG-DES-DIEUX-DESTIN-FINAL-2026-09-26:END -->
+<<<<<<< HEAD
 
 ## L’ODYSSÉE DU TONNERRE
 
@@ -56,3 +57,5 @@ Lorsque Kaelor reçoit l'[[Épée de Varkéon]], il lui confie l'[[Épée du Pre
 Après le [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/Cœur de Basalte|Cœur de Basalte]], Oren ne donne pas à Kaelor une réponse simple. Il lui demande s'il recommencerait. L'hésitation de Kaelor lui paraît plus saine qu'une certitude morale totale.
 
 Oren survit à la Chronique ; son vieillissement suffit à rendre la longévité de Kaelor concrète sans imposer une mort destinée uniquement à produire de la tristesse.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

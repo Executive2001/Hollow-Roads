@@ -6,6 +6,7 @@ tags:
 - lore
 - religion
 - eliam
+<<<<<<< HEAD
 title: Éliamisme
 aliases:
 - Voie d’Eliam
@@ -27,6 +28,13 @@ section: LORE
 « Voie d’Eliam » demeure un synonyme historiographique et le nom de fichier historique du vault, mais **Éliamisme** est désormais le nom principal de la religion.
 
 Le terme « Éliamite » apparaît vraisemblablement d'abord comme désignation extérieure — administrative, polémique ou descriptive — avant d'être adopté par les communautés elles-mêmes.
+=======
+title: Voie d’Eliam
+section: LORE
+---
+
+# Voie d’Eliam
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Origine
 

@@ -61,8 +61,11 @@ Une page `draft` peut être très détaillée. Son niveau de détail ne la rend 
 
 ## Obsidian et maintenance
 
+<<<<<<< HEAD
 - [[00 — HUB/🕸️ VUE GRAPHIQUE — GUIDE|🕸️ VUE GRAPHIQUE — GUIDE]]
 
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 - [[00 — HUB/🧭 CONVENTIONS OBSIDIAN|🧭 CONVENTIONS OBSIDIAN]]
 - [[00 — HUB/Dashboards/Dashboard — Chroniques.base|Dashboard — Chroniques]]
 - [[00 — HUB/Dashboards/Dashboard — Lore.base|Dashboard — Lore]]

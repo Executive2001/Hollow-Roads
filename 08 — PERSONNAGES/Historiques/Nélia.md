@@ -49,6 +49,7 @@ Si elle est la romance choisie, elle et Kaelor sont toujours ensemble à la fin 
 
 Son conflit principal porte sur une question : combien de place Kaelor laissera-t-il encore à une vie personnelle lorsque l’armée puis les dieux peuvent toujours demander « une mission de plus » ?
 <!-- SANG-DES-DIEUX-DESTIN-FINAL-2026-09-26:END -->
+<<<<<<< HEAD
 
 ## L’ODYSSÉE DU TONNERRE
 
@@ -61,3 +62,5 @@ Elle refuse également d'être utilisée comme justification d'une apothéose de
 La relation peut se terminer si Kaelor ne laisse plus aucune place réelle à une vie commune en dehors de ses missions. Si elle continue, elle n'exige pas que le problème du vieillissement soit résolu pour avoir de la valeur.
 
 Lors de l'attaque d'Oryssia, Nélia peut travailler auprès des blessés, familles et évacuations plutôt que devenir combattante par convenance narrative.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

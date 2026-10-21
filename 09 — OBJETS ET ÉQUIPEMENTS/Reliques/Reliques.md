@@ -28,6 +28,7 @@ Objets dont le pouvoir provient d’un événement, d’une personne, d’un cul
 
 - [[Tablette du Long-Affamé]]
 - [[Pierre du Pacte Brisé]]
+<<<<<<< HEAD
 
 ## Fiches du dossier
 
@@ -41,3 +42,5 @@ Objets dont le pouvoir provient d’un événement, d’une personne, d’un cul
 ## Navigation
 
 - Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

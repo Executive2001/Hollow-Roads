@@ -2,7 +2,15 @@
 type: event
 status: canon
 canon_core: true
+<<<<<<< HEAD
 tags: [hollow-roads, histoire, avesh, alliance]
+=======
+tags:
+- hollow-roads
+- histoire
+- avesh
+- alliance
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Alliance aveshite — événement fondateur
 section: HISTOIRE DU MONDE
 ---

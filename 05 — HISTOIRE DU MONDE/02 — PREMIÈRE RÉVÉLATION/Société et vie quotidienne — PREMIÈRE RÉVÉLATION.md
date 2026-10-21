@@ -1,7 +1,15 @@
 ---
 type: history_detail
 status: draft
+<<<<<<< HEAD
 tags: [hollow-roads, histoire, societe]
+=======
+tags:
+- hollow-roads
+- histoire
+- societe
+- quotidien
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Société et vie quotidienne — PREMIÈRE RÉVÉLATION
 section: HISTOIRE DU MONDE
 ---

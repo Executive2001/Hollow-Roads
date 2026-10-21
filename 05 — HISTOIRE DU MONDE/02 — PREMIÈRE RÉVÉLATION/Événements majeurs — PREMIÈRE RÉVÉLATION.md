@@ -1,7 +1,14 @@
 ---
 type: event_index
 status: draft
+<<<<<<< HEAD
 tags: [hollow-roads, histoire, evenements]
+=======
+tags:
+- hollow-roads
+- histoire
+- evenements
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Événements majeurs — PREMIÈRE RÉVÉLATION
 section: HISTOIRE DU MONDE
 ---

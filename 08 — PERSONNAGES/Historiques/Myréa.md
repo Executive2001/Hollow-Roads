@@ -94,6 +94,7 @@ Elle lui demande simplement de revenir.
 Myréa garantit que la formation morale et affective de Kaelor reste **humaine** avant sa découverte du monde divin.
 
 Son statut modeste devient également politiquement important lorsque l'identité du père de Kaelor est révélée : le fils direct du roi du Panthéon est né d'une tisserande rurale sans prestige institutionnel.
+<<<<<<< HEAD
 
 ## L’ODYSSÉE DU TONNERRE
 
@@ -108,3 +109,5 @@ Après l'incident du Cœur de Basalte, elle demande à Kaelor si les habitants s
 Pendant l'attaque d'Oryssia, Myréa n'est pas une otage narrative. Elle participe à l'organisation des civils, familles et blessés et dit simplement à Kaelor d'aller là où il est nécessaire.
 
 Elle survit à la Chronique.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

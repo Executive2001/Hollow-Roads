@@ -94,6 +94,7 @@ Une véritable ascendance divine maintient cependant un lien naturel avec la mag
 ## Lignée Vesper
 
 [[Kaelor]] est le demi-dieu à l'origine de la trace divine présente dans la branche qui mènera aux Vesper.
+<<<<<<< HEAD
 
 
 ## Apothéose possible
@@ -134,3 +135,5 @@ Après une mort véritable, l'autorité divine connaît une **vacance**. Un demi
 Le cas canonique de [[Rhaevor]] montre un ancien demi-dieu ayant répété ce processus jusqu’à éliminer son propre Panthéon. Ce modèle n’est **pas** une recette universelle : d’autres divinités peuvent posséder des structures, protections ou conditions de mort différentes.
 
 [[Kaelor]] aura lui-même une possibilité réelle d'apothéose après ce conflit mais la refusera canoniquement.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

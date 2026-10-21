@@ -80,6 +80,7 @@ Un Cambion est **toujours plus puissant que l’Infernal dont il hérite la sign
 Cette supériorité ne signifie pas maîtrise instantanée : un enfant ou un individu inexpérimenté peut ne pas savoir mobiliser son potentiel.
 
 Le vieillissement reste humain tant que l’individu n’a pas atteint le niveau permettant de contrôler consciemment sa propre biologie. À partir d’un certain seuil, certains Cambions peuvent alterner entre vieillissement normal et **âge bloqué**. À une puissance proche de celle des Archidémons, certains peuvent réellement **rajeunir ou vieillir à volonté**, sans effacer leur mémoire ni le temps vécu.
+<<<<<<< HEAD
 
 ## Règles associées
 
@@ -88,3 +89,5 @@ Le vieillissement reste humain tant que l’individu n’a pas atteint le niveau
 <!-- MAJ-COMPOSITES-2026-10-21:START -->
 Le mécanisme ancien via deux parents humains et un hôte infernal demeure canonique **sans être exclusif**. Une ascendance de monstre humanoïde intelligent peut contribuer exceptionnellement à une naissance cambion lorsque la biologie est compatible. Ces cas sont extraordinairement rares ; si un clan se forme, il reste unique. Première génération : héritages complets possibles ; à partir de la deuxième : seuls les pouvoirs compatibles avec l’espèce persistent naturellement. Voir [[CANON — Marques divines et filiations composites]].
 <!-- MAJ-COMPOSITES-2026-10-21:END -->
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

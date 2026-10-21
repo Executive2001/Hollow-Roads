@@ -128,8 +128,11 @@ L'existence objective des dieux ne rend pas l'institution humaine infaillible. L
 
 [[Setari]], fils direct d'Akar-Re, devient le champion demi-divin khemari affronté par [[Kaelor]] à la fin du conflit.
 <!-- SANG-DES-DIEUX-2026-09-26:END -->
+<<<<<<< HEAD
 
 ## Navigation interne
 
 - [[01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Dieux|Dieux]]
 - [[01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Demi-dieux/Demi-dieux|Demi-dieux]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

@@ -43,7 +43,10 @@ Il construit la base juridique de l'accusation contre [[Aurelian]].
 Solvaris reste l'une des principales autorités du Royaume céleste.
 
 Voir [[CANON — Célestes]].
+<<<<<<< HEAD
 
 ## Gouvernement céleste après le départ — vers 41 EC
 
 Theon et Eliam demeurent au Paradis après la résurrection de 33 EC ; la délégation permanente commence **vers 41 EC**, lorsqu'ils partent ensemble incognito parmi les humains. **Solvaris** coordonne alors le gouvernement des **sept Princes Archontes actifs** : Solvaris, Seraphyna, Maroviel, Elyndra, Oryndel, Caladrya et Judraël. Ils conservent leurs compétences et règles antérieures ; ils ne deviennent ni Primordiaux ni omniscients et ne connaissent pas nécessairement le lieu de séjour secret de Theon. Voir [[41 EC — Mission accomplie et adieux]].
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

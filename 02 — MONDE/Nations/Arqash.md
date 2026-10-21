@@ -74,7 +74,11 @@ Carrefour entre Sahrem et Veyra. Maintient des relations commerciales fortes ave
 
 ## Statut canonique
 
+<<<<<<< HEAD
 Le **statut antique d'Arqash, d'Ashkarim et de Qarash est canonique**. Les frontières, le régime, les chiffres et plusieurs paramètres de l'État contemporain restent `draft` jusqu'à validation.
+=======
+Nom, frontières, régime et chiffres restent `draft` jusqu’à validation. Les événements déjà présents dans [[CANON — Chronologie]] restent prioritaires.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 <!-- CONTINUITE-ANCIENNE-2026-09-26:START -->
 ## Continuité avec la civilisation ancienne
@@ -85,6 +89,7 @@ L’identité arqashie apparaît autour d’Ashkarim puis de plusieurs cités li
 
 La culture moderne des [[02 — MONDE/Cultures/Arqashites|Arqashites]] hérite de cette longue histoire mais résulte aussi de millénaires de migrations, conquêtes, transformations religieuses et changements linguistiques.
 <!-- CONTINUITE-ANCIENNE-2026-09-26:END -->
+<<<<<<< HEAD
 
 <!-- REBUILD-RETOUR-SECOND-SANCTUAIRE-2026-10-08:START -->
 ## Politique impériale envers les Aveshites — version antique de travail
@@ -101,3 +106,5 @@ Vers **710–700 AEC**, une réforme impériale privilégie davantage le gouvern
 
 Vers **698 AEC**, cette évolution permet le retour de certaines communautés aveshiques dans leurs provinces d’origine sans reconnaître une souveraineté nationale indépendante.
 <!-- REBUILD-RETOUR-SECOND-SANCTUAIRE-2026-10-08:END -->
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

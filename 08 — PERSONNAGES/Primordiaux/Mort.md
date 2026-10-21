@@ -5,12 +5,16 @@ tags:
 - hollow-roads
 - personnage
 - primordiaux
+<<<<<<< HEAD
 - mort
 - mirea
 title: Mort
 aliases:
 - La Mort
 - Mirea
+=======
+title: Mort
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 section: PERSONNAGES
 ---
 

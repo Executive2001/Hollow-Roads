@@ -74,5 +74,9 @@ Le conflit se termine par le Traité de Thérakos et non par l’anéantissement
 
 Les traditions tardives rebaptisent souvent le conflit « Guerre du Soleil et de la Foudre », réduisant abusivement plusieurs années de guerre humaine au duel de deux demi-dieux.
 
+<<<<<<< HEAD
 Cette déformation constitue l’un des principaux ponts narratifs vers L’ODYSSÉE DU TONNERRE.
+=======
+Cette déformation constitue l’un des principaux ponts narratifs vers LE DERNIER HÉROS.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 <!-- SANG-DES-DIEUX-FINAL-2026-09-26:END -->

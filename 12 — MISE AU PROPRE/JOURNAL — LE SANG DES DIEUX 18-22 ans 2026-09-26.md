@@ -29,7 +29,11 @@ Passe intégrée le 26 septembre 2026.
 - traité ;
 - retour à Myréa ;
 - naissance immédiate de la légende publique ;
+<<<<<<< HEAD
 - transition vers L’ODYSSÉE DU TONNERRE.
+=======
+- transition vers LE DERNIER HÉROS.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Conservation
 

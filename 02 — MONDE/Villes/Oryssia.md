@@ -415,6 +415,7 @@ L’éclair brisé apparaît sur les bâtiments publics, les boucliers, les port
 
 Même dans les villages du territoire comme [[Thaléa]], ces couleurs sont connues sous des formes modestes. Ce que Kaelor découvre à Oryssia n’est donc pas leur existence mais leur **échelle urbaine et politique**.
 <!-- ORYSSIA-COULEURS-FINAL-2026-09-26:END -->
+<<<<<<< HEAD
 
 <!-- MAJ-ORYSSIA-VE-SIECLE-2026-10-21:START -->
 **Ve siècle EC :** l'ancien centre de pouvoir terrestre aelyrien subit un effondrement et des destructions catastrophiques au cours des révoltes contre l'Empire et l'instrumentalisation de figures divines. La ville ne doit pas être confondue avec le domaine du Panthéon en [[Aelyra]]. Des sanctuaires sont partiellement préservés par des extrémistes désireux d'extraire la puissance des dieux ; ils se dissolvent au fil du temps.
@@ -429,3 +430,5 @@ Même dans les villages du territoire comme [[Thaléa]], ces couleurs sont connu
 
 L'[[Voie d’Eliam|Éliamisme]] conserve ensuite de nombreux lieux anciens ; Oryssia reconstruite devient bien plus tard son centre institutionnel monumental. Le siège religieux et la chronologie des basiliques/cathédrales ne sont pas encore nommés/déterminés. Voir [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
 <!-- ORYSSIA-412-RECONSTRUCTION-2026-10-21:END -->
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

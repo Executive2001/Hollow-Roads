@@ -1,7 +1,13 @@
 ---
 type: object
 status: draft
+<<<<<<< HEAD
 tags: [hollow-roads, objets]
+=======
+tags:
+- hollow-roads
+- objets
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Codex d’Avesh
 section: OBJETS ET ÉQUIPEMENTS
 ---

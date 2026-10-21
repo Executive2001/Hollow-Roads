@@ -10,7 +10,10 @@ protagoniste: Cassian Varel
 title: LE MARCHEUR
 section: CHRONIQUES DES CHASSEURS
 chronicle: LE MARCHEUR
+<<<<<<< HEAD
 historical_status: closed
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 ---
 
 # LE MARCHEUR

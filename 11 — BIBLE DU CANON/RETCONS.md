@@ -178,6 +178,7 @@ Fusionnés comme sous-types génériques de Fantômes ou Revenants.
 ### Référence
 Voir [[CANON — Chute d’Aurelian et héritages]].
 
+<<<<<<< HEAD
 ## 2026-10-20 — APRÈS LE TOMBEAU 33–41 EC : départ divin différé
 
 - **Version supersédée :** Theon et Eliam disparaissent immédiatement après la résurrection de 33 EC ; le silence céleste commence aussitôt.
@@ -195,3 +196,5 @@ Voir [[CANON — Chute d’Aurelian et héritages]].
 - **Oryssia :** capitale terrestre dévastée puis reconstruite en centre institutionnel éliamite ; pas de destruction du domaine divin Aelyra.
 - **Nomenclature :** « Preneurs de Couronnes », « Harnois d'Usurpation », « Le Crépuscule du Tonnerre », « Siège du Vivant » = noms **de travail**, pas canon définitivement nommé.
 <!-- RETCON-VE-SIECLE-2026-10-21:END -->
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

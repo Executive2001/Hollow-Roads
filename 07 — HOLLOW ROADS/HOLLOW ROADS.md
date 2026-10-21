@@ -13,6 +13,7 @@ section: HOLLOW ROADS
 ## Résumé
 
 Dossier de production du projet principal. Voir [[HOLLOW ROADS — MASTER]], [[Concept]], [[07 — HOLLOW ROADS/Pitch]], [[Thèmes]], [[Ton]] et [[Synopsis]].
+<<<<<<< HEAD
 
 ## Navigation de production
 
@@ -33,3 +34,5 @@ Dossier de production du projet principal. Voir [[HOLLOW ROADS — MASTER]], [[C
 - [[07 — HOLLOW ROADS/Quêtes/Quêtes|Quêtes]]
 - [[07 — HOLLOW ROADS/Relations/Relations|Relations]]
 - [[07 — HOLLOW ROADS/Systèmes/Systèmes|Systèmes]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

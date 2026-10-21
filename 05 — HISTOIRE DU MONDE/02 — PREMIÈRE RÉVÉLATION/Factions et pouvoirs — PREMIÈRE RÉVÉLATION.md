@@ -1,7 +1,14 @@
 ---
 type: history_detail
 status: draft
+<<<<<<< HEAD
 tags: [hollow-roads, histoire, factions]
+=======
+tags:
+- hollow-roads
+- histoire
+- factions
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Factions et pouvoirs — PREMIÈRE RÉVÉLATION
 section: HISTOIRE DU MONDE
 ---

@@ -97,6 +97,7 @@ Le joueur peut influer sur :
 - [[Cités des deux Royaumes]]
 - [[Après-vie et Pesée des Choix]]
 - [[Eshmara et Urveth]]
+<<<<<<< HEAD
 
 ## Navigation Obsidian
 
@@ -120,3 +121,5 @@ Le joueur peut influer sur :
 - [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Structure des actes|Structure des actes]]
 - [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Transformation d’Aurelian|Transformation d’Aurelian]]
 - [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Époque|Époque]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

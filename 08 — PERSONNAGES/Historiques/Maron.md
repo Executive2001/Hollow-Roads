@@ -30,5 +30,9 @@ Premier véritable ami militaire de Kaelor. Il représente une vie humaine ordin
 
 Maron survit à LE SANG DES DIEUX. Après avoir terminé ses obligations, il revient progressivement vers sa famille et une vie rurale.
 
+<<<<<<< HEAD
 Son amitié avec [[Kaelor]] perdure même si leurs vies prennent des directions radicalement différentes. Il doit pouvoir réapparaître dans [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/L’ODYSSÉE DU TONNERRE|L’ODYSSÉE DU TONNERRE]] comme rappel d’une vie humaine ordinaire que Kaelor aurait pu connaître.
+=======
+Son amitié avec [[Kaelor]] perdure même si leurs vies prennent des directions radicalement différentes. Il doit pouvoir réapparaître dans [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/LE DERNIER HÉROS|LE DERNIER HÉROS]] comme rappel d’une vie humaine ordinaire que Kaelor aurait pu connaître.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 <!-- SANG-DES-DIEUX-DESTIN-FINAL-2026-09-26:END -->

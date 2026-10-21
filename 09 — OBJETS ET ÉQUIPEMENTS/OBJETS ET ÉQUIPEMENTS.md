@@ -15,6 +15,7 @@ section: OBJETS ET ÉQUIPEMENTS
 Objets, armes, reliques et documents importants de l’univers.
 
 Voir [[Index des objets]].
+<<<<<<< HEAD
 
 ## Catégories
 
@@ -27,3 +28,5 @@ Voir [[Index des objets]].
 - [[09 — OBJETS ET ÉQUIPEMENTS/Objets maudits/Objets maudits|Objets maudits]]
 - [[09 — OBJETS ET ÉQUIPEMENTS/Reliques/Reliques|Reliques]]
 - [[09 — OBJETS ET ÉQUIPEMENTS/Équipement de Chasseurs/Équipement de Chasseurs|Équipement de Chasseurs]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

@@ -80,6 +80,7 @@
   ],
   "collapse-display": false,
   "showArrow": false,
+<<<<<<< HEAD
   "textFadeMultiplier": 0.2,
   "nodeSizeMultiplier": 1.00446829268293,
   "lineSizeMultiplier": 0.514468292682927,
@@ -90,4 +91,16 @@
   "linkDistance": 185,
   "scale": 0.021528718442430258,
   "close": false
+=======
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.09392927902846937,
+  "close": true
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 }

@@ -98,6 +98,7 @@ Pour éviter les requêtes Dataview ambiguës :
 Les tags techniques sont écrits **sans accents** lorsqu'une variante accentuée créerait un doublon (`dieux-paiens`, `celestes`).
 
 Pour les nouveaux panthéons, utiliser en complément un tag de namespace explicite, par exemple `pantheon-varkhane`, afin d'éviter toute confusion avec l'espèce hybride [[Varkanes]].
+<<<<<<< HEAD
 
 ## Vue graphique et maillage
 
@@ -109,3 +110,5 @@ Pour les nouveaux panthéons, utiliser en complément un tag de namespace explic
 - ne jamais ajouter un lien uniquement pour « embellir » le graphe : le lien doit exprimer une relation de navigation ou de lore réelle.
 
 Configuration et filtres : [[00 — HUB/🕸️ VUE GRAPHIQUE — GUIDE|🕸️ VUE GRAPHIQUE — GUIDE]].
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

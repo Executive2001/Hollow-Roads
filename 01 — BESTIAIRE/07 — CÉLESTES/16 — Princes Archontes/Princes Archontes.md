@@ -98,6 +98,7 @@ Aucun motif géométrique ou symbole n’apparaît dans l’œil.
 Les Princes peuvent manifester une forme supérieure extrêmement puissante mais peuvent également conserver l’apparence humaine de leur hôte.
 
 Voir [[04 — LORE/Surnaturel/Manifestations oculaires|Manifestations oculaires]].
+<<<<<<< HEAD
 
 ## Nom véritable du Créateur
 
@@ -108,3 +109,5 @@ Cette connaissance est une marque de proximité et de rang, pas un nom liturgiqu
 Après la chute d’Aurelian, les sept Princes restés au Paradis conservent ce savoir ; Aurelian le connaissait déjà comme membre originel du groupe.
 
 Les autres rangs célestes, y compris les Messagers ordinaires comme [[Sairiel]], utilisent des titres tels que **le Père** ou **le Créateur** et ne connaissent pas ce nom sauf exception future explicitement canonisée.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

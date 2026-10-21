@@ -1,8 +1,11 @@
 ---
 type: audit
 status: canon
+<<<<<<< HEAD
 title: AUDIT — LE SANG DES DIEUX — armée et guerre khemarie — 2026-09-26
 section: MISE AU PROPRE
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 tags:
 - hollow-roads
 - mise-au-propre
@@ -23,7 +26,11 @@ Contrôle après intégration de la deuxième passe de conception de LE SANG DES
 - équipement : dague minimale, lance/bouclier, arc, épée de bronze selon fonction/rang, cheval de commandement à haut grade ;
 - noyau militaire de Kaelor ;
 - romances humaines Nélia/Doria/aucune ;
+<<<<<<< HEAD
 - absence de romance Valkae dans LE SANG DES DIEUX et L’ODYSSÉE DU TONNERRE ;
+=======
+- absence de romance Valkae dans LE SANG DES DIEUX et LE DERNIER HÉROS ;
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 - future Chronique Kaelor + fille Valkae après LE MARCHEUR ;
 - guerre contre les Khemaris ;
 - Thérakos comme foyer de la crise commerciale ;

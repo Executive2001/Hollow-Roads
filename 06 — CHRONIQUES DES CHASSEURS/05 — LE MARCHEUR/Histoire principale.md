@@ -8,7 +8,10 @@ tags:
 title: Histoire principale
 section: CHRONIQUES DES CHASSEURS
 chronicle: LE MARCHEUR
+<<<<<<< HEAD
 historical_status: closed
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 ---
 
 # Histoire principale
@@ -39,6 +42,7 @@ Après le précédent du dieu local du Gué en 29 EC, des **puissances divines m
 
 ## 32 EC — Tout le monde veut quelque chose d’Eliam
 
+<<<<<<< HEAD
 Voir [[32 EC — L’homme qu’ils veulent utiliser]].
 
 La réputation d’Eliam devient une force politique indépendante de ses intentions. Une personne déclarée morte est rappelée à la vie pendant une transition encore inachevée ; cette intervention exceptionnelle attire l’attention de [[08 — PERSONNAGES/Primordiaux/Mort|Mort]] sans faire d’Eliam son maître.
@@ -68,3 +72,6 @@ Les conséquences cosmologiques complètes de la résurrection, la relation entr
 ## Référence
 
 Voir [[Chronologie 29–33 EC]] pour la structure année par année.
+=======
+Le Journal de Cassian devient l’une des pièces majeures du patrimoine Vesper.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

@@ -37,7 +37,11 @@ Passe effectuée le 26 septembre 2026 après intégration de la progression 18�
 - [[Setari]] est vaincu, mais sa survie reste variable ;
 - la guerre se conclut par un traité et non par l'anéantissement des Khemaris ;
 - les rencontres surnaturelles restent indépendantes des deux camps ;
+<<<<<<< HEAD
 - aucune romance Valkae n'est ajoutée à LE SANG DES DIEUX ou L’ODYSSÉE DU TONNERRE.
+=======
+- aucune romance Valkae n'est ajoutée à LE SANG DES DIEUX ou LE DERNIER HÉROS.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Statut
 

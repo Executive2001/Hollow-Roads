@@ -55,7 +55,11 @@ La hiérarchie est une simplification pratique : certaines spécialités permett
 
 ## Cambions
 
+<<<<<<< HEAD
 Un [[Cambions|Cambion]] peut naître par la voie de deux humains dont l’un accueille un Infernal au moment de la conception ; exceptionnellement, une ascendance de monstre humanoïde intelligent compatible peut aussi participer à sa conception. L’hôte reste le parent biologique ; l’Infernal transmet l’ascendance métaphysique. Le Cambion dépasse toujours ce parent surnaturel en puissance, sur une échelle déterminée par son rang.
+=======
+Un [[Cambions|Cambion]] naît de deux humains lorsque l’un d’eux est possédé par un Infernal au moment de la conception. L’hôte reste le parent biologique ; l’Infernal transmet l’ascendance métaphysique. Le Cambion dépasse toujours ce parent surnaturel en puissance, sur une échelle déterminée par son rang.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Apocalypse
 
