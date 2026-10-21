@@ -34,3 +34,8 @@ Les meilleurs chasseurs deviennent enquêteurs de fait :
 - vérifier scène ;
 - comparer blessures ;
 - identifier faux témoignage.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/08 — CHASSES AUX MAGES/CHASSES AUX MAGES|CHASSES AUX MAGES]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/08 — CHASSES AUX MAGES/Événements majeurs — CHASSES AUX MAGES|Événements majeurs]]

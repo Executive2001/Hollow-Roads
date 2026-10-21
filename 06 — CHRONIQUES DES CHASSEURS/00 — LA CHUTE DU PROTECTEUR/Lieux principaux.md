@@ -78,3 +78,7 @@ Lieu de naissance accidentelle d'Eshmara et Urveth.
 
 ### Chambre de Ténèbre
 Espace intérieur partagé indirectement avec Noctis.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

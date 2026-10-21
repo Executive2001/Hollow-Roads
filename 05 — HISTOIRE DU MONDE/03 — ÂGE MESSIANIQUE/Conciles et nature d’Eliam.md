@@ -45,3 +45,8 @@ Les débats produisent :
 - textes interdits.
 
 Certains documents occultes sont perdus dans ces conflits.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/ÂGE MESSIANIQUE|ÂGE MESSIANIQUE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Événements majeurs — ÂGE MESSIANIQUE|Événements majeurs]]

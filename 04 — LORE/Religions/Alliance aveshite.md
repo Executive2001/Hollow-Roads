@@ -1,6 +1,6 @@
 ---
 type: religion
-status: draft
+status: canon
 tags:
 - hollow-roads
 - lore
@@ -100,7 +100,7 @@ Des débats existent sur :
 
 Les Célestes sont réels mais leur récit de la Création est incomplet.
 
-Les fragments anciens liés à Narel contiennent des indices authentiques de l'existence de Noctis sans fournir une cosmologie complète.
+Cette vérité n’est pas accessible à Narel pendant [[LA PREMIÈRE ALLIANCE]]. Les rapprochements modernes avec Noctis reposent sur des matériaux plus tardifs, des révélations postérieures ou des reconstructions savantes, pas sur un indice explicite conservé dans ses dossiers.
 
 ## Hollow Roads
 
@@ -132,3 +132,59 @@ Les débats les plus importants portent sur :
 - usage défensif de la magie.
 
 Voir [[04 — LORE/Religions/Institutions et pratiques quotidiennes|Institutions et pratiques quotidiennes]] et [[04 — LORE/Religions/Schismes et courants institutionnels|Schismes et courants institutionnels]].
+
+<!-- REBUILD-ROYAUMES-EXIL-2026-10-08:START -->
+## Correction de continuité — Narel et Noctis
+
+Les documents de [[Narel Avesh]] et les scènes de [[LA PREMIÈRE ALLIANCE]] **ne contiennent pas d’indice explicite ou interprétable vers Noctis**.
+
+Narel ne découvre pas la vérité cosmologique cachée sur le Créateur et les Célestes.
+
+Toute école moderne parlant de « Deux Ombres » doit donc fonder sa lecture sur :
+- textes plus tardifs ;
+- interpolations ;
+- rapprochements modernes ;
+- spéculations ;
+- révélations postérieures,
+
+et non sur une connaissance consciente de Narel.
+
+## Transformation par l’Exil — version de travail
+
+La destruction du [[Grand Sanctuaire d’Orath]] vers **745 AEC** force l’Alliance à devenir pleinement transportable.
+
+La pratique repose davantage sur :
+- étude ;
+- Loi ;
+- calendrier ;
+- repas ;
+- repos ;
+- prière ;
+- mémoire ;
+- communauté.
+
+L’Exil ne crée pas la foi aveshite ; il transforme une tradition déjà ancienne en religion capable de survivre durablement loin de son centre politique.
+<!-- REBUILD-ROYAUMES-EXIL-2026-10-08:END -->
+
+<!-- REBUILD-RETOUR-SECOND-SANCTUAIRE-2026-10-08:START -->
+## Exil, Maisons de Lecture et Retour
+
+Après la destruction du Grand Sanctuaire vers **745 AEC**, l’Alliance apprend à fonctionner sans centre cultuel unique.
+
+Les [[Maisons de Lecture aveshiques]] rendent durables :
+- étude ;
+- prière ;
+- mémoire ;
+- transmission ;
+- entraide communautaire.
+
+Un message prophétique de travail attribué à la première génération d’Exil résume la nouvelle conscience religieuse :
+
+> **« Je vous entends ici. »**
+
+Le Retour vers **698 AEC** ne supprime pas ces innovations.
+
+Le [[Second Sanctuaire d’Orath]] coexiste donc avec un réseau diasporique devenu permanent.
+
+Le Créateur n’est jamais conçu comme ayant été « ramené » dans le nouvel édifice : il était déjà présent parmi les exilés.
+<!-- REBUILD-RETOUR-SECOND-SANCTUAIRE-2026-10-08:END -->

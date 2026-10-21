@@ -40,5 +40,9 @@ Rhynea survit.
 
 À la fin de la Chronique, Kaelor n’est plus seulement pour elle une anomalie généalogique : il est devenu un parent, un jeune demi-dieu qu’elle a contribué à former et quelqu’un dont elle reconnaît les qualités indépendamment d’Oryon.
 
+<<<<<<< HEAD
+Elle peut revenir dans L’ODYSSÉE DU TONNERRE, notamment lorsque Kaelor découvre les autres Maisons Valkaes.
+=======
 Elle peut revenir dans LE DERNIER HÉROS, notamment lorsque Kaelor découvre les autres Maisons Valkaes.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 <!-- SANG-DES-DIEUX-DESTIN-FINAL-2026-09-26:END -->

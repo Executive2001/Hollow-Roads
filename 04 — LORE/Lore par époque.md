@@ -34,7 +34,7 @@ Cette page indique quels éléments de Lore deviennent particulièrement importa
 | [[ÈRE PRIMORDIALE]] | [[Mythes de la Création]], [[Mythes de Noctis]], [[Mythes de la Marque]], [[Theon est l’ennemi final]] |
 | [[PREMIÈRES CIVILISATIONS]] | [[Mythes des Dieux païens]], [[Tablettes de Qadresh]], [[Cosmogonies comparées]] |
 | [[PREMIÈRE RÉVÉLATION]] | [[Alliance aveshite]], [[Stèles d’Avesh — corpus]], [[Fragment des Deux Ombres]] |
-| [[ÂGE MESSIANIQUE]] | [[Voie d’Eliam]], [[Journal de Cassian — tradition textuelle]], [[Theon a disparu du Paradis]] |
+| [[ÂGE MESSIANIQUE]] | [[04 — LORE/Religions/Voie d’Eliam|Éliamisme]], [[Journal de Cassian — tradition textuelle]], [[Theon a disparu du Paradis]] |
 | [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]] | [[Foi nahrite]], [[Fragments d’Azar]], [[Sceau de Melekhar — histoire occulte]] |
 | [[ÂGE DES ORDRES]] | [[Annales de la Cendre Blanche]], [[Exorcisme religieux]], [[Armes surnaturelles]] |
 | [[GRANDE PESTE]] | [[Contamination surnaturelle]], [[Malédictions contagieuses]], [[Preuve et incertitude]] |

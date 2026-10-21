@@ -14,31 +14,22 @@ section: HISTOIRE DU MONDE
 
 # Départ secret de Theon et Eliam
 
-## Après la résurrection
+## Repère temporel impératif
 
-Theon se manifeste à Eliam hors de la vue des institutions humaines.
+**Vers 41 EC**, et **non immédiatement après la résurrection de 33 EC**. Eliam rejoint Theon au Paradis vers 34 EC **sans cesser** de dialoguer avec Cassian ; il lui transmet des conseils par télépathie volontaire et peut lui apparaître physiquement à l'occasion. Il ne connaît pas tout ce que Cassian pense.
 
-Leur échange exact n'est pas connu.
+## Condition du départ
 
-## Départ
+La mission fondatrice de Cassian — établir le **premier ordre protecteur** capable de durer sans son fondateur — est remplie. Eliam fait ses adieux à Cassian et **coupe leur contact**. Il ne transmet plus d'ordres publics ou de messages télépathiques aux institutions éliamites pendant leur absence.
 
-Theon et Eliam quittent ensuite le Paradis accessible et les espaces normalement parcourus par les Célestes.
+## Départ réel
 
-Pour les sept Princes Archontes actifs, le résultat est simple :
-**Theon n'est plus là.**
+Theon confie l'administration courante du Royaume céleste aux **sept Princes Archontes actifs**, dirigés fonctionnellement par Solvaris. Theon et Eliam **partent volontairement ensemble** du Paradis accessible et vivent **incognito parmi les humains** jusqu'à l'époque de Hollow Roads. Leur localisation, leurs identités de couverture et leurs vies successives demeurent **NON ÉTABLIES**.
 
-## Secret
+## Perspectives
 
-Le Paradis ne sait pas immédiatement qu'Eliam est parti avec lui.
+Pour les Archontes, Theon devient **inaccessible** ; cela ne signifie ni mort, ni emprisonnement, ni disparition accidentelle. Leur gouvernement se poursuit sans autorité primordiale consultable. Eliam pense toujours que son Père agit par amour pour la Création et **ignore son désir profond de vivre des récits en utilisant des personnes réelles** ; cette vérité demeure réservée aux Vesper.
 
-Les archives sont incomplètes ou volontairement compartimentées.
+## Documents
 
-## Pourquoi cette formulation est importante
-
-Dire que « Theon disparaît » reste vrai du point de vue céleste.
-
-La vérité plus précise est qu'il part volontairement avec Eliam.
-
-## Question ouverte
-
-Le degré de consentement d'Eliam et ce qu'il apprend pendant ce départ doivent rester à développer pour Hollow Roads.
+[[41 EC — Mission accomplie et adieux]] · [[Chronologie 33–41 EC — APRÈS LE TOMBEAU]].

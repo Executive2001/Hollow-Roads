@@ -40,3 +40,8 @@ Les violences de conquête restent humaines et politiques.
 ## Héritage
 
 Des conflits modernes sur terres, reliques et souveraineté trouvent leur origine ici.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/07 — GRANDES EXPLORATIONS/GRANDES EXPLORATIONS|GRANDES EXPLORATIONS]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/07 — GRANDES EXPLORATIONS/Événements majeurs — GRANDES EXPLORATIONS|Événements majeurs]]

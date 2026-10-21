@@ -88,3 +88,12 @@ Pour cette variante, l'enquête doit rechercher ce qui se répète **uniquement 
 ### Utilisation narrative
 
 Le sous-type est utile lorsqu'il change la manière de comprendre la scène, pas uniquement la difficulté du combat. Une première rencontre peut être mal classée comme l'espèce de base, puis un indice propre à la variante oblige le joueur à réviser son diagnostic.
+
+
+<!-- ODYSSEE-MYRELIS-CLARIF-2026-09-27:START -->
+## Clarification de continuité
+
+Le terme **Sans-visage** reste réservé à ce sous-type de [[Métamorphes]].
+
+La menace provisoire de [[Myrélis]] qui reproduit une personne désirée ou regrettée porte désormais le nom de travail [[Reflets du Désir]] afin d'éviter une collision taxonomique.
+<!-- ODYSSEE-MYRELIS-CLARIF-2026-09-27:END -->

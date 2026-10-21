@@ -12,45 +12,22 @@ section: LORE
 
 # Le Paradis fonctionne sans Theon
 
-## Vérité
-Après la disparition de Theon, la hiérarchie céleste continue.
+## Début du gouvernement sans présence directe
 
-[[Solvaris — Loi]] devient une autorité de fait importante.
+**Vers 41 EC**, Theon quitte volontairement le Royaume céleste avec Eliam après avoir confié ses fonctions courantes aux **sept Princes Archontes actifs**. Ce silence institutionnel durable **ne commence pas en 33 EC**.
 
-## Mécanisme
-- lois antérieures ;
-- institutions ;
-- fonctions ;
-- archives ;
-- habitudes d'obéissance.
+## Administration
 
-## Secret dangereux
-Les Célestes peuvent présenter des ordres très anciens comme volonté actuelle du Créateur.
+- **Solvaris** : coordination principale, loi et continuité ;
+- **Seraphyna** : feu sacré et purification ;
+- **Maroviel** : défense ;
+- **Elyndra** : mémoire et savoir ;
+- **Oryndel** : transmission et proclamation ;
+- **Caladrya** : seuils et accès ;
+- **Judraël** : jugement et décisions.
 
-## Enjeu
-La crise n'est pas seulement religieuse : c'est une crise de légitimité institutionnelle.
+La délégation permet de maintenir le Paradis sans donner aux Archontes le rang de Primordial ni omniscience. Avec le temps, l'interprétation des anciennes directives provoque des conflits de légitimité et des politiques divergentes.
 
-## Indices accessibles
+## Secret
 
-Le secret ne doit pas dépendre d'une seule révélation. Il doit pouvoir être approché par plusieurs voies : archive, témoignage, comportement d'une faction, trace physique ou contradiction historique.
-
-## Résistance à la révélation
-
-Une faction peut nier un fait non parce qu'elle est stupide, mais parce que l'accepter détruit sa légitimité, expose des crimes, menace une population ou rend un ennemi plus puissant.
-
-## Conséquence narrative
-
-Découvrir la vérité doit modifier au moins une relation, un objectif, une alliance ou une interprétation d'événements antérieurs.
-
-## Origine de l'absence
-
-L'absence commence après 33 EC.
-
-Theon quitte le Paradis accessible avec Eliam après la résurrection du Théandrin.
-
-La hiérarchie céleste continue donc à fonctionner à partir :
-- d'ordres anciens ;
-- de traditions ;
-- d'interprétations ;
-- de missions scellées ;
-sans pouvoir demander confirmation au Créateur.
+Theon et Eliam vivent incognito parmi les humains jusqu'à Hollow Roads ; les archontes n'en possèdent pas automatiquement l'adresse ni les identités. Eliam reste aveugle aux motivations véritables de Theon. Voir [[41 EC — Mission accomplie et adieux]].

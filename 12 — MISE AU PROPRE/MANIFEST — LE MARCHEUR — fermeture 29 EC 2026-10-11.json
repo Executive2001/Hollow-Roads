@@ -1,0 +1,61 @@
+{
+  "name": "LE MARCHEUR — fermeture de 29 EC",
+  "date": "2026-10-11",
+  "source_archive": "Hollow_Roads_LE_MARCHEUR_ARMEE_COMPAGNONS_CHRONOLOGIE_29_33_EC_2026-10-11.zip",
+  "counts": {
+    "files": 8464,
+    "markdown": 2693,
+    "wikilinks": 10354
+  },
+  "validation": {
+    "unresolved_wikilinks": 0,
+    "ambiguous_wikilinks": 0,
+    "invalid_markdown_yaml": 0,
+    "invalid_base": 0,
+    "invalid_json_canvas": 0,
+    "encoded_path_names": 0
+  },
+  "created_files": [
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/29 EC — Premières affaires.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Principes protecteurs hérités de 29 EC.md",
+    "12 — MISE AU PROPRE/JOURNAL — LE MARCHEUR — fermeture 29 EC 2026-10-11.md",
+    "12 — MISE AU PROPRE/AUDIT — LE MARCHEUR — fermeture 29 EC 2026-10-11.md",
+    "12 — MISE AU PROPRE/MANIFEST — LE MARCHEUR — fermeture 29 EC 2026-10-11.json"
+  ],
+  "updated_files": [
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Chronologie 29–33 EC.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Histoire principale.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Conséquences canoniques.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Armée aurélienne et préfecture d’Avesh.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Enquêtes et indices.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Créatures.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Miracles et enquêtes d’Eliam.md",
+    "08 — PERSONNAGES/Historiques/Cassian Varel.md",
+    "04 — LORE/Textes anciens/Journal de Cassian — tradition textuelle.md",
+    "04 — LORE/Artefacts/Journal de Cassian — trajectoire.md",
+    "01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/20 — Crocottes/Crocottes.md",
+    "11 — BIBLE DU CANON/CANON — Religions.md",
+    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md",
+    "Hollow Roads.md"
+  ],
+  "closed_history_blocks": [
+    "29 EC — Les Voix du Ravin",
+    "29 EC — premières semaines de surveillance",
+    "29 EC — Les Trois Veilles",
+    "29 EC — L'Affaire du Gué déplacé"
+  ],
+  "open_points": [
+    "noms exacts du village des Voix du Ravin, du bourg des Trois Veilles et du site du Gué déplacé",
+    "identité définitive du soldat guéri lors des Voix du Ravin",
+    "identité définitive de l'hôte possédé des Trois Veilles",
+    "nom et identité détaillée de la divinité locale du Gué",
+    "classification précise de l'entité possessive des Trois Veilles",
+    "noms définitifs des compagnons principaux",
+    "désignation et commandant de la cohorte de Cassian",
+    "nom administratif de la province aurélienne supérieure à la préfecture d’Avesh",
+    "nature précise du rappel à la vie de 32 EC",
+    "détails juridiques du procès et de l’exécution",
+    "nom et structure de l’ordre guerrier fondé par Cassian"
+  ]
+}

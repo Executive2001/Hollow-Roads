@@ -44,3 +44,18 @@ Oren survit à la Chronique. Autour de quarante ans à la fin du conflit, il con
 
 Il ne devient pas une célébrité nationale, mais une partie de la doctrine militaire transmise aux générations suivantes provient indirectement de ses enseignements.
 <!-- SANG-DES-DIEUX-DESTIN-FINAL-2026-09-26:END -->
+<<<<<<< HEAD
+
+## L’ODYSSÉE DU TONNERRE
+
+Oren a environ quarante à quarante-et-un ans lorsque Kaelor commence l'Odyssée à vingt-deux ans. Il approche donc du milieu de la soixantaine lors de la mort de Rhaevor, puis de la première moitié de la soixante-dizaine dans un épilogue poussé jusqu'aux cinquante-cinq ans de Kaelor.
+
+Sa relation change de nature : il cesse progressivement d'avoir quelque chose à apprendre à Kaelor avec une épée, mais reste l'une des rares personnes capables de regarder l'homme d'avant la légende.
+
+Lorsque Kaelor reçoit l'[[Épée de Varkéon]], il lui confie l'[[Épée du Premier Service]] afin d'éviter qu'elle soit immédiatement transformée en relique de musée. Oren la reprend pendant l'attaque d'Oryssia.
+
+Après le [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/Cœur de Basalte|Cœur de Basalte]], Oren ne donne pas à Kaelor une réponse simple. Il lui demande s'il recommencerait. L'hésitation de Kaelor lui paraît plus saine qu'une certitude morale totale.
+
+Oren survit à la Chronique ; son vieillissement suffit à rendre la longévité de Kaelor concrète sans imposer une mort destinée uniquement à produire de la tristesse.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

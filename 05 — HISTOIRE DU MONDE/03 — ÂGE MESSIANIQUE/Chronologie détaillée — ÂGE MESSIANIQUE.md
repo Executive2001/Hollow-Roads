@@ -1,6 +1,6 @@
 ---
 type: timeline
-status: draft
+status: canon
 tags:
 - hollow-roads
 - histoire
@@ -8,45 +8,28 @@ tags:
 - chronologie
 title: Chronologie détaillée — ÂGE MESSIANIQUE
 section: HISTOIRE DU MONDE
+<<<<<<< HEAD
+historical_status: closed
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 ---
 
 # Chronologie détaillée — ÂGE MESSIANIQUE
 
-## Période couverte
-29–33 EC.
+## Avant la nouvelle institution (29–33 EC)
 
-## Séquence de travail
+**29–33 EC** : [[LE MARCHEUR]] suit la rencontre Cassian–Eliam, miracles limités, débats avec les dieux, procès, exécution, mort réelle et résurrection au troisième matin. Le récit historique se **ferme en 33 EC** sur la reconnaissance du même Eliam ressuscité par Cassian.
 
-1. rencontre et formation du duo Eliam–Cassian.
-2. premiers miracles publics et premières enquêtes sur des phénomènes attribués à tort à Eliam.
-3. confrontations avec autorités religieuses et administratives.
-4. révélation progressive qu’Eliam est lié directement à Theon.
-5. arrestation et exécution d’Eliam.
-6. mort réelle puis résurrection.
-7. éveil de la nature cosmique du Théandrin.
-8. rencontre secrète entre Theon et Eliam après la résurrection.
-9. départ des deux hors du Paradis accessible et transmission de dernières missions.
-10. naissance des premières communautés de la Voie d’Eliam.
+## Conséquences et fondation (33–41 EC)
 
-## Rythme historique
+**33–41 EC** : [[APRÈS LE TOMBEAU]] poursuit avec Ioram, Éliamisme, Faucheuses, Mirea, mandats d'Eliam, ordre protecteur de Cassian et gouvernement du Paradis. Eliam rejoint Theon au Paradis **vers 34 EC**, maintient le lien volontaire avec Cassian, puis **Theon et Eliam partent ensemble incognito vers 41 EC** après l'accomplissement du mandat protecteur. **Les sept Princes Archontes actifs gouvernent alors le Paradis.**
 
-Ces étapes ne doivent pas être jouées comme une suite de « boss surnaturels ».
+Voir [[Chronologie 33–41 EC — APRÈS LE TOMBEAU]].
 
-Entre deux événements majeurs, la population :
-- travaille ;
-- voyage ;
-- commerce ;
-- tombe malade ;
-- se marie ;
-- élève des enfants ;
-- participe à la politique de son époque.
+## Vie ordinaire
 
-Le surnaturel apparaît dans cette continuité et doit toujours produire des conséquences administratives, sociales ou matérielles.
+Routes, agriculture, maladies, administration aurélienne et cultes locaux persistent. Une communauté non éliamite peut recevoir de l'aide. Les patrouilles enregistrent aussi leurs échecs. La nouvelle institution humaine ne devient ni une armée divine ni un ordre de chevalerie médiéval dès sa création.
 
-## Chronologie canonique
+## Bornes ultérieures
 
-Les bornes principales associées aux Chroniques sont prioritaires.
-Les dates intermédiaires précises restent `draft` tant qu'elles ne sont pas nécessaires à un scénario.
-
-## Lien
-Voir [[LE MARCHEUR]].
+L'ordre protecteur évoluera durant les siècles en **ordre saint chevaleresque**, puis ses survivants après la purge de **1307–1315 EC** fonderont [[La Veille]] : premier ordre indépendant de Chasseurs au sens strict.

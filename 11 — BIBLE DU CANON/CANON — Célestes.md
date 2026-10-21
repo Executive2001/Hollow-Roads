@@ -116,3 +116,16 @@ Ils peuvent rester dans l’apparence humaine de l’hôte, même lors d’une i
 Aucune signature oculaire céleste canonique n’utilise de rune ou motif géométrique.
 
 Voir [[04 — LORE/Surnaturel/Manifestations oculaires|Manifestations oculaires]] et [[04 — LORE/Surnaturel/Formes supérieures|Formes supérieures]].
+<<<<<<< HEAD
+
+## Nom du Créateur
+
+Le nom véritable du Créateur est **Theon**.
+
+Dans la hiérarchie céleste, seuls les **huit Princes Archontes originels** connaissent ce nom.
+
+Les Célestes de rang inférieur, y compris les Messagers, parlent du **Père** ou du **Créateur** et ne connaissent pas ce nom sauf exception future explicitement canonisée.
+
+Cette règle s’applique notamment à [[Sairiel]] pendant LA PREMIÈRE ALLIANCE.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

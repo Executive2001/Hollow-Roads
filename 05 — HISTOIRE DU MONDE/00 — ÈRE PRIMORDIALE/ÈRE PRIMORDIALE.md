@@ -65,3 +65,7 @@ Cette action rompt l'équilibre du Royaume démoniaque, qui engendre alors [[Mel
 - [[Naissance des Sept Princes Archidémons]]
 - [[Corruption et chute d’Aurelian]]
 - [[Sources sur l’Ère primordiale]]
+
+## Dossiers détaillés
+
+- [[05 — HISTOIRE DU MONDE/00 — ÈRE PRIMORDIALE/La Terre jurassique et la guerre des seuils|La Terre jurassique et la guerre des seuils]]

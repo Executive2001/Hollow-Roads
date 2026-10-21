@@ -20,7 +20,7 @@ Ils ne sont pas des Alphas, sauf cas exceptionnel où une nouvelle espèce indé
 
 ## Connus
 - [[Branek]] — guerrier-corbeau lié à Morriganor.
-- [[Maelia]] — cavalière demi-divine d'Eponael.
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Demi-dieux/Maelia|Maelia]] — cavalière demi-divine d'Eponael.
 - [[Cador]] — artisan-héros de la lignée de Lughar.
 
 
@@ -63,3 +63,7 @@ Cette fiche est volontairement conservée comme base de travail lorsqu'un détai
 
 > [!important]
 > Ne pas combler une inconnue par une précision chiffrée ou un événement historique inventé. Une inconnue clairement indiquée vaut mieux qu'un faux canon.
+
+## Panthéon parent
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/05 — Panthéon Brynnair/Panthéon Brynnair|Panthéon Brynnair]]

@@ -63,3 +63,7 @@ Aurelian ne possède aucune romance.
 Les Célestes et premiers Infernaux ne comprennent pas encore les sentiments humains sous leur forme mature.
 
 Les relations tardives Aren/Naëra/Eshmara appartiennent au récit, pas à un système de romance.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

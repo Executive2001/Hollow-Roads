@@ -5,7 +5,11 @@ tags:
 - canon-finalise
 - hollow-roads
 - factions
+<<<<<<< HEAD
+- ordre_religieux
+=======
 - ordre-religieux
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 - arqashi
 - eresh
 - l-age-des-monstres

@@ -74,3 +74,8 @@ Aucun **don héréditaire humain autonome** n'est encore verrouillé. Cette abse
 - [[01 — BESTIAIRE/00 — INDEX ET RÈGLES/Dons héréditaires|Dons héréditaires — règle générale]]
 - [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/20 — Espèces hybrides établies/Transmission héréditaire Kitsune|Transmission héréditaire Kitsune]]
 - [[04 — LORE/Surnaturel/Fonctionnement de la magie|Fonctionnement de la magie]]
+
+## Navigation
+
+- Vue générale : [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/03 — Dons héréditaires/Dons héréditaires|Dons héréditaires]]
+- Catégorie : [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/SORCELLERIE ET OCCULTISME|SORCELLERIE ET OCCULTISME]]

@@ -10,45 +10,23 @@ tags:
 title: Crise du Paradis après 33
 section: HISTOIRE DU MONDE
 ---
+<<<<<<< HEAD
+=======
 
 # Crise du Paradis après 33
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
-## Problème
+# Crise du Paradis après 33 — datation rectifiée
 
-Le Royaume céleste a été conçu autour de l'autorité de Theon.
+> [!important] Retcon chronologique
+> Titre historique conservé pour les liens entrants : la **crise d'absence de Theon débute vers 41 EC**, non dès 33 EC. La période 33–41 EC voit au contraire Eliam au Paradis auprès de son Père, avec des contacts volontaires vers Cassian.
 
-Après 33 EC, cette autorité n'est plus accessible.
+## Mandat céleste
 
-## Réaction des sept Princes
+Après l'accomplissement du premier ordre protecteur de Cassian, Theon et Eliam quittent ensemble le Paradis accessible pour une existence incognito parmi les humains. Les sept Princes Archontes actifs assurent le gouvernement ; **Solvaris** coordonne la loi et la continuité, mais les autres Princes conservent leurs attributions.
 
-### Solvaris
-Privilégie la continuité de la loi.
+## Crise différée
 
-### Elyndra
-Protège les archives et cherche des preuves.
+La hiérarchie peut initialement croire à une absence provisoire. Avec les années puis les siècles, la question de l'interprétation des volontés de Theon devient institutionnellement conflictuelle. Aucun Prince n'est omniscient ni autorisé à se présenter comme Theon. Les règles antérieures demeurent mais leur application doit être discutée.
 
-### Oryndel
-Maintient les messages existants.
-
-### Caladrya
-Surveille les seuils par lesquels Theon pourrait revenir.
-
-### Judraël
-S'interroge sur la validité d'ordres sans auteur disponible.
-
-### Maroviel
-Prépare des réponses militaires.
-
-### Seraphyna
-Protège les instruments de purification.
-
-## Mensonge institutionnel
-
-Le Paradis ne dit pas aux humains :
-> nous ne savons plus où est le Créateur.
-
-Les messages ultérieurs parlent d'une absence volontaire, d'un silence ou d'une épreuve.
-
-## Héritage
-
-Cette décision transforme une incertitude en dogme.
+Voir [[Départ secret de Theon et Eliam]] et [[41 EC — Mission accomplie et adieux]].

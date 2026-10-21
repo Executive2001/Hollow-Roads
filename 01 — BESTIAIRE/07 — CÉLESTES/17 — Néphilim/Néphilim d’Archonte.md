@@ -93,3 +93,7 @@ Un Néphilim peut avoir famille, profession, documents, logement et relations hu
 ### Identification
 
 Aucun test physique banal ne suffit. L'enquête doit établir une manifestation surnaturelle, une lignée ou une signature énergétique fiable avant de classer quelqu'un comme Néphilim.
+
+## Navigation
+
+- Espèce parente : [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim|Néphilim]]

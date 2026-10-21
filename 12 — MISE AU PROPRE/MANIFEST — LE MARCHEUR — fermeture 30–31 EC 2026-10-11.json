@@ -1,0 +1,52 @@
+{
+  "title": "LE MARCHEUR — fermeture 30–31 EC",
+  "date": "2026-10-11",
+  "base_archive": "Hollow_Roads_LE_MARCHEUR_FERMETURE_29_EC_2026-10-11.zip",
+  "status": "completed",
+  "closed_historical_blocks": [
+    "30 EC",
+    "31 EC"
+  ],
+  "new_files": [
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/30 EC — Celui qui reste.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/31 EC — Les dieux regardent.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Principes protecteurs — genèse 30–31 EC.md"
+  ],
+  "modified_core_files": [
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/30 EC — Celui qui reste.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/31 EC — Les dieux regardent.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Principes protecteurs — genèse 30–31 EC.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Chronologie 29–33 EC.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Compagnons et relations.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Principes protecteurs hérités de 29 EC.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Cassian et Eliam.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Miracles et enquêtes d’Eliam.md",
+    "08 — PERSONNAGES/Historiques/Cassian Varel.md",
+    "08 — PERSONNAGES/Célestes/Eliam.md",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Oryon.md",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Alpha — Oryon.md",
+    "04 — LORE/Artefacts/Journal de Cassian — trajectoire.md",
+    "04 — LORE/Textes anciens/Journal de Cassian — tradition textuelle.md",
+    "09 — OBJETS ET ÉQUIPEMENTS/Objets Vesper/Journal de Cassian.md",
+    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md"
+  ],
+  "open_nomenclature": [
+    "médecin sceptique",
+    "ancien insurgé",
+    "divinité majeure avant Oryon",
+    "lieux et créature des affaires de 30 EC",
+    "désignations historiographiques de travail de 30–31 EC"
+  ],
+  "audit": {
+    "files": 8470,
+    "markdown": 2698,
+    "wikilinks": 10388,
+    "unresolved": 0,
+    "ambiguities": 0,
+    "invalid_yaml": 0,
+    "invalid_json_canvas": 0,
+    "invalid_base": 0,
+    "encoded_paths": 0
+  }
+}

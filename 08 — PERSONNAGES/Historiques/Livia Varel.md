@@ -40,7 +40,7 @@ Elle comprend que conserver une institution n’a aucun sens lorsque l’institu
 
 ## Limites
 
-- aucun pouvoir surnaturel inné
+- marque divine de Kaelor latente, sans pouvoir activé ou maîtrisé au départ
 - responsabilité envers des civils
 - faible capacité de combat
 - dépendance aux réseaux de ravitaillement
@@ -52,3 +52,7 @@ Elle comprend que conserver une institution n’a aucun sens lorsque l’institu
 ## Canon
 
 Les détails intimes non nécessaires à la continuité restent `draft`. La place dans la lignée et la période générale suivent les nouvelles règles des Chroniques.
+
+<!-- MAJ-LIVIA-2026-10-21:START -->
+Son voyage pendant la catastrophe impériale la mène **toujours aux territoires septentrionaux**. Elle demeure non guerrière. Ses relations et conditions de survie varient ; le risque de captivité existe sans imposer une seule fin. Une descendance surnaturelle héritant effectivement de la marque possède une puissance de niveau Alpha. Voir [[CANON — Marques divines et filiations composites]].
+<!-- MAJ-LIVIA-2026-10-21:END -->

@@ -59,9 +59,9 @@ Le panthéon ne fonctionne pas comme une administration parfaitement unifiée. L
 - [[Torven]] — marin béni par Fjornar.
 - [[Brynja]] — protectrice des foyers, descendante d'Astridra.
 
-## Rapport à Theon et aux Célestes
+## Rapport au Créateur et aux Célestes
 
-Les prêtres skeldrens n'interprètent pas nécessairement Theon et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
+Les prêtres skeldrens n'interprètent pas nécessairement le Créateur et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
 
 ## Statut moderne
 
@@ -118,3 +118,8 @@ L'existence objective des dieux ne rend pas l'institution humaine infaillible. L
 - statut juridique des sanctuaires ;
 - place exacte du panthéon dans l'éducation et la vie publique ;
 - relations institutionnelles avec les autres religions.
+
+## Navigation interne
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Dieux/Dieux|Dieux]]
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/02 — Panthéon Skeldren/Demi-dieux/Demi-dieux|Demi-dieux]]

@@ -62,3 +62,8 @@ Les dirigeants savent qu'une entité libérée peut changer de cible.
 ## Héritage
 
 Ces règles tacites expliquent pourquoi plusieurs programmes restent enfermés dans des dépôts plutôt qu'utilisés malgré des décennies de confrontation.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/13 — GUERRE FROIDE/GUERRE FROIDE|GUERRE FROIDE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/13 — GUERRE FROIDE/Événements majeurs — GUERRE FROIDE|Événements majeurs]]

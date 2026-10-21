@@ -138,3 +138,7 @@ Il comprend ce que la Marque lui a fait, mais refuse de croire que Theon avait r
 Il conclut que le système du Créateur doit être brisé.
 
 À Kharoth, des Infernaux commencent à compiler ce qui deviendra le Livre de la Chute.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

@@ -134,3 +134,11 @@ Crocotte ≠ Métamorphe et Crocotte ≠ Hyène-garou. Elle ne copie ni corps ni
 - limites chiffrées des capacités ;
 - fréquence réelle de l'espèce à l'époque de Hollow Roads ;
 - relations avec les Vesper et les autres factions.
+
+## Occurrence historique canonique — 29 EC
+
+Une petite meute de Crocottes est responsable de [[29 EC — Premières affaires#1. Les Voix du Ravin|l'Affaire des Voix du Ravin]], première grande affaire commune de [[Cassian Varel]] et d'[[Eliam — Théandrin|Eliam]].
+
+Les créatures utilisent notamment des voix de proches et, après les avoir entendus, des appels de soldats. Cassian répond en imposant confirmation visuelle ou signes convenus pour éviter que l'imitation ne désorganise l'unité.
+
+Cette occurrence confirme historiquement la présence de Crocottes dans l'espace aveshite du Ier siècle EC sans fixer toute la répartition de l'espèce.

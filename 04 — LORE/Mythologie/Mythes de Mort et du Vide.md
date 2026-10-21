@@ -75,4 +75,4 @@ Mort n'existe pas dès le premier instant.
 
 Elle émerge lorsque les cycles de création et de destruction produisent une irréversibilité suffisamment stable pour devenir un principe conscient.
 
-Les traditions qui présentent Mort comme une servante de Theon ou une fille de Noctis sont des constructions religieuses ultérieures.
+Les traditions qui présentent Mort comme une servante du Créateur ou une fille de Noctis sont des constructions religieuses ultérieures.

@@ -1,9 +1,13 @@
 ---
 type: object
 status: draft
+<<<<<<< HEAD
+tags: [hollow-roads, objets]
+=======
 tags:
 - hollow-roads
 - objets
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Codex d’Avesh
 section: OBJETS ET ÉQUIPEMENTS
 ---
@@ -12,9 +16,9 @@ section: OBJETS ET ÉQUIPEMENTS
 
 ## Nature
 
-Compilation Vesper et pré-Vesper de fragments attribués aux traditions de [[Narel Avesh]].
+Compilation Vesper et pré-Vesper de fragments associés à [[Narel Avesh]], aux [[Stèles d’Avesh]] et à des traditions postérieures.
 
-Il ne s'agit probablement pas d'un manuscrit original unique.
+Il ne s’agit pas d’un manuscrit original unique.
 
 ## Composition
 
@@ -24,15 +28,22 @@ Le Codex actuel peut réunir :
 - traductions ;
 - dessins ;
 - annotations Vesper ;
-- feuilles provenant d'autres collections.
+- feuilles provenant d’autres collections.
 
 ## Valeur
 
 Il contient parmi les plus anciens témoignages humains sur :
 - Célestes ;
 - manifestations surnaturelles ;
-- principes de chasse ;
-- possible « seconde présence » aujourd'hui rapprochée de Noctis.
+- possession ;
+- méthodes d’observation ;
+- événements plus tard rapprochés de Noctis.
+
+## Point essentiel
+
+Les couches attribuées à Narel ne décrivent pas Theon comme ennemi. Narel lui est loyal.
+
+La valeur contemporaine du Codex vient de la possibilité de relire des observations exactes avec des connaissances que Narel ne possédait pas.
 
 ## Faiblesses documentaires
 
@@ -42,13 +53,8 @@ Il contient parmi les plus anciens témoignages humains sur :
 - lacunes ;
 - fragments probablement étrangers au corpus initial.
 
-## Conservation
-
-Les pages les plus sensibles peuvent être séparées du volume principal pour réduire le risque de perte ou de vol.
-
 ## Lore associé
 
 - [[Codex d’Avesh — trajectoire]]
-- [[Codex d’Avesh — tradition textuelle]]
 - [[Stèles d’Avesh — corpus]]
 - [[Fragment des Deux Ombres]]

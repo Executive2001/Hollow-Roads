@@ -88,3 +88,14 @@ Pour cette variante, l'enquête doit rechercher ce qui se répète **uniquement 
 ### Utilisation narrative
 
 Le sous-type est utile lorsqu'il change la manière de comprendre la scène, pas uniquement la difficulté du combat. Une première rencontre peut être mal classée comme l'espèce de base, puis un indice propre à la variante oblige le joueur à réviser son diagnostic.
+
+
+<!-- ODYSSEE-MELETHRA-2026-09-27:START -->
+## Utilisation de travail — Mélethra
+
+Dans [[Mélethra]], plusieurs Voleurs d'identité exploitent précisément cette spécialisation pour infiltrer familles et institutions.
+
+La Chronique conserve leur classification comme **sous-type de [[Métamorphes]]** : elle ne transforme pas l'ensemble de l'espèce en usurpateurs d'identité.
+
+Les indices décisifs viennent de lacunes relationnelles, chronologies incompatibles, habitudes mal reproduites et traces indépendantes plutôt que d'un défaut physique universel.
+<!-- ODYSSEE-MELETHRA-2026-09-27:END -->

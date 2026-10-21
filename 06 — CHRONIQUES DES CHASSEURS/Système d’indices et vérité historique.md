@@ -34,3 +34,7 @@ Dans L’ÂGE DES MONSTRES :
 Une Chronique ne doit pas résoudre toutes ses propres énigmes.
 
 Certaines preuves deviennent intelligibles plusieurs siècles plus tard, créant une récompense pour le joueur qui suit l'anthologie entière.
+
+## Navigation
+
+- Ensemble : [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES DES CHASSEURS|CHRONIQUES DES CHASSEURS]]

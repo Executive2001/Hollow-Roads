@@ -1,0 +1,42 @@
+{
+  "base_archive": "Hollow_Roads_CANON_AVESHITE_ANTIQUE_2026-10-08.zip",
+  "scope": "LA PREMIÈRE ALLIANCE — Actes I-II jouables",
+  "modified": [
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/Namar de Mareth — nom à fixer.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Acte I — Les Signes.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Acte II — La Sortie.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Choix et conséquences.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Compagnons et relations.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Documents et collectables.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Enquêtes et indices.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Gameplay.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Histoire principale.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/LA PREMIÈRE ALLIANCE.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Les Dix Fléaux — reconstruction historique.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Mise en scène.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Personnages.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Quêtes.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Rythme et progression.md",
+    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md",
+    "Hollow Roads.md"
+  ],
+  "added": [
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Hub itinérant — évolution de la Chronique.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Nomenclature en cours — Mareth, Velkar et Arqash.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Progression du Codex — Actes I-II.md",
+    "12 — MISE AU PROPRE/JOURNAL — LA PREMIÈRE ALLIANCE — Actes I-II jouables 2026-10-08.md",
+    "12 — MISE AU PROPRE/AUDIT — LA PREMIÈRE ALLIANCE — Actes I-II jouables 2026-10-08.md",
+    "12 — MISE AU PROPRE/MANIFEST — LA PREMIÈRE ALLIANCE — Actes I-II jouables 2026-10-08.json"
+  ],
+  "removed": [],
+  "gameplay_status": "actes_i_ii_detailed_acte_iii_next",
+  "canon_note": "chronologie antique canonique inchangée; nouvelles mécaniques et missions restent draft sauf règles déjà canonisées",
+  "draft_candidates": [
+    "Aseren",
+    "Lethan",
+    "Selvar",
+    "Korshen",
+    "Qarash comme centre administratif antique",
+    "Les Jours de la Marche"
+  ]
+}

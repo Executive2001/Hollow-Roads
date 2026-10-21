@@ -116,7 +116,11 @@ Le destin de Setari reste variable :
 
 ## Statut ultérieur
 
+<<<<<<< HEAD
+Dépend de la variable précédente et pourra devenir important dans [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/L’ODYSSÉE DU TONNERRE|L’ODYSSÉE DU TONNERRE]].
+=======
 Dépend de la variable précédente et pourra devenir important dans [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/LE DERNIER HÉROS|LE DERNIER HÉROS]].
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 <!-- SANG-DES-DIEUX-18-22-2026-09-26:START -->
 ## Rôle détaillé dans LE SANG DES DIEUX
@@ -158,7 +162,11 @@ La survie de Setari reste variable.
 
 Kaelor vainc toujours Setari à la [[Bataille d’Argéon]].
 
+<<<<<<< HEAD
+Trois états sont transmis à L’ODYSSÉE DU TONNERRE :
+=======
 Trois états sont transmis à LE DERNIER HÉROS :
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 - Setari meurt ;
 - Setari est épargné ;
 - Setari reste vivant après reconnaissance de la défaite ou disparition de l’objectif militaire.

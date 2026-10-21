@@ -50,3 +50,8 @@ Voir [[02 — MONDE/Continents/Sahrem/Surnaturel|Surnaturel en Sahrem]]. Le cont
 ## Géographie
 
 Voir [[02 — MONDE/Continents/Sahrem/Géographie|Géographie de Sahrem]].
+
+## Navigation géographique
+
+- [[02 — MONDE/Continents/Sahrem/Régions|Régions]]
+- [[02 — MONDE/Continents/Sahrem/Géographie|Géographie]]

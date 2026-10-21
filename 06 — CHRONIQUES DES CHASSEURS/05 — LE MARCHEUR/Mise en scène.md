@@ -18,7 +18,7 @@ road story sacrée, horreur religieuse, enquête
 
 ## Ouverture visuelle
 
-Cassian rencontre Eliam dans une affaire de possession où celui-ci refuse la solution violente attendue par les autorités.
+Cassian arrive avec une unité aurélienne sur un incident impliquant une créature et des civils. Eliam est déjà présent ou intervient pendant la crise. Le détail exact de la créature reste à définir.
 
 ## Principes
 

@@ -47,3 +47,7 @@ Un démon est plus inquiétant lorsqu'il sait exploiter :
 - une institution.
 
 La transformation monstrueuse reste importante mais ne remplace pas la stratégie.
+
+## Navigation
+
+- Ensemble : [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES DES CHASSEURS|CHRONIQUES DES CHASSEURS]]

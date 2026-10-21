@@ -38,3 +38,8 @@ Cette absence favorise une tradition humaine beaucoup plus autonome que ce que M
 Chaque nouveau fidèle qui entre volontairement dans la Foi et prie dans son cadre est néanmoins lié par la clause métaphysique originelle.
 
 Cette dimension reste totalement inconnue des institutions ordinaires.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]

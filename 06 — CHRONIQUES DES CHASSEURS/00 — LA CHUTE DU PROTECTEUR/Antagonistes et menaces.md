@@ -84,3 +84,7 @@ Aurelian peut gagner militairement tout en provoquant :
 Sairn n'est pas un boss pour Aurelian.
 
 Il devient la victime et le bénéficiaire terrible d'une décision d'Aurelian : lui transmettre la Marque.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

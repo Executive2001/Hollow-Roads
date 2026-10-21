@@ -67,3 +67,8 @@ Les programmes vraiment dangereux sont ceux qui laissent :
 - personnel formé.
 
 Ces archives deviennent un enjeu de l'entre-deux-guerres et de la Guerre Occulte.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/11 — GRANDE GUERRE/GRANDE GUERRE|GRANDE GUERRE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/11 — GRANDE GUERRE/Événements majeurs — GRANDE GUERRE|Événements majeurs]]

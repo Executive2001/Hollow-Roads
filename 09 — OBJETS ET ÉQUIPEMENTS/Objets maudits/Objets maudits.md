@@ -23,3 +23,11 @@ Objets porteurs d’un effet nocif ou contraignant durable. Une malédiction doi
 - contre-mesures ;
 - propriétaires ;
 - chronologie.
+
+## Fiches du dossier
+
+- [[09 — OBJETS ET ÉQUIPEMENTS/Objets maudits/La Marque|La Marque]]
+
+## Navigation
+
+- Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]

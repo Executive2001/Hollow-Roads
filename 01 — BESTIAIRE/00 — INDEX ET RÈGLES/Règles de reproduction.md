@@ -80,6 +80,16 @@ Une telle espèce peut être :
 - limitée à une famille ou une meute ;
 - rarissime et sans Alpha.
 
+<<<<<<< HEAD
+## Néphilim — conception via un hôte et ascendances composites
+
+**Voie historique courante :** un [[Néphilim]] peut naître de **deux humains** lorsque l’un des deux est possédé par un Céleste au moment de la conception. **Ce n’est plus la seule voie** : une ascendance biologique d’espèce monstrueuse humanoïde intelligente compatible peut aussi participer à une conception néphilim extraordinairement rare. Le Céleste peut occuper la mère ou le père biologique. L’hôte reste le parent biologique ; le Céleste ajoute la signature métaphysique.
+
+À maturité de sa nature, le Néphilim est toujours plus puissant que ce parent surnaturel, sur une échelle déterminée par le rang et la puissance de celui-ci.
+## Cambion — conception via un hôte et ascendances composites
+
+**Voie historique courante :** un [[Cambions|Cambion]] peut naître de **deux humains** lorsque l’un des deux est possédé par un Infernal au moment de la conception. **Ce n’est plus la seule voie** : une ascendance biologique d’espèce monstrueuse humanoïde intelligente compatible peut aussi participer à une conception cambion extraordinairement rare. L’Infernal peut occuper la mère ou le père biologique. L’hôte reste le parent biologique ; l’Infernal ajoute la signature métaphysique.
+=======
 ## Néphilim — conception via un hôte humain
 
 Un [[Néphilim]] naît de **deux humains** lorsque l’un des deux est possédé par un Céleste au moment de la conception. Le Céleste peut occuper la mère ou le père biologique. L’hôte reste le parent biologique ; le Céleste ajoute la signature métaphysique.
@@ -88,6 +98,7 @@ Un [[Néphilim]] naît de **deux humains** lorsque l’un des deux est possédé
 ## Cambion — conception via un hôte humain
 
 Un [[Cambions|Cambion]] naît de **deux humains** lorsque l’un des deux est possédé par un Infernal au moment de la conception. L’Infernal peut occuper la mère ou le père biologique. L’hôte reste le parent biologique ; l’Infernal ajoute la signature métaphysique.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 À maturité de sa nature, le Cambion est toujours plus puissant que ce parent surnaturel, sur une échelle déterminée par le rang et la puissance de celui-ci. Le cas Kharan/Vezrakh durant L’ÂGE DES MONSTRES constitue la première application historique actuellement verrouillée de cette règle.
 ## Céleste + Infernal
@@ -135,3 +146,7 @@ Modifier d'abord la règle supérieure, puis toutes les fiches dépendantes. Ne 
 La reproduction hybride est réservée aux monstres humanoïdes conscients et biologiquement compatibles. Une apparence humanoïde sans conscience humaine ne suffit pas.
 
 La capacité Kitsune à accueillir un esprit-renard est héréditaire ; l'esprit lui-même ne l'est pas automatiquement.
+
+<!-- MAJ-COMPOSITES-2026-10-21:START -->
+Voir [[CANON — Marques divines et filiations composites]] et [[Marques divines — loi générale]]. Les unions Néphilim/Cambion avec monstre humanoïde intelligent restent exceptionnellement rares, biologiquement compatibles dans les cas établis, et un clan stable correspondant doit être unique ; première génération à héritage complet, suivantes filtrées selon l’espèce.
+<!-- MAJ-COMPOSITES-2026-10-21:END -->

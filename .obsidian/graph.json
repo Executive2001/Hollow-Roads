@@ -1,14 +1,97 @@
 {
-  "collapse-filter": true,
-  "search": "",
+  "collapse-filter": false,
+  "search": "-path:\"10 — PROJETS\" -path:\"12 — MISE AU PROPRE\" -path:\"13 — IMAGES\" -path:\"14 — WORLD ANVIL\" -path:\"90 — TEMPLATES\" -path:\"99 — ARCHIVES\" -path:\"HOLLOW_ROADS_CONTEXT_FOR_CODEX.md\"",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": false,
-  "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
-  "collapse-display": true,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"00 — HUB\"",
+      "color": {
+        "a": 1,
+        "rgb": 10920096
+      }
+    },
+    {
+      "query": "path:\"01 — BESTIAIRE\"",
+      "color": {
+        "a": 1,
+        "rgb": 14354954
+      }
+    },
+    {
+      "query": "path:\"02 — MONDE\"",
+      "color": {
+        "a": 1,
+        "rgb": 365602
+      }
+    },
+    {
+      "query": "path:\"03 — FACTIONS\"",
+      "color": {
+        "a": 1,
+        "rgb": 15429888
+      }
+    },
+    {
+      "query": "(path:\"04 — LORE\" OR path:\"11 — BIBLE DU CANON\")",
+      "color": {
+        "a": 1,
+        "rgb": 10028716
+      }
+    },
+    {
+      "query": "path:\"05 — HISTOIRE DU MONDE\"",
+      "color": {
+        "a": 1,
+        "rgb": 14861315
+      }
+    },
+    {
+      "query": "path:\"06 — CHRONIQUES DES CHASSEURS\"",
+      "color": {
+        "a": 1,
+        "rgb": 1645040
+      }
+    },
+    {
+      "query": "path:\"08 — PERSONNAGES\"",
+      "color": {
+        "a": 1,
+        "rgb": 16334516
+      }
+    },
+    {
+      "query": "path:\"07 — HOLLOW ROADS\"",
+      "color": {
+        "a": 1,
+        "rgb": 439520
+      }
+    },
+    {
+      "query": "path:\"09 — OBJETS ET ÉQUIPEMENTS\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 5977345
+      }
+    }
+  ],
+  "collapse-display": false,
   "showArrow": false,
+<<<<<<< HEAD
+  "textFadeMultiplier": 0.2,
+  "nodeSizeMultiplier": 1.00446829268293,
+  "lineSizeMultiplier": 0.514468292682927,
+  "collapse-forces": false,
+  "centerStrength": 0.28,
+  "repelStrength": 18.0208346087134,
+  "linkStrength": 0.62,
+  "linkDistance": 185,
+  "scale": 0.021528718442430258,
+  "close": false
+=======
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
@@ -19,4 +102,5 @@
   "linkDistance": 250,
   "scale": 0.11168841315223887,
   "close": true
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 }

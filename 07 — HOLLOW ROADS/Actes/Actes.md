@@ -18,3 +18,7 @@ section: HOLLOW ROADS
 5. Les Cavaliers
 6. Le plan de Theon
 7. Confrontation
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

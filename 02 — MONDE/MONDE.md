@@ -45,6 +45,7 @@ Les humains constituent l’immense majorité de la population. Les populations 
 
 - [[Le Monde|Le Monde — vue d’ensemble]]
 - [[Continents]]
+- [[02 — MONDE/Régions/Régions|Régions]]
 - [[Nations]]
 - [[Villes]]
 - [[Villages]]

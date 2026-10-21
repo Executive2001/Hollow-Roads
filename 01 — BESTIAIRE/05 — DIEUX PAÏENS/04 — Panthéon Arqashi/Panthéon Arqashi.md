@@ -56,9 +56,9 @@ Le panthéon ne fonctionne pas comme une administration parfaitement unifiée. L
 - [[Shira]] — prêtresse-guerrière de Belara.
 - [[Belrek]] — bâtisseur surhumain de la lignée de Mardekh.
 
-## Rapport à Theon et aux Célestes
+## Rapport au Créateur et aux Célestes
 
-Les prêtres arqashites n'interprètent pas nécessairement Theon et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
+Les prêtres arqashites n'interprètent pas nécessairement le Créateur et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
 
 ## Statut moderne
 
@@ -174,3 +174,11 @@ Ashkarim devient le précédent à partir duquel d’autres cités associées au
 
 Le Panthéon ne crée pas seul la civilisation : il accélère, encadre et influence des institutions construites par les populations humaines elles-mêmes.
 <!-- ACTE-V-2026-09-26:END -->
+<<<<<<< HEAD
+
+## Navigation interne
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Dieux|Dieux]]
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Demi-dieux/Demi-dieux|Demi-dieux]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

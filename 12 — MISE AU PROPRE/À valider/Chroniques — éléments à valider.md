@@ -31,7 +31,7 @@ Les règles structurantes validées sont :
 - dates exactes des deux Chroniques de Kaelor ;
 - parent mortel et descendance précise de Kaelor ;
 - arbre généalogique complet entre les protagonistes ;
-- destin final de Kaelor ;
+- destin ultime de Kaelor au-delà de Hollow Roads ;
 - survie de Runa Varel jusqu'à Hollow Roads ;
 - noms définitifs des compagnons et antagonistes secondaires ;
 - chroniques qui deviendront réellement des jeux ;

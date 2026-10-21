@@ -47,3 +47,7 @@ Archive infernale rédigée après les événements.
 - Sceau d'Aurelian ;
 - lignées monstrueuses issues d'Eshmara ;
 - première branche non humanoïde issue d'Urveth.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

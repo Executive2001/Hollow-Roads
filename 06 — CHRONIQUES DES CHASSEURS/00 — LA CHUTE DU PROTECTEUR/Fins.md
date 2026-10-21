@@ -60,3 +60,7 @@ Il veut provoquer la rupture des sceaux qui :
 - rendent possible le plan final du Créateur.
 
 Cette intention peut produire des conséquences catastrophiques même si sa motivation n'est pas l'anéantissement.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

@@ -39,3 +39,8 @@ Ils se retrouvent :
 - des marchés noirs.
 
 Plusieurs crises ultérieures commencent par la redécouverte d'une relique déplacée à cette époque.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/05 — ÂGE DES ORDRES/ÂGE DES ORDRES|ÂGE DES ORDRES]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/05 — ÂGE DES ORDRES/Événements majeurs — ÂGE DES ORDRES|Événements majeurs]]

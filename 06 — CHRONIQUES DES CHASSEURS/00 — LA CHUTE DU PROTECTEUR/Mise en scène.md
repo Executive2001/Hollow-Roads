@@ -76,3 +76,7 @@ Aurelian se reconstruit pendant que Sairn se désagrège puis se recompose.
 Aurelian, enfin lucide, regarde ses mains redevenues célestes.
 
 La lumière rouge ne disparaît pas.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

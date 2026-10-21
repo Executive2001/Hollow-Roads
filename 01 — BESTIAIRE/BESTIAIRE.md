@@ -77,3 +77,7 @@ Cette page sert de **navigation et de contrôle de cohérence**. Elle ne doit pa
 ### Priorité des sources
 
 En cas de contradiction : **Bible du canon → règles verrouillées du bestiaire → fiche d'espèce → fiche de sous-type → exemple de rencontre**. Une scène proposée n'annule jamais une règle supérieure.
+
+<!-- MAJ-HYBRIDES-2026-10-21:START -->
+La conception via deux humains et un hôte céleste/infernal est une **voie non exclusive** : un Néphilim ou Cambion peut exceptionnellement posséder une ascendance monstrueuse humanoïde intelligente compatible. Voir [[CANON — Marques divines et filiations composites]].
+<!-- MAJ-HYBRIDES-2026-10-21:END -->

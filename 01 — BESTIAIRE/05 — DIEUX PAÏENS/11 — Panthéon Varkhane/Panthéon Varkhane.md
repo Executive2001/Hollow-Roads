@@ -102,3 +102,11 @@ Aelyriens et Varkhanes se jugent souvent mutuellement :
 - les Varkhanes voient les Aelyriens comme trop attachés à l'apparence et aux conventions.
 
 Eshmara et sa descendance créent pourtant un lien familial réel entre les deux panthéons.
+<<<<<<< HEAD
+
+## Navigation interne
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/11 — Panthéon Varkhane/Dieux/Dieux|Dieux]]
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/11 — Panthéon Varkhane/Demi-dieux/Demi-dieux|Demi-dieux]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

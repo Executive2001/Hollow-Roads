@@ -59,3 +59,10 @@ L'entité est expulsée et doit rejoindre un autre ancrage préparé ou retourne
 - autres êtres nés matériellement ;
 - Primordiaux selon leur propre nature ;
 - Cavaliers disposant d'ancrages intrinsèques.
+<<<<<<< HEAD
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

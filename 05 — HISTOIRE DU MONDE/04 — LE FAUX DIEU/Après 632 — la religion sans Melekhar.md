@@ -57,3 +57,8 @@ Révéler la vérité exige de distinguer :
 - l'imposture de Melekhar ;
 - les deux millénaires de culture humaine ;
 - le mécanisme infernal qui doit être brisé.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]

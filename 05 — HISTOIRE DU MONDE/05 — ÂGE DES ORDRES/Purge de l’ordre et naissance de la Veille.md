@@ -56,3 +56,7 @@ C'est le premier vrai ordre indépendant de Chasseurs.
 ## Chronique
 
 [[06 — CHRONIQUES DES CHASSEURS/11 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]]
+
+## Préhistoire de l'ordre médiéval
+
+Les institutions chevaleresques visées par la purge s'inscrivent dans une lignée protectrice plus ancienne : **premier ordre humain de Cassian (34 EC)**, expansion et maturation religieuse, puis transformation en ordre saint de chevaliers au cours des siècles. La purge **1307–1315** et [[La Veille]] n'appartiennent **pas** au Ier siècle. Voir [[Mandat de Cassian — premier ordre protecteur]].

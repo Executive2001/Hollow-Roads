@@ -34,3 +34,8 @@ Une région n’est pas une simple « biome de monstre ». Chaque zone doit poss
 ## Échelle
 
 Les régions correspondent à de grands ensembles géographiques et peuvent contenir plusieurs nations, provinces ou cultures.
+
+## Navigation
+
+- Continent : [[02 — MONDE/Continents/Taluk/Taluk|Taluk]]
+- Géographie : [[02 — MONDE/Continents/Taluk/Géographie|Géographie de Taluk]]

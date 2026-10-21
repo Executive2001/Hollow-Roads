@@ -17,11 +17,11 @@ section: BESTIAIRE
 
 ## Nature
 
-La magie mortuaire travaille sur la transition entre vie et mort, les cadavres, l'énergie résiduelle d'un décès et les mécanismes qui permettent ou empêchent une revenance.
+La magie mortuaire travaille sur la transition entre vie et mort, les âmes désancrées, les cadavres, l'énergie résiduelle d'un décès et les mécanismes qui permettent, empêchent ou déforment un retour.
 
 ## Applications courantes
 
-conservation de corps, nécromancie, interruption d'une revenance, animation limitée, rites funéraires, détection d'un décès et stabilisation de certains passages.
+conservation de corps, nécromancie, interruption d'une revenance, animation limitée, rites funéraires, détection d'un décès, stabilisation de passages et, pour des pratiques exceptionnellement avancées, tentative de résurrection véritable.
 
 ## Accessibilité
 
@@ -37,7 +37,7 @@ La source peut être combinée avec plusieurs disciplines. Un même effet peut �
 
 ## Limites
 
-Cette source ne donne aucun contrôle sur la Primordiale [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]]. Ramener une personne complète, avec son âme, sa mémoire et son identité intactes, reste une opération exceptionnelle et ne doit jamais devenir l'usage ordinaire de la nécromancie.
+Cette source ne donne aucun contrôle sur la Primordiale [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]]. Ramener une personne complète, avec son âme, sa mémoire, son identité et un corps viable, reste une opération exceptionnelle. Une tentative mal exécutée peut produire un Revenant ; une nécromancie volontairement coercitive peut créer un Revenant soumis. La magie mortuaire ne donne aucun droit de contrôle sur La Mort ou les Faucheuses.
 
 <!-- REVISION-HORREUR-REALISME-V2 -->
 ## Dossier pratique de la source

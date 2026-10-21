@@ -32,9 +32,10 @@ Cette rubrique rassemble les êtres dont la nature dépasse la biologie surnatur
 - [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] — Fin
 - [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]] — Absence
 
-## Entité cosmique majeure
+## Entités cosmiques majeures
 
 - [[Eliam — Théandrin]] — fils de Theon et d'une humaine.
+- [[Faucheuses]] — psychopompes individualisées au service de La Mort.
 
 ## Unions exceptionnelles
 
@@ -89,3 +90,9 @@ Cette fiche est volontairement conservée comme base de travail lorsqu'un détai
 
 > [!important]
 > Ne pas combler une inconnue par une précision chiffrée ou un événement historique inventé. Une inconnue clairement indiquée vaut mieux qu'un faux canon.
+
+## Navigation détaillée
+
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Primordiaux|Primordiaux]]
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Entités cosmiques/Entités cosmiques|Entités cosmiques]]
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Unions exceptionnelles|Unions exceptionnelles]]

@@ -52,7 +52,11 @@ Les quatre deviennent des dirigeants majeurs des Célestes infernaux. Leurs cit�
 - [[Aren — Premier Éveillé|Aren]] et [[Naëra — Première Éveillée|Naëra]] sont les premiers humains chez lesquels Theon stabilise une **âme persistante**.
 - Le phénomène se diffuse ensuite progressivement à l'humanité.
 - La [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] est créée pour orienter ces âmes persistantes.
+<<<<<<< HEAD
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|La Mort]] ne juge pas moralement. Elle et ses Faucheuses assurent le passage des âmes ; certaines puissances peuvent néanmoins accomplir de véritables résurrections, y compris La Mort elle-même.
+=======
 - [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] ne juge pas moralement : elle rend la séparation entre corps et âme irréversible.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Sanctuaire d’Ilmar
 

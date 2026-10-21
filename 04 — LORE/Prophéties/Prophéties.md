@@ -26,7 +26,7 @@ Dans Hollow Roads, ce terme couvre plusieurs phénomènes très différents :
 
 ## Règle fondamentale
 
-Une prophétie n'est pas automatiquement un destin immuable.
+Une prophétie n'est jamais la preuve d'un destin immuable.
 
 Elle peut décrire :
 - une possibilité ;
@@ -56,3 +56,7 @@ Une faction qui croit connaître le futur peut devenir plus dangereuse que le ph
 ## Usage narratif
 
 La prophétie doit ouvrir plusieurs décisions plausibles plutôt que dicter une unique solution.
+
+## Limite absolue
+
+Le futur reste ouvert. La « manipulation du destin » désigne une action sur les probabilités et les causes, pas la modification d'un avenir déjà écrit. Voir [[CANON — Avenir, prédiction et causalité]].

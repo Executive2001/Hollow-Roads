@@ -14,18 +14,16 @@ chronicle: APRÈS LE TOMBEAU
 
 ## Précédent
 
-[[06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR|LE MARCHEUR]]
+[[LE MARCHEUR]] se ferme au troisième matin de **33 EC**, à la reconnaissance par Cassian du même Eliam ressuscité.
+
+## Présent
+
+[[Chronologie 33–41 EC — APRÈS LE TOMBEAU]] détaille le double mandat éliamite, les premières communautés, l'ordre de Cassian et son indépendance institutionnelle. Eliam est au Paradis dès 34 EC mais reste en communication avec Cassian jusqu'à la fin de la mission **vers 41 EC**.
 
 ## Suivant
 
-[[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/LES ROIS SANS CIEL|LES ROIS SANS CIEL]]
+[[LES ROIS SANS CIEL]] et les histoires suivantes héritent du **Paradis gouverné par sept Princes Archontes sans réponse directe de Theon**, état qui commence vers 41 EC. L'ordre protecteur de Cassian devient ultérieurement une institution chevaleresque religieuse ; après sa purge de **1307–1315 EC**, des survivants fondent [[La Veille]], le premier ordre indépendant de Chasseurs.
 
-## Transmission
+## Secret
 
-Fournit une partie de la preuve que l’absence de Theon n’est pas récente.
-
-## Élément infernal récurrent
-
-Un démon de Malrhen fabrique de faux témoignages et tente de transformer l’absence de Theon en preuve qu’il parle désormais directement au nom du Créateur.
-
-L'objectif n'est pas que le même démon soit responsable de toute l'histoire, mais que la présence infernale forme un fil rouge reconnaissable.
+Theon et Eliam vivent anonymement parmi les humains jusqu'aux événements de Hollow Roads ; Eliam ne perçoit pas les vrais motifs narratifs de Theon, réservés à la découverte Vesper.

@@ -68,3 +68,8 @@ Les anciennes incohérences deviennent donc des **indices** plutôt que des prot
 ## Héritage
 
 Certaines zones de Hollow Roads peuvent être retrouvées précisément parce que les cartes modernes montrent une absence étrange dans une région autrement documentée.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/09 — FRONTIÈRE D’AVARRA/FRONTIÈRE D’AVARRA|FRONTIÈRE D’AVARRA]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/09 — FRONTIÈRE D’AVARRA/Événements majeurs — FRONTIÈRE D’AVARRA|Événements majeurs]]

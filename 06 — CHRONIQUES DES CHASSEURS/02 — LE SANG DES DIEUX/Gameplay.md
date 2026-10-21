@@ -175,7 +175,11 @@ Le résultat optimal n’est pas toujours l’élimination de la créature.
 
 Pendant LE SANG DES DIEUX, le joueur combat dans la même sphère civique aelyrienne. Les soldats alliés réguliers sont donc ceux de l’[[Armée d’Oryssia]] et portent les couleurs d’[[Oryon]].
 
+<<<<<<< HEAD
+Les armées et palettes des autres cités aelyriennes seront utilisées surtout dans L’ODYSSÉE DU TONNERRE.
+=======
 Les armées et palettes des autres cités aelyriennes seront utilisées surtout dans LE DERNIER HÉROS.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 <!-- GAMEPLAY-15-18-2026-09-26:END -->
 
 <!-- GAMEPLAY-18-22-2026-09-26:START -->
@@ -262,5 +266,9 @@ Le joueur associe progressivement le territoire d’Oryssia au :
 - or foudre ;
 - symbole de l’éclair brisé.
 
+<<<<<<< HEAD
+Cette familiarité doit rendre le changement visuel de territoire immédiatement perceptible dans L’ODYSSÉE DU TONNERRE.
+=======
 Cette familiarité doit rendre le changement visuel de territoire immédiatement perceptible dans LE DERNIER HÉROS.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 <!-- SANG-DES-DIEUX-GRADES-TOPO-2026-09-26:END -->

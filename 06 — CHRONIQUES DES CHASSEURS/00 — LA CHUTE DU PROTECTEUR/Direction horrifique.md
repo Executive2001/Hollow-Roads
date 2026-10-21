@@ -83,3 +83,7 @@ C'est l'origine visuelle de :
 - articulations impossibles ;
 - lumières sous la peau ;
 - hôtes dont l'anatomie se déforme lorsque la vraie forme tente de passer.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

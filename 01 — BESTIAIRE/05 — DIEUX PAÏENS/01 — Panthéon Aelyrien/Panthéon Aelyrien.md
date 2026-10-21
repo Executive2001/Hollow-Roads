@@ -155,3 +155,23 @@ Les Valkaes du Panthéon servent directement les dieux et ne font pas partie de 
 
 Pendant la guerre contre les Khemaris, l'implication divine augmente progressivement à partir d'un conflit initialement humain. [[Oryon]] et [[Akar-Re]] ne commencent pas comme ennemis personnels.
 <!-- SANG-DES-DIEUX-MILITAIRE-2026-09-26:END -->
+<<<<<<< HEAD
+
+## Navigation interne
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Dieux|Dieux]]
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Demi-dieux|Demi-dieux]]
+
+## Héritage dans l’Empire aurélien
+
+Après l'expansion politique aurélienne, le Panthéon Aelyrien devient le principal panthéon de référence de l'[[Auréliens impériaux|Empire aurélien]]. Cette adoption ne transforme pas les dieux en créations de l'État : les Auréliens héritent de puissances réelles dont les limites et personnalités existaient avant l'Empire.
+
+L'intégration est réciproque : l'Empire adopte profondément la culture aelyrienne tandis que les cultes aelyriens acquièrent des titres, sanctuaires et fonctions impériales.
+
+### Limite d'échelle
+
+L'Empire finit par couvrir un espace trop vaste pour que les dieux aelyriens puissent le protéger partout de manière directe. Ils ne sont ni omniprésents ni omniscients. Des sanctuaires provinciaux et des cultes locaux servent de relais religieux et politiques, sans abolir les limites propres à chaque dieu.
+
+Le résultat est un empire politiquement plus unifié que son paysage surnaturel : son administration peut être centrale alors que sa protection divine reste distribuée.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

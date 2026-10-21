@@ -32,3 +32,10 @@ section: BESTIAIRE
 - [[Mavrena]]
 
 Voir [[Panthéon Varkhane]] et [[Alpha — Varkhûn]].
+<<<<<<< HEAD
+
+## Panthéon parent
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/11 — Panthéon Varkhane/Panthéon Varkhane|Panthéon Varkhane]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

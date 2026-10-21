@@ -40,3 +40,8 @@ Une minorité découvre des incohérences dans la cosmologie officielle, mais au
 ## Tragédie
 
 La richesse intellectuelle de la civilisation renforce l'importance de distinguer la fraude fondatrice de la valeur humaine de ce qui a été construit ensuite.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]

@@ -38,3 +38,7 @@ Un objet surnaturel important doit préciser :
 - propriétaires connus ;
 - état actuel ;
 - moyens de destruction ou neutralisation.
+
+## Navigation
+
+- [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]

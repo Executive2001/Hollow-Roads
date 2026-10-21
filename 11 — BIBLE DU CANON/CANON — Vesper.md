@@ -86,3 +86,13 @@ Règles verrouillées :
 ## Limite des Chroniques
 
 La génération actuelle de `06 — CHRONIQUES DES CHASSEURS` s'arrête en 1979, avant la naissance du premier enfant de la fratrie.
+
+## Compatibilité de la fratrie contemporaine
+
+La branche issue de [[Narel Avesh]] conserve sur des millénaires une compatibilité latente liée à l’ancienne trace divine de [[Kaelor]].
+
+Les deux Vesper jouables contemporains sont les **premiers humains connus capables de canaliser directement, par eux-mêmes, une puissance céleste ou infernale** selon des conditions qui restent à définir précisément dans Hollow Roads. Cette canalisation n’est pas une simple possession par un Céleste ou un Infernal.
+
+Ils ne deviennent pas pour autant des Célestes, Infernaux ou demi-dieux.
+
+Theon a identifié très tôt l’importance potentielle de la lignée et fait préserver Narel pendant LA PREMIÈRE ALLIANCE. Cette préservation participe aux préparatifs lointains de l’Apocalypse.

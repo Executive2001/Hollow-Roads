@@ -49,3 +49,8 @@ Voir [[02 — MONDE/Continents/Taluk/Surnaturel|Surnaturel en Taluk]]. Le contin
 ## Géographie
 
 Voir [[02 — MONDE/Continents/Taluk/Géographie|Géographie de Taluk]].
+
+## Navigation géographique
+
+- [[02 — MONDE/Continents/Taluk/Régions|Régions]]
+- [[02 — MONDE/Continents/Taluk/Géographie|Géographie]]

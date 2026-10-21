@@ -17,3 +17,10 @@ Régions géographiques ou culturelles qui ne constituent pas des continents aut
 - [[Bassin de Namar]] — région ancienne de vallées fluviales, plaines et plateaux arides ; équivalent de conception approximatif d'une partie du Proche-Orient ancien terrestre.
 
 Ces correspondances terrestres sont des **repères d'auteur** et ne sont jamais des noms diégétiques.
+<<<<<<< HEAD
+
+## Navigation
+
+- Monde : [[02 — MONDE/MONDE|MONDE]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

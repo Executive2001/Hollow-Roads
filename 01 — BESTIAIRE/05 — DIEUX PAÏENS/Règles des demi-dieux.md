@@ -94,3 +94,46 @@ Une véritable ascendance divine maintient cependant un lien naturel avec la mag
 ## Lignée Vesper
 
 [[Kaelor]] est le demi-dieu à l'origine de la trace divine présente dans la branche qui mènera aux Vesper.
+<<<<<<< HEAD
+
+
+## Apothéose possible
+
+Un demi-dieu peut **techniquement devenir un dieu**, mais ce n'est ni une évolution automatique ni une simple montée en puissance.
+
+La voie actuellement établie exige au minimum la **mort véritable d'une divinité** et la possibilité de revendiquer une puissance, autorité ou position divine devenue vacante.
+
+Détruire un avatar ou une manifestation ne suffit pas à tuer un dieu. La mort divine demande de rendre vulnérables les structures métaphysiques qui maintiennent son existence ; les mécanismes précis peuvent varier selon la divinité et doivent être établis par le récit concerné.
+
+Même lorsque la puissance devient disponible :
+- la compatibilité n'est pas garantie ;
+- l'appropriation n'est pas automatique ;
+- l'échec peut être fatal ;
+- devenir dieu modifie profondément le statut métaphysique de l'individu.
+
+[[Kaelor]] apprend cette possibilité mais refuse l'apothéose et demeure demi-dieu.
+
+## Vieillissement des demi-dieux
+
+La longévité n'est pas identique chez tous les demi-dieux et dépend notamment de leur parent divin et de leur puissance.
+
+Cas canonique : Kaelor vieillit normalement jusqu’à environ vingt-cinq ans, puis sa sénescence ralentit brutalement et continue elle-même à ralentir avec le temps. Cette règle ne doit pas être appliquée automatiquement à tous les demi-dieux sans fiche spécifique.
+
+## Déicide — modèle canonique documenté par Rhaevor
+
+L’ODYSSÉE DU TONNERRE documente chez [[Rhaevor]] la mécanique suivante :
+
+1. détruire ou neutraliser la manifestation capable de se défendre ;
+2. rompre suffisamment d'ancrages maintenant l'existence divine ;
+3. exposer le noyau divin ;
+4. porter un coup capable d'atteindre réellement ce noyau.
+
+Une manifestation détruite n'est donc pas une mort divine.
+
+Après une mort véritable, l'autorité divine connaît une **vacance**. Un demi-dieu suffisamment compatible peut tenter de l'accepter et de l'ancrer en lui. La volonté consciente compte ; l'appropriation n'est pas automatique et peut tuer l'aspirant.
+
+Le cas canonique de [[Rhaevor]] montre un ancien demi-dieu ayant répété ce processus jusqu’à éliminer son propre Panthéon. Ce modèle n’est **pas** une recette universelle : d’autres divinités peuvent posséder des structures, protections ou conditions de mort différentes.
+
+[[Kaelor]] aura lui-même une possibilité réelle d'apothéose après ce conflit mais la refusera canoniquement.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

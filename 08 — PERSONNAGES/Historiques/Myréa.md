@@ -94,3 +94,20 @@ Elle lui demande simplement de revenir.
 Myréa garantit que la formation morale et affective de Kaelor reste **humaine** avant sa découverte du monde divin.
 
 Son statut modeste devient également politiquement important lorsque l'identité du père de Kaelor est révélée : le fils direct du roi du Panthéon est né d'une tisserande rurale sans prestige institutionnel.
+<<<<<<< HEAD
+
+## L’ODYSSÉE DU TONNERRE
+
+Myréa reste pleinement humaine et vieillit normalement. Aucune bénédiction cachée ne ralentit son âge parce qu'elle a donné naissance à Kaelor.
+
+Les retours de son fils deviennent progressivement plus étranges : maisons, voisins et habitudes changent davantage que son visage. Elle lui apprend qu'il ne peut pas revenir après plusieurs années en se comportant comme s'il était parti la veille.
+
+Lorsque la célébrité de Kaelor transforme Myréa en cible potentielle, il peut chercher à multiplier gardes, restrictions et déplacements protégés. Elle refuse que sa peur devienne une prison : protéger quelqu'un ne donne pas le droit de posséder son emploi du temps ou ses choix.
+
+Après l'incident du Cœur de Basalte, elle demande à Kaelor si les habitants savaient qu'il pouvait leur imposer cela et s'il savait lui-même jusqu'où allait son pouvoir. Elle l'oblige à penser au jour où il pourrait être tenté d'utiliser la même capacité sur quelqu'un qu'il aime.
+
+Pendant l'attaque d'Oryssia, Myréa n'est pas une otage narrative. Elle participe à l'organisation des civils, familles et blessés et dit simplement à Kaelor d'aller là où il est nécessaire.
+
+Elle survit à la Chronique.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

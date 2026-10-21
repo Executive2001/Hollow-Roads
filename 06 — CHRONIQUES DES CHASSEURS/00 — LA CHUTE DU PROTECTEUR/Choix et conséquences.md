@@ -127,3 +127,7 @@ Les variantes peuvent modifier :
 - section du Livre de la Chute ;
 - état d'une relique ;
 - opinion contemporaine d'Aurelian sur son propre passé.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

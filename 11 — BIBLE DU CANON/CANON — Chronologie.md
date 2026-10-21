@@ -113,3 +113,24 @@ Pendant **L’ÂGE DES MONSTRES**, l’humanité ne redécouvre pas encore l’e
 
 Cette redécouverte est réservée à une Chronique ultérieure fondée sur les événements correspondant à l’**Ancien Testament**. Les scènes antérieures doivent donc éviter toute exposition prématurée permettant aux humains d’identifier clairement les Célestes comme catégorie cosmologique.
 <!-- REDECOUVERTE-CELESTES-2026-09-25:END -->
+<<<<<<< HEAD
+
+## Après la résurrection : la fondation humaine et le départ différé
+
+- **33 EC** : fin de [[LE MARCHEUR]] au troisième matin ; début d'[[APRÈS LE TOMBEAU]] ; Éliamisme, Faucheuse, Mirea et mandats **séparés** aux Apôtres et à Cassian.
+- **34–41 EC** : premier ordre protecteur de Cassian, à partir d'une maison en 34 ; opérations collectives en 35, autonomie en 36, relais en 37, crise avec l'Empire en 38, contrôle interne en 39, succession en 40.
+- **Vers 34 EC** : Eliam rejoint Theon au Paradis **sans rompre** son contact privé volontaire avec Cassian.
+- **Vers 41 EC** : mission fondatrice de Cassian accomplie ; Eliam lui fait ses adieux et coupe le lien. **Theon et Eliam quittent alors ensemble le Paradis et vivent incognito parmi les humains jusqu'à Hollow Roads**. Le gouvernement céleste passe aux **sept Princes Archontes actifs**, coordonnés par Solvaris.
+- **1307–1315 EC** : purge de l'ordre chevaleresque dérivé de cette tradition et naissance de [[La Veille]], premier ordre indépendant de Chasseurs.
+
+> Ce repère **supplante** toute ancienne ligne qui situerait le départ de Theon aussitôt en 33 EC. Voir [[Chronologie 33–41 EC — APRÈS LE TOMBEAU]].
+
+<!-- CANON-412-2026-10-21:START -->
+## 412 EC — crise aelyrienne (complément historiquement fixé)
+
+En **412 EC**, dans un intervalle de **quelques semaines**, la fille Valkae de [[Kaelor]] naît, sa mère est **assassinée par des extrémistes humains** qui veulent voler ses pouvoirs, le [[Panthéon Aelyrien]] ferme ses propres portails vers la Terre en laissant aux demi-dieux le choix de rentrer ou de rester, puis le centre terrestre du pouvoir aelyrien à [[Oryssia]] est dévasté par les révoltes et l'effondrement impérial. Kaelor **reste sur Terre pour sa fille**. Père et fille partent en exil pendant des années vers la façade varennienne d'[[Edria]], future [[Varennie]], où ils se présentent comme **des réfugiés humains de l'Empire**. Kaelor **22 ans d'apparence**, fille **18 ans d'apparence** ; lien de filiation authentique. Voir [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]] et [[Intégration en Edria occidentale — identité de réfugiés]].
+
+L'effondrement plus large se poursuit dans [[LES ROIS SANS CIEL]] de **412 à 439 EC**. La chronologie des affrontements Varnek/Maeron (418–419), le prénom « Thaelys », « Ilysera » et le foyer proposé vers 420 restent en `draft`.
+<!-- CANON-412-2026-10-21:END -->
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

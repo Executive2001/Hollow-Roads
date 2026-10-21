@@ -28,7 +28,11 @@ Passe finale de canonisation de **LE SANG DES DIEUX**.
 - géographie : Voie d’Aster, Fort Kéryon, Eranthis, Baie de Sélarys, Passe de Thyréon, Marais de Lyréon, Thérakos, Plaine d’Argéon ;
 - historiographie de la guerre et événements nommés ;
 - datation verrouillée à environ 1750–1743 AEC ;
+<<<<<<< HEAD
+- transition finale vers L’ODYSSÉE DU TONNERRE.
+=======
 - transition finale vers LE DERNIER HÉROS.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Canonisation
 

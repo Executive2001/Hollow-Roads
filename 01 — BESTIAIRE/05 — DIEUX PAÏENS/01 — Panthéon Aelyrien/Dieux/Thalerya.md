@@ -108,3 +108,11 @@ Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et r
 ### Rencontre
 
 Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+
+## L’ODYSSÉE DU TONNERRE
+
+[[Néréthia]] est la grande cité tutélaire associée à Thalerya.
+
+Palette canonique dans la Chronique : vert marin et argent nacré.
+
+Après la crise du [[Kraken]], Thalerya accorde à [[L’Écume d’Aster]] une bénédiction limitée sans en faire un navire magique autonome ni indestructible.

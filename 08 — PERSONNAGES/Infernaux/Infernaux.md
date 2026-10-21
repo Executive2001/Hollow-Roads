@@ -15,3 +15,15 @@ section: PERSONNAGES
 Index des personnages classés dans la catégorie **Infernaux**.
 
 Les doublons de classement sont acceptés via liens et tags : une même personne peut être Vesper, Chasseur, historique et décédée. Sa fiche principale ne doit cependant exister qu’une fois.
+
+## Fiches du dossier
+
+- [[08 — PERSONNAGES/Infernaux/Draevor|Draevor]]
+- [[08 — PERSONNAGES/Infernaux/Korvath|Korvath]]
+- [[08 — PERSONNAGES/Infernaux/Malrhen|Malrhen]]
+- [[08 — PERSONNAGES/Infernaux/Melekhar|Melekhar]]
+- [[08 — PERSONNAGES/Infernaux/Nerezha|Nerezha]]
+- [[08 — PERSONNAGES/Infernaux/Othmara|Othmara]]
+- [[08 — PERSONNAGES/Infernaux/Selythra|Selythra]]
+- [[08 — PERSONNAGES/Infernaux/Varkhaz|Varkhaz]]
+- [[08 — PERSONNAGES/Infernaux/Vezrakh — Le Brûlé-des-Foyers|Vezrakh — Le Brûlé-des-Foyers]]

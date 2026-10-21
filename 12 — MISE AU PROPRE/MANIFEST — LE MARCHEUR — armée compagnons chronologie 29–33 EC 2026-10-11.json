@@ -1,0 +1,60 @@
+{
+  "name": "LE MARCHEUR — armée, compagnons et chronologie 29–33 EC",
+  "date": "2026-10-11",
+  "source_archive": "Hollow Roads.zip",
+  "counts": {
+    "files": 8459,
+    "markdown": 2689,
+    "wikilinks": 10299
+  },
+  "validation": {
+    "unresolved_wikilinks": 0,
+    "ambiguous_wikilinks": 0,
+    "invalid_markdown_yaml": 0,
+    "invalid_base": 0,
+    "invalid_json_canvas": 0,
+    "encoded_path_names": 0
+  },
+  "updated_or_created_files": [
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Armée aurélienne et préfecture d’Avesh.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Chronologie 29–33 EC.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Protagoniste.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Époque.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Histoire principale.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Compagnons et relations.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Personnages.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Factions.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Lieux principaux.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Objets et héritages.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Documents et collectables.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Conséquences canoniques.md",
+    "08 — PERSONNAGES/Historiques/Cassian Varel.md",
+    "02 — MONDE/Cultures/Auréliens impériaux.md",
+    "02 — MONDE/Nations/Avesh.md",
+    "02 — MONDE/Villes/Avarin.md",
+    "02 — MONDE/Villes/Orath.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Cassian et Eliam.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Miracles et enquêtes d’Eliam.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Arrestation et exécution d’Eliam.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Résurrection d’Eliam.md",
+    "04 — LORE/Textes anciens/Journal de Cassian — tradition textuelle.md",
+    "04 — LORE/Artefacts/Journal de Cassian — trajectoire.md",
+    "09 — OBJETS ET ÉQUIPEMENTS/Objets Vesper/Journal de Cassian.md",
+    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md",
+    "Hollow Roads.md",
+    "12 — MISE AU PROPRE/JOURNAL — LE MARCHEUR — armée compagnons chronologie 29–33 EC 2026-10-11.md",
+    "12 — MISE AU PROPRE/AUDIT — LE MARCHEUR — armée compagnons chronologie 29–33 EC 2026-10-11.md",
+    "12 — MISE AU PROPRE/MANIFEST — LE MARCHEUR — armée compagnons chronologie 29–33 EC 2026-10-11.json"
+  ],
+  "open_points": [
+    "espèce de la première créature rencontrée par Cassian et Eliam",
+    "noms définitifs des compagnons principaux",
+    "désignation et commandant de la cohorte de Cassian",
+    "nom administratif de la province aurélienne supérieure à la préfecture d’Avesh",
+    "procédure exacte de libération honorable de Cassian",
+    "nature précise du rappel à la vie de 32 EC",
+    "détails juridiques du procès et de l’exécution",
+    "nom et structure de l’ordre guerrier fondé par Cassian"
+  ]
+}

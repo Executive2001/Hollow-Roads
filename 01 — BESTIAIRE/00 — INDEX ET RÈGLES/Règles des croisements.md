@@ -88,3 +88,7 @@ Un croisement **Monstre + Monstre** n'est possible que si les deux parents sont 
 [[Wendigos]] est explicitement exclu. Une Goule dégénérée ayant perdu toute conscience l'est également.
 
 Voir [[Règles des espèces hybrides de monstres]].
+
+<!-- MAJ-CROISEMENTS-2026-10-21:START -->
+Le tableau récapitule des cas classiques, **sans les rendre exclusifs**. Les Néphilim et Cambions peuvent exceptionnellement intégrer une ascendance de monstre humanoïde intelligent compatible, très rare, avec filtration des pouvoirs composites dès la seconde génération. Voir [[CANON — Marques divines et filiations composites]].
+<!-- MAJ-CROISEMENTS-2026-10-21:END -->

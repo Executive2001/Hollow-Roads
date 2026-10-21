@@ -51,3 +51,8 @@ Voir [[02 — MONDE/Continents/Edria/Surnaturel|Surnaturel en Edria]]. Le contin
 ## Géographie
 
 Voir [[02 — MONDE/Continents/Edria/Géographie|Géographie de Edria]].
+
+## Navigation géographique
+
+- [[02 — MONDE/Continents/Edria/Régions|Régions]]
+- [[02 — MONDE/Continents/Edria/Géographie|Géographie]]

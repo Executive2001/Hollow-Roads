@@ -52,7 +52,8 @@ Ces catégories restent instables pendant des millénaires.
 
 ## Ère commune
 - Eliam révèle une nouvelle catégorie d'être cosmique : le Théandrin ;
-- disparition de Theon ;
+- mandat de Cassian et fondation du premier ordre protecteur (34–41 EC) ;
+- départ volontaire **vers 41 EC**, et non en 33, de Theon et Eliam incognito parmi les humains ; gouvernement céleste exercé par les sept Princes Archontes ;
 - Melekhar fonde une imposture religieuse ;
 - Aurelian exerce ensuite une autorité fonctionnelle croissante sur les Enfers ;
 - les chasseurs se professionnalisent ;

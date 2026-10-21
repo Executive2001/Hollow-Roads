@@ -66,3 +66,8 @@ Les récits de persécution contribuent à :
 ## Horreur
 
 Un martyr protégé par une présence inconnue peut devenir aussi inquiétant pour ses propres compagnons que pour ses bourreaux, surtout si cette présence n'est pas un Céleste.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/ÂGE MESSIANIQUE|ÂGE MESSIANIQUE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Événements majeurs — ÂGE MESSIANIQUE|Événements majeurs]]

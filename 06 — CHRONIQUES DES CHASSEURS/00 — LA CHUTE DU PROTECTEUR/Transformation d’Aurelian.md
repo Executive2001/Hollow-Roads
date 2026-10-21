@@ -64,3 +64,7 @@ La transformation régresse brutalement.
 - capacité à utiliser une partie de l'énergie infernale apprise pendant l'exil.
 
 La lumière rouge reste la cicatrice visuelle de son histoire.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

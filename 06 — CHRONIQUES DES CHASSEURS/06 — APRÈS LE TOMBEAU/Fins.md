@@ -10,30 +10,12 @@ section: CHRONIQUES DES CHASSEURS
 chronicle: APRÈS LE TOMBEAU
 ---
 
-# Fins
+# Fins — conception jouable `draft`
 
-## Éléments fixes
+## Issue historique non négociable
 
-- Theon reste introuvable
-- Eliam n’est plus accessible aux humains ordinaires
-- des missions liées à l’Apocalypse existent
-- les archives de Cassian survivent
+Vers 41 EC, l'ordre fondé par Cassian peut fonctionner sans lui ; Eliam reconnaît sa mission accomplie et coupe ensuite le lien télépathique. **Theon et Eliam quittent ensemble le Paradis pour une vie incognito parmi les humains**. **Les sept Princes Archontes actifs** prennent le gouvernement courant du Paradis. Le départ n'a **pas** lieu immédiatement après la résurrection de 33 EC.
 
-## Éléments variables
+## Variations encore ouvertes
 
-- lieux exacts des caches
-- alliés qui connaissent l’absence de Theon
-- destin personnel final de Cassian
-
-## Structure recommandée
-
-La fin comporte :
-1. résolution de la crise immédiate ;
-2. conséquence personnelle ;
-3. état des alliés ;
-4. objet ou archive transmis ;
-5. scène montrant une conséquence que le protagoniste ne peut pas encore comprendre.
-
-## Canon
-
-Aucune fin ne doit contredire les faits historiques nécessaires à Hollow Roads.
+Lieux précis, témoins des adieux, cas personnels de Cassian, états des relations avec les relais et traitement des archives. Les choix ne peuvent ni supprimer l'ordre fondateur ni faire de Cassian un Primordial ou un Apôtre. Voir [[41 EC — Mission accomplie et adieux]].

@@ -62,3 +62,8 @@ Cette période inaugure une tendance qui culminera avec le numérique :
 ## Héritage
 
 Les premières collections photographiques deviennent des archives précieuses parce qu'elles permettent de comparer une même créature ou un même individu sur plusieurs décennies.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/10 — RÉVOLUTION INDUSTRIELLE/RÉVOLUTION INDUSTRIELLE|RÉVOLUTION INDUSTRIELLE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/10 — RÉVOLUTION INDUSTRIELLE/Événements majeurs — RÉVOLUTION INDUSTRIELLE|Événements majeurs]]

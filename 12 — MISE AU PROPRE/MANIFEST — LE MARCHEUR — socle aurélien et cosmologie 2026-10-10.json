@@ -1,0 +1,59 @@
+{
+  "name": "LE MARCHEUR — socle aurélien et cosmologie",
+  "date": "2026-10-10",
+  "source_archive": "Hollow Roads.zip",
+  "counts": {
+    "files": 8454,
+    "markdown": 2685,
+    "wikilinks": 10241
+  },
+  "validation": {
+    "unresolved_wikilinks": 0,
+    "invalid_markdown_yaml": 0,
+    "invalid_json_canvas": 0,
+    "invalid_utf8_structured": 0
+  },
+  "updated_or_created_files": [
+    "11 — BIBLE DU CANON/CANON — Avenir, prédiction et causalité.md",
+    "11 — BIBLE DU CANON/BIBLE DU CANON.md",
+    "11 — BIBLE DU CANON/CANON — Cosmologie.md",
+    "11 — BIBLE DU CANON/CANON — Règles immuables.md",
+    "11 — BIBLE DU CANON/CANON — Religions.md",
+    "08 — PERSONNAGES/Primordiaux/Theon.md",
+    "08 — PERSONNAGES/Historiques/Cassian Varel.md",
+    "08 — PERSONNAGES/Célestes/Eliam.md",
+    "02 — MONDE/Cultures/Auréliens impériaux.md",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Panthéon Aelyrien.md",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Oryon.md",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Kaelor.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Entités cosmiques/Eliam — Théandrin.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Théandrin — Dieu + Humain.md",
+    "04 — LORE/Prophéties/Mécanique des prophéties.md",
+    "04 — LORE/Prophéties/Prophéties.md",
+    "04 — LORE/Religions/Voie d’Eliam.md",
+    "04 — LORE/Textes anciens/Journal de Cassian — tradition textuelle.md",
+    "09 — OBJETS ET ÉQUIPEMENTS/Objets Vesper/Journal de Cassian.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/ÂGE MESSIANIQUE.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Cassian et Eliam.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Résurrection d’Eliam.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Protagoniste.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Histoire principale.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Époque.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Conséquences canoniques.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Pitch.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Mise en scène.md",
+    "Hollow Roads.md",
+    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md",
+    "12 — MISE AU PROPRE/AUDIT — LE MARCHEUR — socle aurélien et cosmologie 2026-10-10.md",
+    "12 — MISE AU PROPRE/JOURNAL — LE MARCHEUR — socle aurélien et cosmologie 2026-10-10.md"
+  ],
+  "open_points": [
+    "rang militaire aurélien exact de Cassian",
+    "unité et chaîne de commandement",
+    "statut administratif exact du territoire aveshite",
+    "première créature Cassian/Eliam",
+    "nom et structure de l'ordre guerrier",
+    "chronologie détaillée 29–33 EC"
+  ]
+}

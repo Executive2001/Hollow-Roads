@@ -1,117 +1,143 @@
 ---
 type: religion
-status: draft
+status: canon
 tags:
 - hollow-roads
 - lore
 - religion
 - eliam
+<<<<<<< HEAD
+title: Éliamisme
+aliases:
+- Voie d’Eliam
+- La Voie
+- Voie du Vivant
+section: LORE
+---
+
+# Éliamisme
+
+## Nomenclature
+
+- **Nom de la religion :** Éliamisme
+- **Fidèle :** Éliamite
+- **Adjectif :** éliamite
+- **Première auto-désignation :** la Voie
+- **Forme primitive post-résurrection :** la Voie du Vivant
+
+« Voie d’Eliam » demeure un synonyme historiographique et le nom de fichier historique du vault, mais **Éliamisme** est désormais le nom principal de la religion.
+
+Le terme « Éliamite » apparaît vraisemblablement d'abord comme désignation extérieure — administrative, polémique ou descriptive — avant d'être adopté par les communautés elles-mêmes.
+=======
 title: Voie d’Eliam
 section: LORE
 ---
 
 # Voie d’Eliam
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Origine
 
-La Voie d'Eliam naît autour de la prédication, de l'exécution et de la résurrection d'[[Eliam — Théandrin]] entre **29 et 33 EC**.
+L'Éliamisme naît autour de la prédication, de l'exécution et de la résurrection d'[[Eliam — Théandrin|Eliam]] entre 29 et 33 EC, puis devient une religion identifiable dans les premières semaines et années suivant le tombeau.
 
-Elle se développe d'abord dans les provinces orientales de l'ancien monde [[Auréliens impériaux|aurélien]] avant de devenir transcontinentale.
+Les premiers fidèles ne pensent pas nécessairement « fonder une nouvelle religion ». Ils se considèrent comme ceux qui ont reconnu la relation unique entre Eliam et le Créateur.
+
+## Noyau doctrinal primitif
+
+Les premières communautés convergent au minimum sur :
+1. le Créateur est à l'origine fondamentale du monde ;
+2. Eliam possède une filiation unique avec le Créateur ;
+3. Eliam est réellement mort ;
+4. Eliam est réellement revenu à la vie ;
+5. les autres dieux peuvent exister réellement sans être le Créateur ;
+6. puissance surnaturelle et autorité morale ne sont pas équivalentes.
 
 ## Eliam
 
-Pour la majorité des croyants :
-- Eliam est fils du Créateur ;
-- sa vie rapproche le divin de l'expérience humaine ;
-- sa mort représente l'acceptation de la vulnérabilité humaine ;
-- sa résurrection prouve que cette relation ne s'achève pas avec l'exécution.
+Eliam est l'unique [[Théandrin — Dieu + Humain|Théandrin]] connu.
 
-## Vérité cosmologique
+Sa résurrection ne le transforme ni en Céleste, ni en Revenant, ni en Primordial.
 
-Eliam est réellement le fils de [[Theon — Le Créateur]] et d'une humaine.
+Le titre **Eliam le Vivant** peut apparaître très tôt après sa résurrection et nourrit l'expression « Voie du Vivant ».
 
-Il est l'unique [[Théandrin — Dieu + Humain|Théandrin]] connu.
+## Dieux non créateurs
 
-Sa résurrection ne le transforme pas en Céleste : elle révèle sa nature cosmique.
+L'Éliamisme primitif ne nie pas nécessairement l'existence des dieux païens.
 
-## Secret du Paradis
+[[Cassian Varel]] joue un rôle important dans cette distinction parce qu'il a personnellement vénéré [[Oryon]] et sait que ce dieu est réel.
 
-Theon disparaît du [[Royaume céleste]] après la résurrection.
+Le principe doctrinal de base est : **être un dieu n'est pas être le Créateur**.
 
-Les institutions humaines de la Voie l'ignorent pendant près de deux millénaires.
+Cela permet :
+- reconnaissance de l'existence d'une divinité ;
+- gratitude ou coopération lorsque cette divinité protège réellement des humains ;
+- refus de lui attribuer l'autorité suprême du Créateur.
 
-## Courants doctrinaux
+## Pardon et responsabilité
 
-### Médiateurs
-Eliam est le médiateur entre Créateur et Création.
+La confrontation post-résurrection entre Eliam et Ioram fonde un principe moral majeur :
 
-### Incarnationnistes
-Insistent sur l'unité profonde entre nature humaine et nature cosmique d'Eliam.
+**pardonner ne signifie ni oublier, ni restaurer automatiquement la confiance, ni supprimer les conséquences.**
 
-### Éthiques
-Considèrent l'enseignement moral d'Eliam comme plus important que les spéculations sur sa nature.
+Une personne pardonnée reste responsable de ses actes et peut devoir réparer, témoigner ou accepter des limites durables.
 
-### Célesto-loyalistes
-Donnent une forte autorité aux messages célestes.
+## Résurrection
 
-### Réformateurs du Verbe
-Estiment qu'aucun Céleste ne peut remplacer la parole et l'exemple d'Eliam.
+Le pouvoir de rendre la vie ne crée pas un droit d'imposer le retour.
 
-## Institutions
+Les premières discussions éliamites commencent à distinguer :
+- résurrection véritable ;
+- Revenance ;
+- Fantôme ;
+- animation sans âme ;
+- nécromancie coercitive.
 
+La volonté du mort devient un enjeu moral important.
+
+## Sources primitives
+
+Trois types de témoins deviennent particulièrement importants :
+- **Serah** — paroles, contexte et transmission doctrinale ;
+- **Cassian** — faits, chronologie, contradictions et événements ;
+- **Dorian** — observations physiques et médicales.
+
+Leurs traditions ne sont pas identiques mais peuvent se corroborer.
+
+## Institutions ultérieures
+
+Avec le temps apparaissent :
 - communautés locales ;
 - grandes Églises nationales ;
 - universités ;
 - ordres monastiques ;
 - hôpitaux ;
 - organisations caritatives ;
-- ordres d'exorcisme.
+- ordres d'exorcisme et de protection.
 
-Aucune structure ne contrôle toute la Voie.
+Aucune structure ne contrôle toute la religion.
 
-## Rapport à la magie
+## Cassian et le premier ordre guerrier
 
-Les positions vont :
-- de l'interdiction ;
-- à l'usage thérapeutique ;
-- à la thaumaturgie institutionnelle ;
-- à l'étude savante.
+Cassian n'est pas l'un des apôtres doctrinaux principaux. Il devient plus tard le premier chef d'un ordre protecteur lié à l'Éliamisme.
 
-## Non-humains
+Cet ordre n'est pas fondé pour convertir par l'épée. Il doit protéger les communautés contre les monstres et menaces surnaturelles sans considérer toute puissance païenne comme ennemie.
 
-L'existence de créatures conscientes provoque un débat ancien :
-- ont-elles une âme ?
-- peuvent-elles participer aux rites ?
-- leur transformation est-elle moralement pertinente ?
+Le nom et la forme institutionnelle définitive de cet ordre restent à développer.
 
-Les branches les plus proches de la doctrine Vesper répondent généralement que les actes comptent davantage que l'origine.
+## Secret du Paradis
 
-## Hollow Roads
+Theon disparaît plus tard du Royaume céleste accessible. Les institutions humaines de l'Éliamisme ignorent pendant près de deux millénaires la vérité complète de cette absence et les motivations profondes du Créateur.
 
-La révélation simultanée :
-- de l'absence de Theon ;
-- du rôle réel des Célestes ;
-- du projet apocalyptique ;
-fracture la Voie.
+## Navigation
 
-Elle ne détruit pas automatiquement la foi en Eliam, qui peut au contraire devenir le point de résistance à l'autorité de son père.
+- [[11 — BIBLE DU CANON/CANON — Religions|CANON — Religions]]
+- [[05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/33–100 — Premières communautés eliamites|Premières communautés éliamites]]
+- [[06 — CHRONIQUES DES CHASSEURS/06 — APRÈS LE TOMBEAU/APRÈS LE TOMBEAU|APRÈS LE TOMBEAU]]
 
-## Pratique quotidienne et calendrier
+## Les Apôtres et l'ordre protecteur — 33–41 EC
 
-Les branches de la Voie diffèrent fortement, mais peuvent partager :
-- assemblée communautaire ;
-- prières ;
-- soin des malades ;
-- accompagnement des morts ;
-- commémoration de l'exécution et de la résurrection d'Eliam.
+Après la résurrection d'Eliam, les **Apôtres** reçoivent la transmission religieuse et la formation des communautés **sans conversion forcée**. **Cassian** reçoit une mission différente : fonder le premier **ordre protecteur des innocents**, qui sert aussi les non-Éliamites et n'est pas automatiquement commandé par l'apostolat. Eliam rejoint Theon au Paradis vers 34 EC, mais reste en contact privé volontaire avec Cassian jusqu'à **vers 41 EC**. Il coupe ensuite ce lien et part avec Theon vivre incognito parmi les humains ; l'Éliamisme poursuit son histoire sans instructions publiques nouvelles de leur part. Voir [[Chronologie 33–41 EC — APRÈS LE TOMBEAU]].
 
-Le calendrier n'est pas encore verrouillé date par date.
-
-### Institution et surnaturel
-
-Une Église locale peut croire aux exorcismes sans connaître :
-- la hiérarchie réelle du Paradis ;
-- l'absence de Theon ;
-- la nature exacte d'un Infernal.
-
-Voir [[04 — LORE/Religions/Calendriers, fêtes et rythmes religieux|Calendriers, fêtes et rythmes religieux]].
+<!-- MAJ-ORYSSIA-ELIAMISME-2026-10-21:START -->
+Après la destruction puis la reconstruction d’[[Oryssia]], l’[[Voie d’Eliam|Éliamisme]] protège certains sanctuaires historiques et y établit au cours des siècles son **centre institutionnel principal**, doté de grandes églises, basiliques et cathédrales. [[Orath]] demeure centre de la mémoire du tombeau. L’Éliamisme reconnaît l’existence des autres dieux, sans les placer au rang du Créateur. Voir [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
+<!-- MAJ-ORYSSIA-ELIAMISME-2026-10-21:END -->

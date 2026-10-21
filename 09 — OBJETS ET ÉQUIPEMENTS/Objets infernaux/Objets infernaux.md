@@ -23,3 +23,7 @@ Objets issus des Enfers ou de pactes infernaux. Beaucoup reposent sur une dette 
 - contre-mesures ;
 - propriétaires ;
 - chronologie.
+
+## Navigation
+
+- Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]

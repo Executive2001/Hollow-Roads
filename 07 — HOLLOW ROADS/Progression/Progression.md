@@ -20,3 +20,7 @@ Favoriser une progression horizontale :
 - résistances ciblées.
 
 Éviter que les monstres anciens deviennent triviaux uniquement à cause d’un niveau élevé.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

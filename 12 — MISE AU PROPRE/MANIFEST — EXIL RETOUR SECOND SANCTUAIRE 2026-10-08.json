@@ -1,0 +1,40 @@
+{
+  "base_archive": "Hollow_Roads_ROYAUMES_AVESHIQUES_EXIL_ARQASHITE_2026-10-08.zip",
+  "modified": [
+    "02 — MONDE/Cultures/Aveshites.md",
+    "02 — MONDE/Nations/Arqash.md",
+    "02 — MONDE/Nations/Avesh.md",
+    "04 — LORE/Artefacts/Codex d’Avesh — trajectoire.md",
+    "04 — LORE/Religions/Alliance aveshite.md",
+    "04 — LORE/Textes anciens/Codex d’Avesh — tradition textuelle.md",
+    "04 — LORE/Textes anciens/Stèles d’Avesh — corpus.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Chasseurs — PREMIÈRE RÉVÉLATION.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Chronologie détaillée — PREMIÈRE RÉVÉLATION.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Conséquences — PREMIÈRE RÉVÉLATION.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Contexte politique — PREMIÈRE RÉVÉLATION.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Exil arqashite.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Exils et retours aveshiques.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/PREMIÈRE RÉVÉLATION.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Second Sanctuaire et retour.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Sources et mémoire — PREMIÈRE RÉVÉLATION.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Événements majeurs — PREMIÈRE RÉVÉLATION.md",
+    "05 — HISTOIRE DU MONDE/Chronologie des religions.md",
+    "05 — HISTOIRE DU MONDE/Chronologie générale.md",
+    "05 — HISTOIRE DU MONDE/Chronologie géopolitique.md",
+    "08 — PERSONNAGES/Historiques/Mara — prophétesse aveshite de l’Exil.md",
+    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md"
+  ],
+  "added": [
+    "04 — LORE/Religions/Maisons de Lecture aveshiques.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Chronologie aveshite antique — synthèse complète.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Gardiens pendant l’Exil et le Retour.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Second Sanctuaire aveshite.md",
+    "08 — PERSONNAGES/Historiques/Ader — administrateur du Retour.md",
+    "08 — PERSONNAGES/Historiques/Miren — scribe du Retour.md",
+    "12 — MISE AU PROPRE/AUDIT — Exil Retour Second Sanctuaire 2026-10-08.md",
+    "12 — MISE AU PROPRE/JOURNAL — EXIL RETOUR SECOND SANCTUAIRE 2026-10-08.md",
+    "12 — MISE AU PROPRE/MANIFEST — EXIL RETOUR SECOND SANCTUAIRE 2026-10-08.json"
+  ],
+  "removed": [],
+  "chronology_status": "structure_complete_names_dates_still_draft"
+}

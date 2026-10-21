@@ -1,0 +1,42 @@
+{
+  "base_archive": "Hollow_Roads_PREMIERE_ALLIANCE_ACTES_I_II_JOUABLES_2026-10-08.zip",
+  "scope": "LA PREMIÈRE ALLIANCE — Actes III-IV jouables",
+  "modified": [
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Acte III — La Loi.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Acte IV — Les Années du Désert.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Antagonistes et menaces.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Choix et conséquences.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Compagnons et relations.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Créatures.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Documents et collectables.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Enquêtes et indices.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Gameplay.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Gardiens de l’Alliance — proto-Chasseurs.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Histoire principale.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Incident de la Citerne — grand échec de Narel.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/LA PREMIÈRE ALLIANCE.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Mise en scène.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Objets et héritages.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Quêtes.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Rythme et progression.md",
+    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md",
+    "Hollow Roads.md"
+  ],
+  "added": [
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Progression du Codex — Actes III-IV.md",
+    "12 — MISE AU PROPRE/JOURNAL — LA PREMIÈRE ALLIANCE — Actes III-IV jouables 2026-10-08.md",
+    "12 — MISE AU PROPRE/AUDIT — LA PREMIÈRE ALLIANCE — Actes III-IV jouables 2026-10-08.md",
+    "12 — MISE AU PROPRE/MANIFEST — LA PREMIÈRE ALLIANCE — Actes III-IV jouables 2026-10-08.json"
+  ],
+  "removed": [],
+  "gameplay_status": "actes_i_iv_detailed_acte_v_next",
+  "canon_note": "chronologie antique canonique inchangée; nouvelle matière de gameplay reste draft sauf règles déjà canonisées",
+  "key_system_changes": [
+    "PAROLE / LOI DE L’ALLIANCE / PROTOCOLE",
+    "CONTRADICTIONS",
+    "hypothèses concurrentes",
+    "Cherche ce qui me contredit",
+    "Les Noms"
+  ],
+  "next_step": "Acte V — La Terre de l’Alliance au même niveau de détail"
+}

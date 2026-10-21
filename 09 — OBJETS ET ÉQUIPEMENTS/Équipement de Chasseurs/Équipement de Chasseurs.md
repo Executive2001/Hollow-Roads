@@ -23,3 +23,7 @@ Kits, protections, armes, outils de diagnostic et équipements adaptés aux diff
 - contre-mesures ;
 - propriétaires ;
 - chronologie.
+
+## Navigation
+
+- Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]

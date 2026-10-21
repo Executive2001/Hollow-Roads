@@ -13,7 +13,7 @@ section: MONDE
 # Histoire de Edria
 
 ### Antiquité
-cités aelyriennes, réseaux brynnairs et empires continentaux se disputent la Mer d’Aster ; l’Empire Aurélien finit par unifier une large partie du sud.
+cités aelyriennes, réseaux brynnairs et empires continentaux se disputent la Mer d’Aster ; l’expansion d’[[Aelyrion]] donne progressivement naissance à l’[[Auréliens impériaux|Empire Aurélien]], qui finit par unifier une large partie du sud.
 
 ### Moyen Âge
 fragmentation politique, montée de la Voie d’Eliam, ordres religieux et réseaux de chasseurs. La Guerre des Ordres implique fortement les seigneuries varenniennes.
@@ -39,3 +39,9 @@ Edria reste riche, urbanisée et politiquement fragmentée, avec des services oc
 ## Méthode
 
 Cette chronologie continentale reste subordonnée à [[CANON — Chronologie]]. Les détails politiques sont `draft` tant qu’ils ne sont pas repris dans une fiche canon.
+
+<!-- EDRIA-EXIL-412-2026-10-21:START -->
+## 412 EC et générations suivantes — effondrement et migrations
+
+En **412 EC**, le centre politique d'[[Oryssia]], situé dans l'aire aelyrienne d'**Edria**, est détruit. La fragmentation aurélienne et les déplacements de population se poursuivent durant [[LES ROIS SANS CIEL]] (412–439 EC). [[Kaelor]] et sa fille Valkae quittent l'ancien centre et traversent le continent vers **la façade varennienne**, future [[Varennie]]. Ils y arrivent après plusieurs années, se présentant comme **deux humains de l'Empire réfugiés des guerres**, et doivent apprendre les usages locaux. Ils ne changent pas de continent ; ils changent de région. Voir [[Intégration en Edria occidentale — identité de réfugiés]].
+<!-- EDRIA-EXIL-412-2026-10-21:END -->

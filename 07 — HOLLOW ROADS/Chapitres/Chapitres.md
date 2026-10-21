@@ -12,3 +12,7 @@ section: HOLLOW ROADS
 
 ## Fonction
 Découper les actes en unités narratives avec objectif, lieu, personnages, révélation et conséquence.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

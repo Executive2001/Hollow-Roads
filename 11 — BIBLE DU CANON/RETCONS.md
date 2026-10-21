@@ -178,3 +178,23 @@ Fusionnés comme sous-types génériques de Fantômes ou Revenants.
 ### Référence
 Voir [[CANON — Chute d’Aurelian et héritages]].
 
+<<<<<<< HEAD
+## 2026-10-20 — APRÈS LE TOMBEAU 33–41 EC : départ divin différé
+
+- **Version supersédée :** Theon et Eliam disparaissent immédiatement après la résurrection de 33 EC ; le silence céleste commence aussitôt.
+- **Canon actuel :** Eliam transmet en 33 EC des instructions distinctes aux Apôtres et à Cassian, rejoint Theon au Paradis vers 34 EC, maintient un lien télépathique volontaire avec Cassian et peut lui apparaître physiquement. Environ **41 EC**, une fois le premier ordre protecteur autonome, Eliam coupe le contact ; Theon et Eliam **quittent ensemble** le Paradis pour vivre **incognito parmi les humains** jusqu'à Hollow Roads ; **sept Princes Archontes actifs**, coordonnés par Solvaris, administrent le Paradis.
+- **Filiation :** premier ordre protecteur humain de Cassian (34 EC) ≠ ordre religieux chevaleresque médiéval ultérieur ≠ [[La Veille]], fondée après la purge de 1307–1315.
+- Les anciennes entrées datées de la présente note décrivent **l'historique de développement**, non une alternative canonique.
+
+<!-- RETCON-VE-SIECLE-2026-10-21:START -->
+## 2026-10-21 — Marques divines cumulables, hybrides et crise aelyrienne
+
+- **Ancienne restriction :** les Néphilim/Cambions étaient définis comme exclusivement issus de deux parents humains avec hôte céleste/infernal. **Canon révisé :** cette voie reste vraie, mais des ascendances de monstres humanoïdes intelligents compatibles sont aussi possibles, rarissimes ; voir [[CANON — Marques divines et filiations composites]].
+- **Ancienne restriction :** la dilution de la lignée de Kaelor pouvait être lue comme une disparition générale de l'héritage magique. **Canon révisé :** les marques de **tous** les dieux/demi-dieux se cumulent ; présence, activation et maîtrise sont trois étapes distinctes. Les humains marqués peuvent devenir exceptionnels sans changer d'espèce.
+- **Vesper :** les deux protagonistes portent toutes les marques ; aîné → céleste/Solvaris ; cadet → infernal/Aurelian, hôtes parfaitement compatibles **sans possession automatique**.
+- **Chroniques du Ve siècle :** [[LES ROIS SANS CIEL]] et [[LE CRÉPUSCULE DU TONNERRE]] coexistent. Kaelor et sa fille fuient l'effondrement d'[[Oryssia]] et des chasseurs humains dotés d'armes capables de rivaliser avec les dieux ; la fille combat comme alliée agile et demeure **entièrement loyale** au père puissant et brutal dans son style de combat.
+- **Oryssia :** capitale terrestre dévastée puis reconstruite en centre institutionnel éliamite ; pas de destruction du domaine divin Aelyra.
+- **Nomenclature :** « Preneurs de Couronnes », « Harnois d'Usurpation », « Le Crépuscule du Tonnerre », « Siège du Vivant » = noms **de travail**, pas canon définitivement nommé.
+<!-- RETCON-VE-SIECLE-2026-10-21:END -->
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

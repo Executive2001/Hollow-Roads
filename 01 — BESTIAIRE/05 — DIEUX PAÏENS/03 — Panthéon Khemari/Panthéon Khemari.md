@@ -59,9 +59,9 @@ Le panthéon ne fonctionne pas comme une administration parfaitement unifiée. L
 - [[Setari]] — fils direct d'Akar-Re et d'une humaine khemarie ; guerrier solaire et champion demi-divin khemari.
 - [[Merak]] — héros du fleuve lié à Meryon.
 
-## Rapport à Theon et aux Célestes
+## Rapport au Créateur et aux Célestes
 
-Les prêtres khemaris n'interprètent pas nécessairement Theon et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
+Les prêtres khemaris n'interprètent pas nécessairement le Créateur et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
 
 ## Statut moderne
 
@@ -128,3 +128,11 @@ L'existence objective des dieux ne rend pas l'institution humaine infaillible. L
 
 [[Setari]], fils direct d'Akar-Re, devient le champion demi-divin khemari affronté par [[Kaelor]] à la fin du conflit.
 <!-- SANG-DES-DIEUX-2026-09-26:END -->
+<<<<<<< HEAD
+
+## Navigation interne
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Dieux|Dieux]]
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Demi-dieux/Demi-dieux|Demi-dieux]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

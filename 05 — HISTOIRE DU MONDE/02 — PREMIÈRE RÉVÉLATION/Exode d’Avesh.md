@@ -1,11 +1,15 @@
 ---
 type: event
 status: draft
+<<<<<<< HEAD
+tags: [hollow-roads, histoire, avesh, migration]
+=======
 tags:
 - hollow-roads
 - histoire
 - avesh
 - migration
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Exode d’Avesh
 section: HISTOIRE DU MONDE
 ---
@@ -14,40 +18,67 @@ section: HISTOIRE DU MONDE
 
 ## Période
 
-Première moitié de la crise 1258–1243 av. EC.
+Première moitié de la crise 1258–1243 AEC.
 
 ## Situation
 
-Plusieurs communautés aveshites vivent sous dépendance économique et politique de puissances voisines.
+Plusieurs communautés aveshiques vivent sous dépendance :
+- économique ;
+- fiscale ;
+- militaire ;
+- servile ;
+- parfois directement esclavagiste.
 
-Une combinaison de :
-- sécheresse ;
-- guerre ;
-- fiscalité ;
-- tensions religieuses ;
-provoque une migration massive.
+Le départ est rendu possible par une combinaison de :
+- crise politique ;
+- Signes ;
+- interventions célestes ;
+- choix humains.
 
-## Intervention céleste
+## Nuit du Jugement
 
-Des signes interprétés comme ordres de Theon encouragent le départ.
+Après avertissements répétés et dernière offre, un jugement céleste frappe les lignées associées au système répressif.
 
-Ils ne résolvent pas :
-- manque d'eau ;
-- maladies ;
-- disputes ;
-- vitesse des enfants et vieillards.
+La tradition future le simplifie comme mort des « premiers-nés ».
+
+L’événement reste terrible et moralement difficile.
+
+## Pas un seul départ
+
+La mémoire religieuse fusionne :
+- départs décalés ;
+- familles revenant chercher des proches ;
+- groupes refusant de partir ;
+- colonnes qui fusionnent ;
+- itinéraires divergents.
+
+## Repas de veille
+
+Le rite futur est d’abord un repas de préparation et d’urgence.
+
+## Passage des eaux
+
+Un véritable miracle rend temporairement franchissable une zone maritime ou lagunaire.
+
+Le passage reste dangereux.
+
+Le miracle ne supprime ni :
+- boue ;
+- fatigue ;
+- animaux paniqués ;
+- blessés ;
+- poursuite militaire.
 
 ## Narel
 
-Narel agit comme protecteur de colonne.
+[[Narel Avesh]] protège, observe et consigne.
 
-Il combat :
-- pillards ;
-- créatures attirées par les morts ;
-- phénomènes pris à tort pour miracles.
+L’Exode transforme sa croyance culturelle en foi personnelle.
 
-## Différence avec le mythe
+## Isha
 
-Les récits religieux ultérieurs condensent plusieurs départs en un seul Exode parfaitement organisé.
+[[Isha]] incarne la dimension logistique et sanitaire de la migration.
 
-Les sources contemporaines montrent plutôt plusieurs vagues de migration.
+## Sairiel
+
+[[Sairiel]] apprend que la stratégie d’un Céleste doit être adaptée aux limites physiques d’une population humaine.

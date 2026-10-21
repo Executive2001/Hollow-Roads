@@ -66,3 +66,8 @@ Nathaniel cherche d'abord à identifier **ce qui a été coupé** avant de propo
 ## Héritage
 
 Certaines anomalies modernes suivent encore d'anciens tracés ferroviaires parce que l'infrastructure a déplacé durablement des communautés humaines et surnaturelles.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/09 — FRONTIÈRE D’AVARRA/FRONTIÈRE D’AVARRA|FRONTIÈRE D’AVARRA]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/09 — FRONTIÈRE D’AVARRA/Événements majeurs — FRONTIÈRE D’AVARRA|Événements majeurs]]

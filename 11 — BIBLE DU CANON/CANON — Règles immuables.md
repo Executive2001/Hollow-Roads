@@ -56,8 +56,8 @@ section: BIBLE DU CANON
 33. Eliam est l'unique Théandrin connu, fils de Theon et d'une humaine.
 34. Eliam meurt réellement puis ressuscite.
 35. Sa résurrection révèle sa nature cosmique.
-36. Après sa résurrection, Eliam devient un interlocuteur cosmique comparable à Theon : il peut se tenir hors de la hiérarchie céleste et agir à une échelle inaccessible aux Célestes ordinaires. Il ne devient toutefois pas un Primordial et son égalité de puissance avec Theon n'est pas établie.
-37. Après la résurrection, Theon et Eliam quittent secrètement le Paradis accessible.
+36. Après sa résurrection, Eliam se tient hors de la hiérarchie céleste ordinaire et devient l'être non primordial connu le plus puissant, immédiatement sous l'ordre fondamental des quatre Primordiaux. Il ne devient pas un Primordial et n'est pas établi comme égal de Theon.
+37. Après la résurrection de 33 EC, Eliam transmet les mandats aux Apôtres et à Cassian, puis rejoint Theon au Paradis. Le départ secret conjoint de Theon et Eliam vers une vie humaine incognito intervient seulement vers 41 EC, une fois l’ordre protecteur de Cassian assez autonome pour lui survivre ; les sept Princes Archontes actifs gouvernent ensuite le Paradis.
 38. Le Paradis fonctionne ensuite sans contact direct avec Theon.
 39. Melekhar se fait passer pour Theon lors de la fondation de la Foi nahrite.
 40. Les croyants nahrites ne sont pas des complices conscients de Melekhar.
@@ -77,8 +77,13 @@ section: BIBLE DU CANON
 
 49. Humain + Monstre donne directement un enfant membre de l'espèce monstrueuse.
 50. Monstre + Monstre peut créer une nouvelle espèce.
+<<<<<<< HEAD
+51. Un Néphilim peut naître par la voie déjà établie de deux parents humains avec signature d’un Céleste via un hôte, ou par une union exceptionnellement compatible incluant une ascendance biologique de monstre humanoïde intelligent. La signature céleste reste réelle ; l’enfant possède son identité et son âme.
+52. Un Cambion peut naître par la voie déjà établie de deux parents humains avec signature d’un Infernal via un hôte, ou par une union exceptionnellement compatible incluant une ascendance biologique de monstre humanoïde intelligent. La signature infernale reste réelle ; l’enfant possède son identité et son âme.
+=======
 51. Un Néphilim naît de deux humains lorsque l’un d’eux est possédé par un Céleste au moment de la conception ; l’hôte reste le parent biologique et le Céleste fournit l’ascendance métaphysique.
 52. Un Cambion naît de deux humains lorsque l’un d’eux est possédé par un Infernal au moment de la conception ; l’hôte reste le parent biologique et l’Infernal fournit l’ascendance métaphysique.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 53. Céleste + Infernal peut donner un Éclipsar uniquement à partir de Hollow Roads.
 54. Noctis + Humain peut donner un Noxéen uniquement selon certaines branches.
 55. Environ 10 % des humains possèdent naturellement l’accès à la magie ; un humain sans ce potentiel ne peut pas obtenir cet accès par la seule étude, mais peut recevoir un canal extérieur par pacte, bénédiction ou autre lien surnaturel.
@@ -222,3 +227,47 @@ section: BIBLE DU CANON
 - Les Célestes et les Infernaux peuvent utiliser de la magie, mais cette information n'est pas révélée aux humains dans L’ÂGE DES MONSTRES.
 - Un humain extrêmement avancé peut utiliser la magie pour bloquer son vieillissement sans devenir invulnérable.
 <!-- MAGIE-2026-09-26:END -->
+<<<<<<< HEAD
+
+## Ajouts — Première Alliance et Vesper contemporains
+
+119. Kaelor n’entretient aucune relation suivie avec la branche humaine ancienne qui mène à Narel Avesh ; il ne fonde pas de dynastie humaine dirigée par lui.
+120. Narel Avesh termine LA PREMIÈRE ALLIANCE loyal à Theon et convaincu que le Créateur est fondamentalement bon.
+121. Theon cherche consciemment à obtenir cette loyauté et ordonne la préservation de Narel parce que sa lignée compte dans des préparatifs à long terme liés à l’Apocalypse.
+122. Les vérités profondes sur Theon et la civilisation céleste ne sont pas révélées pendant LA PREMIÈRE ALLIANCE ; elles appartiennent à Hollow Roads.
+123. Les deux Vesper jouables contemporains sont les premiers humains de leur lignée capables de canaliser directement une puissance céleste ou infernale ; les mécanismes et limites exacts restent à définir.
+124. Cette canalisation ne transforme pas automatiquement les Vesper en Célestes, Infernaux ou demi-dieux.
+125. Aelyrion connaît après l’époque de Kaelor une phase impériale de très grande influence ; les dates et frontières détaillées de cette phase restent à développer.
+126. Une future Chronique centrée sur la fille de Kaelor commence en parallèle de LES ROIS SANS CIEL ; cette fille appartient à une branche distincte de celle de Narel.
+
+## Verrouillage — avenir, omniscience et LE MARCHEUR 2026-10-10
+
+- Aucun être de Hollow Roads n'est omniscient, y compris Theon, Noctis, Mort, le Vide et Eliam ressuscité.
+- Le futur n'est jamais écrit d'avance : il reste un ensemble mouvant de possibilités et de probabilités.
+- Une prophétie peut être très fiable sans être infaillible.
+- Une capacité décrite comme « manipulation du destin » agit sur les causes et probabilités ; elle ne réécrit pas un destin cosmique préexistant.
+- Theon cherche à orienter l'Histoire vers des scénarios qu'il souhaite voir se produire et corrige parfois les événements lorsqu'ils divergent.
+- Le goût de Theon pour la construction d'histoires impliquant de véritables personnes est un secret cosmologique complet découvert pour la première fois par la Fratrie Vesper.
+- Eliam est l'unique Théandrin connu. Avant sa résurrection, Theon limite volontairement l'accès d'Eliam à son potentiel hérité de la Création ; Eliam découvre progressivement ses capacités.
+- À sa résurrection, cette limitation est levée : Eliam devient l'être non primordial connu le plus puissant, immédiatement sous l'ordre primordial.
+- En 32 EC, Eliam accomplit son premier retour à la vie connu sur une personne morte depuis très peu de temps ; ce cas est limité, coûteux et n’équivaut pas à sa propre résurrection de 33 EC. La mort n’est pas rendue absolument irréversible par La Mort : plusieurs puissances peuvent ressusciter, dont La Mort elle-même.
+- En 33 EC, Eliam meurt réellement, reste mort pendant deux nuits complètes et revient au troisième matin dans le même corps et avec la même identité.
+- La résurrection d’Eliam ne constitue pas une victoire en duel contre Mort.
+- Les quatre Primordiaux connus sont Theon, Noctis, Mort et le Vide. Ils relèvent du même ordre fondamental de puissance, avec des domaines premiers distincts.
+- Cassian Varel commence LE MARCHEUR comme soldat aurélien polythéiste, pas comme Chasseur institutionnel.
+- Cassian devient plus tard le premier chef d'un ordre guerrier lié à l’**Éliamisme** — primitivement « la Voie » / « la Voie du Vivant » — et voué à protéger les humains contre les monstres ordinaires ; le nom et la forme institutionnelle définitive de cet ordre restent à développer.
+
+<!-- MAJ-CANON-MARQUES-ORYSSIA-2026-10-21:START -->
+## Verrouillage complémentaire — 2026-10-21 : marques, lignées et Ve siècle
+
+- Toutes les **marques héréditaires de dieux et de demi-dieux** sont cumulables. L'accès magique est inné, mais l'activation et la maîtrise doivent être apprises. Des porteurs peuvent être humains et exceptionnellement puissants.
+- Un descendant surnaturel portant une marque divine dispose **automatiquement d'une puissance de niveau Alpha** et du potentiel de pouvoirs de la marque ; il n'est pas automatiquement **Alpha fondateur**.
+- Les Néphilim et Cambions peuvent intégrer des ascendances de monstres humanoïdes intelligents compatibles ; configurations extraordinairement rares, clan unique si clan il y a. Première union fondatrice aux héritages complets ; dès la deuxième génération, pouvoirs actifs filtrés par l'espèce. Voir [[CANON — Marques divines et filiations composites]].
+- Les deux Vesper jouables possèdent **toutes les marques divines et demi-divines** : l'aîné résonne avec le céleste et est hôte parfait de Solvaris ; le cadet avec l'infernal et est hôte parfait d'Aurelian. Compatibilité n'est pas possession forcée automatique.
+- Deux Chroniques coexistent au Ve siècle : [[LES ROIS SANS CIEL]] avec Livia et [[LE CRÉPUSCULE DU TONNERRE]] (titre provisoire) avec Kaelor et sa fille.
+- Le centre terrestre du pouvoir aelyrien, [[Oryssia]], est détruit par les crises et insurrections ; le Panthéon aelyrien ferme ses principaux portails face aux armes humaines capables de combattre les dieux. Kaelor choisit de rester avec sa fille et fuit au Nord.
+- Sa fille est sa **camarade de combat**, agile là où il privilégie force brute et magie ; **entièrement loyale à lui**, y compris en cas de désaccord. Elle possède une personnalité et une initiative propres.
+- Des siècles plus tard, Oryssia renaît en centre religieux institutionnel majeur de l'Éliamisme, tandis qu'Orath conserve sa valeur de lieu du tombeau. Les dénominations des extrémistes et de leur équipement, le nom de la fille et l'année exacte de la chute demeurent en draft.
+<!-- MAJ-CANON-MARQUES-ORYSSIA-2026-10-21:END -->
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

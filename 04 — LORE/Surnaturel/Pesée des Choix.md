@@ -51,3 +51,7 @@ Le système peut être perturbé par :
 La fausse révélation nahrite crée une revendication métaphysique qui détourne des âmes vers son autorité.
 
 Il s'agit d'une exploitation du système, pas de sa règle normale.
+
+## Référence canonique
+
+La règle cosmologique de référence est détaillée dans [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix — règle cosmologique]].

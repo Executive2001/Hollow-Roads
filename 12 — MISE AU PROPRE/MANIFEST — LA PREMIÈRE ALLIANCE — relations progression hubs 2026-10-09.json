@@ -1,0 +1,58 @@
+{
+  "title": "LA PREMIÈRE ALLIANCE — relations progression hubs",
+  "date": "2026-10-09",
+  "base": "Hollow_Roads_PREMIERE_ALLIANCE_SYSTEMES_DOSSIERS_SECONDAIRES_2026-10-09.zip",
+  "scope": [
+    "relations sur quinze ans et romances",
+    "progression Observation / Terrain / Méthode / Commandement",
+    "évolution des hubs et espaces personnels",
+    "intégration scènes Citerne, Rameq et épilogue"
+  ],
+  "modified_or_created_files": [
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Acte I — Les Signes.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Acte II — La Sortie.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Acte III — La Loi.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Acte IV — Les Années du Désert.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Acte V — La Terre de l’Alliance.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Compagnons et relations.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Hub itinérant — évolution de la Chronique.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Incident de la Citerne — grand échec de Narel.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/LA PREMIÈRE ALLIANCE.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Protagoniste.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Rameq — siège et conséquences.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Relations et romances — Narel.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Rythme et progression.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Systèmes transversaux — rythme, relations et conséquences.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Épilogue — Les Stèles d’Avesh.md",
+    "08 — PERSONNAGES/Historiques/Hadar.md",
+    "08 — PERSONNAGES/Historiques/Isha.md",
+    "08 — PERSONNAGES/Historiques/Narel Avesh.md",
+    "08 — PERSONNAGES/Historiques/Sairiel.md",
+    "08 — PERSONNAGES/Historiques/Samira.md",
+    "08 — PERSONNAGES/Historiques/Talem.md",
+    "08 — PERSONNAGES/Historiques/Yarem.md",
+    "12 — MISE AU PROPRE/AUDIT — LA PREMIÈRE ALLIANCE — relations progression hubs 2026-10-09.md",
+    "12 — MISE AU PROPRE/JOURNAL — LA PREMIÈRE ALLIANCE — relations progression hubs 2026-10-09.md",
+    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md"
+  ],
+  "unknown_voluntary": [
+    "identité de l’autre parent de la branche future de Narel"
+  ],
+  "remaining_drafts": [
+    "nom du dieu territorial de Mareth et certains noms secondaires"
+  ],
+  "technical_summary": {
+    "source_files": 8437,
+    "output_files": 8440,
+    "existing_content_files_modified": 23,
+    "new_tracking_files": 3,
+    "normalized_path_names": 1414,
+    "wikilinks": 9914,
+    "unresolved_wikilinks": 0,
+    "ambiguous_wikilinks": 0,
+    "invalid_yaml_frontmatter": 0,
+    "invalid_json": 0,
+    "invalid_base": 0,
+    "invalid_canvas": 0
+  }
+}

@@ -19,3 +19,7 @@ section: HOLLOW ROADS
 - choix cosmiques.
 
 Chaque quête secondaire doit enrichir personnage, monde ou bestiaire.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

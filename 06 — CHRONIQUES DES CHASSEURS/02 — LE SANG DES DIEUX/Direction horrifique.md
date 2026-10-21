@@ -45,3 +45,10 @@ Son corps est supérieur à celui d'un humain, mais la peur peut aussi venir du 
 Une présence divine n'est pas horrifique parce que le dieu est mauvais.
 
 La peur vient aussi d'une puissance capable de modifier l'environnement sans effort apparent.
+<<<<<<< HEAD
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]]
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

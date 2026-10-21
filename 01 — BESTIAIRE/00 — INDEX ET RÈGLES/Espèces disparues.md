@@ -71,3 +71,7 @@ Cette fiche est volontairement conservée comme base de travail lorsqu'un détai
 
 > [!important]
 > Ne pas combler une inconnue par une précision chiffrée ou un événement historique inventé. Une inconnue clairement indiquée vaut mieux qu'un faux canon.
+
+## Navigation
+
+- Bestiaire : [[01 — BESTIAIRE/BESTIAIRE|BESTIAIRE]]

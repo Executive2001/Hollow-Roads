@@ -40,7 +40,18 @@ Une future Chronique suivra **Kaelor et sa fille Valkae** à la fin de l'Âge de
 - la fille de Kaelor et d'une Valkae naît **au tout début du jeu** ;
 - Kaelor et sa fille sont les deux figures jouables ou centrales prévues ;
 - le récit doit explorer le recul des Panthéons lorsque les religions monothéistes commencent à remplacer leur domination culturelle ;
+<<<<<<< HEAD
+- la relation avec la mère Valkae appartient à cette période et n'est pas développée dans LE SANG DES DIEUX ni L’ODYSSÉE DU TONNERRE.
+
+À définir : titre, Maison de la mère, structure du duo jouable, date exacte et place dans la numérotation des Chroniques.
+<!-- KAELOR-FILLE-VALKAE-2026-09-26:END -->
+
+<!-- MAJ-CHRONIQUE-KAELOR-2026-10-21:START -->
+**Mise à jour 2026-10-21 :** ce projet est désormais une **Chronique active en draft**, [[LE CRÉPUSCULE DU TONNERRE]] (titre de travail), **parallèle** à [[LES ROIS SANS CIEL]]. La fille est une combattante agile **absolument loyale** à son père et l’assiste directement au combat. Consulter la nouvelle Chronique plutôt que de maintenir cette ancienne entrée comme simple hypothèse.
+<!-- MAJ-CHRONIQUE-KAELOR-2026-10-21:END -->
+=======
 - la relation avec la mère Valkae appartient à cette période et n'est pas développée dans LE SANG DES DIEUX ni LE DERNIER HÉROS.
 
 À définir : titre, Maison de la mère, structure du duo jouable, date exacte et place dans la numérotation des Chroniques.
 <!-- KAELOR-FILLE-VALKAE-2026-09-26:END -->
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

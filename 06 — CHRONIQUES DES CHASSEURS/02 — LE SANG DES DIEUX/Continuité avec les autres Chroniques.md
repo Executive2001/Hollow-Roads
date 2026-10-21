@@ -21,6 +21,17 @@ Ni Myréa ni Kaelor ne le savent. La tradition orale et écrite familiale n'a pa
 
 Kaelor n'hérite donc pas artificiellement du savoir de Narek.
 
+<<<<<<< HEAD
+## L’ODYSSÉE DU TONNERRE
+
+LE SANG DES DIEUX se termine à vingt-deux ans après la victoire de Kaelor sur [[Setari]].
+
+Les récits du duel commencent déjà à être exagérés. L’ODYSSÉE DU TONNERRE peut reprendre cette tension entre expérience réelle et légende publique.
+
+Le destin de Setari peut devenir une variable importée s'il a survécu.
+
+Aucune romance Valkae de Kaelor n'est développée dans L’ODYSSÉE DU TONNERRE.
+=======
 ## LE DERNIER HÉROS
 
 LE SANG DES DIEUX se termine à vingt-deux ans après la victoire de Kaelor sur [[Setari]].
@@ -30,6 +41,7 @@ Les récits du duel commencent déjà à être exagérés. LE DERNIER HÉROS peu
 Le destin de Setari peut devenir une variable importée s'il a survécu.
 
 Aucune romance Valkae de Kaelor n'est développée dans LE DERNIER HÉROS.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Future Chronique après LE MARCHEUR
 
@@ -40,7 +52,11 @@ Cette Chronique commence avec la naissance de leur fille Valkae et doit explorer
 La mère n'est pas encore définie et aucune Maison Valkae n'est verrouillée.
 
 <!-- CONTINUITE-18-22-2026-09-26:START -->
+<<<<<<< HEAD
+## Variables préparées pour L’ODYSSÉE DU TONNERRE
+=======
 ## Variables préparées pour LE DERNIER HÉROS
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 LE SANG DES DIEUX peut transmettre :
 - destin de [[Setari]] ;

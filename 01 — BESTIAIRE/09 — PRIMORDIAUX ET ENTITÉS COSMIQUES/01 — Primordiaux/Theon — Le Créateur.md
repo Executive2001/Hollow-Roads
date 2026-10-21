@@ -117,3 +117,25 @@ Il laisse derrière lui des missions et mécanismes qui préparent l'Apocalypse.
 Les sept Princes Archontes actifs n'ont ensuite plus de contact direct fiable avec lui.
 
 Cette absence n'est donc pas une simple disparition accidentelle : elle fait partie d'une décision de Theon dont la finalité complète ne sera comprise que dans Hollow Roads.
+
+## Narel et la Première Alliance
+
+Pendant [[LA PREMIÈRE ALLIANCE]], Theon agit réellement comme protecteur, législateur, source de miracles, juge et parfois bourreau.
+
+Il cherche consciemment à gagner la loyauté de [[Narel Avesh]] et y parvient.
+
+Theon ordonne aussi la préservation de Narel parce qu’il reconnaît dans sa lignée une compatibilité latente importante pour ses plans à très long terme liés à l’Apocalypse.
+
+Cette motivation n’annule pas les actes de protection réellement accomplis pendant la Première Alliance. La révélation de ses objectifs profonds appartient à [[07 — HOLLOW ROADS/HOLLOW ROADS|Hollow Roads]].
+
+## Nom et accès au nom
+
+**Theon** est le nom cosmologique véritable employé par les dossiers de production.
+
+Dans la hiérarchie céleste, seuls les **huit Princes Archontes originels** connaissent ce nom.
+
+Les Célestes ordinaires parlent plutôt du **Père** ou du **Créateur**.
+
+Les humains des anciennes traditions monothéistes utilisent principalement **Dieu**, **le Créateur** ou **le Père** ; le nom Theon n’est pas une connaissance humaine normale.
+
+Cette règle doit être respectée dans LA PREMIÈRE ALLIANCE et dans les autres scènes historiques sauf révélation ultérieure explicitement canonisée.

@@ -33,3 +33,15 @@ Chaque grande révélation doit idéalement pouvoir être soutenue par au moins 
 ## Faux positifs
 
 L'enquête doit contenir au moins un cas où une créature visuellement inquiétante n'est pas responsable du crime étudié.
+
+## Fondement historique en 29 EC
+
+La méthode d'enquête de Cassian n'est pas abstraite : elle naît des affaires détaillées dans [[29 EC — Premières affaires]].
+
+- [[Crocottes]] : une voix humaine n'est pas une preuve d'identité ;
+- faux récit de résurrection : une expérience émotionnellement vraie peut être historiquement mal décrite ;
+- faux guérisseur : un phénomène réel n'est pas automatiquement produit par la personne à qui on l'attribue ;
+- Trois Veilles : le corps visible peut être la victime et non la cible ;
+- Gué déplacé : une manifestation divine réelle n'authentifie pas les légendes ultérieures qui la racontent.
+
+Cette couche appartient au canon historique ; sa traduction en mécaniques d'enquête reste du développement de jeu.

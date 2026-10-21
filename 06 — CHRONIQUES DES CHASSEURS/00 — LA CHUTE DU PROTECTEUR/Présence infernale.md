@@ -52,3 +52,7 @@ Les Sept Princes émergent ensuite et se partagent des domaines.
 Les Infernaux découvrent des êtres capables de peur, culpabilité, désir et regret à une échelle qu'ils ne connaissaient pas.
 
 Au cours des millénaires, le contact avec les âmes humaines leur permettra de comprendre progressivement des sentiments qu'ils ne possédaient pas au début de cette Chronique.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

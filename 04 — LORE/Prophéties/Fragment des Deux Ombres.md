@@ -1,53 +1,40 @@
 ---
 type: prophetie
 status: draft
+<<<<<<< HEAD
+tags: [hollow-roads, lore, prophetie, avesh, noctis]
+=======
 tags:
 - hollow-roads
 - lore
 - prophetie
 - avesh
 - noctis
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Fragment des Deux Ombres
 section: LORE
 ---
 
 # Fragment des Deux Ombres
 
-## Provenance
+## Nature documentaire
 
-Fragment associé aux traditions des [[Stèles d’Avesh]].
+« Fragment des Deux Ombres » est un **nom tardif**, utilisé par des commentateurs et notamment par des chercheurs proches des Vesper.
 
-## Image centrale
+Le fragment antique ne se présente pas clairement comme une prophétie sur Noctis.
 
-Deux ombres apparaissent derrière une lumière unique :
-- l'une appartient à ce qui a été créé ;
-- l'autre à « celle qui n'a pas demandé la lumière ».
+## Noyau possible
 
-## Interprétations
+Un dessin, une notation ou une comparaison de copie décrit une anomalie liée à une manifestation lumineuse : une géométrie d’ombre qui ne correspond pas exactement aux sources visibles.
 
-### Aveshite ancienne
-Avertissement contre l'orgueil.
+Narel ou le copiste ancien ne lui attribue pas de portée cosmologique hostile à Theon.
 
-### Vesper
-Possible indice de [[Noctis — Ténèbre]].
+## Interprétations ultérieures
 
-### Céleste loyaliste
-Métaphore morale sans contenu cosmologique.
+- lecture aveshite : métaphore ou détail de manifestation ;
+- lecture Vesper : possible trace très ancienne d’un phénomène lié à [[Noctis — Ténèbre]] ;
+- lecture céleste loyaliste : surinterprétation d’un fragment matériellement incertain.
 
-## Statut
+## Règle narrative
 
-Le fragment ne constitue pas une description claire de Noctis.
-
-Son intérêt vient de son ancienneté possible et de son incompatibilité avec certaines versions célestes simplifiées.
-
-## Vérification
-
-Comparer la formulation la plus ancienne disponible aux versions modernes. Toute précision apparue seulement après l'événement suspecté doit être traitée comme interpolation possible.
-
-## Danger d'interprétation
-
-Une faction qui croit connaître le futur peut devenir plus dangereuse que le phénomène annoncé, notamment si elle cherche à accélérer ou empêcher les signes.
-
-## Usage narratif
-
-La prophétie doit ouvrir plusieurs décisions plausibles plutôt que dicter une unique solution.
+Dans LA PREMIÈRE ALLIANCE, ce détail ne doit pas annoncer explicitement que les Célestes cachent une vérité. Sa pertinence n’apparaît qu’après les découvertes de Hollow Roads.

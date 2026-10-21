@@ -21,3 +21,7 @@ section: HOLLOW ROADS
 
 ## Règle
 Un choix doit modifier quelque chose de concret : relation, ressource, disponibilité, état d’un lieu, survie ou fin.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

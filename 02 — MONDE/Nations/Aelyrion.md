@@ -58,3 +58,27 @@ nécropoles sous les métros, îles presque désertes en hiver, ruines submergé
 ## Statut canonique
 
 Nom, frontières, régime et chiffres restent `draft` jusqu’à validation. Les événements déjà présents dans [[CANON — Chronologie]] restent prioritaires.
+
+## Phase impériale antique
+
+Dans les siècles qui suivent l’époque de [[Kaelor]], l’État aelyrien s’étend et se transforme jusqu’à donner naissance à l’**[[Auréliens impériaux|Empire Aurélien]]** de l’Antiquité.
+
+L’Empire Aurélien est donc un **héritier politique et culturel d’Aelyrion**, devenu beaucoup plus vaste et composite que le pays de l’Âge des Dieux. Son identité civique finit par englober de nombreuses populations qui ne sont pas ethniquement aelyriennes.
+
+Sa fonction historique est comparable, par échelle d’influence plutôt que par copie culturelle, à celle de Rome :
+- routes ;
+- droit ;
+- administration ;
+- armée ;
+- commerce ;
+- monnaie ;
+- langue véhiculaire ;
+- architecture ;
+- modèles urbains ;
+- circulation des cultes et des savoirs.
+
+Le nom « Aurélien » est un développement historique de l’identité impériale issue d’Aelyrion ; il reste **sans rapport avec [[Aurelian — Gardien des Enfers|Aurelian]] le Céleste** malgré la proximité des noms. L’évolution linguistique exacte du terme reste à développer.
+
+Après la fragmentation impériale, Aelyrion survit sous des formes politiques plus réduites et finit, bien plus tard, par devenir l’État moderne décrit dans cette fiche.
+
+Une future Chronique consacrée à la fille de Kaelor commence en parallèle de [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/LES ROIS SANS CIEL|LES ROIS SANS CIEL]], pendant la fragmentation de cet héritage impérial.

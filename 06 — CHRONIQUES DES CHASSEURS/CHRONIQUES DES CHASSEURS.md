@@ -50,3 +50,14 @@ Les protagonistes plus anciens sont des survivants, soldats, voyageurs, érudits
 - [[06 — CHRONIQUES DES CHASSEURS/Structure standard d’une Chronique|Structure standard d’une Chronique]]
 - [[06 — CHRONIQUES DES CHASSEURS/Matrice des héritages|Matrice des héritages]]
 - [[06 — CHRONIQUES DES CHASSEURS/Fins compatibles avec le canon|Fins compatibles avec le canon]]
+
+## Outils transversaux
+
+- [[06 — CHRONIQUES DES CHASSEURS/Direction horrifique des Chroniques|Direction horrifique des Chroniques]]
+- [[06 — CHRONIQUES DES CHASSEURS/Règles de continuité|Règles de continuité]]
+- [[06 — CHRONIQUES DES CHASSEURS/Système d’indices et vérité historique|Système d’indices et vérité historique]]
+- [[06 — CHRONIQUES DES CHASSEURS/Transmission entre les Chroniques|Transmission entre les Chroniques]]
+
+<!-- MAJ-DEUX-CHRONIQUES-2026-10-21:START -->
+Deux Chroniques **parallèles** couvrent la crise du Ve siècle : [[LES ROIS SANS CIEL]] (Livia Varel, 412–439 EC) et [[LE CRÉPUSCULE DU TONNERRE]] (titre de travail ; Kaelor et sa fille Valkae). Ne pas imposer de rencontre entre les protagonistes. La dilution de puissance spontanée dans les branches humaines ne supprime pas les marques divines héritées, **cumulables** et activables par apprentissage. Voir [[CANON — Marques divines et filiations composites]].
+<!-- MAJ-DEUX-CHRONIQUES-2026-10-21:END -->

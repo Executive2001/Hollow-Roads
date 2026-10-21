@@ -1,6 +1,11 @@
 ---
 type: journal
 status: canon
+<<<<<<< HEAD
+title: JOURNAL — LE SANG DES DIEUX — armée et guerre khemarie — 2026-09-26
+section: MISE AU PROPRE
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 tags:
 - hollow-roads
 - mise-au-propre
@@ -22,7 +27,11 @@ Migration appliquée au vault fourni dans Hollow Roads(8).zip.
 - création de Maron, Deryon, Lykas, Melyon, Oren, Syréon ;
 - création de Rhynea Oryonide ;
 - création des romances humaines Nélia et Doria ;
+<<<<<<< HEAD
+- absence de romance Valkae dans LE SANG DES DIEUX et L’ODYSSÉE DU TONNERRE ;
+=======
 - absence de romance Valkae dans LE SANG DES DIEUX et LE DERNIER HÉROS ;
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 - future Chronique Kaelor + fille Valkae après LE MARCHEUR ;
 - création de Thérakos ;
 - guerre contre les Khemaris ;

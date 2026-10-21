@@ -20,9 +20,10 @@ Les entités cosmiques dépassent les espèces ordinaires sans être nécessaire
 
 Elles peuvent résulter d'une union impossible, d'une ascendance divine ou d'un événement altérant profondément la nature d'un individu.
 
-## Connue
+## Entrées connues
 
-[[Eliam — Théandrin]] est actuellement l'entité cosmique principale identifiée dans cette catégorie.
+- [[Eliam — Théandrin]] — Théandrin unique connu.
+- [[Faucheuses]] — psychopompes liées au domaine de La Mort.
 
 
 <!-- REVISION-HORREUR-REALISME-V2 -->
@@ -64,3 +65,7 @@ Cette fiche est volontairement conservée comme base de travail lorsqu'un détai
 
 > [!important]
 > Ne pas combler une inconnue par une précision chiffrée ou un événement historique inventé. Une inconnue clairement indiquée vaut mieux qu'un faux canon.
+
+## Catégorie parente
+
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/PRIMORDIAUX ET ENTITÉS COSMIQUES|PRIMORDIAUX ET ENTITÉS COSMIQUES]]

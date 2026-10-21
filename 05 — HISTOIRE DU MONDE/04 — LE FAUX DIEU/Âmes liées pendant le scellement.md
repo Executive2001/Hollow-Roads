@@ -86,3 +86,8 @@ Il peut tenter de l'utiliser comme :
 Vaincre Melekhar physiquement ne suffit pas si le Pacte continue à retenir les morts.
 
 Briser ou réécrire cette clause peut devenir un objectif séparé de la bataille finale.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]

@@ -50,8 +50,8 @@ aliases:
 |---|---|
 | 29–33 | [[LE MARCHEUR]] : Cassian Varel et Eliam |
 | 33 | mort, résurrection et éveil cosmique d'Eliam |
-| après 33 | Theon et Eliam quittent secrètement le Paradis accessible ; les Célestes constatent l'absence de Theon |
-| 33–624 | expansion de la Voie d'Eliam ; réorganisation du Paradis sans Créateur visible |
+| vers 41 EC | Après le mandat protecteur de Cassian, Theon et Eliam quittent secrètement le Paradis accessible ; les sept Princes Archontes actifs assurent le gouvernement du Royaume céleste |
+| 33–624 | expansion de l'Éliamisme ; réorganisation du Paradis sans Créateur visible |
 | 624–632 | [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]] : Melekhar usurpe l'identité de Theon ; Azar Nahir le scelle |
 | après 632 | Aurelian devient progressivement gardien fonctionnel des Enfers durant le scellement de Melekhar |
 | XIe–XIIIe siècles | montée des ordres religieux et chasseurs |
@@ -121,3 +121,66 @@ Avant les premières civilisations :
 6. Aurelian transmet la Marque à Sairn ;
 7. Theon crée la Loi de l'Ancrage ;
 8. l'Âge des Monstres domine une grande partie de la Préhistoire.
+
+## Jalons aveshiques postérieurs — version de travail 2026-10-07
+
+Ces dates ne remplacent pas encore le squelette canonique de la chronologie générale.
+
+- **1220–1218 AEC** : émergence formelle de la [[Confédération des Juges aveshiques]] ;
+- **v. 1207 AEC** : mort naturelle de [[Narel Avesh]] ;
+- **v. 1195–1180 AEC** : cycle de travail de [[Meyra]] ;
+- **v. 1160–1145 AEC** : cycle de travail de [[Damar]] ;
+- **XIe siècle AEC** : cycles de [[Varek]], [[Selka]] et [[Torel]] à préciser ;
+- **v. 1085 AEC** : proposition actuelle pour l’avènement d’[[Oram]] et la fondation du [[Royaume d’Avesh unifié]] ;
+- **v. 1057 AEC** : proposition actuelle pour la mort d’Oram et la première succession dynastique réussie.
+
+Toutes ces dates restent `draft`.
+
+<!-- REBUILD-ROYAUMES-EXIL-2026-10-08:START -->
+## Jalons aveshiques supplémentaires — draft 2026-10-08
+
+Ces lignes complètent les jalons de travail précédents sans modifier le statut canonique du squelette général.
+
+- **1057–1029 AEC** : [[Saren]], consolidation administrative ;
+- **1029–993 AEC** : [[Edran]], âge d’or et monumentalisation du [[Grand Sanctuaire d’Orath]] ;
+- **987–982 AEC** : processus de [[Fracture des royaumes aveshiques]] ;
+- **975–972 AEC** : seconde monarchie sous [[Sovan]] — date de travail ;
+- **965–895 AEC env.** : première grande séquence prophétique avec [[Ilyan]], [[Seyra]] et [[Karesh]] ;
+- **895–888 AEC** : [[Chute du Royaume de Velkar]] ;
+- **865–835 AEC** : [[Heren]] et recomposition ;
+- **820–790 AEC** : montée visible de la puissance arqashie ;
+- **835–795 AEC** : [[Tavren]] et politique de tribut ;
+- **805–775 AEC** : [[Rava]] ;
+- **772–768 AEC** : première révolte anti-arqashie ;
+- **765–745 AEC** : activité de [[Mara — prophétesse aveshite de l’Exil]] ;
+- **750–747 AEC** : seconde révolte sous [[Sadar]] ;
+- **747–745 AEC** : siège final ;
+- **v. 745 AEC** : destruction du premier Grand Sanctuaire et début du grand [[Exil arqashite]].
+
+Le retour est désormais situé vers **698 AEC** et le Second Sanctuaire vers **682–680 AEC** dans la chronologie de travail.
+<!-- REBUILD-ROYAUMES-EXIL-2026-10-08:END -->
+
+<!-- REBUILD-RETOUR-SECOND-SANCTUAIRE-2026-10-08:START -->
+## Derniers jalons aveshiques antiques — draft 2026-10-08
+
+- **v. 745 AEC** : début du grand [[Exil arqashite]] ;
+- **745–720 AEC** : première génération d’Exil et [[Maisons de Lecture aveshiques]] ;
+- **710–700 AEC** : réforme de l’administration arqashie ;
+- **v. 698 AEC** : autorisation de Retour ;
+- **698–690 AEC** : premières grandes vagues de réinstallation sous [[Ader — administrateur du Retour]] ;
+- **690–680 AEC** : recomposition sociale et travail de [[Miren — scribe du Retour]] ;
+- **682–680 AEC** : achèvement du [[Second Sanctuaire d’Orath]] ;
+- **v. 675 AEC** : stabilisation post-exilique.
+
+Le squelette de la chronologie aveshite antique est désormais structurellement complet jusqu’au Second Sanctuaire.
+<!-- REBUILD-RETOUR-SECOND-SANCTUAIRE-2026-10-08:END -->
+
+## RECTIFICATION PRIORITAIRE — 33–41 EC (2026-10-20)
+
+La ligne ancienne « après 33 : Theon et Eliam quittent » est **supersédée**. Les faits canoniques sont : **33 EC** résurrection et mandats aux Apôtres/Cassian ; **34 EC** maison protectrice et Eliam qui rejoint Theon au Paradis tout en parlant à Cassian ; **34–40** développement de l'ordre ; **vers 41** autonomie de l'ordre, adieux, coupure du lien et **départ conjoint incognito de Theon et Eliam**. **À partir de 41**, les **sept Princes Archontes** gouvernent le Paradis. Voir [[Chronologie 33–41 EC — APRÈS LE TOMBEAU]].
+
+<!-- HIST-412-EXIL-2026-10-21:START -->
+## 412 EC — chute d'Oryssia ; migrations en Edria
+
+**412 EC** : assassinat de la mère Valkae de la fille de [[Kaelor]] par des chasseurs de pouvoirs divins ; fermeture des portails du [[Panthéon Aelyrien]] ; destruction du centre de pouvoir d'[[Oryssia]] dans les révoltes contre l'Empire. Kaelor choisit de rester sur Terre et fuit avec sa fille vers la façade varennienne d'[[Edria]]. Leur présentation sur place : **père et fille humains réfugiés de l'Empire**, d'apparence **22/18 ans**. Installation sur plusieurs années, date finale **vers 420 proposée**. La crise sociale/impériale continue en [[LES ROIS SANS CIEL]] (412–439 EC). Voir [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
+<!-- HIST-412-EXIL-2026-10-21:END -->

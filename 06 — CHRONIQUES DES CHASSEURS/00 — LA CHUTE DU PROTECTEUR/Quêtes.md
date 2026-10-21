@@ -93,3 +93,7 @@ Séquence finale où les passages se ferment.
 - choix de Cyrane ;
 - dialogues supplémentaires avec Noctis ;
 - premiers contacts avec des âmes humaines à Nelyrion.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

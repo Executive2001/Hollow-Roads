@@ -95,7 +95,11 @@ La [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] examine notamme
 
 Une âme peut évoluer après la mort.
 
+<<<<<<< HEAD
+[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|La Mort]] ne décide jamais de la destination morale. Elle et ses [[Faucheuses]] administrent le passage, mais la séparation corps/âme n’est pas irréversible par loi absolue : certaines puissances, dont La Mort elle-même, peuvent accomplir de véritables résurrections.
+=======
 [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] ne décide jamais de la destination morale : elle rend la séparation corps/âme irréversible.
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Eshmara et Urveth
 
@@ -140,3 +144,22 @@ Après Sairn :
 Le sceau combine le refus des anciens seuils célestes et une incompatibilité spécifique entre la signature d'Aurelian et la Terre.
 
 Voir aussi [[CANON — Chute d’Aurelian et héritages]].
+<<<<<<< HEAD
+
+## Secret du nom de Theon
+
+Dans la hiérarchie céleste, le véritable nom **Theon** n’est confié qu’aux huit Princes Archontes originels.
+
+Cette connaissance n’est pas transmise automatiquement aux rangs inférieurs.
+
+Les humains de la Première Révélation connaissent Dieu sous les titres de **Créateur** et de **Père**, pas sous son nom cosmologique.
+
+## Puissance primordiale et Eliam
+
+Les quatre Primordiaux connus — [[Theon]], [[Noctis]], [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] et [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|le Vide]] — appartiennent au même **ordre fondamental de puissance cosmique**. Leurs domaines premiers et leurs capacités ne sont pas identiques ; une comparaison linéaire simple entre eux est donc trompeuse.
+
+Après sa résurrection, [[Eliam — Théandrin|Eliam]] demeure non primordial mais atteint le sommet connu des êtres non primordiaux. Il se situe immédiatement sous l'ordre de puissance des Primordiaux et au-dessus des Célestes, Infernaux, Dieux païens, demi-dieux et autres entités non primordiales connues.
+
+Cette hiérarchie de puissance n'accorde à personne l'omniscience. Voir [[CANON — Avenir, prédiction et causalité]].
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

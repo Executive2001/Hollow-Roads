@@ -31,3 +31,7 @@ Des proto-infernaux franchissent plusieurs seuils mais ne deviennent pas des esp
 ## Importance
 
 Cette période montre qu'Aurelian fut réellement un protecteur de la Création avant sa rébellion.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/00 — ÈRE PRIMORDIALE/ÈRE PRIMORDIALE|ÈRE PRIMORDIALE]]

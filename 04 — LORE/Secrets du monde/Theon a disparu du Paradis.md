@@ -12,40 +12,18 @@ section: LORE
 
 # Theon a disparu du Paradis
 
-## Vérité
-Theon disparaît du [[Royaume céleste]] après la résurrection d'[[Eliam — Théandrin]].
+## Vérité secrète et date
 
-## Ce qui reste inconnu
-Le lien causal exact entre les deux événements n'est pas verrouillé.
+Theon n'a **pas disparu en 33 EC** lors de la résurrection d'[[Eliam — Théandrin|Eliam]]. Eliam le rejoint au Paradis vers 34 EC, continue à conseiller Cassian par télépathie et lui apparaît ponctuellement jusqu'à ce que son ordre soit suffisamment solide.
 
-## Qui sait
-Les plus hauts Célestes connaissent au minimum l'absence.
+**Vers 41 EC**, après l'accomplissement de la mission fondatrice de Cassian, Eliam coupe son lien personnel. **Theon et Eliam quittent volontairement ensemble le Paradis accessible** et vivent incognito parmi les humains jusqu'à l'époque de **Hollow Roads**. Ils ne sont ni morts ni emprisonnés.
 
-## Qui ne sait pas
-La majorité des humains et des institutions religieuses.
+## Ce que savent les Célestes
 
-## Conséquence
-Le Paradis continue de fonctionner grâce aux structures, lois et ordres préexistants.
+Les **sept Princes Archontes actifs** gouvernent après la délégation de Theon, Solvaris assurant la coordination principale. Leur connaissance du lieu, de la durée et des motivations profondes du départ peut rester limitée. Leur silence administratif ultérieur ne prouve pas qu'ils savent où vivent Theon et Eliam.
 
-## Horreur institutionnelle
-Des décisions peuvent être exécutées pendant près de deux millénaires au nom d'une autorité qui ne répond plus.
+## Secret plus profond
 
-## Indices accessibles
+Eliam reste aveugle par amour à la passion de Theon pour les récits façonnés avec des vies humaines ; cette vérité n'est découverte que bien plus tard par la fratrie Vesper. Le lecteur du dossier secret ne doit pas confondre cet angle mort avec une omniscience de Theon.
 
-Le secret ne doit pas dépendre d'une seule révélation. Il doit pouvoir être approché par plusieurs voies : archive, témoignage, comportement d'une faction, trace physique ou contradiction historique.
-
-## Résistance à la révélation
-
-Une faction peut nier un fait non parce qu'elle est stupide, mais parce que l'accepter détruit sa légitimité, expose des crimes, menace une population ou rend un ennemi plus puissant.
-
-## Conséquence narrative
-
-Découvrir la vérité doit modifier au moins une relation, un objectif, une alliance ou une interprétation d'événements antérieurs.
-
-## Précision historique
-
-La formulation « Theon disparaît » décrit ce que constatent les Célestes.
-
-La vérité plus précise est qu'après la résurrection d'Eliam, **Theon et Eliam quittent secrètement le Paradis accessible**.
-
-Les sept Princes Archontes actifs ne disposent plus ensuite d'un contact direct avec Theon.
+Voir [[Départ secret de Theon et Eliam]] ; [[41 EC — Mission accomplie et adieux]].

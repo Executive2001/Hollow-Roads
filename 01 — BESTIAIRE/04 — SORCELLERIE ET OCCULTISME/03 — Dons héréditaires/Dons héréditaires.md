@@ -81,3 +81,12 @@ Cette fiche est volontairement conservée comme base de travail lorsqu'un détai
 
 > [!important]
 > Ne pas combler une inconnue par une précision chiffrée ou un événement historique inventé. Une inconnue clairement indiquée vaut mieux qu'un faux canon.
+
+## Navigation
+
+- Index détaillé : [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/03 — Dons héréditaires/Index des dons héréditaires|Index des dons héréditaires]]
+- Catégorie : [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/SORCELLERIE ET OCCULTISME|SORCELLERIE ET OCCULTISME]]
+
+## Catégorie parente
+
+- [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/SORCELLERIE ET OCCULTISME|SORCELLERIE ET OCCULTISME]]

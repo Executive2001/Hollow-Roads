@@ -41,3 +41,8 @@ Ils peuvent désigner :
 ## Méthode Vesper
 
 Ne jamais identifier une espèce uniquement à partir du vocabulaire religieux ancien.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/PREMIÈRE RÉVÉLATION|PREMIÈRE RÉVÉLATION]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Événements majeurs — PREMIÈRE RÉVÉLATION|Événements majeurs]]

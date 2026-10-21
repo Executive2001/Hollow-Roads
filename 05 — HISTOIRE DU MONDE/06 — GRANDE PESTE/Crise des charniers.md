@@ -37,3 +37,8 @@ Les chasseurs doivent donc coopérer avec :
 ## Horreur
 
 Un charnier peut être médicalement nécessaire et surnaturellement catastrophique en même temps.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/06 — GRANDE PESTE/GRANDE PESTE|GRANDE PESTE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/06 — GRANDE PESTE/Événements majeurs — GRANDE PESTE|Événements majeurs]]

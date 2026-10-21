@@ -36,3 +36,7 @@ Une information peut être :
 Le fait qu'un ancêtre ait découvert une faiblesse ne signifie pas que tous ses descendants la connaissent automatiquement.
 
 Les archives doivent survivre matériellement et être retrouvées.
+
+## Navigation
+
+- Ensemble : [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES DES CHASSEURS|CHRONIQUES DES CHASSEURS]]

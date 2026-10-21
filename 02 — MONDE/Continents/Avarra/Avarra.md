@@ -51,3 +51,8 @@ Voir [[02 — MONDE/Continents/Avarra/Surnaturel|Surnaturel en Avarra]]. Le cont
 ## Géographie
 
 Voir [[02 — MONDE/Continents/Avarra/Géographie|Géographie de Avarra]].
+
+## Navigation géographique
+
+- [[02 — MONDE/Continents/Avarra/Régions|Régions]]
+- [[02 — MONDE/Continents/Avarra/Géographie|Géographie]]

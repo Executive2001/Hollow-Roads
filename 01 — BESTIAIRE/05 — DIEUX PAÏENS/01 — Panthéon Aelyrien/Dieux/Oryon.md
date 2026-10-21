@@ -166,3 +166,58 @@ Le **blanc ivoire** est fréquent dans l’architecture et les cérémonies mais
 
 Le symbole canonique reste l’**éclair brisé** et l’animal sacré fréquent reste l’**aigle**.
 <!-- ORYON-COULEURS-2026-09-26:END -->
+<<<<<<< HEAD
+
+## L’ODYSSÉE DU TONNERRE
+
+La Chronique approfondit la relation d'Oryon avec Kaelor sans transformer Oryon en père parfait ni en autorité tyrannique.
+
+Kaelor peut reprocher à son père d'avoir présenté son absence comme une forme de liberté. Oryon pensait respecter l'autonomie de son fils ; Kaelor a aussi vécu cette décision comme une absence réelle. Les deux perceptions peuvent coexister.
+
+L'enquête aethrani oblige Oryon à reconnaître un échec du Panthéon : les dieux aelyriens ne savaient pas ce qui était arrivé aux Sept, non seulement à cause des frontières et domaines, mais aussi parce qu'ils avaient trop longtemps supposé que l'ordre ancien continuerait de fonctionner.
+
+Après l'usage de Souveraineté au Cœur de Basalte, Oryon défend davantage que Kaelor la légitimité d'une décision prise dans une urgence mortelle. Kaelor refuse pourtant de déduire qu'un résultat positif rend automatiquement la méthode juste. Leur divergence nourrit deux conceptions de la Souveraineté.
+
+Oryon s'oppose à Therak lorsqu'il apprend que celui-ci a confié à Kaelor la [[Dague de Therak]]. Sa colère porte sur la matérialité du risque, pas sur l'idée de maintenir son fils dans l'ignorance.
+
+Lorsqu'il remet ensuite la [[Lance d’Oryon]], le geste devient une confiance accordée à quelqu'un qui pense par lui-même, pas une récompense d'obéissance.
+
+La visite d'[[Aelyra]] permet à Kaelor de comprendre le coût de la condition divine d'Oryon : puissance immense, mais obligations et frontières auxquelles un demi-dieu mobile n'est pas soumis de la même manière.
+
+Après le refus d'apothéose, Oryon peut demander à Kaelor s'il est certain. Une réponse affirmative lui suffit. Le dieu de la Souveraineté accepte la décision de son fils même si lui-même aurait pu choisir autrement.
+## L’ODYSSÉE DU TONNERRE — Autorité et Souveraineté
+
+La Souveraineté d’Oryon ne doit pas être confondue avec l’Autorité d’[[Aetharos]]. Aetharos gouverne hauteur, autorité et horizon ; Oryon gouverne ciel, foudre et souveraineté.
+
+Lors de l’attaque d’Oryssia, [[Rhaevor]] ne vole pas le domaine d’Oryon. Il force Oryon à exercer massivement sa Souveraineté contre un seuil préparé et capture seulement une **empreinte limitée** de cette puissance.
+
+Rhaevor combine ensuite cette empreinte à l’Autorité d’Aetharos et à ses connaissances des seuils pour fissurer anormalement un Mur et renforcer l’injonction « À genoux » lors du combat final.
+
+## Oryon et l’Empire aurélien
+
+À l'époque impériale, Oryon devient l'une des grandes figures tutélaires de l'ordre aurélien en raison de ses domaines de ciel, foudre et **souveraineté**. L'État et l'armée utilisent largement ses symboles, mais cette récupération ne lui donne pas un domaine supplémentaire sur la guerre : [[Varkéon]] demeure le dieu aelyrien directement associé à la guerre, au courage et à la victoire.
+
+Oryon peut réellement protéger certains fidèles, unités, sanctuaires ou autorités. Il ne peut toutefois pas couvrir simultanément toutes les provinces d'un empire devenu continental. Sa présence, son attention et ses interventions restent limitées par son domaine, ses ancrages cultuels, ses rivalités et les lois cosmologiques supérieures.
+
+[[Cassian Varel]] lui voue une dévotion personnelle avant sa rencontre avec Eliam. Un épisode antérieur de la vie militaire de Cassian est considéré comme une intervention authentique ou très probablement authentique d'Oryon ; cette protection ne doit pas être réattribuée secrètement à Theon.
+## Rencontre avec Cassian pendant LE MARCHEUR — 31 EC
+
+En **31 EC**, [[Cassian Varel]] cherche volontairement une manifestation fiable d’Oryon après deux années de marche auprès d’[[Eliam — Théandrin|Eliam]].
+
+Oryon confirme que la protection militaire antérieure dont Cassian lui attribuait l’origine relevait réellement de son intervention ou de sa faveur : cette relation n’est pas un faux souvenir ni une action cachée de Theon.
+
+Oryon reconnaît aussi plusieurs limites : il n’est pas omniscient, n’a pas créé le monde, ne possède pas une connaissance complète de l’origine cosmique et ne sait pas classifier entièrement Eliam. Il perçoit qu’Eliam est réellement humain tout en portant quelque chose qui n’appartient pas à la catégorie des dieux aelyriens ordinaires.
+
+Oryon ne considère pas Eliam comme son ennemi et ne se présente pas comme supérieur cosmologiquement au Créateur dont Eliam parle. La rencontre ne l’humilie pas et ne l’oblige pas à se soumettre : elle montre qu’un dieu réel, puissant et digne peut reconnaître honnêtement les limites de sa propre connaissance.
+
+Pour Cassian, cette rencontre distingue définitivement **réalité divine**, **gratitude**, **respect** et **souveraineté cosmique ultime**.
+
+
+
+## Cassian après 31 EC
+
+En 32 EC, Cassian cesse progressivement de vouer à Oryon l’adoration qu’il lui accordait auparavant. Il conserve toutefois son symbole comme marque de gratitude pour une protection réellement reçue.
+
+La résurrection d’Eliam en 33 EC manifeste une puissance très supérieure à celle d’Oryon sans invalider l’histoire, les actes ou la dignité du dieu. Oryon n’est ni humilié ni rétroactivement présenté comme faux.
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

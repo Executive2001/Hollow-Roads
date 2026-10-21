@@ -41,3 +41,7 @@ Inclure limites physiques, psychologiques, morales, politiques et surnaturelles.
 
 ## Statut
 Les détails non explicitement verrouillés restent `draft`.
+
+## Navigation
+
+- Catégorie : [[08 — PERSONNAGES/Primordiaux/Primordiaux|Primordiaux]]

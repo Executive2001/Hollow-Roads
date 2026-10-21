@@ -98,3 +98,17 @@ Pour éviter les requêtes Dataview ambiguës :
 Les tags techniques sont écrits **sans accents** lorsqu'une variante accentuée créerait un doublon (`dieux-paiens`, `celestes`).
 
 Pour les nouveaux panthéons, utiliser en complément un tag de namespace explicite, par exemple `pantheon-varkhane`, afin d'éviter toute confusion avec l'espèce hybride [[Varkanes]].
+<<<<<<< HEAD
+
+## Vue graphique et maillage
+
+- la vue graphique globale masque les dossiers de travail, rapports, images, exports, templates et archives ;
+- les **orphelins sont masqués** dans la vue globale et activés seulement dans une vue de maintenance ;
+- une note de contenu doit être reliée à son parent structurel lorsqu’un tel parent existe : période historique, Chronique, espèce, continent, catégorie de personnages ou projet ;
+- un sous-type taxonomique doit remonter vers son type parent ;
+- un index de catégorie doit pointer vers ses fiches lorsqu’elles vivent physiquement dans son dossier ;
+- ne jamais ajouter un lien uniquement pour « embellir » le graphe : le lien doit exprimer une relation de navigation ou de lore réelle.
+
+Configuration et filtres : [[00 — HUB/🕸️ VUE GRAPHIQUE — GUIDE|🕸️ VUE GRAPHIQUE — GUIDE]].
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

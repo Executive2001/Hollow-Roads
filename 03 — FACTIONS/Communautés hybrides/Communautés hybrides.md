@@ -59,3 +59,7 @@ Un Alpha hybride peut être plus puissant que les Alphas parentaux et malgré to
 - vivre caché ;
 - avoir été tué ;
 - être emprisonné.
+
+## Navigation
+
+- Factions : [[03 — FACTIONS/FACTIONS|FACTIONS]]

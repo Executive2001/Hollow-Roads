@@ -30,3 +30,8 @@ Des universités, armées et administrations expérimentent des réseaux et gran
 ## Conséquence historique
 
 Daniel comprend que la génération suivante vivra dans un monde où cacher un phénomène deviendra progressivement plus difficile. Il privilégie donc la conservation distribuée des preuves plutôt que leur concentration dans une seule archive.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/14 — FIN DU SIÈCLE/FIN DU SIÈCLE|FIN DU SIÈCLE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/14 — FIN DU SIÈCLE/Événements majeurs — FIN DU SIÈCLE|Événements majeurs]]

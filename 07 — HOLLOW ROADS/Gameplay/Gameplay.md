@@ -23,3 +23,7 @@ Action-RPG narratif et horreur d’enquête.
 
 ### Philosophie
 Le meilleur équipement ne remplace jamais la connaissance d’une créature.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

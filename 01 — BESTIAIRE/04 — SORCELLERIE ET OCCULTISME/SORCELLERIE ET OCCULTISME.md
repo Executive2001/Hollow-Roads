@@ -77,3 +77,9 @@ Toute nouvelle fiche de cette catégorie doit préciser :
 - ses besoins matériels ;
 - ce qu'un témoin ordinaire pourrait réellement observer ;
 - ce qu'un Chasseur doit confirmer avant d'agir.
+
+## Navigation détaillée
+
+- [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/01 — Sources magiques/Sources magiques|Sources magiques]]
+- [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/02 — Disciplines/Disciplines|Disciplines]]
+- [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/03 — Dons héréditaires/Dons héréditaires|Dons héréditaires]]

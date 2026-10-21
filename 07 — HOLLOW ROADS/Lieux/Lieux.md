@@ -42,3 +42,7 @@ Le voyage fait partie de l’enquête : billets, frontières, armes, douanes, fa
 ## Géographie
 
 Voir [[Continents]], [[Nations]], [[Villes]], [[Villages]] et [[Sites surnaturels]].
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

@@ -12,22 +12,22 @@ chronicle: LE MARCHEUR
 
 # Lieux principaux
 
-- route des collines
-- quartier de lépreux
-- maison du dernier repas
-- site d’exécution
-- tombeau
+## [[Avarin]]
 
-## Conception
+Principal centre administratif et militaire aurélien de la préfecture d’Avesh. Garnison de la cohorte de Cassian, archives militaires, routes et bureaux impériaux.
 
-Chaque lieu important doit posséder :
-- fonction ordinaire ;
-- population ou usagers ;
-- accès ;
-- ressources ;
-- couche surnaturelle ;
-- raison concrète pour laquelle la crise n'a pas déjà été résolue.
+## [[Orath]]
 
-## Horreur
+Centre religieux aveshite autour du [[Second Sanctuaire d’Orath]]. Lieu de débats doctrinaux, d’autorité communautaire, de pèlerinage et de tensions autour de la figure d’Eliam.
 
-Un lieu n'est pas inquiétant parce qu'il est « gothique » mais parce que son usage ordinaire est perturbé de manière spécifique.
+## Routes et communautés rurales
+
+LE MARCHEUR doit conserver une forte dimension itinérante : villages, fermes, postes routiers, auberges, sanctuaires provinciaux et zones où les garnisons interviennent contre banditisme ou créatures.
+
+## Lieu de la première attaque
+
+Communauté rurale encore à nommer où Cassian rencontre Eliam lors d’une intervention contre une créature. L’espèce et le site exact restent ouverts.
+
+## Lieu d’exécution et tombeau
+
+Ils appartiennent à l’année 33 EC. Leur localisation et architecture exactes restent à fixer, mais doivent correspondre aux pratiques juridiques, funéraires et militaires auréliennes/aveshiques de l’époque.

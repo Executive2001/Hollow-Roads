@@ -69,3 +69,8 @@ Il ne prouve pas encore :
 ## Héritage
 
 La version conservée par Mara devient une pièce majeure de la chaîne de preuve utilisée à l'époque de Hollow Roads.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/13 — GUERRE FROIDE/GUERRE FROIDE|GUERRE FROIDE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/13 — GUERRE FROIDE/Événements majeurs — GUERRE FROIDE|Événements majeurs]]

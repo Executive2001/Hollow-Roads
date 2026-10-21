@@ -109,7 +109,11 @@ Les Valkaes servent directement les dieux aelyriens. Elles peuvent aider une arm
 
 Il n'existe **aucune romance Valkae pour Kaelor dans LE SANG DES DIEUX**.
 
+<<<<<<< HEAD
+Il n'existe pas non plus de romance Valkae pour Kaelor dans [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/L’ODYSSÉE DU TONNERRE|L’ODYSSÉE DU TONNERRE]].
+=======
 Il n'existe pas non plus de romance Valkae pour Kaelor dans [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/LE DERNIER HÉROS|LE DERNIER HÉROS]].
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 La relation avec la future mère Valkae de sa fille appartient à une Chronique ultérieure située après [[06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR|LE MARCHEUR]]. Leur fille naît au tout début de cette future Chronique.
 

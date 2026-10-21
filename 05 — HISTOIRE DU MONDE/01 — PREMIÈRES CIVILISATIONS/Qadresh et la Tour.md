@@ -38,7 +38,7 @@ Pendant plusieurs jours ou semaines :
 
 ## Mythe des langues
 
-Des traditions tardives racontent que Theon aurait créé les langues pour punir l'orgueil humain.
+Des traditions tardives racontent que le Créateur aurait créé les langues pour punir l'orgueil humain.
 
 La linguistique moderne montre que les langues humaines ont une histoire naturelle bien plus longue.
 

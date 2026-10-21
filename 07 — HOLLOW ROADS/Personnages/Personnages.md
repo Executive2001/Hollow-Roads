@@ -48,3 +48,7 @@ Certaines branches surnaturelles anciennes peuvent encore être vivantes.
 - relation avec Daniel ;
 - niveau initial de connaissance du surnaturel ;
 - événements ayant séparé ou rapproché les deux avant le début du jeu.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

@@ -1,6 +1,6 @@
 ---
 type: entite_unique
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
@@ -100,3 +100,11 @@ La première scène doit éviter l'exposition totale. Un signe, une réaction du
 ### Canon
 
 Aucune descendance, seconde occurrence ou 'sous-espèce' ne doit être ajoutée sans décision explicite, puisque l'unicité est une propriété canonique.
+
+## L’ODYSSÉE DU TONNERRE
+
+Dans [[L’ODYSSÉE DU TONNERRE]], le Kraken se rapproche des routes de [[Néréthia]], détruit plusieurs navires puis menace directement les quais extérieurs.
+
+Kaelor participe à une opération maritime collective qui exploite les faiblesses déjà établies de l'entité.
+
+**Le Kraken unique meurt à Néréthia.** Cette mort est canonique et ne crée ni seconde occurrence ni sous-espèce.

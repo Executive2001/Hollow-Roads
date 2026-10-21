@@ -13,6 +13,8 @@ tags:
 
 Ce fichier est un résumé technique du canon actuel destiné aux futures passes de travail. La Bible du Canon reste prioritaire en cas de contradiction.
 
+> **État courant important — 2026-09-30 :** [[L’ODYSSÉE DU TONNERRE]] est désormais **CANON**. Les anciennes sections de ce fichier qui la qualifient de `draft`, pré-canon ou projet sont des historiques de développement et sont supersédées par la section de canonisation placée en fin de fichier.
+
 ## Organisation du vault
 
 - `00 — HUB` : navigation, état du projet, questions et dashboards ;
@@ -556,7 +558,7 @@ Statut : **CANON EN DÉVELOPPEMENT**.
 - L'armée d'Oryssia est une institution humaine masculine ; les Valkaes servent directement les dieux et ne sont jamais intégrées aux unités humaines.
 - Kaelor commence à 15 ans comme fantassin : dague obligatoire, lance + bouclier. Épée de bronze plus tard avec rang/exploits ; arc appris ; cheval seulement à haut grade pour le commandement.
 - Noyau militaire : Maron, Deryon, Lykas, Melyon, Oren ; officier Syréon. Rhynea Oryonide est une Valkae servant Oryon mais hors armée.
-- Romances de LE SANG DES DIEUX : Nélia, Doria ou aucune. Aucune romance Valkae ici ni dans LE DERNIER HÉROS.
+- Romances de LE SANG DES DIEUX : Nélia, Doria ou aucune. Aucune romance Valkae ici ni dans L’ODYSSÉE DU TONNERRE.
 - La future mère Valkae de la fille de Kaelor n'apparaît que dans une Chronique située après LE MARCHEUR ; leur fille naît au tout début de cette future Chronique.
 - La guerre de LE SANG DES DIEUX oppose les Aelyriens aux Khemaris. Départ humain : routes de la Mer d'Aster, taxes/saisies de Thérakos, incident meurtrier d'une flotte.
 - Naresh est un commandant humain khemari récurrent.
@@ -574,7 +576,7 @@ Statut : **CANON EN DÉVELOPPEMENT**.
 - Aelyrion est structuré autour de territoires de cité. Chaque territoire porte les couleurs du dieu tutélaire de la cité.
 - LE SANG DES DIEUX reste dans le territoire d’Oryssia : seule l’Armée d’Oryssia est suivie comme armée aelyrienne régulière.
 - Thérakos est désormais un port important **du territoire d’Oryssia**, pas une cité tutélaire indépendante.
-- LE DERNIER HÉROS sera une odyssée à travers les autres territoires d’Aelyrion et les régions voisines ; les autres cités, armées et palettes divines y seront développées.
+- L’ODYSSÉE DU TONNERRE sera une odyssée à travers les autres territoires d’Aelyrion et les régions voisines ; les autres cités, armées et palettes divines y seront développées.
 - Hors des cités, le monde reste dangereux : créatures sauvages, peuples surnaturels intelligents et territoires non domestiqués font partie des déplacements militaires.
 - Espèces validées pour 15–18 ans : Griffons, Girtablilus, Manticores, Serpents marins.
 - Acte I détaillé : flashbacks jouables, voyage avec Maron, Quartier des Boucliers, apprentissage de cohésion, exploration d’Oryssia, Nélia, serment sous Oryon, premier contact Rhynea, exercice magique avec Melyon, garde nocturne, retour à Thaléa.
@@ -607,8 +609,8 @@ Statut : **CANON EN DÉVELOPPEMENT**.
 - Naresh organise une retraite khemarie cohérente.
 - Traité final : routes, taxes, ports, prisonniers, sécurité des échanges.
 - Kaelor retourne auprès de Myréa puis entend à Oryssia son duel déjà déformé en légende.
-- Transition retenue vers LE DERNIER HÉROS : une mission hors du territoire d'Oryssia l'appelle ; « Parce qu'ils connaissent maintenant ton nom. »
-- Romances possibles dans LE SANG DES DIEUX : Nélia, Doria ou aucune. Toujours aucune romance Valkae dans cette Chronique ni LE DERNIER HÉROS.
+- Transition retenue vers L’ODYSSÉE DU TONNERRE : une mission hors du territoire d'Oryssia l'appelle ; « Parce qu'ils connaissent maintenant ton nom. »
+- Romances possibles dans LE SANG DES DIEUX : Nélia, Doria ou aucune. Toujours aucune romance Valkae dans cette Chronique ni L’ODYSSÉE DU TONNERRE.
 <!-- CODEX-SANG-DES-DIEUX-18-22-2026-09-26:END -->
 
 <!-- SANG-DES-DIEUX-FINAL-2026-09-26:START -->
@@ -624,7 +626,7 @@ Statut : **CANON EN DÉVELOPPEMENT**.
 - Lieux militaires : Voie d’Aster, Fort Kéryon, Eranthis, Baie de Sélarys, Passe de Thyréon, Marais de Lyréon, Thérakos, Plaine d’Argéon.
 - Kaelor vainc Setari pendant le Duel d’Argéon. Setari peut mourir, être épargné ou survivre après arrêt du duel.
 - Myréa, Maron, Deryon, Lykas, Melyon, Oren, Syréon, Naresh, Rhynea, Nélia et Doria survivent à la Chronique. Lykas garde une blessure durable.
-- Romances : Nélia / Doria / aucune. Aucune romance Valkae dans LE SANG DES DIEUX ni LE DERNIER HÉROS.
+- Romances : Nélia / Doria / aucune. Aucune romance Valkae dans LE SANG DES DIEUX ni L’ODYSSÉE DU TONNERRE.
 - Relation Oryon : reconstruite / respect distant / blessure ouverte.
 - Héritages majeurs : Fibule d’Oryn, Épée du Premier Service, Stèle du Traité de Thérakos, Fragments de Doria.
 - La Chronique se termine par l’appel vers une mission hors du territoire d’Oryssia : « Parce qu’ils connaissent maintenant ton nom. »
@@ -639,3 +641,1705 @@ Les choix variables explicitement conservés ne sont pas des trous de canon : ro
 
 Les ouvertures concernant la future mère Valkae de la fille de Kaelor, les autres cités aelyriennes et les Chroniques ultérieures restent hors périmètre et ne doivent pas être rétro-intégrées à LE SANG DES DIEUX sans décision explicite.
 <!-- SANG-DES-DIEUX-CANON-FINALISE-2026-09-26:END -->
+
+<!-- ODYSSEE-DU-TONNERRE-CONTEXT-2026-09-26:START -->
+# Mise à jour — L’ODYSSÉE DU TONNERRE — 2026-09-26
+
+## Statut
+
+Ancien titre de travail : **LE DERNIER HÉROS**. Nouveau titre de travail : **L’ODYSSÉE DU TONNERRE**.
+
+La Chronique reste `draft`. LE SANG DES DIEUX reste CANON — FINALISÉ.
+
+## Direction principale
+
+Kaelor commence après LE SANG DES DIEUX à vingt-deux ans. Il traverse les autres territoires tutélaires d'Aelyrion, voyage par terre et par mer, chasse des créatures capables de menacer villages et villes et devient progressivement le « Héros des Dieux » des récits antiques.
+
+Il voyage principalement seul sur le terrain mais dispose d'un navire et d'un équipage humain récurrent pour les déplacements maritimes.
+
+## Panoplie
+
+Panoplie de travail : épée/Varkéon, bouclier/Kasmera, lance/Oryon, arc/Nymera, armure/Damaros, dague/Therak. Les noms propres des armes restent à définir.
+
+Kaelor combine sa magie de ciel/foudre/souveraineté à ces armes ; il ne gagne pas une ressource de mana.
+
+## Longévité
+
+Kaelor vieillit normalement jusque vers vingt-cinq ans, puis extrêmement lentement. Dans Hollow Roads, il a l'apparence approximative d'un homme de trente-cinq ans. Il reste mortel aux blessures suffisantes.
+
+## Royaumes et domaines
+
+Kaelor peut emprunter des portes privées vers Aelyra et vers un domaine aelyrien du Royaume démoniaque. Aucune exploration libre des Royaumes.
+
+Les domaines sont séparés du reste du Royaume par des murs métaphysiques gigantesques et infinis. Origine précise à verrouiller : piste Theon pour contrôle céleste, Aurelian pour protection démoniaque, éventuellement construction en deux temps.
+
+Mnérys est le nom retenu pour le domaine/cité funéraire lié à Therak dans le Royaume démoniaque dans le cadre de L’ODYSSÉE DU TONNERRE.
+
+## Apothéose
+
+Un demi-dieu peut techniquement devenir dieu après un déicide véritable et la vacance d'une puissance compatible. Tuer un avatar ne suffit pas ; il faut atteindre les structures métaphysiques maintenant réellement la divinité.
+
+Le boss final privilégié est un ancien demi-dieu devenu dieu après avoir tué progressivement tout son panthéon et pris du pouvoir. Il sert de miroir à Kaelor.
+
+Kaelor refuse canoniquement de prendre le pouvoir disponible après la victoire et reste demi-dieu. Cette connaissance doit devenir importante dans Hollow Roads.
+
+## Romances
+
+Nélia/Doria/aucune restent importables. Les romances peuvent s'élargir à des espèces surnaturelles intelligentes adultes, notamment Métamorphe, Sirène et Vampire. Les noms Lethira, Neraya et Serayne sont retenus dans la nomenclature de préparation à la canonisation. Toujours aucune romance Valkae dans cette Chronique.
+
+## Carte de travail
+
+Les douze cités aelyriennes utilisées dans l’Odyssée sont Néréthia, Tyrenos, Erynéa, Nyssara, Doryka, Khaléon, Mélethra, Kasméa, Myrélis, Phaélys, Auréthos et Morythos. Leur nomenclature est retenue pour la préparation à la canonisation.
+<!-- ODYSSEE-DU-TONNERRE-CONTEXT-2026-09-26:END -->
+
+<!-- ODYSSEE-DU-TONNERRE-PHASE2-2026-09-27:START -->
+# L’ODYSSÉE DU TONNERRE — Rhaevor, Aethrani et Acte I — 2026-09-27
+
+## Statut
+
+La Chronique reste `draft`. LE SANG DES DIEUX reste `CANON — FINALISÉ`.
+
+Ces éléments appartiennent toujours à une Chronique `draft`, mais la nomenclature principale de L’ODYSSÉE DU TONNERRE est désormais retenue pour la préparation à la canonisation.
+
+## Acte I — 22 à 25 ans
+
+L'Acte I est désormais détaillé dans [[Acte I — Les Routes s’Ouvrent]].
+
+Séquence principale :
+1. requête maritime reçue à Oryssia ;
+2. arrivée à [[Néréthia]], cité tutélaire de [[Thalerya]] ;
+3. enquête sur les navires détruits ;
+4. rencontre avec [[Neraya]] et les Sirènes ;
+5. première rencontre avec le [[Kraken]] ;
+6. enquête sur la raison de son rapprochement ;
+7. attaque des quais de Néréthia ;
+8. opération maritime collective et mort du Kraken unique dans le `draft` ;
+9. mise à disposition de [[L’Écume d’Aster]] ;
+10. constitution de l'équipage récurrent ;
+11. Tyrenos et les [[Égarés de brouillard]] ;
+12. premier indice aethrani : sept sceaux devenus un ;
+13. Erynéa et les [[Cockatrices]] ;
+14. transmission du savoir aux communautés locales plutôt que protection permanente ;
+15. second indice aethrani : monnaies où six symboles ont été martelés ;
+16. Kaelor atteint environ vingt-cinq ans et son vieillissement commence à ralentir fortement.
+
+Aucune pièce majeure de la Panoplie divine n'est encore obtenue dans cet Acte.
+
+## Néréthia
+
+Grande cité maritime de travail de Thalerya.
+
+Palette de travail : **vert marin + argent nacré**.
+
+Identité : baie profonde, falaises, chantiers navals, sanctuaire dominant l'entrée de la baie, marine spécialisée et culture pragmatique de la mer.
+
+La crise du Kraken devient le premier grand exploit pan-aelyrien de Kaelor dans la nouvelle Chronique.
+
+## L’Écume d’Aster
+
+Nom de travail privilégié pour le navire de Kaelor.
+
+Navire humain rattaché juridiquement à Néréthia, placé au service des voyages de Kaelor puis béni de manière limitée par Thalerya.
+
+Kaelor choisit généralement la destination ; [[Maéron]] conserve l'autorité technique en mer.
+
+Équipage total de travail : environ 24–28 personnes.
+
+Noyau :
+- Maéron — capitaine, ~44 ans ;
+- Télys — navigateur, ~21 ans ;
+- Séméra — guérisseuse, ~32 ans ;
+- Koréas — charpentier naval, ~38 ans ;
+- Bréon — maître du pont, ~53 ans.
+
+L'équipage n'est pas une équipe de combat permanente.
+
+## Neraya
+
+Sirène de tempête adulte, intermédiaire entre communauté de Sirènes et humains près de Néréthia.
+
+Elle participe à l'arc du Kraken. Elle peut devenir alliée, amie ou romance. La romance n'est jamais obligatoire.
+
+## Aethrani
+
+Peuple et Panthéon de travail liés à l'antagoniste final.
+
+Civilisation de hauts plateaux, falaises, vallées et cités-sanctuaires, ancienne partenaire commerciale lointaine d'Aelyrion.
+
+Le Panthéon compte sept grandes divinités :
+- [[Selmara]] — mémoire, deuil, traces ;
+- [[Korven]] — pierre, endurance, fortifications ;
+- [[Miratha]] — vie, guérison, croissance ;
+- [[Serekh]] — chasse, prédateur, instinct ;
+- [[Maereth]] — seuils, frontières, hospitalité ;
+- [[Saelira]] — vent, voyage, liberté ;
+- [[Aetharos]] — hauteur, autorité, horizon ; Alpha et père de Rhaevor.
+
+## Rhaevor
+
+Rhaevor est un ancien demi-dieu de première génération, fils d'Aetharos et d'une humaine.
+
+Il connaît sa nature depuis l'enfance, à l'inverse de Kaelor.
+
+Ordre de travail des déicides :
+1. Selmara — mort accidentelle lors d'une crise ;
+2. Korven — première mise à mort consciente ;
+3. Miratha — meurtre idéologique ; son pouvoir sert ensuite réellement à sauver des mortels ;
+4. Serekh — Rhaevor retourne la chasse contre lui ;
+5. Maereth — tuée pour verrouiller les portes et isoler les autres ;
+6. Saelira — tuée alors qu'elle cherche à prévenir l'extérieur ;
+7. Aetharos — père et Alpha, dernier dieu tué.
+
+La chute de Rhaevor vient d'une logique de justification progressive, pas d'une corruption automatique du pouvoir.
+
+Une partie des Aethrani l'adore volontairement après qu'il a réellement amélioré certaines conditions humaines.
+
+Devenu dieu unique, Rhaevor découvre qu'il est désormais lié à son domaine et développe une obsession pour les Murs de domaine. Il vise notamment la souveraineté d'Oryon comme clé possible.
+
+## Sept Ancrages de Rhaevor
+
+Rhaevor stabilise les autorités absorbées par sept ancrages :
+- Archive des Noms — Selmara ;
+- Cœur de Basalte — Korven ;
+- Jardin du Sang-Vif — Miratha ;
+- Masque du Premier Chasseur — Serekh ;
+- Clef des Sept Seuils — Maereth ;
+- Voile du Vent Libre — Saelira ;
+- Couronne de l'Horizon — Aetharos.
+
+Ils ne sont pas sept cristaux à détruire : chaque ancrage doit demander une solution narrative différente.
+
+## Déicide
+
+Modèle détaillé de travail :
+1. neutraliser la manifestation défensive ;
+2. rompre suffisamment d'ancrages ;
+3. exposer le noyau divin ;
+4. atteindre le noyau avec un moyen adapté.
+
+Après une véritable mort divine existe une **vacance divine**. Un demi-dieu compatible peut tenter de l'accepter volontairement et de devenir dieu. Ce n'est ni automatique ni sûr.
+
+La dague de Therak prévue pour Kaelor ne tue pas un dieu sans condition ; elle peut atteindre un noyau déjà exposé.
+
+## Final
+
+Kaelor tue réellement Rhaevor.
+
+La vacance qui suit rend l'apothéose de Kaelor réellement possible.
+
+Kaelor la refuse canoniquement. À partir de ce moment, rester demi-dieu est un choix conscient.
+<!-- ODYSSEE-DU-TONNERRE-PHASE2-2026-09-27:END -->
+
+
+
+<!-- ODYSSEE-DU-TONNERRE-ACTE2A-2026-09-27:START -->
+# L’ODYSSÉE DU TONNERRE — Première moitié de l’Acte II — 2026-09-27
+
+## Statut
+
+La Chronique reste `draft`, mais sa nomenclature principale (cités, personnages centraux et noms usuels de la Panoplie) est retenue pour la préparation à la canonisation.
+
+## Parcours développé
+
+Après l'Acte I, Kaelor poursuit approximativement :
+**Nyssara → Doryka → Khaléon → Mélethra → Kasméa → Myrélis**.
+
+### Nyssara / Nymera
+
+Territoire de forêts et montagnes, palette de travail violet nocturne + argent. Kaelor traque un Wyrm ancien ayant migré vers les vallées habitées. Il apprend la patience et la lecture du terrain. Le Wyrm porte une blessure surnaturelle étrangère venue de l'est.
+
+Récompense : [[Arc de Nymera]], titre descriptif de travail.
+
+### Doryka / Varkéon
+
+Cité martiale, palette rouge garance + bronze sombre. Une Chimère ancienne menace les faubourgs. [[Meros]], humain local, rappelle que la crise et ses morts ne doivent pas être effacés par la célébrité de Kaelor.
+
+Kaelor privilégie la protection de civils sur une ouverture offensive. Varkéon lui remet l'[[Épée de Varkéon]].
+
+### Khaléon / Damaros
+
+Cité de mines et forges, palette charbon + cuivre incandescent. Un Dragon ancien occupe un complexe essentiel. La coexistence est d'abord étudiée avant que le combat devienne nécessaire.
+
+L'équipement humain de Kaelor sort presque détruit. Damaros forge l'[[Armure de Damaros]], châssis de la Panoplie, et harmonise Arc + Épée.
+
+Damaros identifie une trace portant plusieurs signatures divines absorbées/contraintes ensemble.
+
+### Mélethra / Elyssia
+
+Cité d'archives et de stratégie, palette indigo + ivoire. Des [[Voleurs d’identité]], qui restent un **sous-type de Métamorphes**, infiltrent plusieurs institutions.
+
+Kaelor apprend à enquêter sans transformer sa souveraineté en instrument de faux aveu. Les archives reconstruisent l'ordre de disparition des dieux aethrani : Selmara → Korven → Miratha → Serekh → Maereth → Saelira → Aetharos.
+
+Elyssia ne remet pas d'arme.
+
+### Kasméa / Kasmera
+
+Cité de justice et droit, palette grenat + blanc craie. Un Revenant d'exécution revient parce qu'un innocent avait été condamné. La résolution passe par réouverture du procès et réparation publique plutôt que simple destruction du corps.
+
+Kasmera remet le [[Bouclier de Kasmera]].
+
+Des réfugiés aethrani décrivent sincèrement Rhaevor soit comme tyran, soit comme libérateur.
+
+### Myrélis / Myriana
+
+Cité d'arts, beauté et représentation, palette rose sombre + ivoire cuivré. Kaelor y découvre une iconographie publique de lui-même déjà largement fausse.
+
+La menace de travail est renommée [[Reflets du Désir]] : **ne pas utiliser « Sans-visage »**, déjà réservé à un sous-type existant de Métamorphes. La taxonomie des Reflets reste à définir.
+
+[[Lethira]], Métamorphe parfaite adulte, aide Kaelor à distinguer transformation volontaire, identité et usurpation. Elle est romance potentielle non obligatoire.
+
+Kaelor découvre aussi les premières dévotions spontanées adressées à son image, préparant le parallèle avec Rhaevor.
+
+## Panoplie à ce stade
+
+Acquis dans le développement actuel :
+- Arc de Nymera ;
+- Épée de Varkéon ;
+- Armure de Damaros ;
+- Bouclier de Kasmera.
+
+Restent à développer :
+- dague de Therak ;
+- lance d'Oryon.
+
+Les quatre intitulés actuels sont descriptifs ; aucun nom mythologique définitif n'est encore canonisé.
+
+## Suite immédiate
+
+Développer Phaélys/Phaeron, Auréthos/Helior, Morythos/Therak, la dague, puis l'accès aux domaines divins.
+<!-- ODYSSEE-DU-TONNERRE-ACTE2A-2026-09-27:END -->
+
+
+## L’ODYSSÉE DU TONNERRE — mise à jour 2026-09-28
+
+La Chronique draft couvre désormais la Panoplie complète, Phaélys/Auréthos/Morythos, Mnérys/Aelyra, l’Aethrani de Rhaevor, les Sept Ancrages, l’attaque d’Oryssia, le déicide, le refus de l’apothéose et une chronologie longue 22–55 ans. La nomenclature principale de cette passe est désormais retenue, tout en restant dans une Chronique `draft` jusqu’à canonisation. L’origine cosmologique générale des Murs reste ouverte et doit rester compatible avec LA CHUTE DU PROTECTEUR.
+
+<!-- ODYSSEE-DU-TONNERRE-PASSE-HUMAINE-2026-09-30:START -->
+# L’ODYSSÉE DU TONNERRE — Passe humaine, Souveraineté et Panthéon — 2026-09-30
+
+## Statut
+
+La Chronique reste `draft`. La nomenclature principale est désormais retenue pour la préparation à la canonisation. Aucun élément de cette passe ne fixe l'origine cosmologique générale des Murs de domaine.
+
+## Arc intérieur de Kaelor
+
+La progression morale est désormais structurée autour d'une idée : Kaelor peut devenir dangereux non seulement lorsqu'il perd le contrôle, mais lorsqu'il obtient exactement le résultat qu'il voulait et commence à croire que ce succès justifie l'ordre suivant.
+
+Échecs retenus :
+- Néréthia : une décharge contre le Kraken sauve des hommes mais laisse un marin avec des séquelles qui mettent fin à sa carrière en mer ;
+- Tyrenos : Kaelor pousse une opération malgré un guide local ; le guide meurt ;
+- Doryka : corriger une chanson produit une version encore plus fausse ;
+- Mélethra : un témoin adapte ses réponses à la présence intimidante de Kaelor ;
+- Myrélis : des pèlerins meurent en suivant un récit inventé sur Kaelor ;
+- Cœur de Basalte : Kaelor utilise sa Souveraineté sur une foule et ordonne « Immobiles » ; l'ordre sauve des vies mais retire brièvement le contrôle de leur corps aux personnes présentes ;
+- Masque du Premier Chasseur : Kaelor prend la meilleure décision disponible mais ne peut sauver deux groupes.
+
+Après le Cœur de Basalte, Kaelor interdit l'usage de sa Souveraineté pour obtenir consentement, confession, loyauté, conversion, affection, décision politique ou obéissance durable. Un ordre direct sur un humain ne reste envisageable que pour empêcher immédiatement une mort ou une destruction irréversible lorsqu'aucune autre option réaliste n'existe.
+
+Différence philosophique avec Rhaevor : les deux acceptent qu'il n'existe pas toujours de décision parfaite. Rhaevor en déduit qu'une autorité supérieure doit décider sans attendre ; Kaelor en déduit que celui qui décide doit rester **contestable**.
+
+Dans le duel final, l'ordre « À genoux » retourne contre Kaelor l'expérience du Cœur de Basalte. La forme finale de sa Souveraineté est d'abord la reprise de sa propre volonté — « je m'appartiens » — et non la domination de Rhaevor.
+
+## Nomenclature importante
+
+L’ancien nom de travail **Korvath** pour la cité du Cœur de Basalte est abandonné car [[Korvath]] désigne déjà un personnage infernal. La cité a désormais pour nom retenu **[[Karethys]]**.
+
+## Équipage et temps
+
+L'Écume d'Aster fonctionne comme une autorité distribuée : Kaelor choisit la mission, Maéron commande le navire, Télys la navigation, Séméra la santé, Koréas l'intégrité matérielle et Bréon la discipline du pont.
+
+Télys est désormais développée comme **humaine / navigatrice**. Direction de travail privilégiée : elle reprend à terme le commandement après la retraite de Maéron.
+
+Bréon prend sa retraite en premier ; Maéron finit par se retirer à la fin de sa soixantaine ; Séméra documente la sénescence ralentie de Kaelor ; Koréas entretient un navire dont de nombreuses pièces sont remplacées ; une seconde génération de marins sert finalement avec un Kaelor presque inchangé.
+
+À bord, les titres cultuels appliqués à Kaelor sont découragés. Le navire reste l'un des rares lieux où il n'est jamais traité comme une figure sacrée.
+
+## Oren / Myréa / Oryon
+
+Oren a environ 40–41 ans au début de l'Odyssée selon le canon existant, donc environ 64–65 ans autour de la mort de Rhaevor. Kaelor lui confie l'Épée du Premier Service lorsqu'il reçoit l'Épée de Varkéon. Oren la reprend pendant l'attaque d'Oryssia.
+
+Myréa reste pleinement humaine et vieillit normalement. Elle refuse que la peur de Kaelor transforme sa protection en surveillance ou en prison. Elle survit à la Chronique dans le `draft` actuel.
+
+Oryon et Kaelor développent deux conceptions de la Souveraineté. Oryon accepte davantage la nécessité de décider dans l'urgence ; Kaelor insiste sur les limites et la contestabilité. Oryon s'oppose à Therak sur la Dague, puis remet la Lance à un fils avec lequel il n'est pas toujours d'accord. Après le refus d'apothéose, il accepte le choix sans le transformer en ordre ou en verdict moral universel.
+
+## Romances longues
+
+Routes : Nélia, Doria, Neraya, Lethira, Serayne ou aucune romance.
+
+- Nélia : vie humaine et refus d'être « perdue » avant sa mort ;
+- Doria : mémoire historique, vérité et droit à la vie privée ;
+- Neraya : relation entre deux mondes sans cohabitation obligatoire ;
+- Lethira : identité au-delà du visage et limites morales de la métamorphose ;
+- Serayne : longévité, perte et refus de considérer les vies courtes comme déjà terminées ;
+- aucune romance : route complète centrée sur équipage, famille et amitiés.
+
+Chaque relation peut se terminer sans constituer un échec de partie. Aucune romance ne change la raison fondamentale du refus d'apothéose.
+
+## Panthéon aelyrien
+
+Le regard des dieux sur Kaelor évolue après la Dague de Therak. Certains comprennent le déicide, d'autres s'inquiètent de ses conséquences politiques ou demandent des garanties. Kaelor accepte que des sanctuaires puissent se protéger de lui et dépose volontairement la Dague dans certains lieux où elle n'est pas nécessaire.
+
+Après Rhaevor, le Panthéon ne produit pas un verdict unanime : Varkéon n'est pas sûr qu'il aurait refusé la vacance ; Kasmera se concentre sur la justice de transition ; Damaros refuse que les Aelyriens remplacent Rhaevor comme nouvelle autorité centrale ; Oryon admet que la Dague le dérange sans l'interdire.
+
+La relation complète est documentée dans [[Kaelor et le Panthéon aelyrien]].
+<!-- ODYSSEE-DU-TONNERRE-PASSE-HUMAINE-2026-09-30:END -->
+
+<!-- ODYSSEE-PASSE-STRUCTURELLE-2026-09-30:START -->
+## L’ODYSSÉE DU TONNERRE — passe structurelle de finalisation (`draft`)
+
+Nouvelle structure de référence :
+- Acte I — Les Routes s’Ouvrent : 22–25 ans ;
+- Acte II — La Panoplie des Dieux : 25–34/35 ans ;
+- Acte III — Les Portes Divines : 34/35–37 ans ;
+- Acte IV — Le Dieu sans Panthéon : 37–45 ans ;
+- Acte V — L’Ascension Refusée : 45–46 ans ;
+- Épilogue — Le Dernier Héros : 46–55 ans environ.
+
+Corrections importantes :
+- Tyrenos et Erynéa ont désormais des fiches propres.
+- Ménon est le marin blessé par la foudre de Kaelor lors du premier affrontement contre le Kraken ; il survit et reconstruit une vie à terre.
+- Arkeos est le guide de Tyrenos qui meurt après que Kaelor pousse une opération trop tôt.
+- le Mange-lumière de Phaélys reste conforme au bestiaire : il absorbe la lumière, pas les émotions ou la créativité.
+- Reflets du Désir reste un phénomène local à taxonomie ouverte, pas une espèce canonisée.
+- la blessure du Wyrm vient d’une ancienne traversée d’une anomalie de seuil liée indirectement aux expérimentations aethrani ; Rhaevor n’a pas envoyé le Wyrm.
+- Souveraineté de Kaelor : injonction corporelle immédiate, simple et brève possible ; pas de contrôle mental absolu.
+- première rencontre avec Rhaevor : avatar.
+- attaque d’Oryssia : manifestation profonde exceptionnellement dense via seuil préparé ; le noyau véritable reste hors d’atteinte.
+- le Sanctuaire de l’Unique, ancien sanctuaire d’Aetharos à Saerath, devient le principal point terrestre d’ancrage profond de Rhaevor et permet l’exposition finale du noyau après neutralisation des six premiers Ancrages.
+- Bréon se retire vers les 31–33 ans de Kaelor ; Maéron vers 38–40 ; Télys devient capitaine avant l’attaque d’Oryssia.
+- l’après-Rhaevor est développé : funérailles sobres, Veilleurs divisés mais non dissous, Archive autonome, soins maintenus, tensions Orméon/Therys, cultes anciens et culte de Rhaevor survivants, Couronne brisée gardée au Sanctuaire, système politique définitif laissé ouvert.
+- la fin émotionnelle devient l’Épilogue — Le Dernier Héros, achevé par la fresque et la réponse de Kaelor : « Un peu. »
+
+Tous les nouveaux noms et développements de cette Chronique restent `status: draft` jusqu’à validation explicite.
+<!-- ODYSSEE-PASSE-STRUCTURELLE-2026-09-30:END -->
+
+
+# L’ODYSSÉE DU TONNERRE — Nomenclature et cohérence pré-canon — 2026-09-30
+
+Cette section **supplante les mentions antérieures de noms de travail** lorsqu’elles concernent la nomenclature ci-dessous. La Chronique reste `status: draft` jusqu’à validation note par note.
+
+## Nomenclature retenue
+
+- pays : **Aethran** ; peuple/culture : **Aethrani** ; capitale : **Saerath** ;
+- antagoniste : **Rhaevor** (ancien nom de travail : Vaelkar) ;
+- Sept : Selmara, Korven, Miratha, Serekh, Maereth, **Saelira**, Aetharos ;
+- personnages aethrani : **Narethis**, Daréon, **Ivera**, Orméon, **Neressa**, Therys ;
+- romances surnaturelles : Neraya, **Lethira**, **Serayne** ;
+- personnages aelyriens renommés : **Meros** à Doryka, **Arkeos** à Tyrenos ;
+- cité d’Ilyros : **Tyrenos** ; cité du Cœur de Basalte : **Karethys** ;
+- navire : **L’Écume d’Aster**.
+
+Les anciens noms sûrs sont conservés en alias lorsque cela n’introduit pas d’ambiguïté. Maelia, Taléon et Korvath ne deviennent pas des alias de Neressa, Arkeos et Karethys car ces noms désignent déjà d’autres éléments du vault.
+
+## Datation
+
+L’Odyssée commence vers **1743 AEC**, Kaelor ayant vingt-deux ans, immédiatement après LE SANG DES DIEUX. Rhaevor meurt vers **1719/1718 AEC** environ lorsque Kaelor a quarante-cinq/quarante-six ans. L’épilogue s’étend jusqu’aux environs de **1710 AEC**.
+
+## Vieillissement de Kaelor
+
+La sénescence de Kaelor ralentit de manière non linéaire à partir d’environ vingt-cinq ans : vers quarante-cinq/quarante-six ans il paraît environ vingt-huit ou vingt-neuf ans, vers cinquante-cinq ans environ trente ans, puis seulement autour de trente-cinq ans à l’époque de Hollow Roads. Longévité ne signifie pas immortalité.
+
+## Rhaevor et apothéose
+
+Rhaevor franchit son premier seuil d’apothéose après la mort accidentelle de Selmara. Korven est son premier déicide volontaire alors qu’il est déjà divin. Les sept Ancrages sont construits ou détournés **après** les morts correspondantes pour stabiliser les autorités absorbées.
+
+La foi n’est pas une barre de vie divine. Le modèle de mort de Rhaevor est un cas particulier, pas une recette universelle de déicide. La Dague de Therak ne peut atteindre qu’une structure spirituelle/divine déjà exposée.
+
+## Autorité et Souveraineté
+
+Aetharos possède hauteur, autorité et horizon ; Oryon possède ciel, foudre et souveraineté. Rhaevor ne récupère pas la Souveraineté d’Oryon en absorbant Aetharos : il ne capture qu’une **empreinte limitée** à Oryssia.
+
+## Après Rhaevor
+
+Les Sept ne ressuscitent pas. Leurs identités divines sont réellement détruites. Rhaevor laisse une dépouille matérielle et reçoit des funérailles en Aethran. Les autorités vacantes, empreintes, reliques et institutions peuvent subsister sans recréer automatiquement les anciens dieux.
+
+## Descendance de Kaelor
+
+La branche humaine ancienne menant à Narel Avesh doit apparaître après L’ODYSSÉE DU TONNERRE et bien avant LA PREMIÈRE ALLIANCE. Sa mère reste non fixée afin de ne canoniser aucune romance. Cette branche est distincte de la future fille Valkae de Kaelor née après LE MARCHEUR.
+
+## Éléments volontairement ouverts
+
+- origine ultime des Murs ;
+- régime définitif d’Aethran plusieurs décennies après Rhaevor ;
+- identité de la mère de la branche humaine ancienne de Kaelor ;
+- nature taxonomique exacte des Reflets du Désir ;
+- destin très lointain de certaines reliques.
+
+
+# L’ODYSSÉE DU TONNERRE — CANONISATION — 2026-09-30
+
+> **Règle de priorité : cette section supplante toutes les mentions antérieures indiquant que L’ODYSSÉE DU TONNERRE est `draft`, pré-canon ou en préparation de canonisation.**
+
+L’ODYSSÉE DU TONNERRE est désormais **CANON**. Les 106 notes du dossier `06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE` sont `status: canon`.
+
+Éléments canoniques centraux :
+- chronologie : ~1743 à 1719/1718 AEC, épilogue jusqu’à ~1710 AEC ;
+- structure : cinq actes puis `Épilogue — Le Dernier Héros` ;
+- antagoniste : Rhaevor, ancien demi-dieu fils d’Aetharos, devenu dieu après la mort de Selmara ;
+- les sept Ancrages stabilisent après coup les autorités absorbées et ne sont pas une recette universelle de déicide ;
+- Kaelor tue réellement Rhaevor, refuse la Vacance et reste demi-dieu ;
+- la Souveraineté de Kaelor peut imposer brièvement une inhibition corporelle simple mais n’est jamais un contrôle mental absolu ;
+- Aetharos (autorité) et Oryon (Souveraineté) possèdent des domaines distincts ; Rhaevor ne vole qu’une empreinte limitée à Oryssia ;
+- la Panoplie canonique est : Arc de Nymera, Épée de Varkéon, Armure de Damaros, Bouclier de Kasmera, Dague de Therak, Lance d’Oryon ;
+- L’Écume d’Aster, Maéron, Télys, Séméra, Koréas et Bréon constituent le noyau maritime ; Télys devient capitaine avant l’attaque d’Oryssia ;
+- le Kraken unique meurt à Néréthia ;
+- Aethran, Aethrani, Saerath, Rhaevor, Saelira, Narethis, Ivera, Neressa, Lethira, Serayne, Meros, Arkeos, Tyrenos et Karethys sont les noms canoniques ;
+- les Sept morts ne ressuscitent pas après Rhaevor ;
+- Kaelor vieillit très lentement selon un ralentissement non linéaire ;
+- une branche humaine issue de Kaelor doit exister avant LA PREMIÈRE ALLIANCE, sans canoniser l’identité de sa mère ; elle est distincte de la future fille Valkae postérieure à LE MARCHEUR.
+
+Éléments volontairement non tranchés par cette Chronique et **qui ne remettent pas en cause son statut canonique** :
+- origine ultime des Murs de domaine ;
+- forme constitutionnelle définitive d’Aethran plusieurs décennies après Rhaevor ;
+- identité de la mère de la branche humaine ancienne de Kaelor ;
+- nature taxonomique exacte des Reflets du Désir ;
+- destin très lointain de certaines reliques.
+
+## Passe Obsidian — graphe et maillage (2026-10-01)
+
+- La vue graphique globale exclut par défaut les dossiers techniques `10`, `12`, `13`, `14`, `90`, `99` ainsi que ce fichier de contexte.
+- Les orphelins sont masqués dans la vue globale ; une vue de maintenance dédiée est documentée dans [[00 — HUB/🕸️ VUE GRAPHIQUE — GUIDE|🕸️ VUE GRAPHIQUE — GUIDE]].
+- Les notes de contenu auparavant strictement orphelines ont été reliées à leurs périodes, Chroniques, espèces parentes, continents ou index de personnages lorsque la relation était structurelle et explicite.
+- Les notes techniques volontairement isolées restent exclues du graphe de contenu.
+- Les index de production de `07 — HOLLOW ROADS`, les catégories de personnages et plusieurs sous-index du bestiaire disposent désormais d’un maillage parent/enfant explicite.
+
+# LA PREMIÈRE ALLIANCE — développement 2026-10-02
+
+## Direction verrouillée
+
+- Période : 1258–1243 AEC.
+- Narel Avesh reste humain, sans pouvoir manifeste issu de Kaelor.
+- Kaelor n’entretient aucun lien avec ses descendants humains et reste lié au Panthéon Aelyrien.
+- Narel termine profondément loyal à Theon et convaincu que le Créateur est bon.
+- Le joueur doit pouvoir faire confiance aux Célestes pendant cette Chronique ; les vérités profondes sur Theon et la civilisation céleste ne sont révélées que dans Hollow Roads.
+- Theon protège réellement, pardonne parfois, juge et peut devenir bourreau selon la situation.
+- Theon cherche consciemment à gagner la loyauté de Narel et fait préserver sa lignée pour une importance future liée à l’Apocalypse.
+- La lignée de Narel mène aux deux Vesper contemporains, premiers humains de leur lignée capables de canaliser directement une puissance céleste ou infernale ; mécanisme à développer dans Hollow Roads.
+- Aelyrion évolue après Kaelor vers une grande phase impériale à influence comparable fonctionnellement à Rome. Une Chronique future sur la fille de Kaelor commence en parallèle de LES ROIS SANS CIEL.
+
+## Personnages structurants
+
+- Aveshar : Porte-Parole humain réellement choisi par Theon ; meurt humainement au début de l’Acte V.
+- Sairiel : Messager céleste de rang intermédiaire ; protège Narel sur ordre de Theon sans connaître nécessairement la raison profonde.
+- Isha : soignante et logisticienne ; pragmatique, rend les conséquences des miracles concrètes.
+- Talem : scribe ; construit le récit transmissible tandis que Narel conserve les détails vérifiables.
+
+## Actes
+
+1. Les Signes — village du verrou, premiers Fléaux, méthode signe/cause/opportuniste.
+2. La Sortie — jugement nocturne, repas de veille, Exode, passage des eaux.
+3. La Loi — trois couches de la Loi, idole qui répond, intercession et miséricorde, Narel devient Témoin.
+4. Les Années du Désert — faux prophète, Goules, possessions, « géants », nouvelle génération.
+5. La Terre de l’Alliance — territoires habités, mort d’Aveshar, Possesseur du Conseil, formalisation.
+6. Épilogue — Stèles d’Avesh.
+
+# LA PREMIÈRE ALLIANCE — refonte détaillée 2026-10-05
+
+> **Priorité : cette section complète et supplante les détails de développement 2026-10-02 lorsqu’ils concernent les actes, la Loi, les Fléaux, les proto-Gardiens et le vocabulaire divin.**
+
+## Règle du nom du Créateur
+
+- Le véritable nom cosmologique est **Theon**.
+- Les humains de LA PREMIÈRE ALLIANCE ne connaissent pas ce nom.
+- Ils parlent du **Créateur**, du **Père** ou de **Dieu**.
+- Sairiel ne connaît pas le nom véritable.
+- Dans la hiérarchie céleste, seuls les **huit Princes Archontes originels** connaissent le nom Theon.
+- Toute scène antique où un humain ordinaire ou un Céleste non princier emploierait « Theon » comme nom public doit être corrigée ou explicitement justifiée.
+
+## Direction de perception
+
+LA PREMIÈRE ALLIANCE ne révèle pas que le Créateur est l’antagoniste final.
+
+Le joueur doit avoir de bonnes raisons de croire que :
+- les Célestes protègent réellement les humains ;
+- le Créateur libère, sauve et pardonne ;
+- il peut aussi juger et devenir bourreau ;
+- l’enquête de Narel n’est pas une contestation de Dieu mais une manière de ne pas lui attribuer ce qu’il n’a pas fait.
+
+Les vérités profondes sur le Ciel restent réservées à HOLLOW ROADS.
+
+## Structure complète
+
+1. **Acte I — Les Signes** (Narel 24–26 ans)  
+   Village du verrou, rencontre avec Sairiel, catastrophes qui deviendront les Dix Fléaux, naissance de la classification Signe / Conséquence / Présence / Fraude / Inconnu.
+
+2. **Acte II — La Sortie** (26–28 ans)  
+   Dernier refus politique, Nuit du Jugement, repas de veille, Exode en plusieurs vagues, logistique de migration, passage miraculeux des eaux.
+
+3. **Acte III — La Loi** (28–31 ans)  
+   Haut lieu, Dix Paroles de travail, trois couches de Loi, procès de sorcellerie, règles sanitaires d’Isha, Taureau répondant réellement, intercession d’Aveshar, naissance des proto-Gardiens, Narel devient Témoin.
+
+4. **Acte IV — Les Années du Désert** (31–36 ans)  
+   Goules, cadavre occupé, faux prophète donnant de vraies informations, première possession documentée, exorcisme méthodique, réserve d’objets, pluralité des « géants », nouvelle génération, silence du Père, premier grand échec de classification de Narel.
+
+5. **Acte V — La Terre de l’Alliance** (36–39 ans)  
+   Terre déjà habitée, négociation, résistance, alliances avec non-convertis, guerre limitée, courants internes, Possesseur du Conseil, mort d’Aveshar, crise de succession, neutralisation du Possesseur, Alliance verticale et horizontale.
+
+6. **Épilogue — Les Stèles d’Avesh**  
+   Narel devient gardien du corpus ; Talem transmet un récit plus synthétique ; Isha structure les réseaux de soin ; Sairiel repart ; Narel termine avec une confiance sincère dans le Créateur.
+
+## Dix Fléaux — reconstruction de travail
+
+Tradition ultérieure :
+1. Eaux Rouges
+2. Rampants
+3. Vermine
+4. Bêtes Affolées
+5. Mort des Troupeaux
+6. Plaies de Chair
+7. Grêle de Feu
+8. Dévoreurs
+9. Ténèbres
+10. Nuit du Jugement
+
+Les dix ne sont pas dix interventions indépendantes parfaitement séparées. Certaines étapes sont des conséquences naturelles ou écologiques d’un premier événement surnaturel.
+
+La Nuit du Jugement reste un véritable acte céleste et moralement terrible. Narel ne possède pas une explication parfaite pour chaque victime, mais la confiance construite auparavant lui fait interpréter l’événement comme jugement plutôt que cruauté arbitraire.
+
+## Dix Paroles — noyau de travail
+
+La future Loi de Dieu possède trois couches :
+1. Paroles du Créateur ;
+2. jurisprudence et institutions humaines ;
+3. protocoles de terrain.
+
+Formulations de travail :
+- primauté du Créateur ;
+- aucune image ne prétend contenir Dieu ;
+- « Vous ne ferez pas de votre volonté la mienne » ;
+- repos ;
+- responsabilité envers générations précédentes et suivantes ;
+- ne pas verser le sang innocent ;
+- aucun humain comme propriété ;
+- ne pas prendre le bien d’autrui ;
+- ne pas condamner par faux témoignage ;
+- le désir ne crée pas un droit.
+
+Interdits associés : sacrifice humain et pactes infernaux.
+
+## Proto-Gardiens
+
+Ils ne sont pas encore des Chasseurs institutionnels.
+
+Principe :
+**identifier, isoler, comprendre, puis agir.**
+
+Dossiers d’incident :
+- lieu ;
+- date ;
+- témoins ;
+- victimes ;
+- manifestation ;
+- hypothèses ;
+- source confirmée / inconnue ;
+- mesures ;
+- résultat ;
+- risque de récidive ;
+- faits non confirmés.
+
+Maxime de travail :
+**« Servir la vérité avant celui qui prétend la porter. »**
+
+## Possesseur du Conseil
+
+Un Possesseur traverse plusieurs hôtes.
+
+Narel l’identifie par :
+- vocabulaire ;
+- habitudes ;
+- informations partagées ;
+- réactions ;
+- comparaison archivistique de Talem ;
+- confirmation de Sairiel.
+
+Il exploite une vérité partielle : Narel est effectivement protégé de manière inhabituelle. Il ne connaît cependant pas les futurs Vesper ni le plan complet.
+
+## Aveshar
+
+- réellement choisi par le Créateur ;
+- fiable mais non infaillible ;
+- refuse une succession prophétique automatique ;
+- meurt humainement pendant l’Acte V ;
+- demande à Narel d’écrire ses erreurs et sa peur ;
+- dernière idée forte : peur non d’échouer, mais de réussir et de laisser un héritage que d’autres interpréteront.
+
+## Sairiel
+
+- Messager céleste intermédiaire ;
+- ne connaît pas le nom Theon ;
+- protège Narel sur ordre du Père ;
+- ignore la raison profonde ;
+- devient véritable ami de Narel ;
+- repart après l’Alliance ;
+- « J’aimerais » remplace la simple obéissance lorsqu’on lui demande s’il souhaite revenir.
+
+## Stèles d’Avesh
+
+Cinq grandes catégories :
+1. Paroles
+2. Actes
+3. Lois
+4. Incidents
+5. Noms
+
+Les Stèles ne dénoncent pas secrètement le Créateur.
+
+Narel écrit en croyant sincèrement qu’il est bon.
+
+La future relecture de Hollow Roads vient d’informations que Narel ne possédait pas, pas d’un journal caché anti-Céleste.
+
+## Lignée de Narel
+
+- Narel descend d’une ancienne branche humaine de Kaelor.
+- Kaelor n’a aucun lien avec lui ou ses descendants.
+- Narel ne manifeste aucun pouvoir de demi-dieu.
+- le Créateur fait préserver la lignée car elle compte dans les préparatifs de l’Apocalypse ;
+- les deux futurs Vesper contemporains sont les premiers humains de cette branche capables de canaliser directement des puissances célestes ou infernales selon des conditions encore à définir.
+
+## Aelyrion
+
+L’ancien pays de Kaelor évolue vers une grande phase impériale à influence comparable fonctionnellement à Rome :
+- droit ;
+- routes ;
+- langue ;
+- armée ;
+- administration ;
+- commerce ;
+- culture.
+
+Une Chronique future sur la fille de Kaelor commence en parallèle de LES ROIS SANS CIEL. Cette fille appartient à une branche distincte de la lignée ancienne de Narel.
+
+
+# LA PREMIÈRE ALLIANCE — reconstruction Actes IV–V — 2026-10-06
+
+> **Historique de développement : les noms et concepts structurants de cette section ont depuis été canonisés lorsqu’ils sont repris dans la fermeture canonique du 10 octobre 2026.**
+
+## Nomenclature désormais canonisée
+
+- **Yarem** : nom canonique du Porte-Parole ; Aveshar est déprécié ;
+- **Madir** : juriste et hôte principal du Possesseur ;
+- **Hadar** : ancien frère d’armes de Narel, chef militaire et courant de centralisation ;
+- **Samira** : juriste de Mareth ;
+- **Taren** : arbitre des hautes vallées ;
+- **Arsam** : Premier Stratège de la Ligue de Kheled ;
+- **Mareth** : cité négociatrice ;
+- **Aseren** : dieu territorial réel de Mareth, lié aux échanges reconnus, à l’eau partagée, aux serments, à l’hospitalité et aux passages ;
+- **Kheled / Barash / Shaqer / Dareq / Rameq** : cinq cités de la Ligue ;
+- **Oremi** : exonyme aveshite canonique pour plusieurs populations du nord, sans implication d’unité politique.
+
+Ces noms sont désormais canoniques lorsqu’ils sont repris dans les fiches et dossiers de référence.
+
+## Grand échec de Narel — Incident de la Citerne
+
+L’erreur de classification de l’Acte IV est désormais définie.
+
+- ancien complexe de citernes ;
+- symptômes ressemblant à une possession ;
+- lien avec l’eau repéré par Isha ;
+- absence de confirmation spirituelle ;
+- texte ancien parlant d’un « puits qui parle » ;
+- Narel applique trop vite un protocole de possession ;
+- la vraie source est liée au lieu et au réseau souterrain ;
+- les personnes affectées sont des récepteurs, pas des hôtes ;
+- « Sortez » est un avertissement mal interprété ;
+- un jeune Gardien qui avait relevé les contradictions meurt en sauvant des familles.
+
+Conséquences :
+- ressemblance n’est pas identité ;
+- lieu / objet / personne doivent être examinés séparément ;
+- les contradictions restent dans le dossier ;
+- les mesures irréversibles exigent plus qu’une classification unique ;
+- le protocole ne remplace jamais l’observation présente ;
+- création d’un droit de contradiction ;
+- naissance de la catégorie **Noms** des Stèles.
+
+## Gameplay Narel
+
+- aucune puissance personnelle ;
+- lance + bouclier comme style principal ;
+- arme courte secondaire ;
+- arc simple selon besoin ;
+- préparation de terrain ;
+- hypothèses séparées des faits ;
+- mauvaise classification pouvant compliquer une mission sans produire automatiquement un Game Over ;
+- compagnons comme sources de savoir complémentaires.
+
+La progression de Narel est intellectuelle et matérielle, pas surnaturelle.
+
+## Géographie de l’Acte V
+
+La future terre aveshite est une mosaïque, pas un pays vide.
+
+Grandes zones :
+- côte occidentale marchande ;
+- Hautes Terres centrales, premier cœur aveshite ;
+- vallée orientale fertile ;
+- marches méridionales ;
+- nord montagneux.
+
+L’Empire Aurélien, héritier d’Aelyrion, agit comme grande puissance hégémonique voisine. Il influence routes, monnaie, droit, commerce et culture sans administrer nécessairement tout le territoire.
+
+## Mareth
+
+Cité-carrefour qui choisit la négociation.
+
+Samira oblige Narel à prendre en compte le point de vue des populations déjà présentes.
+
+La divinité territoriale réelle de Mareth, liée à l’eau, aux serments et à l’hospitalité, n’est ni Céleste ni Infernal ; son nom canonique reste à fixer.
+
+La coexistence avec Mareth prouve qu’une alliance politique ne nécessite pas automatiquement une conversion.
+
+## Ligue de Kheled
+
+Alliance défensive de cinq cités :
+- Kheled ;
+- Barash ;
+- Shaqer ;
+- Dareq ;
+- Rameq.
+
+Arsam est Premier Stratège, pas roi.
+
+La Ligue ne commence pas comme faction infernale.
+
+Son opposition aux Aveshites repose sur des intérêts politiques et démographiques réels.
+
+## Oremi et Taren
+
+« Oremi » est un exonyme.
+
+Les populations du nord s’identifient surtout à leur vallée, clan ou source.
+
+Taren montre à Narel une autorité :
+- limitée ;
+- temporaire ;
+- fondée sur la confiance.
+
+Cette idée contribue directement à la future institution des Juges.
+
+## Hadar
+
+Hadar est un ancien frère d’armes de Narel.
+
+Il reste courageux, protecteur et sincèrement croyant.
+
+Sa divergence :
+- Narel veut que la victoire reste soumise à la Loi ;
+- Hadar considère que la survie exige parfois une autorité forte et une action rapide.
+
+Il n’est pas possédé.
+
+Certaines traditions ultérieures peuvent le glorifier comme figure de conquête.
+
+## Rameq
+
+Dernière grande campagne.
+
+- forteresse responsable de raids ;
+- assaut autorisé contre une menace militaire précise ;
+- manifestation céleste créant une brèche localisée ;
+- pillages partiels et prisonniers après la victoire ;
+- rupture Narel/Hadar ;
+- Narel refuse de généraliser Rameq en droit de conquête universel.
+
+## Mort de Yarem
+
+Yarem meurt humainement après des années d’usure.
+
+Il refuse que sa fonction devienne un siège :
+**« Celui à qui il parlera parlera. Celui à qui il ne parlera pas se taira. »**
+
+Dernière idée :
+**« Écris aussi que j’ai eu peur. »**
+À la question de quoi :
+**« De réussir. »**
+
+Sairiel ne prétend pas savoir si le Père est présent au moment de sa mort.
+
+## Madir et le Possesseur
+
+Madir est un juriste réellement raisonnable avant et pendant le début de la possession.
+
+Le Possesseur transforme progressivement :
+- procédure → suspicion ;
+- inspection → intrusion ;
+- prudence → centralisation.
+
+Isha remarque que Madir ne parle plus de personnes mais de risques.
+
+Talem retrouve les mêmes formulations dans des documents liés à d’anciens hôtes.
+
+Narel comprend :
+**« Le corps change ; la volonté conserve ses habitudes. »**
+
+## Tentative de possession de Narel
+
+Le Possesseur tente de s’ancrer dans Narel.
+
+L’ancrage échoue ou reste anormalement instable.
+
+Narel ne manifeste aucun pouvoir.
+
+Il inscrit la cause comme **INCONNUE**.
+
+Cette scène peut être relue dans Hollow Roads à la lumière de la future compatibilité Vesper, sans la confirmer dans LA PREMIÈRE ALLIANCE.
+
+## Exorcisme final
+
+Le final utilise toutes les compétences du groupe :
+- Isha maintient le corps ;
+- Talem apporte la continuité documentaire ;
+- Sairiel empêche le transfert ;
+- Hadar protège physiquement l’espace ;
+- les Gardiens contrôlent les sorties ;
+- Narel distingue l’hôte de la volonté étrangère.
+
+Madir survit.
+
+Sa responsabilité doit ensuite être jugée de manière différenciée.
+
+## Institutions
+
+Après la crise :
+- prêtres : rites et enseignement ;
+- Gardiens : enquête surnaturelle ;
+- Juges : arbitrage ;
+- conseils : administration ;
+- chefs de guerre : commandement temporaire.
+
+Principe :
+**aucune fonction ne doit définir seule le danger, l’enquêter, le juger et appliquer la peine.**
+
+Cette architecture prépare directement la Confédération des Juges.
+
+## Traité final
+
+La paix avec Arsam et la Ligue définit :
+- zones d’installation ;
+- routes ;
+- eau ;
+- prisonniers ;
+- marchés ;
+- garanties cultuelles ;
+- limites des Gardiens.
+
+Un allié politique n’est pas obligé de rejoindre l’Alliance religieuse.
+
+## Sanctuaire de l’Alliance
+
+Fondé après le traité dans une zone relativement neutre des Hautes Terres.
+
+- pas de statue du Créateur ;
+- cœur symboliquement vide ;
+- archives et mémoire ;
+- dépôt dangereux des Gardiens séparé.
+
+Lors de la reconnaissance finale :
+- vent arrêté ;
+- lumière nette ;
+- Sairiel s’agenouille ;
+- le Créateur répond : **« Je vous ai entendus. »**
+
+Aucun roi, aucune dynastie et aucune frontière sacrée ne sont désignés.
+
+## Départ de Sairiel
+
+Sairiel quitte les humains pour une nouvelle mission.
+
+Narel lui donne un objet humain sans pouvoir, lié à leur amitié et à l’apprentissage de la beauté inutile.
+
+À la question « Tu reviendras ? » :
+- réponse fonctionnelle : « Si le Père me l’ordonne. »
+- réponse personnelle après hésitation : **« J’aimerais. »**
+
+## Épilogue
+
+Les Stèles restent organisées en :
+1. Paroles ;
+2. Actes ;
+3. Lois ;
+4. Incidents ;
+5. Noms.
+
+La dernière phrase privilégiée reste :
+**« Parce qu’un jour quelqu’un aura besoin de savoir ce qui s’est vraiment passé. »**
+
+
+## Mise à jour projet — LA PREMIÈRE ALLIANCE — 2026-10-07
+
+La passe du 2026-10-07 prolonge la Chronique 4 au-delà de son épilogue jouable sans canoniser les noms encore en `draft`.
+
+Ajouts de travail :
+- destins de la première génération ;
+- routes relationnelles de Narel : Isha, Samira ou aucune romance ;
+- quêtes secondaires structurantes ;
+- archives distribuées et équipes de Gardiens ;
+- transition progressive vers les Juges ;
+- crise de mandat de Hadar vers 1232–1231 AEC ;
+- émergence de la Confédération vers 1220–1218 AEC ;
+- mort de Hadar vers **1218 AEC** ;
+- mort naturelle de Narel en **1207 AEC** ;
+- refus de tombe sacrée ;
+- dernières paroles de Narel non établies ;
+- dernière trace écrite privilégiée : « Corrigé après nouveau témoignage. »
+
+Ces dates ont depuis été reprises et canonisées lors de la fermeture du corpus aveshite antique.
+
+# MISE À JOUR — JUGES ET PREMIÈRE MONARCHIE — 2026-10-07
+
+> **Historique de travail : les éléments repris dans la chronologie canonique du 10 octobre 2026 ne sont plus `draft`.**
+
+## Rappel de vocabulaire divin
+
+Dans les sources humaines de la Première Alliance et des siècles immédiatement suivants :
+- **Le Créateur** ;
+- **Le Père** ;
+- **Dieu**
+
+sont les formes normales.
+
+Le nom véritable **Theon** n’est pas une connaissance humaine et n’est pas connu de Sairiel.
+
+Il reste réservé au contexte cosmologique/auteur et aux huit Princes Archontes qui le connaissent réellement.
+
+## Confédération des Juges
+
+Chronologie canonisée :
+- 1242–1237 AEC : Années des Foyers ;
+- 1237–1234 AEC : premiers Juges réguliers ;
+- 1232–1231 AEC : crise de mandat de Hadar ;
+- 1227–1224 AEC : premières règles communes de mandat ;
+- 1220–1218 AEC : émergence formelle de la Confédération ;
+- 1207 AEC : mort naturelle de Narel.
+
+Le Juge reçoit un mandat limité.
+
+Principes :
+- mandat non héréditaire ;
+- Sanctuaire incapable de nommer seul ;
+- reconnaissance intercommunautaire ;
+- commandement de guerre rendu après crise ;
+- distinction Gardiens/Juges/prêtres/conseils/chefs de guerre.
+
+## Grands Juges — chronologie canonique
+
+### Meyra
+**1194–1184 AEC.**
+
+Crise des Greniers.
+
+Elle coordonne stocks, routes, garanties et redistribution, puis rend son mandat.
+
+### Damar
+**1162–1148 AEC.**
+
+Juge de guerre très populaire.
+
+Il crée une armée confédérale temporaire puis refuse le pouvoir permanent.
+
+Son prestige familial participe néanmoins à la naissance d’une aristocratie.
+
+### Varek
+**1137–1124 AEC.**
+
+Juge d’ordre efficace qui prolonge progressivement son mandat.
+
+Il réutilise le risque surnaturel comme justification de contrôles.
+
+Les Gardiens lui opposent le précédent de Madir.
+
+### Selka
+**1118–1102 AEC.**
+
+Réformatrice profondément croyante.
+
+Elle détruit des cultes réellement dangereux puis étend la logique de purification à des pratiques étrangères non hostiles.
+
+Les Stèles, Mareth, Samira et le culte de la divinité territoriale de Mareth deviennent un enjeu historique.
+
+### Torel
+**1098–1087 AEC.**
+
+Dernier grand Juge de la Confédération avant la crise de continuité.
+
+Sa compétence est telle qu’on le rappelle sans cesse.
+
+Sa mort soudaine montre que le système dépend trop d’individus exceptionnels.
+
+La demande devient : **une fonction qui survive à celui qui l’occupe.**
+
+## Gardiens sous la Confédération
+
+Ils :
+- gardent des copies distribuées ;
+- travaillent en équipes plus spécialisées ;
+- refusent d’être la police personnelle d’un Juge ;
+- interviennent progressivement auprès de communautés non aveshiques ;
+- préservent `INCONNU` comme conclusion valide.
+
+Cette évolution reste antérieure au véritable ordre indépendant des Chasseurs.
+
+## Première monarchie — Oram
+
+**Oram** est le premier roi canonique du Royaume d’Avesh unifié.
+
+Datation canonique :
+- **1087–1085 AEC** : crise de continuité ;
+- **1085 AEC** : avènement ;
+- v. 1057 AEC : mort et première succession dynastique réussie.
+
+Oram est choisi parce qu’il est un organisateur compétent et acceptable pour plusieurs camps.
+
+Le Créateur :
+- avertit des conséquences ;
+- précise ne pas avoir ordonné la monarchie ;
+- ne l’interdit pas ;
+- ne désigne pas directement Oram comme élu.
+
+Formulations de travail :
+
+> « Vous demandez à un homme de porter ce que vous ne voulez plus porter ensemble. Ce que vous lui remettrez dans la peur, il pourra le garder lorsque la peur sera passée. »
+
+> « Je ne vous ai pas ordonné cela. »
+
+> « Mais je ne vous l’interdis pas. »
+
+## Premier modèle royal
+
+La Couronne ne fusionne pas encore avec le Sanctuaire.
+
+Les Gardiens ne deviennent pas automatiquement agents royaux.
+
+Oram développe :
+- routes permanentes ;
+- greniers ;
+- noyau militaire professionnel ;
+- fiscalité régulière ;
+- administration ;
+- magistrats royaux limités.
+
+Son règne doit réellement améliorer la vie d’une partie importante de la population.
+
+Sa faute majeure est une centralisation judiciaire trop rapide ; il accepte ensuite de limiter les compétences de ses propres agents.
+
+## Mareth, Oremi et Empire Aurélien
+
+- Mareth n’est pas automatiquement annexée et le culte de sa divinité territoriale peut rester protégé par traité.
+- Les communautés oremies ne reconnaissent pas toutes le roi.
+- L’Empire Aurélien reconnaît le nouveau pouvoir comme interlocuteur régional et exerce une influence administrative et commerciale sans résoudre le conflit à la place des Aveshites.
+
+## Succession
+
+La dynastie ne naît pas immédiatement d’un « sang sacré ».
+
+L’héritier d’Oram devient crédible parce qu’il est :
+- formé ;
+- connu ;
+- déjà intégré au gouvernement ;
+- fils du premier roi.
+
+La première succession pacifique crée le précédent héréditaire.
+
+## Statut
+
+Ces éléments sont intégrés comme **développement de travail**.
+
+Ils ne doivent pas être requalifiés automatiquement en `canon` tant qu’une passe de canonisation n’est pas explicitement demandée.
+
+<!-- REBUILD-ROYAUMES-EXIL-2026-10-08:START -->
+# MISE À JOUR DE TRAVAIL — 2026-10-08 — ROYAUMES AVESHIQUES ET EXIL ARQASHITE
+
+Cette section résume la couche **draft** développée après la première monarchie. Elle ne canonise pas encore les noms ni les dates secondaires.
+
+## Règle de chronologie
+
+La période jouable de LA PREMIÈRE ALLIANCE reste **1258–1243 AEC**.
+
+L’extension historique de travail atteint désormais le grand Exil arqashite vers **745 AEC**.
+
+Le retour et le Second Sanctuaire sont désormais structurés ; les noms et dates secondaires restent `draft`.
+
+## Dynastie unifiée
+
+- Oram : v. 1085–1057 AEC ;
+- [[Saren]] : v. 1057–1029 AEC ;
+- [[Edran]] : v. 1029–993 AEC ;
+- [[Ruvan]] : après 993 AEC ;
+- Fracture : v. 987–982 AEC.
+
+Edran monumentalise le premier Grand Sanctuaire. Les grands travaux produisent richesse, unité, fiscalité et ressentiment régional.
+
+## Royaumes divisés
+
+- [[Sovan]] accepte une seconde royauté v. 975–972 AEC ;
+- reconnaissance de fait des deux États v. 968–965 AEC ;
+- [[Ilyan]] v. 965–950 ;
+- [[Seyra]] v. 940–920 ;
+- [[Karesh]] v. 920–895 ;
+- chute du royaume de Velkar v. 895–888 AEC.
+
+Les deux royaumes restent aveshiques et revendiquent la même Alliance. Aucun n’est simplement « fidèle » ou « idolâtre ».
+
+## Refuge et corpus
+
+La chute des Vallées envoie des réfugiés et traditions écrites vers le royaume du Grand Sanctuaire.
+
+La fusion de corpus explique plusieurs couches et contradictions textuelles tardives.
+
+## Dernier royaume indépendant
+
+- [[Heren]] v. 865–835 ;
+- montée visible d’Arqash v. 820–790 ;
+- [[Tavren]] v. 835–795 ;
+- [[Rava]] v. 805–775 ;
+- [[Lahar]] v. 795–760 ;
+- première révolte v. 772–768 ;
+- roi-client après l’échec ;
+- [[Mara — prophétesse aveshite de l’Exil]] v. 765–745 ;
+- [[Sadar]] et seconde révolte v. 750–747 ;
+- siège v. 747–745 ;
+- destruction du premier Grand Sanctuaire et grand Exil v. 745 AEC.
+
+## Arqash
+
+La puissance conquérante est issue de l’espace culturel arqashi, mais son **nom d’État précis reste à fixer**. Ne pas confondre automatiquement toutes les formes historiques de gouvernement arqashi avec l’État moderne d’Arqash ou l’ancienne Ligue arqashie.
+
+Les déportations sont une stratégie impériale de contrôle politique, pas une persécution visant uniquement la foi aveshite.
+
+## Gardiens
+
+La Fracture puis l’Exil rendent leur tradition transpolitique :
+- coopération à travers les frontières ;
+- maintien de maisons sous domination étrangère ;
+- copies distribuées ;
+- refus que l’État fixe leurs conclusions surnaturelles.
+
+Le principe « aucune vérité importante ne doit exister en un seul exemplaire » permet à des corpus de survivre à la capture des dépôts centraux.
+
+## Noctis
+
+Narel ne découvre pas Noctis et aucun indice explicite interprétable vers Noctis ne doit être placé dans LA PREMIÈRE ALLIANCE.
+
+Les lectures ultérieures en ce sens sont postérieures, spéculatives ou interpolées.
+
+## Prochaine étape
+
+À développer avant de déclarer la grande chronologie aveshite antique terminée :
+- vie des exilés ;
+- évolution d’Arqash ;
+- autorisation ou possibilité de retour ;
+- conflits avec les populations restées sur place ;
+- reconstruction ;
+- Second Sanctuaire.
+<!-- REBUILD-ROYAUMES-EXIL-2026-10-08:END -->
+
+<!-- REBUILD-RETOUR-SECOND-SANCTUAIRE-2026-10-08:START -->
+# MISE À JOUR DE TRAVAIL — 2026-10-08 — EXIL, RETOUR ET SECOND SANCTUAIRE
+
+## Statut général
+
+Le **squelette chronologique aveshite antique est désormais structurellement complet** de LA PREMIÈRE ALLIANCE au Second Sanctuaire.
+
+Les noms et dates secondaires demeurent `draft` jusqu’à une passe de canonisation dédiée.
+
+## Dernier bloc chronologique
+
+- v. **745 AEC** : grand Exil arqashite ;
+- **745–720 AEC** : première génération d’Exil, Maisons de Lecture, compilation et dernières années de Mara ;
+- **710–700 AEC** : réforme de la politique impériale arqashie ;
+- v. **698 AEC** : autorisation de Retour ;
+- **698–690 AEC** : premières vagues de réinstallation, rôle d’[[Ader — administrateur du Retour]] ;
+- **690–680 AEC** : conflits fonciers et travail critique de [[Miren — scribe du Retour]] ;
+- **682–680 AEC** : achèvement du [[Second Sanctuaire d’Orath]] ;
+- v. **675 AEC** : stabilisation post-exilique.
+
+## Exil
+
+L’Exil n’est pas géographiquement unique. Des Aveshites :
+- sont déportés dans plusieurs provinces ;
+- restent sur place ;
+- fuient vers Mareth, les Oremi ou des réseaux auriéliens.
+
+La diaspora devient permanente.
+
+Mara survit à 745 AEC et meurt vers 725–720 AEC sans voir le Retour.
+
+Une formulation prophétique de travail est : **« Je vous entends ici. »**
+
+## Maisons de Lecture
+
+Les communautés d’Exil développent des lieux de réunion pour :
+- étude ;
+- prière ;
+- enseignement ;
+- mémoire ;
+- entraide.
+
+Ces lieux ne remplacent pas initialement le Sanctuaire et subsistent après sa reconstruction.
+
+## Retour
+
+L’édit de travail vers 698 AEC autorise le Retour sous souveraineté impériale. Il ne restaure pas de royaume.
+
+La terre n’est pas vide. Les tribunaux du Retour doivent arbitrer entre anciens titres, occupation continue, reconstruction et compensations.
+
+## Second Sanctuaire
+
+Achèvement proposé v. 682–680 AEC.
+
+Principes :
+- architecture plus sobre ;
+- cœur vide ;
+- aucun trône royal privilégié ;
+- pas de restauration monarchique ;
+- coexistence avec la diaspora et les Maisons de Lecture.
+
+Le silence de la dédicace est acceptable : après l’Exil, les Aveshites n’ont plus besoin d’un miracle inaugural pour savoir que le Créateur n’est pas enfermé dans le bâtiment.
+
+## Gardiens
+
+Pendant l’Exil :
+- réseau transpolitique ;
+- confrontation/cooperation avec les spécialistes arqashis ;
+- débat sur les financements impériaux ;
+- élargissement massif du Codex.
+
+Au Retour, les méthodes des maisons d’Exil et des maisons restées au pays se combinent.
+
+## Descendance de Narel
+
+La dispersion rend la généalogie publique de Narel pratiquement impossible à reconstruire. La lignée menant aux futurs Vesper survit sans statut dynastique ou prophétique.
+
+## Prochaine phase de travail
+
+La chronologie structurelle est terminée. Les prochaines passes doivent porter sur :
+- canonisation des noms ;
+- fixation des dates ;
+- dynasties détaillées ;
+- villes et cartes ;
+- documents et quêtes ;
+- cohérence linguistique.
+<!-- REBUILD-RETOUR-SECOND-SANCTUAIRE-2026-10-08:END -->
+
+
+<!-- CANON-AVESH-2026-10-08:START -->
+# CANON AVESHITE ANTIQUE — CANONISATION 2026-10-08
+
+Cette section supersède les anciennes mentions `draft`, pré-canon et les anciens noms de travail pour la chronologie aveshite antique.
+
+**Renommages définitifs :** Varesh → Varek ; Ralem → Torel ; Neram → Ruvan ; Serad → Heren.
+
+**Géographie canonique :** Avarin ; Orath ; Velkar ; Royaume de Velkar ; Tarshek ; Mareth ; Kheled ; Barash ; Shaqer ; Dareq ; Rameq ; Oremi.
+
+**Repères forts :** 1258–1243 AEC ; 1085 AEC ; 987–982 AEC ; 888 AEC ; 745 AEC ; 698 AEC ; 681 AEC.
+
+**Vocabulaire divin :** les humains antiques, Yarem et Sairiel ne connaissent pas le nom véritable Theon. Seuls les huit Princes Archontes originels le connaissent.
+
+**Collision de nom détectée :** le développement avait proposé « Namar » pour le dieu territorial de Mareth, mais le vault possède déjà un Namar arqashi distinct, dieu de la guerre, du siège et de la conquête. Le concept du dieu de Mareth est conservé ; son nom reste à renommer. Ne jamais fusionner les deux divinités.
+
+Voir [[CANON — Chronologie aveshite antique]] et [[CANON — Inconnus volontaires aveshiques]].
+<!-- CANON-AVESH-2026-10-08:END -->
+
+<!-- GAMEPLAY-PREMIERE-ALLIANCE-ACTES-I-II-2026-10-08:START -->
+# MISE À JOUR DE TRAVAIL — LA PREMIÈRE ALLIANCE — ACTES I-II JOUABLES
+
+## Statut
+
+La chronologie aveshite antique canonisée reste inchangée. Cette passe détaille la **structure de jeu** des Actes I et II de LA PREMIÈRE ALLIANCE. Les systèmes et missions restent de conception `draft` tant qu'ils ne sont pas explicitement verrouillés.
+
+## Boucle de Narel
+
+**Observer → Hypothèses → Préparer → Intervenir → Documenter → Corriger.**
+
+Narel n'obtient aucun pouvoir. Sa progression est méthodologique : il devient plus difficile à tromper, notamment par ses propres certitudes.
+
+Armes : lance + bouclier comme signature, lame courte, arc selon situation.
+
+## Acte I — 1258–1256 AEC
+
+Prologue : **Les Pierres Brisées**. Un ancien dispositif cultuel était aussi un verrou pratique. Sairiel répond « Je ne sais pas » à la première demande de classification.
+
+Missions développées : Eaux Rouges ; Rampants ; Maison des Plaies ; Mort des troupeaux et veille des réserves ; Grêle de Feu ; interlude « Qu'il écrive ».
+
+La Grêle clôt désormais l'Acte I. Les Ténèbres et la Nuit du Jugement sont déplacées clairement dans l'Acte II.
+
+Catégories de fin d'acte : **Signe / Conséquence / Présence / Cause inconnue**. `Fraude` reste une hypothèse descriptive, pas une catégorie cosmologique équivalente.
+
+## Acte II — 1256–1254 AEC
+
+Structure : Ceux qui partiront → Dévoreurs → Ténèbres → Dernier Avertissement → Nuit du Jugement → Sortie → Poursuivants → Eaux → Autre Rive.
+
+Les Ténèbres sont une intervention du Père, **sans aucun indice Noctis**.
+
+La Nuit du Jugement est céleste et moralement terrible. Sairiel n'en est pas l'exécuteur. Le dossier de Narel peut confirmer l'origine tout en conservant **justification exhaustive : non établie**.
+
+Le passage des eaux est un miracle réel et indiscutable ; Narel reste occupé par les civils, animaux, chariots et blessés.
+
+Fin : « Maintenant, on apprend à être un peuple. »
+
+## Codex
+
+Prologue : notes militaires encore confondues avec les conclusions.
+
+Fin Acte I : catégories causales.
+
+Acte II : Observation / Source / Conséquence probable / Action entreprise / Résultat / Inconnu.
+
+Après la Citerne viendront Contradictions, hypothèses concurrentes et recherche active de réfutation.
+
+## Hub
+
+Évolution : camp militaire → réfugiés → colonne → camp du désert → implantations → Sanctuaire de l'Alliance. Les quinze années sont rendues visibles par vieillissement, enfants qui grandissent, morts, équipement et architecture.
+
+## Nomenclature désormais canonisée depuis la canonisation
+
+- dieu territorial de Mareth : **[[Aseren]]**, canonique ;
+- sanctuaires velkaris : **[[Lethan]]** et **[[Selvar]]**, canoniques ;
+- capitale militaire de Tarshek : **[[Korshen]]**, canonique ;
+- [[Ashkarim]] reste la cité-mère arqashie ; [[Qarash]], fondée plus tard, devient un grand centre fluvial et administratif puis la capitale impériale ;
+- œuvre de [[Talem]] : **[[Les Routes de l’Alliance]]**, titre traditionnel canonique.
+<!-- GAMEPLAY-PREMIERE-ALLIANCE-ACTES-I-II-2026-10-08:END -->
+
+<!-- GAMEPLAY-PREMIERE-ALLIANCE-ACTES-III-IV-2026-10-08:START -->
+# MISE À JOUR DE TRAVAIL — LA PREMIÈRE ALLIANCE — ACTES III-IV JOUABLES
+
+## Statut
+
+La chronologie aveshite canonique reste inchangée. Cette passe détaille les Actes III et IV au niveau jouable et prolonge les systèmes des Actes I-II.
+
+## Acte III — 1254–1251 AEC
+
+Structure : La Montagne → Celui qui monte → Les Paroles → Premières Affaires → Premier Dossier → Taureau → Ce qui vient de lui → Ceux qui gardent.
+
+Principes : le Créateur n'est jamais montré directement par le regard de Narel ; séparation **PAROLE / LOI DE L'ALLIANCE / PROTOCOLE** ; Narel enquête sans devenir juge ; Isha formalise les protocoles sanitaires ; premier dépôt ; dieu du Taureau réel ; naissance des Gardiens comme fonction humaine non infaillible.
+
+## Acte IV — 1251–1246 AEC
+
+Structure : Morts qui marchent → Celui qui savait → Nom sous la peau → Dépôt → Géants → Silence → Citerne → Après la Citerne → Génération suivante → Hauteur.
+
+Les dossiers développent Goules, faux prophète dont la source dit parfois vrai, première possession approfondie avec hôte sauvé, interactions d'artefacts, fusion populaire de plusieurs « géants », Silence du Père et passage visible des années.
+
+## Citerne
+
+Narel reconnaît trop vite un schéma de possession. Les sujets sont des récepteurs d'un phénomène lié au lieu, à l'eau et aux vibrations. Le jeune Gardien qui a conservé les contradictions meurt en sauvant des familles. L'échec ne peut pas être annulé, mais les pertes peuvent être limitées.
+
+Après la Citerne : hypothèses concurrentes ; section **CONTRADICTIONS** ; droit de contradiction ; **Les Noms** ; ordre de terrain **« Cherche ce qui me contredit. »** ; principe **« Le protocole décrit ce qui nous a déjà sauvés. Il ne promet pas ce qui nous sauvera demain. »**
+
+## Fin Acte IV
+
+Narel atteint la hauteur et voit routes, champs, villages et murailles :
+
+> **« Elle est déjà habitée. »**
+
+L'Acte V peut désormais commencer sur la politique, la diplomatie et la guerre.
+<!-- GAMEPLAY-PREMIERE-ALLIANCE-ACTES-III-IV-2026-10-08:END -->
+
+<!-- PREMIERE-ALLIANCE-SYSTEMES-QUESTES-2026-10-09:START -->
+## LA PREMIÈRE ALLIANCE — systèmes globaux et dossiers secondaires — 2026-10-09
+
+La campagne jouable complète est maintenant complétée par une passe transversale.
+
+Direction de durée :
+- trame principale : **32–36 h** ;
+- complétion très poussée : **48–55 h**.
+
+Systèmes :
+- pas de jauge morale ni d’affection visible ;
+- tendances implicites Certitude / Prudence / Compassion ;
+- économie centrée sur temps, matériel, information et spécialistes ;
+- crafting limité et concret ;
+- quatre axes : Observation, Terrain, Méthode, Commandement ;
+- groupe type : Narel + deux compagnons majeurs ;
+- échecs d’enquête pouvant produire des conséquences au lieu d’un Game Over ;
+- ellipses montrées dans le monde et les personnes ;
+- hub conservant les absences.
+
+Quêtes facultatives :
+- **20 dossiers secondaires substantiels** ;
+- 3 Acte I, 2 Acte II, 4 Acte III, 7 Acte IV, 4 Acte V ;
+- aucune quête de remplissage ;
+- certains dossiers reviennent plusieurs années plus tard ;
+- certains peuvent être ratés explicitement ;
+- délégation à de jeunes Gardiens à partir de l’Acte IV ;
+- une conclusion INCONNU peut être pleinement réussie.
+
+Catalogue : [[Dossiers secondaires — catalogue des 20 enquêtes]].
+Systèmes : [[Systèmes transversaux — rythme, relations et conséquences]].
+
+Le principe de conception reste :
+
+> **Une quête de Gardien commence par « Qu’est-ce qui s’est passé ? », pas par « Quel monstre devons-nous tuer ? ».**
+<!-- PREMIERE-ALLIANCE-SYSTEMES-QUESTES-2026-10-09:END -->
+
+<!-- PREMIERE-ALLIANCE-REL-PROG-HUB-2026-10-09:START -->
+# LA PREMIÈRE ALLIANCE — relations, progression et hubs — 2026-10-09
+
+Passe transversale verrouillée après les systèmes globaux et les 20 dossiers secondaires.
+
+Les relations ne sont pas des jauges : six arcs structurants évoluent par moments-charnières sur quinze ans. Isha évalue le traitement concret des personnes ; Talem protège à la fois la mémoire et la responsabilité ; Hadar diverge politiquement sans devenir ennemi ; Yarem passe de figure sacrée à ami faillible ; Sairiel apprend à formuler des préférences personnelles ; Samira introduit la version extérieure et l’examen honnête des fautes aveshiques.
+
+Romances possibles : Isha après la Citerne, Samira après une enquête honnête sur une faute aveshite, ou aucune romance. Aucune route ne fixe l’autre parent de la branche menant aux Vesper : **INCONNU VOLONTAIRE**.
+
+Narel progresse sans pouvoir surnaturel sur quatre axes : Observation, Terrain, Méthode, Commandement. Certaines avancées sont liées à des erreurs et dossiers précis plutôt qu’à l’XP. Après la Citerne, l’ordre « Cherche ce qui me contredit » matérialise sa méthode mature. À l’Acte V, Commandement signifie aussi savoir quand il n’a pas le droit de commander.
+
+Le hub évolue du camp pré-Sortie désordonné à la colonne, au camp de la Montagne, à l’institution mobile des Gardiens, aux implantations puis au Sanctuaire simple et dépouillé. Après la Citerne, l’espace des Gardiens devient moins centré sur Narel. Les espaces d’Isha, Talem, Hadar et Sairiel évoluent ; la place de Sairiel reste vide après son départ.
+
+La conclusion relationnelle et institutionnelle de Narel est que sa réussite se voit lorsque les Gardiens, les réseaux de soins, les copistes et les jeunes enquêteurs peuvent continuer sans lui.
+<!-- PREMIERE-ALLIANCE-REL-PROG-HUB-2026-10-09:END -->
+
+
+## CANONISATION — DRAFTS PREMIÈRE ALLIANCE — 2026-10-10
+
+Les décisions suivantes sont désormais canoniques et doivent superséder les anciennes mentions de travail :
+
+- **[[Aseren]]** est le dieu territorial réel de [[Mareth]]. L'ancien nom `Namar de Mareth` est abandonné.
+- **[[Lethan]]** et **[[Selvar]]** sont les deux grands sanctuaires velkaris post-Fracture : Lethan privilégie continuité/provenance ; Selvar l'Alliance vécue et l'adaptation des formes.
+- **[[Korshen]]** est la capitale militaire et stratégique de [[Tarshek]]. La puissance tarshekienne repose principalement sur logistique, permanence institutionnelle et formation.
+- **[[Ashkarim]]** reste la cité-mère historique et religieuse. **[[Qarash]]**, fondée plus tard comme centre fluvial et commercial, devient progressivement centre administratif puis capitale impériale. La civilisation arqashie précède de très loin l'Empire arqashi.
+- **[[Les Routes de l’Alliance]]** est le titre traditionnel du grand récit de [[Talem]]. L'œuvre est une source mémorielle majeure mais n'est ni révélée ni infaillible.
+- La [[Confédération des Juges aveshiques]] émerge progressivement : Années des Foyers 1242–1237 AEC ; stabilisation du titre 1237–1234 ; Deux Juges v. 1235–1234 ; crise d'Hadar 1232–1231 ; Juge qui ne part pas v. 1229–1228 ; premières règles 1227–1224 ; formalisation 1220–1218.
+- [[Hadar]] meurt vers **1218 AEC**.
+- [[Narel Avesh]] meurt en **1207 AEC**, vers 75 ans. La mort naturelle, l’absence de retour de Sairiel avant le décès, l’absence de miracle fiable, la sépulture communautaire et les dernières paroles non établies sont canoniques ; la vie conjugale et la généalogie précise restent des **INCONNUS CANONIQUES**.
+- Grands Juges : [[Meyra]] 1194–1184 ; [[Damar]] 1162–1148 ; [[Varek]] 1137–1124 ; [[Selka]] 1118–1102 ; [[Torel]] 1098–1087 AEC.
+- **1087–1085 AEC** : crise de continuité ; **1085 AEC** : [[Oram]] devient premier roi.
+
+
+# FERMETURE CANONIQUE — LA PREMIÈRE ALLIANCE — 2026-10-10
+
+> **Priorité maximale pour la Chronique 4.** Cette section clôt la Chronique historique et supplante les mentions antérieures de `draft` ou de « nom de travail » concernant les éléments explicitement listés ci-dessous.
+
+## Statut de la Chronique
+
+**LA PREMIÈRE ALLIANCE (1258–1243 AEC) est historiquement canonique.**
+
+La Chronique est fermée comme corpus historique, pas comme adaptation jouable. Les fichiers consacrés au gameplay, aux quêtes, à la mise en scène, aux romances, au hub, au rythme et aux choix restent `draft` pour le développement futur de *Hollow Roads*.
+
+## Canon historique consolidé
+
+- [[Aseren]] est le dieu territorial réel de [[Mareth]].
+- [[Lethan]] et [[Selvar]] sont les deux grands sanctuaires velkaris post-Fracture.
+- [[Korshen]] est la capitale militaire et stratégique de [[Tarshek]].
+- [[Ashkarim]] est la cité-mère historique et religieuse d’Arqash ; [[Qarash]], fondée plus tard comme centre fluvial et commercial, devient progressivement centre administratif puis capitale impériale.
+- [[Les Routes de l’Alliance]] est le titre traditionnel de l’œuvre attribuée à [[Talem]].
+- La créature des hautes vallées liée à [[Taren]] est un [[Griffons|Griffon]] territorial ; l’ancienne « créature de seuil » est un placeholder de développement non canonique.
+- Les Dix Paroles sont canoniques dans leur contenu ; leur formulation française est une traduction/reconstruction de référence, non une transcription unique figée.
+- Les Dix Fléaux sont une reconstruction historiographique d’événements vécus de manière plus chaotique.
+
+## Après 1243 AEC
+
+- 1242–1237 AEC : Années des Foyers.
+- 1237–1234 AEC : stabilisation de la fonction de Juge.
+- v. 1235–1234 AEC : crise des Deux Juges.
+- 1232–1231 AEC : crise de mandat d’[[Hadar]].
+- v. 1229–1228 AEC : crise du Juge qui refuse de rendre son mandat.
+- 1227–1224 AEC : premières règles communes des mandats.
+- 1220–1218 AEC : émergence formelle de la Confédération.
+- v. 1218 AEC : mort d’Hadar.
+- 1207 AEC : mort naturelle de [[Narel Avesh]], vers 75 ans.
+- [[Meyra]] : 1194–1184 AEC.
+- [[Damar]] : 1162–1148 AEC.
+- [[Varek]] : 1137–1124 AEC.
+- [[Selka]] : 1118–1102 AEC.
+- [[Torel]] : 1098–1087 AEC.
+- 1087–1085 AEC : crise de continuité.
+- 1085 AEC : [[Oram]] devient premier roi.
+
+## Vieillesse de Narel
+
+Narel refuse de devenir Juge et transmet une culture documentaire fondée sur la contradiction et la correction. [[Sairiel]] ne revient pas avant sa mort. Aucun miracle fiable n’est attesté au moment du décès. Ses dernières paroles sont **NON ÉTABLIES**. La dernière trace autographe certaine est une correction documentaire ordinaire : **« Corrigé après nouveau témoignage. »**
+
+Sa sépulture est communautaire et sa localisation précise devient incertaine seulement avec le temps. Il n’existe aucun successeur institutionnel au titre de Témoin.
+
+La vie conjugale de Narel, le nombre exact de ses enfants et l’identité de l’autre parent de la branche menant très loin dans le futur restent des **INCONNUS CANONIQUES**.
+
+## Règle de corpus
+
+`canon` désigne les faits historiques établis.
+
+`draft` est conservé pour l’adaptation future au jeu : gameplay, scènes, quêtes, choix, romances, rythme, hubs et systèmes.
+
+`resolved` est conservé pour les notes de nomenclature ou de décision closes.
+
+Un élément marqué **INCONNU CANONIQUE** ou **NON ÉTABLI** n’est pas un draft à compléter automatiquement.
+
+## LE MARCHEUR — base canonique 2026-10-10
+
+### Cassian Varel
+- Né vers 2 EC ; environ 27 ans en 29 EC.
+- Humain, Aurélien oriental, soldat de l'Empire aurélien ; il n'est pas Chasseur institutionnel au début de LE MARCHEUR.
+- Entré dans l'armée vers 18–19 ans ; en 29 EC il est **optarque** et commande une **vexille d'environ 32 soldats**.
+- Famille respectable mais non aristocratique, liée à une tradition militaire.
+- Descendant très lointain de Narel Avesh et Kaelor sans le savoir ; futur ancêtre de la lignée Vesper.
+- Polythéiste sincère du Panthéon aelyrien ; dévotion personnelle principale à Oryon.
+- Une intervention militaire antérieure d'Oryon à son bénéfice est considérée authentique ou très probablement authentique et ne doit pas être réattribuée à Theon.
+- Cassian croit initialement à la fonction stabilisatrice de l'Empire malgré ses abus.
+- Affecté en territoire aveshite, il rencontre Eliam pendant un incident impliquant une créature et des civils.
+- Après avoir vu un pouvoir d'Eliam, il reçoit une mission temporaire d'accompagnement, d'observation et d'évaluation.
+- Lorsque l'obligation militaire cesse, Cassian choisit de rester auprès d'Eliam.
+- Sa conversion ne repose pas sur l'inexistence des dieux païens : il découvre qu'un dieu réel n'est pas nécessairement le Créateur.
+- Il n'est pas un apôtre principal d'Eliam.
+- Après les événements d'Eliam, il devient le premier chef d'un ordre guerrier protecteur de la Voie d'Eliam, destiné à défendre les humains contre les monstres ordinaires. Nom et structure à définir.
+
+### Empire aurélien et Panthéon
+- L'Empire aurélien est l'héritier politique d'Aelyrion et remplit une fonction historique comparable à un empire méditerranéen antique sans être une copie directe de Rome.
+- Comme une puissance conquérante absorbant une culture ancienne prestigieuse, Aurélia adopte profondément arts, textes, philosophie, héros et religion aelyriens.
+- Le Panthéon aelyrien devient le grand panthéon de référence impérial, tandis que les cultes provinciaux et divinités locales persistent.
+- L'Empire devient plus vaste que la capacité de protection directe d'Oryon, Kaelor ou de toute autre puissance unique. Les dieux ne sont ni omniprésents ni omniscients.
+- Les autorités impériales peuvent intégrer des cultes locaux par pragmatisme surnaturel.
+- Les Aveshites vivent sous domination ou hégémonie aurélienne et conservent une forte autonomie religieuse et communautaire.
+- Les Auréliens comprennent souvent à tort le Créateur comme le dieu national des Aveshites.
+
+### Eliam
+- Eliam est né parmi les Aveshites.
+- Fils réel de Theon et d'une humaine ; unique Théandrin connu.
+- Theon bride volontairement l'accès d'Eliam à son potentiel durant sa vie humaine.
+- Eliam découvre ses pouvoirs progressivement ; il n'est pas omniscient et peut mal anticiper personnes ou conséquences.
+- Son humanité avant la mort est réelle et non un avatar.
+- Il meurt réellement en 33 EC.
+- La résurrection lève le verrou de Theon sans effacer l'identité d'Eliam.
+- Eliam ressuscité est l'être non primordial connu le plus puissant, immédiatement sous l'ordre primordial.
+
+### Primordiaux, futur et omniscience
+- Quatre Primordiaux connus : Theon/Créateur, Noctis/Ténèbres, Mort, Vide.
+- Ils appartiennent au même ordre fondamental de puissance mais n'ont pas les mêmes domaines ni pouvoirs premiers.
+- Aucun être de Hollow Roads n'est omniscient, Primordiaux compris.
+- Le futur n'est pas écrit : il est un ensemble mouvant de possibilités et probabilités.
+- Une prophétie est une prédiction, une vision possible, une intention ou une manipulation ; jamais la lecture garantie d'un avenir immuable.
+- Les capacités dites de « destin » modifient causes et probabilités afin de pousser un scénario précis ; une variable oubliée peut faire échouer la trajectoire.
+- Theon possède une capacité de prédiction et d'intervention immense mais non parfaite. Il cherche régulièrement à diriger des êtres réels vers des histoires qui l'intéressent et corrige parfois la trajectoire quand elle diverge.
+- Sa motivation narrative personnelle et malsaine reste inconnue des protagonistes anciens. La Fratrie Vesper est la première à comprendre correctement qu'il n'est pas omniscient et qu'il met en scène des trajectoires pour son propre plaisir narratif.
+
+## Mise à jour LE MARCHEUR — structure 29–33 EC (2026-10-11)
+
+- LE MARCHEUR reste en `draft`, mais sa macrochronologie **29–33 EC** est désormais structurée.
+- Cassian Varel est **optarque** aurélien en 29 EC ; il commande une **vexille d’environ 32 soldats** au sein d’une cohorte auxiliaire stationnée à **Avarin**.
+- Le territoire aveshite de la Chronique est traité comme une **préfecture impériale d’Avesh** sous tutelle aurélienne ; Avarin est le pôle administratif/militaire et Orath reste le pôle religieux.
+- Cassian rencontre Eliam pendant une intervention ordinaire contre une créature. Après un premier miracle observé, il reçoit une mission d’observation avec environ huit soldats.
+- Vers la fin de **30 EC**, Cassian quitte honorablement l’armée et reste auprès d’Eliam par choix.
+- **31 EC** : élargissement des pouvoirs d’Eliam, intérêt des dieux, Oryon reconnaît qu’Eliam n’est pas un dieu de même nature et qu’il ne sait pas le classer complètement.
+- **32 EC** : premier rappel à la vie limité ; un compagnon de profil « Ioram » cherche à forcer l’histoire ; Cassian accepte progressivement le Créateur.
+- **33 EC** : arrestation, exécution, mort réelle, tombeau, résurrection ; Cassian retrouve Eliam ressuscité et sa conversion devient pleinement assumée.
+- Les profils d’environ neuf compagnons principaux sont définis fonctionnellement, mais leurs noms actuels (Mathean, Serah, Dorian, Marae, Joresh, Baran, Levan, Nessa, Ioram) restent des **noms de travail**.
+- Le Journal de Cassian commence comme carnet personnel d’un officier en mission et doit être distingué de ses rapports militaires officiels.
+
+
+## Mise à jour LE MARCHEUR — fermeture de 29 EC (2026-10-11)
+
+Le bloc historique **29 EC** est désormais fermé dans `06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/29 EC — Premières affaires.md`.
+
+- **Les Voix du Ravin** : première rencontre Cassian/Eliam ; petite meute de Crocottes ; adaptation militaire aux voix copiées ; enfant retrouvé vivant sans qu'Eliam sache qu'il survivait ; première guérison incontestable d'un soldat ; mission d'observation déclenchée.
+- **Premières semaines** : la guérison devient à tort une « résurrection » ; d'autres guérisons sont attribuées à Eliam en son absence ; Cassian commence à séparer observation, témoignage, attribution et confirmation ; Eliam connaît aussi des échecs de guérison.
+- **Les Trois Veilles** : première grande possession documentée ; hôte innocent ; première expulsion majeure par Eliam après échec initial ; naissance de la règle « distinguer la victime de la présence ».
+- **Le Gué déplacé** : première rencontre documentée avec une divinité locale réelle ; elle reconnaît ses limites territoriales et cognitives ; un nouvel ancrage cultuel étend sa protection au pont aurélien ; Eliam ne nie pas le dieu mais le distingue du Créateur.
+- 31 EC n'est donc plus la première rencontre divine d'Eliam : c'est le premier grand choc avec des **puissances divines majeures**, notamment Oryon.
+- Le futur ordre de Cassian est préfiguré par des principes de terrain : adapter la méthode, vérifier les attributions, séparer hôte et menace, et ne pas traiter toute puissance non monothéiste comme ennemie.
+- Restent NON ÉTABLIS : noms précis des lieux de 29 EC, identité de l'hôte possédé, identité de la divinité locale et nom du soldat guéri.
+
+## Mise à jour LE MARCHEUR — fermeture de 30–31 EC (2026-10-11)
+
+Les blocs historiques **30 EC** et **31 EC** sont désormais fermés dans :
+- `06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/30 EC — Celui qui reste.md` ;
+- `06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/31 EC — Les dieux regardent.md`.
+
+### 30 EC — Celui qui reste
+- Cassian reste optarque au début de l’année avec une escorte réduite et des rapports de plus en plus contextualisés.
+- Une crise sanitaire ordinaire fait entrer le **médecin sceptique** dans le cercle : médecine, organisation militaire et miracles sont complémentaires ; Eliam ne peut pas guérir toute la ville et refuse l’idée que les morts auraient manqué de foi.
+- Un ancien insurgé aveshite entre dans l’histoire et tente d’évaluer Eliam comme possible libérateur politique ; Eliam refuse cette captation.
+- Cassian raconte à Eliam l’ancienne intervention d’Oryon. Eliam ne nie ni l’événement ni la dette personnelle de Cassian envers Oryon.
+- Vers la fin de l’année, Cassian obtient une **libération honorable anticipée**, rend son insigne d’Optarque et revient auprès d’Eliam par choix.
+- **Les Portes sans Insigne** montrent Cassian protégeant une ville sans mandat : il doit convaincre, organiser des volontaires, comprendre une cause écologique et former ceux qui resteront.
+- Le Journal commence à contenir des consignes reproductibles et devient l’embryon d’un savoir protecteur transmissible.
+
+### 31 EC — Les dieux regardent
+- Eliam découvre une action limitée sur la **matière** lors d’une distribution de nourriture, puis une action locale sur la **nature** pendant une tempête ; les deux restent coûteuses et non absolues.
+- Le noyau des compagnons devient historiquement identifiable sans collège officiel des « Neuf ».
+- Une divinité majeure du Panthéon aelyrien, identité encore NON ÉTABLIE, ne parvient pas à classifier entièrement Eliam.
+- Cassian cherche volontairement une manifestation fiable d’**Oryon**. Oryon confirme avoir réellement protégé Cassian par le passé, reconnaît qu’il n’est pas omniscient, qu’il n’a pas créé le monde, qu’Eliam n’est pas un dieu de même nature et qu’il ne sait pas exactement ce qu’il est.
+- Oryon ne devient ni faux ni humilié ; la crise de Cassian vient de la coexistence de deux vérités : Oryon est réel, mais il n’est peut-être pas Dieu au sens d’Eliam.
+- À la fin de 31 EC, Cassian considère sérieusement l’existence d’un Créateur supérieur aux dieux réels sans être encore pleinement converti.
+
+### Genèse du futur ordre
+Les principes supplémentaires nés en 30–31 EC sont centralisés dans `Principes protecteurs — genèse 30–31 EC.md` : foi ≠ compétence, protection ≠ droit de gouverner, transmission de la méthode, refus de l’extermination automatique, distinction entre puissance et autorité morale, et valeur du « je ne sais pas ».
+
+Les noms **Dorian**, **Baran**, ainsi que les appellations « Fièvre des Quartiers Bas », « Portes sans Insigne », « Pains de la Route » et « Tempête des Hautes Routes » restent des **noms ou désignations de travail** tant qu’une passe de nomenclature n’a pas été fermée.
+
+
+
+## LE MARCHEUR — fermeture historique 32–33 EC (2026-10-16)
+
+La Chronique historique **LE MARCHEUR (29–33 EC)** est désormais fermée.
+
+### 32 EC
+- Eliam devient un enjeu politique que plusieurs factions veulent utiliser.
+- Premier rappel à la vie limité : intervention pendant une transition de mort encore inachevée ; ce n’est pas une résurrection complète ni une domination de Mort.
+- Mort remarque personnellement Eliam.
+- Ioram, nom de travail, commence à fabriquer les circonstances qui obligeraient Eliam à révéler sa puissance.
+- Cassian croit au Créateur, cesse l’adoration d’Oryon tout en conservant gratitude et symbole, et refuse une milice personnelle d’Eliam.
+
+### 33 EC
+- Eliam choisit d’aller à Orath ; les institutions aveshiques restent divisées.
+- Ioram fournit une fenêtre d’arrestation pour forcer une révélation, pas pour tuer Eliam.
+- Procédures religieuses puis impériales ; l’exil est réellement une issue probable avant de nouveaux incidents politiques.
+- Cassian utilise ses anciens rapports, puis prépare une évasion plausible. Eliam refuse une solution qui ferait probablement tuer des tiers et militariserait son mouvement.
+- Exécution publique aurélienne ; désignation descriptive de travail : supplice de la Traverse.
+- Mort d’Eliam incontestable : Cassian + médecin + autorité impériale.
+- Corps récupéré légalement, tombeau privé, scellement documenté.
+- Deux nuits complètes de mort réelle.
+- Troisième matin : Theon lève totalement le verrou ; même Eliam, même corps restauré et transformé.
+- Eliam devient l’être non primordial connu le plus puissant, immédiatement sous Theon, Noctis, Mort et Vide. Il reste non omniscient.
+- Mort n’est pas vaincue en duel.
+- Cassian vérifie l’identité d’Eliam avant de le reconnaître ; cette reconnaissance ferme LE MARCHEUR.
+
+Restent NON ÉTABLIS : derniers mots d’Eliam, premières paroles post-résurrection, gestuelle exacte de Cassian, ordre exact des premiers témoins, nom juridique du supplice, lieu/propriétaire exact du tombeau et noms de travail des compagnons.
+
+**APRÈS LE TOMBEAU** prend désormais en charge les conséquences post-résurrection.
+
+
+## AJOUT CANON — Éliamisme, La Mort et Faucheuses — 2026-10-16
+
+- Religion issue d’Eliam : **Éliamisme** ; fidèles : **Éliamites** ; premières auto-désignations : **la Voie** et **la Voie du Vivant**.
+- La Mort est une Primordiale féminine. Forme humaine : **Mirea**, femme d’environ 35 ans. Forme primordiale pure : squelette intégral.
+- La Mort peut réellement ressusciter des morts. Theon, Eliam, certains Célestes, certains Infernaux, certains dieux et certaines magies peuvent également accomplir de vraies résurrections. La Mort ne possède pas les âmes et ne peut pas opposer un veto automatique à ces retours.
+- Les **Faucheuses** servent La Mort comme psychopompes ; elles conduisent les âmes vers leur destination après la Pesée des Choix. Elles ne jugent pas moralement les morts.
+- Une âme persistante non accompagnée peut devenir **Fantôme** ; un Fantôme laissé trop longtemps dans le monde matériel se dégrade et finit par devenir dangereux/agressif.
+- Un **Revenant** est un mort réancré de manière imparfaite, altérée ou nécromantique. Il peut être conscient, agressif ou asservi.
+- Eliam reste profondément aveugle aux fautes de Theon : son amour filial lui fait interpréter ses intentions de la manière la plus charitable possible.
+- APRÈS LE TOMBEAU reste `draft`; son ouverture actuelle développe Ioram, les premiers Éliamites, la doctrine sur les autres dieux, une première Faucheuse puis la future rencontre avec Mirea.
+
+## MISE À JOUR PRIORITAIRE — APRÈS LE TOMBEAU, fermeture historique 33–41 EC (2026-10-20)
+
+> [!important] Cette section **SUPPLANTE** les formulations historiques précédentes qui plaçaient le départ de Theon juste après la résurrection de 33 EC ou laissaient l'ordre protecteur de Cassian à développer entièrement.
+
+- **LE MARCHEUR** reste fermé en 33 EC, sur la reconnaissance de l'Eliam ressuscité par Cassian. **APRÈS LE TOMBEAU** déroule sa conséquence de 33 à environ **41 EC**.
+- **33 EC** : Ioram pardonné par Eliam sans retour automatique de confiance ; premiers Éliamites ; Faucheuse ; Mirea, La Mort ; mandats distincts aux **Apôtres** (enseigner, transmettre, organiser les communautés sans conversion forcée) et à **Cassian** (fonder un premier ordre protecteur des innocents de toutes origines contre monstres, esprits, démons hostiles et dangers humains/naturels).
+- **34 EC** : Eliam **rejoint Theon au Paradis**, mais communique volontairement avec Cassian par télépathie et parfois des apparitions physiques ; pas de lecture automatique des pensées. Cassian rassemble la maison et les premières recrues (noms/effectifs/emplacement encore non fixés).
+- **35** : mission collective face à un Fantôme ; passage accompagné d'une Faucheuse. **36** : patrouille autonome face à un Revenant asservi. **37** : deux relais, protection sans discrimination religieuse. **38** : affaire des Deux Bannières, menace infernale réelle, refus de devenir auxiliaires de répression. **39** : faute interne, sanction, Conseil et gardiens des registres. **40** : trois patrouilles simultanées, préparation de la succession.
+- **Vers 41 EC** : l'ordre fonctionne **sans Cassian** et peut lui survivre. Eliam apparaît pour les **derniers adieux**, met fin au lien puis part avec **Theon**, **volontairement et secrètement**, vivre **incognito parmi les humains jusqu'à Hollow Roads**.
+- **Sept Princes Archontes** actifs dirigent désormais les affaires du Paradis, **Solvaris** coordonne : Solvaris, Seraphyna, Maroviel, Elyndra, Oryndel, Caladrya, Judraël. La délégation n'est pas un transfert de puissance primordiale ni d'omniscience. **Le silence céleste commence vers 41, pas en 33**.
+- **Éliam** demeure **aveugle aux motivations cachées de Theon** par amour filial, jusqu'aux révélations Vesper. Aucun secret de Theon n'est dévoilé à Eliam dans cette Chronique.
+- Premier ordre protecteur (Ier siècle) -> ordre saint chevaleresque ultérieur -> purge **1307–1315** -> **La Veille**, premier ordre indépendant de Chasseurs. Ne pas appeler Cassian un Chasseur moderne, ni confondre ordre de Cassian et La Veille.
+- La **couche historique de APRÈS LE TOMBEAU** est `canon` et `historical_status: closed`. La **nomenclature précise**, les paroles exactes, lieux, effectifs, biographies secondaires et tout le **game design** (actes, quêtes, gameplay, choix, fins) restent `draft` ou **NON ÉTABLIS**.
+- Naviguer depuis [[Chronologie 33–41 EC — APRÈS LE TOMBEAU]], [[Mandat de Cassian — premier ordre protecteur]], [[41 EC — Mission accomplie et adieux]] et le journal d'audit de 2026-10-20.
+
+<!-- MAJ-CODEX-VE-SIECLE-2026-10-21:START -->
+## Mise à jour majeure 2026-10-21 — Marques et doubles Chroniques au Ve siècle
+
+Source de vérité : [[CANON — Marques divines et filiations composites]] et [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
+
+Toutes les marques des dieux et demi-dieux sont cumulables et activables par apprentissage, même chez des humains ; un descendant surnaturel porteur atteint une puissance de niveau Alpha (sans statut d'Alpha fondateur). Néphilim et Cambions peuvent très rarement intégrer une ascendance de monstre humanoïde intelligent ; le premier descendant fondateur peut recevoir toutes les aptitudes, puis la deuxième génération filtre les pouvoirs selon l'espèce. Les deux Vesper de Hollow Roads portent **toutes** les marques : aîné résonant avec le céleste, hôte idéal de Solvaris ; cadet avec l'infernal, hôte idéal d'Aurelian. Cela n'est pas une possession forcée.
+
+Au Ve siècle, parallèlement à LES ROIS SANS CIEL (Livia), une Chronique au titre provisoire LE CRÉPUSCULE DU TONNERRE suit Kaelor et sa fille Valkae. Kaelor = force brute + magie ; fille = agilité, mobilité, précision, **loyauté absolue malgré des divergences** et personnalité propre. Le centre terrestre aelyrien d'Oryssia est détruit ; des extrémistes humains chasseurs de puissance divine possèdent de rares armes/armures capables de rivaliser avec Kaelor ; le Panthéon ferme ses propres portails, et Kaelor reste sur Terre pour sa fille. Ils fuient au Nord. Les extrémistes préservent des sanctuaires pour voler les pouvoirs divins ; après leur dissolution, l'Éliamisme reprend la conservation de sites et construit à Oryssia son grand siège institutionnel et des cathédrales. Noms, datations fines, Maison de Sang de la mère et nom de la fille restent à définir.
+<!-- MAJ-CODEX-VE-SIECLE-2026-10-21:END -->
+
+
+<!-- CODEX-EXIL-EDRIA-2026-10-21:START -->
+## Mise à jour de continuité — catastrophe de 412 EC et exil vers la future Varennie
+
+**Lire en priorité** [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]], [[Chronologie 412–420 EC — exil de Kaelor et Thaelys]], [[Intégration en Edria occidentale — identité de réfugiés]] et [[Arsenal modernisé de Kaelor — 412 EC]]. Les affirmations précédentes concernant des dates fines « non fixées » sont **supersédées** là où le créateur a statué.
+
+**Canon** : premières semaines de **412 EC** : naissance de la fille Valkae de [[Kaelor]], mort de sa mère assassinée par les chasseurs humains pour sa puissance, fermeture des portails aelyriens (pas ceux de tous les Royaumes), destruction du cœur politique d'[[Oryssia]] et début d'un exil qui durera **plusieurs années**. Le père reste sur Terre pour sa fille. Kaelor possède une panoplie divine **modernisée** : épée, arc, bouclier, lance et dague canalisent **toutes ses pouvoirs**, et son armure est compatible. Sa fille commence avec **les armes de sa mère**, progressivement adaptées à **sa magie Valkae et à celle de Kaelor** ; style agile et précis, loyauté absolue.
+
+**Canon — arrivée à l'Ouest** : [[Edria]] est le continent ; la destination est sa **façade varennienne**, future [[Varennie]] (équivalent de la France). Le duo se présente comme **deux humains de l'Empire Aurélien fuyant les guerres**. Kaelor a l'**apparence de 22 ans** mais réellement plus de deux millénaires ; sa fille a l'**apparence de 18 ans**, mais réellement quelques années (environ huit vers 420 dans le calendrier de travail). Ils sont **réellement père et fille**, leur faible écart d'âge apparent peut éveiller le doute. Leur installation demande apprentissage des coutumes, langue, subsistance et confiance locale. Ne pas en faire des souverains ni déplacer l'action hors d'Edria.
+
+**Draft maintenu** : le titre de chronique « LE CRÉPUSCULE DU TONNERRE », les prénoms **Thaelys** et **Ilysera**, la Maison **Ilyrides**, **Varnek Tharos**, **Maeron Vask**, les appellations **Preneurs de Couronnes** et **Harnois d'Usurpation**, les dates d'étapes 413–420, les morts proposées en 418/419 et « Val des Aulnes ». L'arc de [[Livia Varel]] dans [[LES ROIS SANS CIEL]] reste **412–439 EC** et indépendant.
+<!-- CODEX-EXIL-EDRIA-2026-10-21:END -->

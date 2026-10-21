@@ -39,3 +39,9 @@ Mort ne juge pas.
 Elle met fin.
 
 L'idée de récompense ou de punition après la mort apparaîtra bien plus tard avec les structures d'âme, les royaumes et les pactes.
+
+## Apparition des Faucheuses
+
+Lorsque les âmes persistantes deviennent assez nombreuses pour que La Mort ne puisse pas accompagner personnellement chaque passage, elle établit les [[Faucheuses]] comme psychopompes individualisées.
+
+La date exacte, le nombre initial et l'identité des Premières Faucheuses restent NON ÉTABLIS.

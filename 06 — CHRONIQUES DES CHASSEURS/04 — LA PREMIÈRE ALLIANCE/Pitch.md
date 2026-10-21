@@ -1,10 +1,14 @@
 ---
 type: chronicle_pitch
 status: draft
+<<<<<<< HEAD
+tags: [hollow-roads, chroniques, la-premiere-alliance]
+=======
 tags:
 - hollow-roads
 - chroniques
 - la-premiere-alliance
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Pitch
 section: CHRONIQUES DES CHASSEURS
 chronicle: LA PREMIÈRE ALLIANCE
@@ -14,20 +18,73 @@ chronicle: LA PREMIÈRE ALLIANCE
 
 ## Promesse
 
-**LA PREMIÈRE ALLIANCE** est une Chronique de horreur religieuse, guerre de frontière, enquête antique située en **1258–1243 AEC**.
+**LA PREMIÈRE ALLIANCE** suit [[Narel Avesh]], soldat-éclaireur de vingt-quatre ans, pendant quinze années où des communautés aveshiques connaissent Signes, jugement, Exode, Loi, désert puis installation sur une terre déjà habitée.
 
-Le joueur incarne [[Narel Avesh]], soldat-messager puis gardien d’archives — pas encore un Chasseur professionnel.
+Le joueur assiste au moment où des événements chaotiques deviennent :
+- Écriture ;
+- rituel ;
+- Loi ;
+- méthode ;
+- institutions ;
+- mémoire collective.
 
 ## Fantaisie de jeu
 
-Narel escorte une délégation qui découvre un village intact, repas encore chauds, mais vidé de ses habitants sans trace de bataille.
+Narel n’est ni prophète ni demi-dieu.
 
-Le but n'est pas de rendre le protagoniste plus puissant que l'époque mais de lui donner assez de savoir pour voir le mécanisme que les autres ne voient pas.
+Il gagne par :
+- observation ;
+- préparation ;
+- logistique ;
+- recoupement ;
+- coopération ;
+- capacité à accepter « inconnu ».
 
 ## Question dramatique
 
-**Documenter l’incompréhensible est parfois plus important que le vaincre ?**
+> **Comment conserver ce qui s’est réellement passé lorsque tout un peuple a besoin de savoir ce que ces événements signifient ?**
 
-## Différence avec les autres Chroniques
+## Question politique
 
-La Chronique se distingue par son environnement — Avesh, routes de montagne et cités de la Première Alliance — et par le type de menace qui oblige à confronter un problème historique réel à une présence surnaturelle.
+> **Que devient une promesse divine lorsqu’elle doit être appliquée à une terre où d’autres vivent déjà ?**
+
+## Promesse religieuse
+
+Le joueur ne doit pas découvrir ici que le Créateur est l’antagoniste final de Hollow Roads.
+
+Il doit pouvoir croire sincèrement que Dieu est :
+- Créateur ;
+- libérateur ;
+- protecteur ;
+- source réelle de miracles ;
+- miséricordieux ;
+- juge terrible lorsque certaines limites sont franchies.
+
+## Grand échec
+
+L’Incident de la Citerne montre que le principal danger de Narel n’est pas l’ignorance.
+
+C’est la certitude acquise.
+
+## Acte V
+
+La dernière partie n’est pas une conquête triomphale.
+
+Elle mêle :
+- négociation ;
+- guerre ;
+- rivalités ;
+- dieux locaux ;
+- traité ;
+- réforme institutionnelle.
+
+Le final fonde une société sans roi immédiat et prépare les Juges.
+
+## Vocabulaire
+
+Les personnages utilisent :
+- Le Créateur ;
+- Le Père ;
+- Dieu.
+
+Le nom véritable n’est pas connu des humains ni de Sairiel.

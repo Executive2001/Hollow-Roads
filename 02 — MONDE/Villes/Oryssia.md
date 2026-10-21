@@ -415,3 +415,20 @@ L’éclair brisé apparaît sur les bâtiments publics, les boucliers, les port
 
 Même dans les villages du territoire comme [[Thaléa]], ces couleurs sont connues sous des formes modestes. Ce que Kaelor découvre à Oryssia n’est donc pas leur existence mais leur **échelle urbaine et politique**.
 <!-- ORYSSIA-COULEURS-FINAL-2026-09-26:END -->
+<<<<<<< HEAD
+
+<!-- MAJ-ORYSSIA-VE-SIECLE-2026-10-21:START -->
+**Ve siècle EC :** l'ancien centre de pouvoir terrestre aelyrien subit un effondrement et des destructions catastrophiques au cours des révoltes contre l'Empire et l'instrumentalisation de figures divines. La ville ne doit pas être confondue avec le domaine du Panthéon en [[Aelyra]]. Des sanctuaires sont partiellement préservés par des extrémistes désireux d'extraire la puissance des dieux ; ils se dissolvent au fil du temps.
+
+**Siècles suivants :** Oryssia est reconstruite, devient siège religieux central de l'[[Voie d’Eliam|Éliamisme]] avec de grandes églises, basiliques, cathédrales et institutions comparables fonctionnellement au Vatican. [[Orath]] demeure le lieu historique du tombeau et de la résurrection. Le nom du siège religieux et sa chronologie architecturale précise restent à définir. Voir [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
+<!-- MAJ-ORYSSIA-VE-SIECLE-2026-10-21:END -->
+
+<!-- ORYSSIA-412-RECONSTRUCTION-2026-10-21:START -->
+## 412 EC — date désormais établie
+
+**Le cœur politique, militaire et cultuel d'Oryssia est détruit en 412 EC**, en quelques semaines, au cours de l'insurrection contre le pouvoir impérial et l'usage politique des figures divines. Remplace toute hypothèse antérieure **421–424 EC**. La ville n'est pas annihilée et demeure reconstruisible. Les extrémistes humains cherchant à voler les pouvoirs divins **préservent certains ancrages** sacrés ; ils ne représentent pas tous les rebelles. Le [[Panthéon Aelyrien]] scelle ses propres passages vers la Terre et [[Kaelor]] part avec sa fille Valkae.
+
+L'[[Voie d’Eliam|Éliamisme]] conserve ensuite de nombreux lieux anciens ; Oryssia reconstruite devient bien plus tard son centre institutionnel monumental. Le siège religieux et la chronologie des basiliques/cathédrales ne sont pas encore nommés/déterminés. Voir [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
+<!-- ORYSSIA-412-RECONSTRUCTION-2026-10-21:END -->
+=======
+>>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
