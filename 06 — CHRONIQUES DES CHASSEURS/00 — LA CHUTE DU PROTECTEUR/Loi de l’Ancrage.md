@@ -1,55 +1,65 @@
 ---
-type: chronicle_lore
+type: chronicle_rule
 status: canon
+title: Loi de l’Ancrage
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- ancrage
+- chroniques
+- la-chute-du-protecteur
+- regle
+chronicle: LA CHUTE DU PROTECTEUR
 ---
-# Loi de l'Ancrage
 
-## Origine
+# Loi de l’Ancrage
 
-Après le transfert de la Marque à Sairn, Theon renforce la séparation entre les Royaumes et le monde matériel.
+## Principe
 
-Il impose la Loi de l'Ancrage.
+Les êtres originaires des Royaumes métaphysiques ne sont pas naturellement stables dans le monde matériel.
 
-## Règle
+Après la formalisation de la loi, plus une entité possède de puissance, plus sa manifestation complète impose de pression à la réalité.
 
-Un Céleste ou un Infernal ne peut plus maintenir durablement sa forme véritable sur Terre sans support biologique compatible.
+## Ordres de grandeur narratifs
 
-## Moyens de présence durable
+- être mineur : plusieurs heures ;
+- Archonte ou Archidémon : autour d'une heure ;
+- Prince : quelques dizaines de minutes ;
+- Aurelian ou Melekhar : quelques minutes sans mécanisme spécial.
 
-- possession d'un hôte ;
-- consentement d'un hôte ;
-- corps préparé rituellement ;
-- incarnation construite selon des règles très rares.
+Ces durées sont indicatives et varient avec :
+- seuils ;
+- reliques ;
+- lieux surnaturels ;
+- préparation.
 
-## Manifestation sans hôte
+## Manifestations partielles
 
-Une forme véritable peut encore apparaître brièvement.
+Voix, reflet, ombre, yeux, silhouette, rêve ou membre partiel coûtent beaucoup moins.
 
-Plus elle reste :
-- plus le coût énergétique augmente ;
-- plus la matière la rejette ;
-- plus la manifestation devient instable.
+## Possession céleste
 
-## Aurelian
+Un consentement réel est nécessaire à une possession stable.
 
-Aurelian subit en plus le [[02 — MONDE/Cosmologie/Sceau d’Aurelian|Sceau d’Aurelian]].
+Une possession forcée est possible mais endommage rapidement l'hôte et le Céleste.
 
-Son noyau ne peut plus franchir les passages terrestres, même par les méthodes ordinaires des autres Célestes et Infernaux.
+## Possession infernale
 
-Il peut :
-- communiquer ;
-- pactiser ;
-- agir par agents ;
-- projeter des influences limitées.
+Les Infernaux peuvent forcer plus facilement une fissure psychique ou métaphysique, mais l'ancrage reste plus stable avec consentement.
 
-Il ne peut pas simplement posséder un corps et quitter l'Enfer.
+## Mort de l’hôte
+
+L'entité est expulsée et doit rejoindre un autre ancrage préparé ou retourner à son Royaume.
 
 ## Exceptions
 
-La Loi ne s'applique pas de la même façon à :
-- Primordiaux ;
-- Dieux païens ;
-- monstres terrestres ;
 - Néphilim ;
 - Cambions ;
-- hybrides nés dans le monde matériel.
+- Éclipsars ;
+- autres êtres nés matériellement ;
+- Primordiaux selon leur propre nature ;
+- Cavaliers disposant d'ancrages intrinsèques.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

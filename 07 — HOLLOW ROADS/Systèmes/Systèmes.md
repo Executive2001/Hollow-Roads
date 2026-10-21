@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - projet-principal
+- hollow-roads
+- projet-principal
+title: Systèmes
+section: HOLLOW ROADS
 ---
 
 # Systèmes
@@ -18,3 +20,7 @@ tags:
 - relations ;
 - état du monde pendant l’Apocalypse ;
 - archives historiques.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

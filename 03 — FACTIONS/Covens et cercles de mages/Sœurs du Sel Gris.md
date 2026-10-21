@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - coven
+- hollow-roads
+- factions
+- coven
+title: Sœurs du Sel Gris
+section: FACTIONS
 ---
+
 # Sœurs du Sel Gris
 
 ## Fiche rapide

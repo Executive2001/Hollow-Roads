@@ -2,11 +2,14 @@
 type: supernatural_site
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - site-surnaturel
-  - horreur
+- hollow-roads
+- monde
+- site-surnaturel
+- horreur
+title: Cendre-Rouge
+section: MONDE
 ---
+
 # Cendre-Rouge
 
 - **Localisation :** Union avarrienne

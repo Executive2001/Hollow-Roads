@@ -3,10 +3,13 @@ type: index
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - factions
-  - magie
+- hollow-roads
+- factions
+- magie
+title: Covens et cercles de mages
+section: FACTIONS
 ---
+
 # Covens et cercles de mages
 
 ## Définition
@@ -72,3 +75,9 @@ Une école qui pratique dans une ville moderne laisse donc une empreinte matéri
 ## Statut
 
 Les organisations restent `draft` tant qu'elles ne sont pas sélectionnées pour Hollow Roads ou une Chronique.
+
+<!-- PRECEDENT-ARQASHI-2026-09-26:START -->
+## Précédent historique
+
+- [[03 — FACTIONS/Covens et cercles de mages/Porte-Signes|Porte-Signes]] — forme ancienne d’organisation des pratiquants, antérieure aux covens modernes.
+<!-- PRECEDENT-ARQASHI-2026-09-26:END -->

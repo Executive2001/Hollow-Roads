@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-serment-de-fer
+title: Documents et collectables
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SERMENT DE FER
 ---
 
 # Documents et collectables

@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - personnages
+- hollow-roads
+- personnages
+title: Historiques
+section: PERSONNAGES
 ---
 
 # Historiques
@@ -26,3 +28,72 @@ Les doublons de classement sont acceptés via liens et tags : une même personne
 - [[Naëra — Première Éveillée]]
 - [[Eshmara]]
 - [[Sairn]]
+
+## Fiches du dossier
+
+- [[08 — PERSONNAGES/Historiques/Aren — Premier Éveillé|Aren — Premier Éveillé]]
+- [[08 — PERSONNAGES/Historiques/Azar Nahir|Azar Nahir]]
+- [[08 — PERSONNAGES/Historiques/Azrak|Azrak]]
+- [[08 — PERSONNAGES/Historiques/Cassian Varel|Cassian Varel]]
+- [[08 — PERSONNAGES/Historiques/Dagan|Dagan]]
+- [[08 — PERSONNAGES/Historiques/Deryon|Deryon]]
+- [[08 — PERSONNAGES/Historiques/Doria|Doria]]
+- [[08 — PERSONNAGES/Historiques/Eshmara|Eshmara]]
+- [[08 — PERSONNAGES/Historiques/Iri|Iri]]
+- [[08 — PERSONNAGES/Historiques/Kharan|Kharan]]
+- [[08 — PERSONNAGES/Historiques/Livia Varel|Livia Varel]]
+- [[08 — PERSONNAGES/Historiques/Lykas|Lykas]]
+- [[08 — PERSONNAGES/Historiques/Maera Kalem|Maera Kalem]]
+- [[08 — PERSONNAGES/Historiques/Maron|Maron]]
+- [[08 — PERSONNAGES/Historiques/Mateo de Aranda|Mateo de Aranda]]
+- [[08 — PERSONNAGES/Historiques/Melyon|Melyon]]
+- [[08 — PERSONNAGES/Historiques/Moraï|Moraï]]
+- [[08 — PERSONNAGES/Historiques/Myréa|Myréa]]
+- [[08 — PERSONNAGES/Historiques/Narek Kalem|Narek Kalem]]
+- [[08 — PERSONNAGES/Historiques/Narel Avesh|Narel Avesh]]
+- [[08 — PERSONNAGES/Historiques/Naresh|Naresh]]
+- [[08 — PERSONNAGES/Historiques/Naëra — Première Éveillée|Naëra — Première Éveillée]]
+- [[08 — PERSONNAGES/Historiques/Neris|Neris]]
+- [[08 — PERSONNAGES/Historiques/Nélia|Nélia]]
+- [[08 — PERSONNAGES/Historiques/Odran|Odran]]
+- [[08 — PERSONNAGES/Historiques/Oran|Oran]]
+- [[08 — PERSONNAGES/Historiques/Oren|Oren]]
+- [[08 — PERSONNAGES/Historiques/Orvek|Orvek]]
+- [[08 — PERSONNAGES/Historiques/Rhaeg|Rhaeg]]
+- [[08 — PERSONNAGES/Historiques/Rhynea Oryonide|Rhynea Oryonide]]
+- [[08 — PERSONNAGES/Historiques/Runa Varel|Runa Varel]]
+- [[08 — PERSONNAGES/Historiques/Sahel|Sahel]]
+- [[08 — PERSONNAGES/Historiques/Sairn|Sairn]]
+- [[08 — PERSONNAGES/Historiques/Sarya|Sarya]]
+- [[08 — PERSONNAGES/Historiques/Sera|Sera]]
+- [[08 — PERSONNAGES/Historiques/Syréon|Syréon]]
+- [[08 — PERSONNAGES/Historiques/Tarem Kalem|Tarem Kalem]]
+- [[08 — PERSONNAGES/Historiques/Varun Kalem|Varun Kalem]]
+- [[08 — PERSONNAGES/Historiques/Veyr|Veyr]]
+
+## LA PREMIÈRE ALLIANCE — développement courant
+
+- [[08 — PERSONNAGES/Historiques/Yarem|Yarem]] — Porte-Parole, nom canonique ;
+- [[08 — PERSONNAGES/Historiques/Aveshar|Aveshar]] — ancienne nomenclature conservée comme redirection ;
+- [[08 — PERSONNAGES/Historiques/Hadar|Hadar]] ;
+- [[08 — PERSONNAGES/Historiques/Samira|Samira]] ;
+- [[08 — PERSONNAGES/Historiques/Taren|Taren]] ;
+- [[08 — PERSONNAGES/Historiques/Arsam|Arsam]] ;
+- [[08 — PERSONNAGES/Historiques/Madir|Madir]] ;
+- [[08 — PERSONNAGES/Historiques/Sairiel|Sairiel]] ;
+- [[08 — PERSONNAGES/Historiques/Isha|Isha]] ;
+- [[08 — PERSONNAGES/Historiques/Talem|Talem]].
+
+
+## Période des Juges et première monarchie — développement courant
+
+Les noms de cette section restent **des noms de travail** :
+
+- [[08 — PERSONNAGES/Historiques/Meyra|Meyra]] — coordination de la crise des Greniers ;
+- [[08 — PERSONNAGES/Historiques/Damar|Damar]] — grand Juge de guerre ;
+- [[08 — PERSONNAGES/Historiques/Varek|Varek]] — Juge d’ordre dont le mandat se prolonge ;
+- [[08 — PERSONNAGES/Historiques/Selka|Selka]] — réformatrice religieuse controversée ;
+- [[08 — PERSONNAGES/Historiques/Torel|Torel]] — dernier grand Juge de travail avant la monarchie ;
+- [[08 — PERSONNAGES/Historiques/Oram|Oram]] — premier roi de travail du Royaume d’Avesh unifié.
+
+Voir [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Période des Juges — grands cycles|Période des Juges — grands cycles]].

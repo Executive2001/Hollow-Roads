@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-familles-de-minuit
+title: Enquêtes et indices
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES FAMILLES DE MINUIT
 ---
 
 # Enquêtes et indices

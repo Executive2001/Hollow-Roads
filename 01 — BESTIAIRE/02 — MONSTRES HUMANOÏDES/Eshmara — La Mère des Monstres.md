@@ -1,106 +1,122 @@
 ---
 type: alpha_category
 status: canon
+developpement: locked
+revision_bestiaire: 2026-09-25
 categorie: monstres humanoides
 alpha: true
-tags:
-  - hollow-roads
-  - bestiaire
-  - alpha
-  - eshmara
+tags: [hollow-roads, bestiaire, alpha, eshmara]
+title: Eshmara — La Mère des Monstres
+section: BESTIAIRE
 ---
+
 # Eshmara — La Mère des Monstres
 
 ## Statut
 
-Eshmara est l'Alpha de la grande catégorie des monstres humanoïdes.
+Eshmara est l'Alpha ancestral de la grande catégorie des lignées humanoïdes eshmariennes.
 
-Elle est la première humaine dont la biologie a été transformée en matrice monstrueuse héréditaire stable.
+Elle est humaine d'origine mais n'est plus biologiquement un Homo sapiens ordinaire après sa transformation.
 
 ## Origine
 
-Eshmara naît humaine.
+Lors du passage forcé d'[[Aurelian]] près de [[Sanctuaire d’Ilmar]], une collision métaphysique mêle :
+- essence céleste ;
+- altération infernale ;
+- [[La Marque|Marque]] ;
+- résonance de [[Noctis]] ;
+- défenses de Theon.
 
-Pendant le passage clandestin d'Aurelian vers le Sanctuaire d'Ilmar, les protections de Theon réagissent à un mélange impossible :
-- signature céleste d'Aurelian ;
-- énergie infernale acquise dans le Royaume démoniaque ;
-- Marque ;
-- résonance avec Noctis.
+Eshmara survit et devient une **matrice morphique vivante**.
 
-La décharge frappe Eshmara.
+## Apparence
 
-Elle survit.
+En documentation de production :
+- phénotype caucasien ;
+- apparence humaine féminine ;
+- beauté déjà élevée avant transformation.
 
-Son corps est réécrit sans perdre sa conscience humaine.
+Après transformation, elle peut contrôler :
+- symétrie ;
+- musculature ;
+- peau ;
+- cheveux ;
+- yeux ;
+- proportions ;
+- posture ;
+- voix ;
+- micro-expressions.
 
-## Forme passive
+Elle perfectionne sa propre identité visuelle au lieu de devenir quelqu'un d'autre.
 
-Eshmara peut rester humanoïde.
+Elle devient l'être d'origine humaine présentant l'apparence humaine la plus magnifique connue.
 
-Cependant, même au repos :
-- température corporelle variable ;
-- yeux capables de refléter plusieurs signatures surnaturelles ;
-- cicatrisation anormale ;
-- odeur difficile à classer pour les animaux ;
-- rythme cardiaque non régulier selon les standards humains.
+## Immortalité biologique
 
-## Forme monstrueuse
+Eshmara ne meurt pas de vieillesse.
 
-Eshmara n'a pas une forme unique.
+Son organisme restaure en permanence son état optimal.
 
-Son corps possède une plasticité fondatrice.
+Elle peut néanmoins :
+- être blessée ;
+- souffrir ;
+- être neutralisée ;
+- théoriquement être tuée par une puissance suffisante.
 
-Sous stress :
-- les os peuvent modifier leurs proportions ;
-- la peau développe des structures protectrices ;
-- la mâchoire et les doigts peuvent s'adapter à l'alimentation ou au combat ;
-- plusieurs traits apparaissent puis régressent.
+## Matrice complète
 
-Elle préfigure biologiquement la diversité des futurs monstres humanoïdes.
+Eshmara possède les principes fondamentaux à l'origine de nombreuses lignées :
+- régénération ;
+- absorption vitale ;
+- métamorphose ;
+- adaptations sensorielles ;
+- transformation bestiale ;
+- assimilation organique ;
+- adaptations aquatiques ;
+- modifications métaboliques.
 
-## Conscience
+Ses descendants spécialisent des fragments de cette matrice.
 
-Eshmara reste pleinement consciente.
+La spécialisation peut créer :
+- besoin de sang ;
+- dépendance à la chair ;
+- perte de stabilité ;
+- formes monstrueuses ;
+- autres faiblesses.
 
-Elle se souvient d'avoir été humaine.
+Eshmara ne possède pas ces faiblesses structurelles.
 
-Elle peut aimer, haïr, négocier, apprendre et choisir.
+## Limite : pouvoirs divins
 
-## Aren
+Une capacité ajoutée plus tard par un dieu ne devient pas rétroactivement une capacité d'Eshmara.
 
-Après le bannissement d'Aren et Naëra, Eshmara rejoint des groupes humains.
+C'est la règle qui distingue :
+- **matrice eshmarienne** ;
+- **signature divine**.
 
-Aren entretient une relation avec Naëra mais également avec Eshmara.
+## Relation avec Aren et Naëra
 
-Les unions Aren/Eshmara produisent plusieurs premières lignées monstrueuses.
+Eshmara développe une relation réelle et consentie avec [[Aren — Premier Éveillé|Aren]].
 
-## Premières branches
+[[Naëra — Première Éveillée|Naëra]] reste une personne complète et leur dynamique n'est pas réduite à une rivalité romantique.
 
-Trois lignées fondatrices apparaissent très tôt :
-- [[Alpha — Le Premier Vampire|Le Premier Vampire]] ;
-- [[Alpha — Le Premier Visage|Le Premier Visage]] ;
-- [[Alpha — La Première Goule|La Première Goule]].
+## Premières lignées
 
-D'autres espèces apparaissent plus tard par :
-- diversification ;
-- mutation ;
-- magie ;
-- environnement ;
-- symbiose spirituelle ;
-- hybridation.
+Parmi les descendants fondateurs :
+- [[Veyr]] — Premier Vampire ;
+- [[Rhaeg]] — Premier Métamorphe ;
+- [[Moraï]] — Première Goule.
 
-## Héritage biologique
+## Descendance divine
 
-Eshmara explique pourquoi de nombreuses espèces humanoïdes monstrueuses :
-- restent compatibles avec l'humanité ;
-- peuvent se reproduire entre elles ;
-- produisent parfois des hybrides stables ;
-- transmettent une architecture surnaturelle dominante à un enfant humain/monstre.
+Chaque dieu masculin majeur du [[Panthéon Aelyrien]] possède une fille fondatrice Valkae avec Eshmara.
 
-## Aurelian
+Chaque dieu masculin majeur du [[Panthéon Varkhane]] possède un fils fondateur Kairnide avec Eshmara.
 
-Aurelian ne crée pas Eshmara volontairement.
+Eshmara reste leur ancêtre sans être une déesse.
 
-Elle est une conséquence directe de son intrusion sur Terre.
+## Paradoxe
 
-Cette responsabilité devient l'une de ses fautes historiques majeures.
+La Mère des Monstres est l'une des créatures les moins monstrueuses à regarder.
+
+Ses descendants peuvent devenir terrifiants précisément parce qu'ils n'expriment qu'une partie spécialisée de ce qu'elle contient.

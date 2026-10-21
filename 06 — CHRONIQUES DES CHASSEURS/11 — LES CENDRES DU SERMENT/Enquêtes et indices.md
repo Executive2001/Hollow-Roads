@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-du-serment
+title: Enquêtes et indices
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DU SERMENT
 ---
 
 # Enquêtes et indices

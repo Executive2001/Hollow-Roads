@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mort-noire
+title: Compagnons et relations
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MORT NOIRE
 ---
 
 # Compagnons et relations

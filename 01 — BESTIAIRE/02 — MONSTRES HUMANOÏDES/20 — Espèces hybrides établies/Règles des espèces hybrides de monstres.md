@@ -6,6 +6,8 @@ tags:
 - bestiaire
 - hybrides
 - regles
+title: Règles des espèces hybrides de monstres
+section: BESTIAIRE
 ---
 
 # Règles des espèces hybrides de monstres

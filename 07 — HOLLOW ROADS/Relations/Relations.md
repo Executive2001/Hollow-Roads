@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - projet-principal
+- hollow-roads
+- projet-principal
+title: Relations
+section: HOLLOW ROADS
 ---
 
 # Relations
@@ -32,3 +34,7 @@ Suivre les relations évolutives et les conditions de changement.
 - [[Réseau des Lanternes]]
 
 Ces relations doivent varier selon les décisions, les informations partagées et les pertes subies.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

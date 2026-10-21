@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-nuit-des-rois
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA NUIT DES ROIS
 ---
 
 # Continuité avec les autres Chroniques

@@ -7,8 +7,10 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Guerre
+section: BESTIAIRE
 ---
 
 # Guerre

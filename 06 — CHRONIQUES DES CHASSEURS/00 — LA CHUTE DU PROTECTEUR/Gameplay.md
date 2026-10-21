@@ -1,7 +1,16 @@
 ---
 type: chronicle_gameplay
 status: canon
+title: Gameplay
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- gameplay
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Gameplay
 
 ## Fantaisie

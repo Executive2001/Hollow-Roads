@@ -5,10 +5,12 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Célestes"
+categorie: Célestes
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Scribes
+section: BESTIAIRE
 ---
 
 # Scribes
@@ -35,7 +37,7 @@ Un Céleste peut se manifester sous forme d'avatar compréhensible pour un humai
 
 ## Descendance
 
-Une union avec un humain produit un Néphilim correspondant à ce rang. Voir [[Néphilim]].
+Lorsqu’il possède un humain au moment où cet hôte conçoit un enfant avec un autre humain, sa signature peut produire un Néphilim correspondant à ce rang. Voir [[Néphilim]].
 
 ## Présence contenue
 

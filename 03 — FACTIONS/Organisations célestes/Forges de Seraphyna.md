@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_celeste
+- hollow-roads
+- factions
+- organisation_celeste
+title: Forges de Seraphyna
+section: FACTIONS
 ---
+
 # Forges de Seraphyna
 
 ## Fiche rapide

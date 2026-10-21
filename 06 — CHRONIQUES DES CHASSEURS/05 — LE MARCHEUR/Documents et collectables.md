@@ -5,31 +5,22 @@ tags:
 - hollow-roads
 - chroniques
 - le-marcheur
+title: Documents et collectables
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE MARCHEUR
 ---
 
 # Documents et collectables
 
-## Familles de documents
+Cette note relève surtout du développement futur du jeu. Les **familles historiques de sources** déjà pertinentes pour la Chronique sont toutefois :
 
-- archives familiales ;
-- documents ordinaires de l'époque ;
-- témoignages contradictoires ;
-- preuves surnaturelles ;
-- traces infernales ;
-- objets personnels.
+- [[Journal de Cassian]] ;
+- rapports militaires rédigés par Cassian avant sa sortie de l’armée ;
+- archives de cohorte et ordres d’affectation ;
+- archives administratives d’Avarin ;
+- textes, débats et témoignages conservés à Orath ;
+- témoignages médicaux sur les guérisons et la mort d’Eliam ;
+- traditions des compagnons ;
+- documents ultérieurs concernant la résurrection.
 
-## Pièces spécifiques
-
-- journal de Cassian
-- objet simple ayant appartenu à Eliam
-- copie d’un témoignage de résurrection
-
-## Règle
-
-Un collectable doit apporter :
-- information ;
-- caractérisation ;
-- contexte historique ;
-- ou conséquence de gameplay.
-
-Éviter les textes qui répètent seulement le résumé de la quête.
+Le Journal et les rapports de Cassian ne doivent pas être fusionnés : ils ont des destinataires et des objectifs différents.

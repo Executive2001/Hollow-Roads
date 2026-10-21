@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - univers
-  - terre
+- hollow-roads
+- histoire
+- univers
+- terre
+title: Naissance de l’univers matériel
+section: HISTOIRE DU MONDE
 ---
+
 # Naissance de l’univers matériel
 
 ## Mécanisme

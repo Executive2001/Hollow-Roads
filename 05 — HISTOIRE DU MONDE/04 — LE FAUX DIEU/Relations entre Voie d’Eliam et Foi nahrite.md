@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - religions
-  - relations
+- hollow-roads
+- histoire
+- religions
+- relations
+title: Relations entre Voie d’Eliam et Foi nahrite
+section: HISTOIRE DU MONDE
 ---
+
 # Relations entre Voie d’Eliam et Foi nahrite
 
 ## Concurrence
@@ -39,3 +42,8 @@ Ni les eliamites ordinaires ni les nahrites ordinaires ne savent que :
 ## Conséquence
 
 Les conflits religieux sont des conflits humains réels, même lorsqu'ils reposent sur des informations cosmologiques incomplètes.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]

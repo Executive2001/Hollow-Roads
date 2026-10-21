@@ -2,10 +2,13 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - index
+- hollow-roads
+- monde
+- index
+title: MONDE
+section: MONDE
 ---
+
 # MONDE
 
 ## Rôle du dossier
@@ -40,8 +43,9 @@ Les humains constituent l’immense majorité de la population. Les populations 
 
 ## Index principal
 
-- [[00 — Le Monde|Le Monde — vue d’ensemble]]
+- [[Le Monde|Le Monde — vue d’ensemble]]
 - [[Continents]]
+- [[02 — MONDE/Régions/Régions|Régions]]
 - [[Nations]]
 - [[Villes]]
 - [[Villages]]
@@ -55,7 +59,7 @@ Les humains constituent l’immense majorité de la population. Les populations 
 - [[Monuments]]
 - [[Ruines]]
 - [[Sites surnaturels]]
-- [[Cosmologie]]
+- [[02 — MONDE/Cosmologie/Cosmologie|Cosmologie]]
 - [[Dimensions]]
 
 ## Références de canon
@@ -64,7 +68,7 @@ Les humains constituent l’immense majorité de la population. Les populations 
 - [[CANON — Surnaturel]]
 - [[CANON — Religions]]
 - [[CANON — Règles immuables]]
-- [[00 — Chronologie générale]]
+- [[Chronologie générale]]
 
 ## Cartographie et cohérence des déplacements
 

@@ -1,7 +1,16 @@
 ---
 type: chronicle_locations
 status: canon
+title: Lieux principaux
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- lieux
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Lieux principaux
 
 ## Royaume céleste
@@ -69,3 +78,7 @@ Lieu de naissance accidentelle d'Eshmara et Urveth.
 
 ### Chambre de Ténèbre
 Espace intérieur partagé indirectement avec Noctis.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

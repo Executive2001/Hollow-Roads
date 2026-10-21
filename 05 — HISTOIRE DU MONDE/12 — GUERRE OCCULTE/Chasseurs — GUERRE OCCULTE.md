@@ -2,10 +2,13 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - chasseurs
+- hollow-roads
+- histoire
+- chasseurs
+title: Chasseurs — GUERRE OCCULTE
+section: HISTOIRE DU MONDE
 ---
+
 # Chasseurs — GUERRE OCCULTE
 
 ## Rôle

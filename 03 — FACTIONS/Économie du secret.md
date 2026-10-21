@@ -2,11 +2,14 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - economie
-  - secret
+- hollow-roads
+- factions
+- economie
+- secret
+title: Économie du secret
+section: FACTIONS
 ---
+
 # Économie du secret
 
 ## Principe

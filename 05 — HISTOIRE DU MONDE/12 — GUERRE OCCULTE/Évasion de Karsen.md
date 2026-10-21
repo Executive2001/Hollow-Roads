@@ -3,12 +3,15 @@ type: event
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - histoire
-  - karsen
-  - vampires
-  - guerre-occulte
+- hollow-roads
+- histoire
+- karsen
+- vampires
+- guerre-occulte
+title: Évasion de Karsen
+section: HISTOIRE DU MONDE
 ---
+
 # Évasion de Karsen
 
 ## Le complexe

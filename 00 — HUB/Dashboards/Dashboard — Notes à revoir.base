@@ -1,0 +1,17 @@
+filters:
+  and:
+    - 'status == "draft"'
+views:
+  - type: table
+    name: Brouillons
+    order:
+      - title
+      - section
+      - type
+      - status
+      - file.path
+    sort:
+      - property: section
+        direction: ASC
+      - property: file.name
+        direction: ASC

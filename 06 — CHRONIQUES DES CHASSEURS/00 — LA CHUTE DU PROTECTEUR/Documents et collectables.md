@@ -1,7 +1,16 @@
 ---
 type: chronicle_collectibles
 status: canon
+title: Documents et collectables
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- collectables
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Documents et collectables
 
 ## Aucun collectible documentaire
@@ -27,3 +36,7 @@ Le Livre est rédigé après les événements par des Infernaux et des témoins 
 Il n'est donc jamais trouvé comme objet collectible pendant la Chronique.
 
 Il est découvert beaucoup plus tard dans Hollow Roads.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

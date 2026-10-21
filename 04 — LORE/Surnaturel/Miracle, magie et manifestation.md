@@ -2,12 +2,15 @@
 type: lore
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - religion
-  - magie
+- hollow-roads
+- lore
+- surnaturel
+- religion
+- magie
+title: Miracle, magie et manifestation
+section: LORE
 ---
+
 # Miracle, magie et manifestation
 
 ## Problème

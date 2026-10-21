@@ -4,7 +4,9 @@ status: canon
 tags:
 - hollow-roads
 - histoire
-- dieux-païens
+- dieux-paiens
+title: Transition vers l’Âge des Dieux
+section: HISTOIRE DU MONDE
 ---
 
 # Transition vers l’Âge des Dieux
@@ -53,3 +55,8 @@ Les humains deviennent simplement assez organisés pour :
 - mobiliser des groupes ;
 - négocier des protections ;
 - transmettre de la magie.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/01 — PREMIÈRES CIVILISATIONS/PREMIÈRES CIVILISATIONS|PREMIÈRES CIVILISATIONS]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/01 — PREMIÈRES CIVILISATIONS/Événements majeurs — PREMIÈRES CIVILISATIONS|Événements majeurs]]

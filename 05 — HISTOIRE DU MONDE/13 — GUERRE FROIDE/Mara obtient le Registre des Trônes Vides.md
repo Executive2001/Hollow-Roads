@@ -3,12 +3,15 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - theon
-  - celestes
-  - mara
+- hollow-roads
+- histoire
+- theon
+- celestes
+- mara
+title: Mara obtient le Registre des Trônes Vides
+section: HISTOIRE DU MONDE
 ---
+
 # Mara obtient le Registre des Trônes Vides
 
 ## Nature
@@ -66,3 +69,8 @@ Il ne prouve pas encore :
 ## Héritage
 
 La version conservée par Mara devient une pièce majeure de la chaîne de preuve utilisée à l'époque de Hollow Roads.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/13 — GUERRE FROIDE/GUERRE FROIDE|GUERRE FROIDE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/13 — GUERRE FROIDE/Événements majeurs — GUERRE FROIDE|Événements majeurs]]

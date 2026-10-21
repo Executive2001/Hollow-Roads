@@ -1,11 +1,13 @@
 ---
 type: ending
 status: draft
-project:
+project: null
 canon_compatible: true
 tags:
-  - hollow-roads
-  - fin
+- hollow-roads
+- fin
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

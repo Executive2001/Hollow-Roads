@@ -1,7 +1,16 @@
 ---
 type: chronicle_choices
 status: canon
+title: Choix et conséquences
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- choix
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Choix et conséquences
 
 ## Canon fixe
@@ -118,3 +127,7 @@ Les variantes peuvent modifier :
 - section du Livre de la Chute ;
 - état d'une relique ;
 - opinion contemporaine d'Aurelian sur son propre passé.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

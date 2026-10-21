@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-nuit-des-rois
+title: Rythme et progression
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA NUIT DES ROIS
 ---
 
 # Rythme et progression

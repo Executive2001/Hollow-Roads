@@ -3,11 +3,14 @@ type: index
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
-  - index
+- hollow-roads
+- lore
+- secrets
+- index
+title: Secrets du monde
+section: LORE
 ---
+
 # Secrets du monde
 
 > [!danger]

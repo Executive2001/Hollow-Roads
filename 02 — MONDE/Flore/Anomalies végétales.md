@@ -2,11 +2,14 @@
 type: supernatural_ecology
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - flore
-  - surnaturel
+- hollow-roads
+- monde
+- flore
+- surnaturel
+title: Anomalies végétales
+section: MONDE
 ---
+
 # Anomalies végétales
 
 ## Signes possibles

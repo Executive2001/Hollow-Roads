@@ -1,0 +1,17 @@
+filters:
+  and:
+    - 'file.inFolder("06 — CHRONIQUES DES CHASSEURS")'
+views:
+  - type: table
+    name: Chroniques
+    order:
+      - title
+      - chronicle
+      - type
+      - status
+      - file.path
+    sort:
+      - property: chronicle
+        direction: ASC
+      - property: file.name
+        direction: ASC

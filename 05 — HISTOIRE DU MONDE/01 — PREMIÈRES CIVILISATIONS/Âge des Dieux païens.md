@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - dieux
-  - religions
+- hollow-roads
+- histoire
+- dieux
+- religions
+title: Âge des Dieux païens
+section: HISTOIRE DU MONDE
 ---
+
 # Âge des Dieux païens
 
 ## Coexistence

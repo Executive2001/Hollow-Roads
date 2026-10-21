@@ -1,11 +1,13 @@
 ---
 type: city
 status: draft
-nation:
-population:
+nation: null
+population: null
 tags:
-  - hollow-roads
-  - lieu
+- hollow-roads
+- lieu
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

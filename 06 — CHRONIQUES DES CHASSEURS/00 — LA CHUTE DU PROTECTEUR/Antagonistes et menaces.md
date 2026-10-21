@@ -1,7 +1,16 @@
 ---
 type: chronicle_antagonists
 status: canon
+title: Antagonistes et menaces
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- antagonistes
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Antagonistes et menaces
 
 ## Proto-infernaux
@@ -75,3 +84,7 @@ Aurelian peut gagner militairement tout en provoquant :
 Sairn n'est pas un boss pour Aurelian.
 
 Il devient la victime et le bénéficiaire terrible d'une décision d'Aurelian : lui transmettre la Marque.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

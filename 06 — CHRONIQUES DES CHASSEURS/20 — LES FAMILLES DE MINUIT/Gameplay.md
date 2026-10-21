@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-familles-de-minuit
+title: Gameplay
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES FAMILLES DE MINUIT
 ---
 
 # Gameplay

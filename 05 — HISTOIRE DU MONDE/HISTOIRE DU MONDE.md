@@ -3,10 +3,13 @@ type: index
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - index
+- hollow-roads
+- histoire
+- index
+title: HISTOIRE DU MONDE
+section: HISTOIRE DU MONDE
 ---
+
 # HISTOIRE DU MONDE
 
 ## Fonction du dossier
@@ -59,27 +62,27 @@ Le surnaturel ne remplace jamais ces causes. Il les déforme, les exploite ou le
 
 ## Pages transversales
 
-- [[00 — Chronologie générale]]
-- [[00 — Chronologie cosmologique]]
-- [[00 — Chronologie du surnaturel]]
-- [[00 — Chronologie des religions]]
-- [[00 — Chronologie des Vesper]]
-- [[00 — Chronologie géopolitique]]
-- [[00 — Chronologie technologique]]
-- [[00 — Événements fondateurs]]
-- [[00 — Méthode historique et fiabilité]]
-- [[00 — Histoire publique et vérité occulte]]
-- [[00 — Périodes intermédiaires]]
-- [[00 — Histoire du secret surnaturel]]
-- [[00 — Histoire des panthéons et monothéismes]]
-- [[00 — Histoire du Paradis]]
-- [[00 — Histoire des Enfers]]
-- [[00 — Histoire de la magie humaine]]
-- [[00 — Histoire des chasseurs]]
-- [[00 — Histoire des rapports humains-surnaturels]]
-- [[00 — Histoire des âmes]]
-- [[00 — Histoire de la science occulte]]
-- [[00 — Histoire des espèces surnaturelles]]
+- [[Chronologie générale]]
+- [[Chronologie cosmologique]]
+- [[Chronologie du surnaturel]]
+- [[Chronologie des religions]]
+- [[Chronologie des Vesper]]
+- [[Chronologie géopolitique]]
+- [[Chronologie technologique]]
+- [[Événements fondateurs]]
+- [[Méthode historique et fiabilité]]
+- [[Histoire publique et vérité occulte]]
+- [[Périodes intermédiaires]]
+- [[Histoire du secret surnaturel]]
+- [[Histoire des panthéons et monothéismes]]
+- [[Histoire du Paradis]]
+- [[Histoire des Enfers]]
+- [[Histoire de la magie humaine]]
+- [[Histoire des chasseurs]]
+- [[Histoire des rapports humains-surnaturels]]
+- [[Histoire des âmes]]
+- [[Histoire de la science occulte]]
+- [[Histoire des espèces surnaturelles]]
 
 ## Règle de canon
 
@@ -88,4 +91,4 @@ Les noms secondaires, durées exactes, alignements géopolitiques et détails in
 
 ## Transitions
 
-Voir [[05 — HISTOIRE DU MONDE/00 — Transitions entre les ères|Transitions entre les ères]] pour suivre les changements politiques, économiques et technologiques entre les grandes périodes.
+Voir [[05 — HISTOIRE DU MONDE/Transitions entre les ères|Transitions entre les ères]] pour suivre les changements politiques, économiques et technologiques entre les grandes périodes.

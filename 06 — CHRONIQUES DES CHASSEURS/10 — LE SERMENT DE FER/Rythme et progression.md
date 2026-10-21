@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-serment-de-fer
+title: Rythme et progression
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SERMENT DE FER
 ---
 
 # Rythme et progression

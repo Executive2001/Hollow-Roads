@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: INFERNAUX
+section: BESTIAIRE
 ---
 
 # INFERNAUX
@@ -53,7 +55,7 @@ La hiérarchie est une simplification pratique : certaines spécialités permett
 
 ## Cambions
 
-Une union entre un Infernal et un humain produit un [[Cambions|Cambion]]. Comme pour les Néphilim, la catégorie du parent surnaturel détermine le potentiel maximal de l'enfant.
+Un [[Cambions|Cambion]] peut naître par la voie de deux humains dont l’un accueille un Infernal au moment de la conception ; exceptionnellement, une ascendance de monstre humanoïde intelligent compatible peut aussi participer à sa conception. L’hôte reste le parent biologique ; l’Infernal transmet l’ascendance métaphysique. Le Cambion dépasse toujours ce parent surnaturel en puissance, sur une échelle déterminée par son rang.
 
 ## Apocalypse
 

@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-du-serment
+title: Créatures
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DU SERMENT
 ---
 
 # Créatures

@@ -3,12 +3,15 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - eleanor
-  - mage
-  - vesper
+- hollow-roads
+- histoire
+- eleanor
+- mage
+- vesper
+title: Eleanor — Chasseuse et mage
+section: HISTOIRE DU MONDE
 ---
+
 # Eleanor — Chasseuse et mage
 
 ## Contradiction publique

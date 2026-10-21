@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - world-anvil
+- hollow-roads
+- world-anvil
+title: À transférer
+section: WORLD ANVIL
 ---
 
 # À transférer

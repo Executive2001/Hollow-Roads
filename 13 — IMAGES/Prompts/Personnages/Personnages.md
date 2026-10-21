@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - images
+- hollow-roads
+- images
+title: Personnages
+section: IMAGES
 ---
 
 # Personnages

@@ -2,9 +2,12 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - hub
+- hollow-roads
+- hub
+title: HUB
+section: HUB
 ---
+
 # HUB
 
 ## Fonction
@@ -55,3 +58,13 @@ Quand plusieurs fichiers portent le même nom, les liens du vault doivent utilis
 - `locked` : élément dont la modification provoquerait une réécriture majeure.
 
 Une page `draft` peut être très détaillée. Son niveau de détail ne la rend pas automatiquement canonique.
+
+## Obsidian et maintenance
+
+- [[00 — HUB/🕸️ VUE GRAPHIQUE — GUIDE|🕸️ VUE GRAPHIQUE — GUIDE]]
+
+- [[00 — HUB/🧭 CONVENTIONS OBSIDIAN|🧭 CONVENTIONS OBSIDIAN]]
+- [[00 — HUB/Dashboards/Dashboard — Chroniques.base|Dashboard — Chroniques]]
+- [[00 — HUB/Dashboards/Dashboard — Lore.base|Dashboard — Lore]]
+- [[00 — HUB/Dashboards/Dashboard — Objets.base|Dashboard — Objets]]
+- [[00 — HUB/Dashboards/Dashboard — Notes à revoir.base|Dashboard — Notes à revoir]]

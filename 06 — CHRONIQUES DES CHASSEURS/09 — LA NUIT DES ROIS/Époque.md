@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-nuit-des-rois
+title: Époque
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA NUIT DES ROIS
 ---
 
 # Époque

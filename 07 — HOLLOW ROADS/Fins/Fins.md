@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - projet-principal
+- hollow-roads
+- projet-principal
+title: Fins
+section: HOLLOW ROADS
 ---
 
 # Fins
@@ -20,3 +22,7 @@ tags:
 - survie de Melekhar ;
 - statut des Cavaliers ;
 - autonomie du monde.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - prophetie
-  - causalite
+- hollow-roads
+- lore
+- prophetie
+- causalite
+title: Interprétation et auto-réalisation
+section: LORE
 ---
+
 # Interprétation et auto-réalisation
 
 ## Principe

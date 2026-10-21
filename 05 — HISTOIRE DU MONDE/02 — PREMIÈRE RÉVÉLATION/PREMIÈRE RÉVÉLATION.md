@@ -1,75 +1,364 @@
 ---
 type: era
 status: draft
-tags:
-  - hollow-roads
-  - histoire
-  - epoque
+tags: [hollow-roads, histoire, epoque]
+title: PREMIÈRE RÉVÉLATION
+section: HISTOIRE DU MONDE
 ---
+
 # PREMIÈRE RÉVÉLATION
 
 ## Période
-1258–1243 av. EC pour la crise centrale ; héritage politique et religieux jusqu’au Ier siècle EC.
+
+**1258–1243 AEC** pour la crise centrale.
+
+Son héritage religieux, politique et documentaire se développe ensuite pendant des siècles.
 
 ## Géographie
-[[Avesh]], [[Tel Avesh]], zones frontalières khemaries et arqashites de [[Sahrem]].
+
+La crise traverse plusieurs espaces de [[Sahrem]] :
+- territoires de dépendance ;
+- routes de l’Exode ;
+- désert ;
+- Hautes Terres ;
+- cités et vallées de la future aire aveshite.
+
+La terre d’installation n’est pas un pays vide.
+
+Elle est déjà occupée par :
+- cités indépendantes ;
+- ligues défensives ;
+- communautés montagnardes ;
+- sanctuaires païens ;
+- routes marchandes ;
+- zones sous influence aurélienne.
+
+Voir [[06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Géographie politique — Acte V|Géographie politique — Acte V]].
 
 ## Histoire publique
-Des groupes aveshites soumis à des pouvoirs régionaux traversent guerres, migrations forcées, sécheresses et réorganisations politiques. Une réforme religieuse affirme qu’un Créateur unique exige une alliance exclusive.
 
-## Situation politique
-L’Avesh n’est pas encore un État unifié. Des chefs de clan, cités voisines et puissances régionales cherchent à contrôler les mêmes routes. La révélation monothéiste devient aussi un projet d’identité politique.
+Des communautés aveshiques vivant sous différentes formes de dépendance connaissent :
+- catastrophes ;
+- interventions célestes ;
+- conflits politiques ;
+- migration ;
+- formation d’une Loi ;
+- longue période de désert ;
+- installation dans une région déjà habitée ;
+- guerre ;
+- négociation ;
+- fondation d’institutions.
 
-## Société
-Sociétés rurales et caravanes coexistent avec des villes fortifiées. L’écriture est réservée à une minorité. Les serments, la parenté et les obligations religieuses ont une valeur juridique majeure.
+Elles finissent par formaliser une Alliance exclusive avec **le Créateur**.
 
-## Technologie
-Fer en diffusion, bronze encore présent, chars, cavalerie limitée, arcs, fortifications, citernes, tablettes et premiers corpus alphabétiques.
+## Vocabulaire historique
+
+Les humains de cette époque ne connaissent pas le nom véritable du Créateur.
+
+Ils emploient :
+- Le Créateur ;
+- Le Père ;
+- Dieu.
+
+Le nom **Theon** appartient au canon cosmologique de production et n’est pas une connaissance de [[Narel Avesh]], du Porte-Parole humain, de [[Isha]], de [[Talem]] ou de [[Sairiel]].
+
+Dans la hiérarchie céleste, seuls les huit Princes Archontes originels connaissent ce nom.
 
 ## Couche surnaturelle
-Les Célestes se manifestent plus ouvertement qu’aux périodes ultérieures. Theon exige une relation exclusive, alors que de nombreux Aveshites continuent d’honorer des dieux locaux. Les miracles sont réels mais politiquement utilisés.
 
-## Précurseurs des Chasseurs
-[[Narel Avesh]] est l’un des précurseurs les mieux documentés de la future méthode de chasse. Il refuse l’idée qu’une entité lumineuse est forcément bienveillante, protège les civils et consigne les créatures rencontrées, mais aucune profession de Chasseur n’existe encore.
+Le Créateur agit réellement.
 
-## Factions et pouvoirs
-clans aveshites ; prêtres du nouvel ordre ; sanctuaires païens ; représentants des pouvoirs khemaris ; Célestes liés au Verbe et à la Loi ; réseaux de gardiens, pisteurs et protecteurs.
+Certains miracles et jugements sont directement liés au Ciel.
+
+En parallèle :
+- phénomènes naturels ;
+- créatures opportunistes ;
+- Dieux païens réels ;
+- fraudes humaines ;
+- interventions infernales
+
+se mélangent aux événements.
+
+## Narel
+
+Narel n’est pas un sceptique destiné à découvrir que le Ciel est mauvais.
+
+Il développe une méthode d’identification qui lui permet d’attribuer **moins** de faux événements à Dieu.
+
+Plus il élimine :
+- fraude ;
+- confusion ;
+- causes naturelles ;
+- opportunistes,
+
+plus les manifestations restantes lui paraissent authentiques.
+
+Il termine loyal au Créateur et convaincu de sa bonté.
+
+## Grand échec
+
+Pendant les Années du Désert, l’[[06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Incident de la Citerne — grand échec de Narel|Incident de la Citerne]] détruit la certitude méthodologique de Narel.
+
+Il apprend que :
+- reconnaître un motif ne suffit pas ;
+- les contradictions doivent être conservées ;
+- le lieu peut être la source plutôt que la personne ;
+- un protocole peut devenir dangereux lorsqu’il remplace l’observation.
+
+Cette crise fait naître :
+- droit de contradiction ;
+- section des Noms ;
+- prudence avant les mesures irréversibles.
+
+## Porte-Parole et Célestes
+
+Le principal Porte-Parole humain est actuellement développé sous le nom de travail [[Yarem]].
+
+[[Sairiel]] représente la relation la plus directe de Narel avec la civilisation céleste.
+
+Les Célestes sont généralement perçus comme :
+- protecteurs ;
+- disciplinés ;
+- puissants ;
+- parfois terrifiants par leur échelle ;
+- dignes de confiance selon les informations accessibles.
+
+## Acte V
+
+La nomenclature de la Première Alliance est désormais canonisée pour [[Mareth]], la [[Ligue de Kheled]], [[Rameq]], [[Oremi]], [[Samira]], [[Taren]] et [[Arsam]].
+
+Le seul nom local restant à fixer est celui de la divinité territoriale de Mareth, anciennement développée sous le nom de travail « Namar » ; ce nom entre en collision avec le [[Namar]] arqashi canonique.
+- Oremi ;
+- Samira ;
+- Taren ;
+- Arsam ;
+- Hadar ;
+- Madir.
+
+Ils structurent actuellement la version de travail de l’Acte V.
+
+### Mareth
+Négocie et reste religieusement distincte.
+
+### Ligue de Kheled
+Résiste militairement à l’installation.
+
+### Rameq
+Dernière grande bataille.
+
+### Oremi
+Populations des hautes vallées, sans pouvoir central unique.
+
+## Crise du Possesseur
+
+Le Possesseur utilise plusieurs hôtes et finit par s’ancrer dans [[Madir]].
+
+Il retourne contre les Aveshites leur besoin de :
+- sécurité ;
+- procédure ;
+- pureté ;
+- certitude.
+
+Il tente brièvement de s’ancrer dans Narel mais rencontre une résistance inhabituelle.
+
+Aucun pouvoir n’est manifesté.
+
+La cause reste inconnue dans les sources antiques.
+
+## Mort du Porte-Parole
+
+Le Porte-Parole meurt humainement après des années d’usure.
+
+Il refuse qu’on élise un nouveau prophète.
+
+Cette disparition accélère la séparation entre :
+- prêtres ;
+- Gardiens ;
+- Juges ;
+- conseils ;
+- chefs de guerre.
+
+## Première Alliance stabilisée
+
+La forme finale est double :
+- Alliance verticale avec le Créateur ;
+- accords horizontaux entre communautés humaines.
+
+Le traité politique :
+- reconnaît certaines implantations ;
+- protège des alliés non convertis ;
+- limite les interventions des Gardiens hors de leur juridiction.
+
+Le [[06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Sanctuaire de l’Alliance|Sanctuaire de l’Alliance]] est fondé ensuite.
+
+Le Créateur reconnaît l’engagement :
+
+> **« Je vous ai entendus. »**
+
+Il ne nomme aucun roi.
 
 ## Événements structurants
-- apparition d’une série de signes célestes interprétés comme intervention directe du Créateur
-- rupture de plusieurs communautés aveshites avec des cultes païens sous pression politique et spirituelle
-- migration armée et exode de groupes aveshites hors de zones dominées par des puissances voisines
-- Narel découvre que certains « fléaux divins » sont exploités par des monstres indépendants
-- formalisation de l’Alliance aveshite entre Theon et une communauté humaine
-- rédaction des premières stèles qui mélangent loi civile, règles rituelles et mesures contre le surnaturel
-- après 1243 av. EC, formation de royaumes, schismes, exils et traditions prophétiques
 
-## Conséquences
-- naissance de la première grande tradition monothéiste durable
-- création d’un vocabulaire opposant Créateur, Célestes, idoles et monstres
-- mise en place de tabous qui deviennent parfois des protections efficaces
-- conflits répétés avec les panthéons et leurs fidèles
-- apparition d’un corpus que la Voie d’Eliam réinterprétera plus tard
-- premières traces de la doctrine d’observation attribuée à Narel
+- village du premier verrou ;
+- Dix Fléaux comme mémoire ultérieure d’une crise plus complexe ;
+- Nuit du Jugement ;
+- Exode ;
+- passage des eaux ;
+- Dix Paroles et trois couches de Loi ;
+- Taureau et dieu local réel ;
+- intercession et miséricorde ;
+- proto-Gardiens ;
+- faux prophète ;
+- Goules ;
+- possessions ;
+- réserve d’objets ;
+- récits de « géants » ;
+- silence du Père ;
+- Incident de la Citerne ;
+- arrivée sur une terre habitée ;
+- Mareth ;
+- Oremi ;
+- guerre avec Kheled ;
+- Rameq ;
+- mort du Porte-Parole ;
+- Madir et le Possesseur ;
+- tentative de possession de Narel ;
+- réforme institutionnelle ;
+- traité ;
+- Sanctuaire ;
+- Stèles d’Avesh.
 
-## Direction horrifique
-Des familles suivent une colonne de réfugiés pendant qu’une puissance céleste provoque des phénomènes impossibles au-dessus d’eux. Dans le même temps, de vraies créatures profitent du chaos. Le personnage doit décider si un cadavre est victime d’une armée, d’une maladie ou d’une chose qui voyage avec les réfugiés.
+## Après 1243 AEC
 
-## Sources
-[[Stèles d’Avesh]], copies sacerdotales, inscriptions khemaries ennemies, traditions orales, fragments laissés par des protecteurs et voyageurs et archives célestes partielles.
+La **période jouable principale** de Narel ne couvre pas la maturation politique complète des siècles suivants.
+
+Le dossier suit néanmoins en postlude :
+- la première génération de Juges ;
+- la crise de mandat de Hadar ;
+- la transition vers la [[Confédération des Juges aveshiques]] ;
+- la vieillesse et la mort de Narel.
+
+Restent hors de la Chronique principale :
+- [[Royaume d’Avesh unifié]] ;
+- schismes ;
+- prophètes ultérieurs ;
+- exils ;
+- [[Second Sanctuaire et retour]].
+
+Voir [[06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Après 1243 AEC — première génération|Après 1243 AEC — première génération]].
+
+## Vérité de production
+
+Le Créateur cherche consciemment à gagner la loyauté de Narel et fait préserver sa lignée parce qu’elle compte dans ses préparatifs à très long terme liés à l’Apocalypse.
+
+Cette couche n’est pas révélée dans LA PREMIÈRE ALLIANCE.
+
+Les révélations profondes sur le Ciel appartiennent à [[07 — HOLLOW ROADS/HOLLOW ROADS|Hollow Roads]].
 
 ## Chronique associée
+
 [[LA PREMIÈRE ALLIANCE]]
 
 ## Dossiers détaillés
-- [[Chronologie détaillée — PREMIÈRE RÉVÉLATION]]
-- [[Contexte politique — PREMIÈRE RÉVÉLATION]]
-- [[Société et vie quotidienne — PREMIÈRE RÉVÉLATION]]
-- [[Technologies et infrastructures — PREMIÈRE RÉVÉLATION]]
-- [[Surnaturel — PREMIÈRE RÉVÉLATION]]
-- [[Factions et pouvoirs — PREMIÈRE RÉVÉLATION]]
-- [[Chasseurs — PREMIÈRE RÉVÉLATION]]
-- [[Événements majeurs — PREMIÈRE RÉVÉLATION]]
-- [[Conséquences — PREMIÈRE RÉVÉLATION]]
-- [[Sources et mémoire — PREMIÈRE RÉVÉLATION]]
-- [[Horreur historique — PREMIÈRE RÉVÉLATION]]
+
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Chronologie détaillée — PREMIÈRE RÉVÉLATION|Chronologie détaillée]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Contexte politique — PREMIÈRE RÉVÉLATION|Contexte politique]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Société et vie quotidienne — PREMIÈRE RÉVÉLATION|Société et vie quotidienne]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Technologies et infrastructures — PREMIÈRE RÉVÉLATION|Technologies et infrastructures]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Surnaturel — PREMIÈRE RÉVÉLATION|Surnaturel]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Factions et pouvoirs — PREMIÈRE RÉVÉLATION|Factions et pouvoirs]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Chasseurs — PREMIÈRE RÉVÉLATION|Précurseurs]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Événements majeurs — PREMIÈRE RÉVÉLATION|Événements majeurs]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Conséquences — PREMIÈRE RÉVÉLATION|Conséquences]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Sources et mémoire — PREMIÈRE RÉVÉLATION|Sources et mémoire]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Horreur historique — PREMIÈRE RÉVÉLATION|Horreur historique]]
+
+## Extension historique — Juges et première monarchie
+
+Le développement de travail prolonge désormais la période postérieure à Narel.
+
+### Confédération
+La [[Confédération des Juges aveshiques]] se formalise vers **1220–1218 AEC** selon la datation actuelle de travail.
+
+Les mandats restent :
+- temporaires ;
+- limités ;
+- non héréditaires ;
+- dépendants de la reconnaissance des communautés.
+
+### Grands cycles
+La mémoire conserve cinq grands Juges de travail :
+- [[Meyra]] ;
+- [[Damar]] ;
+- [[Varek]] ;
+- [[Selka]] ;
+- [[Torel]].
+
+Ils représentent différentes forces et faiblesses du système.
+
+### Monarchie
+Après la mort de Torel, la demande politique vise une institution permanente.
+
+[[Oram]] est actuellement développé comme premier roi de travail autour de **1085 AEC**.
+
+Le Créateur :
+- avertit ;
+- n’ordonne pas la monarchie ;
+- ne l’interdit pas ;
+- ne désigne pas directement le roi.
+
+Le premier règne améliore réellement :
+- routes ;
+- greniers ;
+- défense ;
+- administration.
+
+La première succession pacifique, placée provisoirement vers **1057 AEC**, transforme la couronne en institution durable.
+
+Voir [[Royaume d’Avesh unifié]].
+
+<!-- REBUILD-ROYAUMES-EXIL-2026-10-08:START -->
+## Extension historique jusqu’au grand Exil — draft 2026-10-08
+
+Le dossier de travail couvre désormais la continuité historique suivante :
+
+- Première Alliance ;
+- Confédération des Juges ;
+- première monarchie ;
+- règnes de [[Saren]], [[Edran]] et [[Ruvan]] ;
+- [[Fracture des royaumes aveshiques]] ;
+- [[Royaumes divisés — premier siècle]] ;
+- [[Chute du Royaume de Velkar]] ;
+- dernier royaume aveshite indépendant ;
+- montée d’Arqash ;
+- révoltes ;
+- destruction du [[Grand Sanctuaire d’Orath]] ;
+- [[Exil arqashite]] vers **745 AEC** selon la datation actuelle.
+
+La période **retour / Second Sanctuaire** est désormais structurée jusqu’à la stabilisation post-exilique vers **675 AEC**.
+<!-- REBUILD-ROYAUMES-EXIL-2026-10-08:END -->
+
+<!-- REBUILD-RETOUR-SECOND-SANCTUAIRE-2026-10-08:START -->
+## Chronologie antique structurellement complète — mise à jour 2026-10-08
+
+Le développement de travail couvre désormais sans trou structurel majeur :
+
+1. Première Alliance ;
+2. Juges ;
+3. monarchie unifiée ;
+4. Fracture ;
+5. royaumes rivaux ;
+6. prophètes ;
+7. chute du Royaume de Velkar ;
+8. montée d’Arqash ;
+9. destruction du Grand Sanctuaire ;
+10. Exil ;
+11. diaspora ;
+12. Retour ;
+13. Second Sanctuaire ;
+14. stabilisation post-exilique vers 675 AEC.
+
+Les noms et dates secondaires restent `draft` jusqu’à une passe de canonisation dédiée.
+
+Voir [[Chronologie aveshite antique — synthèse complète]].
+<!-- REBUILD-RETOUR-SECOND-SANCTUAIRE-2026-10-08:END -->

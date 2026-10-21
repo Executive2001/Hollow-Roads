@@ -5,12 +5,14 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres non humanoïdes"
-espece: "Serpents marins"
+categorie: Monstres non humanoïdes
+espece: Serpents marins
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — Le Premier Serpent Marin
+section: BESTIAIRE
 ---
 
 # Alpha — Le Premier Serpent Marin

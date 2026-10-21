@@ -2,8 +2,10 @@
 type: checklist
 status: canon
 tags:
-  - hollow-roads
-  - mise-au-propre
+- hollow-roads
+- mise-au-propre
+title: Checklist World Anvil
+section: MISE AU PROPRE
 ---
 
 # Checklist World Anvil

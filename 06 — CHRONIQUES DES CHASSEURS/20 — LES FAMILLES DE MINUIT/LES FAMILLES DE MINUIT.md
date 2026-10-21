@@ -7,6 +7,9 @@ tags:
 - les-familles-de-minuit
 periode: 1927–1934 EC
 protagoniste: Lucien Vesper
+title: LES FAMILLES DE MINUIT
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES FAMILLES DE MINUIT
 ---
 
 # LES FAMILLES DE MINUIT

@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Documents et collectables
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
 # Documents et collectables

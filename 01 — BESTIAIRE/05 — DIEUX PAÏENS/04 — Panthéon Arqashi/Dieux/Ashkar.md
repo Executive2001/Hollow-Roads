@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Ashkar
+section: BESTIAIRE
 ---
 
 # Ashkar
@@ -103,3 +105,55 @@ Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et r
 ### Rencontre
 
 Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+
+## Rôle dans L’ÂGE DES MONSTRES
+
+Ashkar devient une référence de puissance et d’ordre face au faux statut divin de Kharan.
+
+Il n’est pas présenté comme un créateur de civilisation ex nihilo.
+
+Son rôle consiste à montrer qu’une communauté humaine peut entrer dans une relation avec une véritable divinité sans que celle-ci absorbe nécessairement toute son autonomie.
+
+Il représente également l’émergence d’un ordre politique et religieux arqashi plus durable.
+
+<!-- ROLE-ACTE-III-2026-09-25:START -->
+## Acte III — Sanctuaire des Hautes-Pierres
+
+Pendant L’ÂGE DES MONSTRES, Ashkar devient la première puissance arqashie que Narek rencontre dans un cadre institutionnel déjà établi. Ses gardiens humains observent le ciel avant toute intervention directe du dieu.
+
+Ashkar encourage les alliances entre communautés, les calendriers communs, les routes, l’observation régulière et des règles minimales de coopération. Il demande en retour des sanctuaires, des rites et la conservation de ces observations.
+
+Lorsque Narek l’interroge sur Kharan, Ashkar ne livre aucune cosmologie cachée. Il se contente d’indiquer que ce qui parle à travers Kharan **n’est pas ce que Narakh croit**.
+
+Dagan peut lui demander pourquoi une divinité aurait besoin d’humains. Ashkar distingue alors besoin d’exister et intérêt porté à leur civilisation, sans exiger une obéissance intellectuelle totale.
+<!-- ROLE-ACTE-III-2026-09-25:END -->
+
+<!-- ROLE-ACTE-IV-2026-09-26:START -->
+## Acte IV — condition d'Ashkar
+
+Après l'échec de la magie simple de Narek contre Azrak et Vezrakh, Narek revient demander une aide capable de modifier réellement le rapport de force.
+
+Ashkar accepte de soutenir cette transmission à une condition :
+- les Kalem doivent s'établir au [[02 — MONDE/Sites surnaturels/Haut-Lieu d’Arqash|Haut-Lieu d’Arqash]] ;
+- ils doivent commencer à y construire une cité permanente liée à Ashkar.
+
+Il ne demande pas un monument vide mais une communauté vivante : familles, réserves, artisans, routes, sanctuaire, observation du ciel et institutions.
+
+Lorsque Narek répond qu'il peut proposer l'accord mais pas choisir à la place de son peuple, Ashkar accepte cette limite.
+
+Après le consentement collectif des Kalem, la fondation d'[[02 — MONDE/Villes/Ashkarim|Ashkarim]] commence.
+<!-- ROLE-ACTE-IV-2026-09-26:END -->
+
+<!-- ACTE-V-2026-09-26:START -->
+## Acte V — transmission à Narek
+
+Après le début réel d’Ashkarim, Ashkar transmet à Narek deux structures adaptées au conflit contre Vezrakh :
+
+### Bastion
+Protection de groupe ou de petite zone, plus durable et plus exigeante que Garde.
+
+### Axe
+Stabilisation temporaire d’une zone afin de rendre les phénomènes surnaturels plus rigides et plus difficiles à reconfigurer.
+
+Ashkar ne donne pas à Narek une puissance équivalente à celle d’un dieu. Il lui donne des outils de stabilité conçus pour permettre à un humain préparé de survivre suffisamment longtemps pour agir.
+<!-- ACTE-V-2026-09-26:END -->

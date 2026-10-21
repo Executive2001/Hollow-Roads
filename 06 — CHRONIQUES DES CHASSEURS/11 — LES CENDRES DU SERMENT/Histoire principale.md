@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-du-serment
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DU SERMENT
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Après l’effondrement de l’ordre, Maëlys et les survivants fondent **la Vei
 ## Épilogue
 
 C’est le vrai point de naissance institutionnelle des Chasseurs. Toutes les figures antérieures sont des précurseurs ou ancêtres, pas des Chasseurs professionnels.
-

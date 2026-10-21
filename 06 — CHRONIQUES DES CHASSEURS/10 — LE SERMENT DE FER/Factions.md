@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-serment-de-fer
+title: Factions
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SERMENT DE FER
 ---
 
 # Factions

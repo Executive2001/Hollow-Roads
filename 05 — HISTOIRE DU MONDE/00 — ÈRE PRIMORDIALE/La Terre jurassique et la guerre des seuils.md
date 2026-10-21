@@ -1,8 +1,15 @@
 ---
 type: history_event
 status: canon
-tags: [hollow-roads, histoire, primordial, jurassique]
+tags:
+- hollow-roads
+- histoire
+- primordial
+- jurassique
+title: La Terre jurassique et la guerre des seuils
+section: HISTOIRE DU MONDE
 ---
+
 # La Terre jurassique et la guerre des seuils
 
 ## Période
@@ -24,3 +31,7 @@ Des proto-infernaux franchissent plusieurs seuils mais ne deviennent pas des esp
 ## Importance
 
 Cette période montre qu'Aurelian fut réellement un protecteur de la Création avant sa rébellion.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/00 — ÈRE PRIMORDIALE/ÈRE PRIMORDIALE|ÈRE PRIMORDIALE]]

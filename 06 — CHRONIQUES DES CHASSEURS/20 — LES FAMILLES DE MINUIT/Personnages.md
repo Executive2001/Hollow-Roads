@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-familles-de-minuit
+title: Personnages
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES FAMILLES DE MINUIT
 ---
 
 # Personnages

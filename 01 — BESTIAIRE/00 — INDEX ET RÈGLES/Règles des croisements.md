@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Règles des croisements
+section: BESTIAIRE
 ---
 
 # Règles des croisements
@@ -19,8 +21,8 @@ tags:
 | Humain + Monstre | enfant directement membre de l'espèce monstrueuse |
 | Monstre + même espèce | même espèce, avec variation de sous-type possible |
 | Monstre + autre monstre | nouvelle espèce ou lignée hybride |
-| Céleste + Humain | [[Néphilim]] |
-| Infernal + Humain | [[Cambions|Cambion]] |
+| Deux humains, dont un hôte d’un Céleste | [[Néphilim]] |
+| Deux humains, dont un hôte d’un Infernal | [[Cambions|Cambion]] |
 | Céleste + Infernal | [[Éclipsar — Céleste + Infernal|Éclipsar]] |
 | Noctis + Humain | [[Noxéen — Ténèbre + Humain|Noxéen]] |
 | Theon + Humain | [[Théandrin — Dieu + Humain|Théandrin]] |
@@ -86,3 +88,7 @@ Un croisement **Monstre + Monstre** n'est possible que si les deux parents sont 
 [[Wendigos]] est explicitement exclu. Une Goule dégénérée ayant perdu toute conscience l'est également.
 
 Voir [[Règles des espèces hybrides de monstres]].
+
+<!-- MAJ-CROISEMENTS-2026-10-21:START -->
+Le tableau récapitule des cas classiques, **sans les rendre exclusifs**. Les Néphilim et Cambions peuvent exceptionnellement intégrer une ascendance de monstre humanoïde intelligent compatible, très rare, avec filtration des pouvoirs composites dès la seconde génération. Voir [[CANON — Marques divines et filiations composites]].
+<!-- MAJ-CROISEMENTS-2026-10-21:END -->

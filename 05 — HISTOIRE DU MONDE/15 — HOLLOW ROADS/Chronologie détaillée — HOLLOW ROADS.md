@@ -2,11 +2,14 @@
 type: timeline
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
-  - chronologie
+- hollow-roads
+- histoire
+- epoque
+- chronologie
+title: Chronologie détaillée — HOLLOW ROADS
+section: HISTOIRE DU MONDE
 ---
+
 # Chronologie détaillée — HOLLOW ROADS
 
 ## Période couverte

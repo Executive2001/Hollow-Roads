@@ -2,11 +2,14 @@
 type: fauna_region
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - faune
-  - avarra
+- hollow-roads
+- monde
+- faune
+- avarra
+title: Faune de Avarra
+section: MONDE
 ---
+
 # Faune de Avarra
 
 ## Vue générale

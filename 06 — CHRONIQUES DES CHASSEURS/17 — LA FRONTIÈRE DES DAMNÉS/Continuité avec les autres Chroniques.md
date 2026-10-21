@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-frontiere-des-damnes
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA FRONTIÈRE DES DAMNÉS
 ---
 
 # Continuité avec les autres Chroniques

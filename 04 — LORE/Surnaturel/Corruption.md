@@ -2,11 +2,14 @@
 type: rule
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - corruption
+- hollow-roads
+- lore
+- surnaturel
+- corruption
+title: Corruption
+section: LORE
 ---
+
 # Corruption
 
 ## Définition

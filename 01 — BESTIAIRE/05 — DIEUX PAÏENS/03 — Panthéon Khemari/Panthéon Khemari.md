@@ -5,11 +5,13 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Dieux païens"
-alpha: "[[Alpha — Akar-Re]]"
+categorie: Dieux païens
+alpha: '[[Alpha — Akar-Re]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Panthéon Khemari
+section: BESTIAIRE
 ---
 
 # Panthéon Khemari
@@ -54,12 +56,12 @@ Le panthéon ne fonctionne pas comme une administration parfaitement unifiée. L
 
 - [[Kharim]] — gardien de tombe descendant d'Anukar.
 - [[Nefera]] — guérisseuse et fille de Menara.
-- [[Setari]] — guerrier solaire de la lignée d'Akar-Re.
+- [[Setari]] — fils direct d'Akar-Re et d'une humaine khemarie ; guerrier solaire et champion demi-divin khemari.
 - [[Merak]] — héros du fleuve lié à Meryon.
 
-## Rapport à Theon et aux Célestes
+## Rapport au Créateur et aux Célestes
 
-Les prêtres khemaris n'interprètent pas nécessairement Theon et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
+Les prêtres khemaris n'interprètent pas nécessairement le Créateur et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
 
 ## Statut moderne
 
@@ -116,3 +118,18 @@ L'existence objective des dieux ne rend pas l'institution humaine infaillible. L
 - statut juridique des sanctuaires ;
 - place exacte du panthéon dans l'éducation et la vie publique ;
 - relations institutionnelles avec les autres religions.
+
+<!-- SANG-DES-DIEUX-2026-09-26:START -->
+## LE SANG DES DIEUX
+
+À l'époque de la Chronique, le Panthéon Khemari n'entre pas immédiatement en guerre contre le Panthéon Aelyrien. Une crise commerciale et politique entre humains précède l'escalade divine.
+
+[[Akar-Re]] et [[Oryon]] représentent deux conceptions différentes de la souveraineté. Leur implication augmente lorsque chaque camp interprète les bénédictions de l'autre comme un franchissement de limite.
+
+[[Setari]], fils direct d'Akar-Re, devient le champion demi-divin khemari affronté par [[Kaelor]] à la fin du conflit.
+<!-- SANG-DES-DIEUX-2026-09-26:END -->
+
+## Navigation interne
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Dieux/Dieux|Dieux]]
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/03 — Panthéon Khemari/Demi-dieux/Demi-dieux|Demi-dieux]]

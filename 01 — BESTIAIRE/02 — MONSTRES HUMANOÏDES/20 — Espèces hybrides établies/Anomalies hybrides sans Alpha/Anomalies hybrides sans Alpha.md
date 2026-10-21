@@ -6,6 +6,8 @@ tags:
 - bestiaire
 - hybrides
 - sans-alpha
+title: Anomalies hybrides sans Alpha
+section: BESTIAIRE
 ---
 
 # Anomalies hybrides sans Alpha

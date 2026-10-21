@@ -5,18 +5,20 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-alpha: "[[Alpha — Le Premier Vampire]]"
+categorie: Monstres humanoïdes
+alpha: '[[Alpha — Le Premier Vampire]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Vampires
+section: BESTIAIRE
 ---
 
 # Vampires
 
 ## Définition
 
-Vampires est une espèce de Monstres humanoïdes. Lignée prédatrice transformant le sang en énergie vitale et magique. L'origine exacte du Premier Vampire reste ouverte afin de pouvoir la relier à une époque fondatrice ultérieure.
+Les Vampires sont une espèce de Monstres humanoïdes utilisant le sang comme source d’énergie vitale et surnaturelle. Ils possèdent deux voies canoniques d’apparition : **naissance vampirique** ou **transformation d’un humain par ingestion de sang vampirique**. L’origine exacte du Premier Vampire reste ouverte afin de pouvoir la relier à une époque fondatrice ultérieure.
 
 ## Alpha
 
@@ -31,7 +33,7 @@ Aspect humain lorsqu'ils sont nourris et maîtres d'eux-mêmes ; traits plus pâ
 - force et vitesse supérieures à l'humain.
 - régénération alimentée par le sang.
 - sens nocturnes.
-- longévité exceptionnelle.
+- arrêt du vieillissement à partir de l’éveil vampirique.
 - contrôle volontaire de la morsure et de la consommation chez les individus entraînés.
 
 ## Faiblesses et limites
@@ -41,9 +43,26 @@ Aspect humain lorsqu'ils sont nourris et maîtres d'eux-mêmes ; traits plus pâ
 - destruction du cœur ou du cerveau très efficace.
 - certaines substances rituelles ou consacrées peuvent perturber leur régénération.
 
-## Reproduction
+## Naissance, éveil et transformation
 
-Un Vampire peut naître de parents vampires, d'une union Vampire + Humain — l'enfant est alors Vampire — ou de certaines transformations acquises. Les sous-types ne se transmettent pas toujours de manière simple.
+### Vampire né
+
+Un enfant de lignée vampirique naît et grandit d’abord selon un rythme humain. Sa nature vampirique reste dormante jusqu’au premier des deux seuils suivants :
+
+- **environ 25 ans** ;
+- **sa mort biologique si elle survient avant 25 ans**.
+
+Dans les deux cas, ce seuil déclenche l’éveil vampirique : les pouvoirs apparaissent et **le vieillissement s’arrête à l’âge physique atteint au moment de l’éveil**.
+
+Ainsi, un individu qui atteint 25 ans sans mourir s’éveille autour de 25 ans. Un individu dont la mort biologique survient plus tôt s’éveille à l’âge qu’il avait au moment de cette mort. Les cas où le corps est matériellement incapable de soutenir l’éveil restent à préciser par les règles de destruction vampirique, sans modifier ce principe général.
+
+### Humain transformé
+
+Un humain devient Vampire lorsqu’il **boit le sang d’un Vampire**. L’éveil des pouvoirs déclenche la transformation et **arrête immédiatement le vieillissement** à l’âge physique de la transformation.
+
+### Transmission familiale
+
+Un enfant issu d’un parent Vampire et d’un humain appartient à l’espèce vampirique et suit la règle du Vampire né. Les variantes de lignée peuvent modifier les pouvoirs ou besoins, pas les deux voies fondamentales d’apparition sans retcon explicite.
 
 ## Société
 
@@ -55,7 +74,7 @@ Les individus peuvent être hostiles, neutres ou intégrés à la société huma
 
 ## Notes pour les Chasseurs
 
-Ne jamais confondre âge apparent et âge réel. Couper l'accès au sang et à la fuite nocturne est souvent plus efficace qu'un affrontement frontal.
+Ne jamais confondre âge apparent et âge réel. L’âge apparent indique surtout l’âge auquel l’éveil vampirique s’est produit. Couper l’accès au sang et à la fuite nocturne est souvent plus efficace qu’un affrontement frontal.
 
 ## Statut du canon
 

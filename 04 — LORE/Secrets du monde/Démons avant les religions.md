@@ -6,6 +6,8 @@ tags:
 - lore
 - infernaux
 - prehistoire
+title: Démons avant les religions
+section: LORE
 ---
 
 # Démons avant les religions

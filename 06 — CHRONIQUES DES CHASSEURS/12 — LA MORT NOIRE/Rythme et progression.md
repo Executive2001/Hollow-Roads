@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mort-noire
+title: Rythme et progression
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MORT NOIRE
 ---
 
 # Rythme et progression

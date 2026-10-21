@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - index
+- hollow-roads
+- index
+title: Prompts
+section: IMAGES
 ---
 
 # Prompts

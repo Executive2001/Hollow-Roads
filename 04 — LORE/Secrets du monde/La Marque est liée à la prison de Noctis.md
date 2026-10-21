@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: La Marque est liée à la prison de Noctis
+section: LORE
 ---
+
 # La Marque est liée à la prison de Noctis
 
 ## Vérité
@@ -41,8 +44,8 @@ Découvrir la vérité doit modifier au moins une relation, un objectif, une all
 
 La prison est créée par Theon avec l'aide de **huit Princes Archontes originels**.
 
-Aurelian est le huitième, Porteur de Lumière.
+Aurelian est le **premier Archonte créé** et le premier membre du groupe des huit Princes originels ; il est le Porteur de Lumière.
 
-Theon lui a accordé un libre arbitre exceptionnel, ce qui permet à Aurelian de devenir l'ancre vivante de la Marque.
+Aurelian n'est pas créé avec une compréhension achevée du libre arbitre. Theon le choisit comme ancre vivante en raison de son rang, de sa puissance, de sa stabilité et de sa fonction protectrice. La Marque, le lien avec Noctis et les expériences ultérieures d'Aurelian contribuent ensuite à l'émergence de sa compréhension consciente du choix.
 
 Après sa chute, il ne reste que sept Princes Archontes actifs au Paradis.

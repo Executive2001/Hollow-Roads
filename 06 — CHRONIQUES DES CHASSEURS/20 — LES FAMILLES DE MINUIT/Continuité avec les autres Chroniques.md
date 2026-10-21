@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-familles-de-minuit
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES FAMILLES DE MINUIT
 ---
 
 # Continuité avec les autres Chroniques

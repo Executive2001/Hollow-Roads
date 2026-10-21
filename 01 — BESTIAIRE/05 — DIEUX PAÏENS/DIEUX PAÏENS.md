@@ -1,76 +1,86 @@
 ---
 type: categorie_bestiaire
 status: canon
-developpement: draft
-revision_bestiaire: 2026-09-22
-direction_horrifique: true
-couche_realiste: true
-alpha: "[[Alpha — Aionor, le Premier Dieu]]"
-tags:
-  - hollow-roads
-  - bestiaire
+developpement: locked
+revision_bestiaire: 2026-09-25
+alpha: '[[Alpha — Aionor, le Premier Dieu]]'
+tags: [hollow-roads, bestiaire, dieux-paiens]
+title: DIEUX PAÏENS
+section: BESTIAIRE
 ---
 
 # DIEUX PAÏENS
 
 ## Définition
 
-Les Dieux païens sont de véritables divinités secondaires. Ils ne sont ni des Célestes, ni des Infernaux, ni des Primordiaux. Leur existence a nourri les religions polythéistes de nombreux peuples du monde alternatif de Hollow Roads.
+Les Dieux païens sont de véritables divinités secondaires.
 
-## Alpha de catégorie
+Ils ne sont :
+- ni Célestes ;
+- ni Infernaux ;
+- ni Primordiaux.
 
-[[Alpha — Aionor, le Premier Dieu]]
+Leurs religions humaines peuvent interpréter correctement, déformer ou mythifier leur existence.
 
-Aionor est le plus ancien dieu païen connu. Il n'est pas le souverain politique de tous les panthéons : son statut d'Alpha décrit l'origine de leur nature divine.
+## Puissance
 
-## Organisation
+Règle générale :
 
-Chaque culture possède son panthéon, organisé ainsi :
+**Prince Archonte > Archonte > dieu païen majeur**, dans des conditions neutres.
 
-**Alpha de catégorie → Panthéon → Alpha du panthéon → Dieux → Demi-dieux éventuels**
+Cette hiérarchie ne signifie pas qu'un combat soit automatiquement gagné :
+- un dieu dans son propre Domaine est fortement renforcé ;
+- plusieurs dieux coordonnés peuvent menacer un Archonte ;
+- reliques, préparation et environnement restent importants.
 
-L'Alpha d'un panthéon est généralement son dieu fondateur ou le plus puissant, mais les mythes peuvent présenter des rivalités, renversements ou périodes de règne partagé.
+## Domaines panthéoniques
 
-## Nature divine
+Chaque panthéon majeur peut posséder un **Domaine autonome** à l'intérieur du [[Royaume céleste]] ou du [[Royaume démoniaque]].
 
-Les dieux païens :
-- possèdent une existence propre ;
-- peuvent apparaître physiquement ou par avatar ;
-- disposent d'un domaine d'autorité surnaturelle ;
-- peuvent accorder bénédictions, malédictions ou artefacts ;
-- peuvent avoir une descendance avec des mortels, donnant des demi-dieux ;
-- restent très inférieurs aux Primordiaux.
+Un Domaine possède :
+- paysages ;
+- capitale ;
+- temples ;
+- architecture ;
+- serviteurs ;
+- lois culturelles ;
+- sous-domaines.
 
-## Limites
+Ces espaces ne sont pas administrés comme des cités archontiques ou infernales ordinaires.
 
-Un domaine divin n'est jamais absolu. Un dieu de la mer influence les mers, mais ne possède pas l'autorité cosmique sur toute l'eau de la Création.
+## Architecture
 
-## Panthéons actuels
+Le Domaine reflète la structure et l'esprit du panthéon.
 
-[[Panthéon Aelyrien]], [[Panthéon Skeldren]], [[Panthéon Khemari]], [[Panthéon Arqashi]], [[Panthéon Brynnair]], [[Panthéon Vezdari]], [[Panthéon Tzalari]], [[Panthéon Hoshari]], [[Panthéon Orannai]], [[Panthéon Talukai]].
+Les mythes humains s'inspirent souvent de perceptions partielles de ces lieux plutôt que l'inverse.
 
+## Âmes
 
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Guide d’écriture de la catégorie
+Toutes les âmes passent normalement par la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]].
 
-### Principe de réalisme
+Après cette orientation, une âme peut rejoindre un Domaine païen si :
+1. elle y est compatible ;
+2. elle accepte ;
+3. le Domaine l'accepte.
 
-Cette catégorie doit rester compatible avec un monde matériel crédible : ressources, distances, témoins, blessures, institutions et conséquences continuent d'exister autour du surnaturel.
+Un dieu possède un **droit d'hospitalité**, pas un droit automatique de propriété sur ses adorateurs.
 
-### Règle d’horreur
+## Descendance
 
-La peur doit venir de la **nature propre** des êtres de cette catégorie. Éviter d'utiliser la même transformation pour tout le bestiaire. Une présence lente, une voix, une modification du lieu, une masse ou une règle surnaturelle peuvent être plus efficaces qu'une anatomie constamment agressive.
+Les dieux peuvent avoir une descendance avec des mortels.
 
-### Moralité
+Cas particulier :
+- [[Eshmara]] + dieu masculin du [[Panthéon Aelyrien]] → fondatrices [[Valkaes]] ;
+- Eshmara + dieu masculin du [[Panthéon Varkhane]] → fondateurs [[Kairnides]].
 
-La classification ne constitue jamais un alignement moral. Une créature peut être prédatrice, défensive, neutre, civilisée, criminelle ou alliée selon l'individu et les circonstances.
+Plus le dieu père est puissant, plus le potentiel de la lignée fondatrice est élevé.
 
-### Continuité
+## Panthéons connus
 
-Toute nouvelle fiche de cette catégorie doit préciser :
-- sa relation à l'Alpha si la catégorie en possède un ;
-- son mode d'apparition ou de reproduction ;
-- son apparence passive et sa manifestation active si ces notions existent ;
-- ses besoins matériels ;
-- ce qu'un témoin ordinaire pourrait réellement observer ;
-- ce qu'un Chasseur doit confirmer avant d'agir.
+[[Panthéon Aelyrien]], [[Panthéon Skeldren]], [[Panthéon Khemari]], [[Panthéon Arqashi]], [[Panthéon Brynnair]], [[Panthéon Vezdari]], [[Panthéon Tzalari]], [[Panthéon Hoshari]], [[Panthéon Orannai]], [[Panthéon Talukai]], [[Panthéon Varkhane]].
+
+## Moralité
+
+Un dieu païen n'est ni bon ni mauvais par catégorie.
+
+Son domaine, sa culture, ses choix et sa personnalité déterminent son comportement.

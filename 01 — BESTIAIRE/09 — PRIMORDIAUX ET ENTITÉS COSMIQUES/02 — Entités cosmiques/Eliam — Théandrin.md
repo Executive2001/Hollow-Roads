@@ -7,8 +7,10 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Eliam — Théandrin
+section: BESTIAIRE
 ---
 
 # Eliam — Théandrin
@@ -25,15 +27,15 @@ Il n'est pas un Néphilim : son père n'est pas un Céleste, mais le Primordial 
 
 Eliam naît et grandit parmi les mortels. Il devient le centre d'un mouvement spirituel majeur.
 
-Durant le projet historique correspondant, il forme un **duo étroit avec un Chasseur**, qui devient son ami le plus proche et l'accompagne jusqu'à sa mort.
+Durant la période de [[LE MARCHEUR]], il forme un duo étroit avec [[Cassian Varel]], soldat aurélien polythéiste chargé au départ de l'observer. Cassian devient ensuite son ami proche ; il n'est pas un Chasseur institutionnel à cette époque.
 
 ## Mort et résurrection
 
-Eliam est exécuté malgré les efforts de son ami pour le sauver.
+Eliam est exécuté malgré les efforts de son ami pour le sauver. Sa mort est réelle, confirmée par plusieurs types de témoins, et se prolonge pendant deux nuits complètes.
 
-Il ressuscite ensuite.
+Il ressuscite au troisième matin dans **le même corps**, restauré et transformé ; il ne s’agit ni d’une copie, ni d’un Revenant, ni d’une substitution.
 
-La résurrection ne le transforme pas en Céleste : elle révèle et stabilise pleinement sa nature cosmique de Théandrin.
+La résurrection ne le transforme pas en Céleste : elle lève le verrou volontaire imposé par Theon et révèle pleinement sa nature cosmique de Théandrin.
 
 ## Conséquence cosmique
 
@@ -63,7 +65,7 @@ La présence humaine est réelle, pas un déguisement. Une manifestation cosmiqu
 
 ## Fonctionnement et limites à préserver
 
-La résurrection révèle sa nature de Théandrin sans le changer en Céleste ou en Revenant. Son attachement humain et sa personnalité subsistent ; la disparition de Theon après cet événement reste un mystère, pas une causalité nouvellement tranchée.
+La résurrection révèle sa nature de Théandrin sans le changer en Céleste ou en Revenant. Son attachement humain et sa personnalité subsistent ; **le départ volontaire de Theon et d’Eliam n’intervient que vers 41 EC**, après accomplissement de la mission de Cassian, et non immédiatement après la résurrection de 33 EC.
 
 ## Situation de rencontre proposée
 
@@ -101,12 +103,25 @@ Eliam laisse néanmoins des instructions à certains proches humains. Ces instru
 
 Le degré de connaissance qu'Eliam possède alors du plan apocalyptique de Theon reste à développer.
 
-## Équivalence avec Theon
+## Niveau cosmique après la résurrection
 
-Après sa résurrection, Eliam n'est plus simplement un humain possédant une ascendance divine.
+Après sa résurrection, Eliam n'est plus limité à l'accès partiel à son héritage de Création.
 
-Il devient une entité cosmique capable de se tenir face à Theon comme un équivalent ontologique et relationnel.
+Il demeure non primordial mais devient l'être non primordial connu le plus puissant : il se situe immédiatement sous l'ordre de puissance des quatre Primordiaux et au-dessus des Célestes, Infernaux, Dieux païens, demi-dieux et autres entités non primordiales connues.
 
-Cela ne fait pas de lui un Primordial et ne verrouille pas une égalité absolue de puissance.
+Cette puissance n'accorde ni omniscience ni connaissance certaine du futur.
 
-Sa singularité vient précisément du fait qu'il unit Créateur et humanité sans appartenir à la hiérarchie céleste.
+Sa singularité vient précisément du fait qu'il unit héritage direct du Créateur et expérience humaine sans appartenir à la hiérarchie céleste.
+
+## Verrou volontaire avant la résurrection
+
+Theon limite consciemment l'accès d'Eliam à son potentiel pendant sa vie humaine. Cette limitation permet une existence réellement humaine et explique pourquoi Eliam découvre progressivement ses capacités au lieu d'en disposer immédiatement avec une maîtrise complète.
+
+La résurrection lève ce verrou.
+
+
+## Distinction avec le rappel de 32 EC
+
+En 32 EC, Eliam accomplit un premier retour à la vie limité sur une personne morte depuis très peu de temps. Sa propre résurrection survient après deux nuits complètes de mort réelle et appartient à une catégorie beaucoup plus vaste par sa continuité théandrine et la levée du verrou de Theon.
+
+[[08 — PERSONNAGES/Primordiaux/Mort|La Mort]] connaît déjà la résurrection et peut elle-même la produire. Elle n’est pas vaincue en duel ; ce qui rend Eliam exceptionnel est l’état dans lequel il revient et la puissance qu’il atteint.

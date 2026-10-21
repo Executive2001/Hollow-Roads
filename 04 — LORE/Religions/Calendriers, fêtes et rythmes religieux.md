@@ -3,11 +3,14 @@ type: lore_reference
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - lore
-  - religions
-  - calendrier
+- hollow-roads
+- lore
+- religions
+- calendrier
+title: Calendriers, fêtes et rythmes religieux
+section: LORE
 ---
+
 # Calendriers, fêtes et rythmes religieux
 
 ## Règle

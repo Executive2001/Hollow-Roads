@@ -2,11 +2,14 @@
 type: geography_index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - sahrem
+- hollow-roads
+- monde
+- geographie
+- sahrem
+title: Régions de Sahrem
+section: MONDE
 ---
+
 # Régions de Sahrem
 
 ## Découpage de travail
@@ -32,3 +35,8 @@ Une région n’est pas une simple « biome de monstre ». Chaque zone doit poss
 ## Échelle
 
 Les régions correspondent à de grands ensembles géographiques et peuvent contenir plusieurs nations, provinces ou cultures.
+
+## Navigation
+
+- Continent : [[02 — MONDE/Continents/Sahrem/Sahrem|Sahrem]]
+- Géographie : [[02 — MONDE/Continents/Sahrem/Géographie|Géographie de Sahrem]]

@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - clan_vampirique
+- hollow-roads
+- factions
+- clan_vampirique
+title: Ruche de Karsen
+section: FACTIONS
 ---
+
 # Ruche de Karsen
 
 ## Fiche rapide

@@ -1,28 +1,53 @@
 ---
 type: chronicle_continuity
-status: draft
+status: canon
 tags:
+- canon-finalise
 - hollow-roads
 - chroniques
 - le-sang-des-dieux
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SANG DES DIEUX
 ---
 
 # Continuité avec les autres Chroniques
 
-## Précédent
+## L’ÂGE DES MONSTRES
 
-[[06 — CHRONIQUES DES CHASSEURS/01 — L’ÂGE DES MONSTRES/L’ÂGE DES MONSTRES|L’ÂGE DES MONSTRES]]
+[[Narek Kalem]] est un ancêtre extrêmement lointain de la branche dont descend [[Myréa]].
 
-## Suivant
+Ni Myréa ni Kaelor ne le savent. La tradition orale et écrite familiale n'a pas survécu pendant les millénaires qui séparent les deux époques.
 
-[[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/LE DERNIER HÉROS|LE DERNIER HÉROS]]
+Kaelor n'hérite donc pas artificiellement du savoir de Narek.
 
-## Transmission
+## L’ODYSSÉE DU TONNERRE
 
-Fonde le sang divin dilué de la lignée Vesper. La trace persiste sans faire des descendants modernes des demi-dieux.
+LE SANG DES DIEUX se termine à vingt-deux ans après la victoire de Kaelor sur [[Setari]].
 
-## Élément infernal récurrent
+Les récits du duel commencent déjà à être exagérés. L’ODYSSÉE DU TONNERRE peut reprendre cette tension entre expérience réelle et légende publique.
 
-Un Archidémon subalterne de Malrhen organise des oracles contradictoires pour transformer les conflits humains en preuve supposée de la faillite des dieux.
+Le destin de Setari peut devenir une variable importée s'il a survécu.
 
-L'objectif n'est pas que le même démon soit responsable de toute l'histoire, mais que la présence infernale forme un fil rouge reconnaissable.
+Aucune romance Valkae de Kaelor n'est développée dans L’ODYSSÉE DU TONNERRE.
+
+## Future Chronique après LE MARCHEUR
+
+La future relation de Kaelor avec une Valkae est réservée à une Chronique située après [[06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR|LE MARCHEUR]].
+
+Cette Chronique commence avec la naissance de leur fille Valkae et doit explorer la fin de l'Âge des Dieux ainsi que la montée des religions monothéistes.
+
+La mère n'est pas encore définie et aucune Maison Valkae n'est verrouillée.
+
+<!-- CONTINUITE-18-22-2026-09-26:START -->
+## Variables préparées pour L’ODYSSÉE DU TONNERRE
+
+LE SANG DES DIEUX peut transmettre :
+- destin de [[Setari]] ;
+- romance de Kaelor : [[Nélia]], [[Doria]] ou aucune ;
+- qualité de la relation avec [[Oryon]] ;
+- réputation de Kaelor envers les Khemaris ;
+- certaines décisions liées aux épreuves divines.
+
+Le départ final hors du territoire d'Oryssia justifie que la Chronique suivante ouvre l'exploration des autres territoires civiques d'[[Aelyrion]] et des régions voisines.
+<!-- CONTINUITE-18-22-2026-09-26:END -->

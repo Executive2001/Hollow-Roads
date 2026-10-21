@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mort-noire
+title: Enquêtes et indices
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MORT NOIRE
 ---
 
 # Enquêtes et indices

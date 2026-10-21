@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-serment-de-fer
+title: Antagonistes et menaces
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SERMENT DE FER
 ---
 
 # Antagonistes et menaces

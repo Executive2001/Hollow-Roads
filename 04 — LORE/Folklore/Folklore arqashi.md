@@ -2,10 +2,13 @@
 type: folklore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - folklore
+- hollow-roads
+- lore
+- folklore
+title: Folklore arqashi
+section: LORE
 ---
+
 # Folklore arqashi
 
 ## Culture
@@ -43,3 +46,16 @@ Les chasseurs notent surtout les cas où une croyance échoue : ces exceptions p
 ## Monde réaliste
 
 Le folklore circule aujourd'hui par familles, médias locaux, réseaux sociaux, podcasts et vidéos, ce qui accélère autant les bonnes alertes que les fausses informations.
+
+<!-- FONDATION-2026-09-26:START -->
+## Cycles de fondation
+
+Plusieurs traditions arqashies tardives conservent des récits liés :
+- au Premier Feu ;
+- à la fondation d’Ashkarim ;
+- aux premiers témoins de pactes ;
+- à la Première Traceuse ;
+- à l’idée qu’un fondateur humain ne doit pas être transformé en dieu.
+
+Ces récits ont été remaniés pendant des millénaires et ne constituent jamais, seuls, des comptes rendus historiques parfaitement fiables.
+<!-- FONDATION-2026-09-26:END -->

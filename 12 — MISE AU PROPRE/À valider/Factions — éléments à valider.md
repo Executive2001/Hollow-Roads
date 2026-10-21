@@ -2,10 +2,13 @@
 type: validation
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - validation
+- hollow-roads
+- factions
+- validation
+title: Factions — éléments à valider
+section: MISE AU PROPRE
 ---
+
 # Factions — éléments à valider
 
 ## État après audit

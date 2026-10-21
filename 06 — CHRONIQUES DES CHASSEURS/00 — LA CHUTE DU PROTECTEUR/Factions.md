@@ -1,7 +1,16 @@
 ---
 type: chronicle_factions
 status: canon
+title: Factions
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- factions
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Factions
 
 ## Royaume céleste
@@ -50,3 +59,7 @@ Ils incarnent toutefois la première population directement protégée par Theon
 Eshmara ne fonde pas immédiatement une faction.
 
 Ses descendants créent des lignées qui transformeront l'équilibre écologique de la Préhistoire.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

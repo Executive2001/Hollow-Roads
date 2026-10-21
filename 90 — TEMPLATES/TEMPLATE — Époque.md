@@ -1,11 +1,13 @@
 ---
 type: era
 status: draft
-start:
-end:
+start: null
+end: null
 tags:
-  - hollow-roads
-  - histoire
+- hollow-roads
+- histoire
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

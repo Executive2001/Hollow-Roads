@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - symboles
+- hollow-roads
+- lore
+- symboles
+title: Écriture céleste
+section: LORE
 ---
+
 # Écriture céleste
 
 

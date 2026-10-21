@@ -1,28 +1,105 @@
 ---
 type: chronicle_continuity
-status: draft
+status: canon
 tags:
+- canon-finalise
 - hollow-roads
 - chroniques
 - l-age-des-monstres
+- continuite
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: L’ÂGE DES MONSTRES
 ---
 
 # Continuité avec les autres Chroniques
 
-## Précédent
+## Héritage de LA CHUTE DU PROTECTEUR
 
-[[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]
+Le monde de Narek existe déjà après :
+- Eshmara ;
+- Urveth ;
+- premières lignées monstrueuses ;
+- Pesée des Choix ;
+- Loi de l’Ancrage ;
+- apparition des Dieux païens et de leurs Domaines.
 
-## Suivant
+## Différence d’échelle
 
-[[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]]
+LA CHUTE DU PROTECTEUR est cosmologique.
 
-## Transmission
+L’ÂGE DES MONSTRES montre les conséquences de cette cosmologie depuis le point de vue d’humains qui ne la connaissent pas.
 
-Pose l’Âge des Monstres comme véritable Préhistoire surnaturelle et explique comment l’Âge des Dieux et les premières civilisations émergent d’un besoin humain de protection, d’organisation et de savoir.
+## Transition vers l’Âge des Dieux
 
-## Élément infernal récurrent
+La Chronique explique pourquoi les Dieux païens deviennent progressivement centraux :
+- protection ;
+- savoir ;
+- contrats ;
+- irrigation et organisation ;
+- rites ;
+- politique.
 
-Un démon tempteur appelé provisoirement le Brûlé-des-Foyers dirige un culte humain qui fournit nourriture et protection en échange de sacrifices croissants. Il démontre que les démons étaient présents bien avant les religions historiques.
+Ils n’inventent jamais l’intelligence humaine.
 
-L'objectif n'est pas que le même démon soit responsable de toute l'histoire, mais que la présence infernale forme un fil rouge reconnaissable.
+## Magie
+
+Narek participe à la première formalisation importante d’une magie humaine transmissible.
+
+Les Chroniques suivantes peuvent donc commencer dans un monde où certaines sociétés possèdent déjà des traditions magiques structurées.
+
+## Chasseurs
+
+Narek n’est pas le fondateur d’un ordre de Chasseurs.
+
+Il est un **précurseur intellectuel**.
+
+L’ordre indépendant des Chasseurs reste historiquement beaucoup plus tardif.
+
+## Lignée
+
+Narek appartient à la continuité ancestrale menant plus tard à Kaelor puis aux Vesper.
+
+La route romantique exacte ne doit pas nécessairement déterminer immédiatement la branche généalogique dans cette Chronique.
+
+## Vezrakh
+
+Vezrakh survit à son expulsion et constitue l’un des rares témoins personnels de cette période encore utilisables bien plus tard.
+
+Il se souvient du nom **Kalem** et de la méthode qui a détruit son projet à Narakh. Il n’est cependant pas le responsable secret de toute la lignée : il observe seulement, au fil des millénaires, que cette logique d’observation, de documentation et de transmission finit par réapparaître chez les descendants liés aux Vesper.
+
+<!-- SECRET-ACTE-III-2026-09-25:START -->
+## Continuité de la connaissance humaine
+
+L’ÂGE DES MONSTRES doit préserver une compréhension humaine très partielle du monde invisible. Narek peut classifier des comportements, espèces, pactes et manifestations, mais **ne découvre pas encore la grande architecture cosmologique** qui sera redécouverte beaucoup plus tard.
+
+Le joueur peut donc reconnaître des références que Narek ne sait pas interpréter, en particulier le nom de Melekhar.
+<!-- SECRET-ACTE-III-2026-09-25:END -->
+
+<!-- ACTE-V-2026-09-26:START -->
+## Transition vers l’Âge des Dieux
+
+Au début de L’ÂGE DES MONSTRES, un seul Wendigo peut provoquer l’abandon d’un foyer humain.
+
+À la fin :
+- Ashkarim existe ;
+- l’humanité dispose d’une magie structurée ;
+- des archives commencent à survivre à leurs auteurs ;
+- les pactes deviennent des objets juridiques et religieux étudiables ;
+- des spécialistes de créatures apparaissent ;
+- plusieurs peuples commencent à s’organiser autour des dieux.
+
+Les générations suivantes fondent d’autres cités liées aux membres du Panthéon Arqashi. Elles développent armées, prêtres, mages, dynasties et rivalités politiques, préparant directement les Chroniques de l’Âge des Dieux.
+<!-- ACTE-V-2026-09-26:END -->
+
+<!-- FINALISATION-CONTINUITE-2026-09-26:START -->
+## Héritages pouvant rejoindre Hollow Roads
+
+Les quatre objets/corpus physiques les plus importants sont :
+- [[09 — OBJETS ET ÉQUIPEMENTS/Reliques/Tablette du Long-Affamé|Tablette du Long-Affamé]] ;
+- [[09 — OBJETS ET ÉQUIPEMENTS/Artefacts/Lame des Premiers Signes|Lame des Premiers Signes]] ;
+- [[09 — OBJETS ET ÉQUIPEMENTS/Reliques/Pierre du Pacte Brisé|Pierre du Pacte Brisé]] ;
+- [[09 — OBJETS ET ÉQUIPEMENTS/Artefacts/Tablette des Premiers Foyers|Tablette des Premiers Foyers]].
+
+Les variables de romance, destin de Kharan/Azrak et relations avec Teshra/Saraq/Sahel peuvent être relues dans des archives ou lignées sans modifier les grands événements historiques.
+<!-- FINALISATION-CONTINUITE-2026-09-26:END -->

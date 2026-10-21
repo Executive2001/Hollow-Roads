@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-faux-dieu
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE FAUX DIEU
 ---
 
 # Continuité avec les autres Chroniques

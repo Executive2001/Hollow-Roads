@@ -2,11 +2,14 @@
 type: faction_lore
 status: canon
 tags:
-  - hollow-roads
-  - factions
-  - vesper
-  - doctrine
+- hollow-roads
+- factions
+- vesper
+- doctrine
+title: Doctrine Vesper
+section: FACTIONS
 ---
+
 # Doctrine Vesper
 
 ## Protéger avant de prouver

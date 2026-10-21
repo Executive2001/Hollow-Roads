@@ -2,8 +2,14 @@
 type: history_events
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, histoire, fin-du-siecle]
+tags:
+- hollow-roads
+- histoire
+- fin-du-siecle
+title: Événements majeurs — FIN DU SIÈCLE
+section: HISTOIRE DU MONDE
 ---
+
 # Événements majeurs — FIN DU SIÈCLE
 
 - 1977 : Daniel relie plusieurs rapports d'incidents grâce à des motifs de scellement identiques relevés sur des photographies et copies d'archives.

@@ -5,11 +5,13 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Dieux païens"
-alpha: "[[Alpha — Amateran]]"
+categorie: Dieux païens
+alpha: '[[Alpha — Amateran]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Panthéon Hoshari
+section: BESTIAIRE
 ---
 
 # Panthéon Hoshari
@@ -54,9 +56,9 @@ Le panthéon ne fonctionne pas comme une administration parfaitement unifiée. L
 - [[Sayara]] — médiatrice spirituelle de la lignée d'Inarya.
 - [[Kenzo]] — héros marin lié à Ryujinor.
 
-## Rapport à Theon et aux Célestes
+## Rapport au Créateur et aux Célestes
 
-Les prêtres hosharis n'interprètent pas nécessairement Theon et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
+Les prêtres hosharis n'interprètent pas nécessairement le Créateur et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
 
 ## Statut moderne
 
@@ -113,3 +115,8 @@ L'existence objective des dieux ne rend pas l'institution humaine infaillible. L
 - statut juridique des sanctuaires ;
 - place exacte du panthéon dans l'éducation et la vie publique ;
 - relations institutionnelles avec les autres religions.
+
+## Navigation interne
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Dieux/Dieux|Dieux]]
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/08 — Panthéon Hoshari/Demi-dieux/Demi-dieux|Demi-dieux]]

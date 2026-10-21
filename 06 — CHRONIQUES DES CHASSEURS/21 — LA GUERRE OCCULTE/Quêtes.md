@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-guerre-occulte
+title: Quêtes
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE OCCULTE
 ---
 
 # Quêtes

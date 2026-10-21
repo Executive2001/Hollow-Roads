@@ -2,8 +2,14 @@
 type: history_society
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, histoire, fin-du-siecle]
+tags:
+- hollow-roads
+- histoire
+- fin-du-siecle
+title: Société et vie quotidienne — FIN DU SIÈCLE
+section: HISTOIRE DU MONDE
 ---
+
 # Société et vie quotidienne — FIN DU SIÈCLE
 
 ## Communication

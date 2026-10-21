@@ -1,15 +1,20 @@
 ---
 type: dieu_paien
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+revision_bestiaire: '2026-09-25'
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+- dieux-paiens
+- aelyriens
+- pantheon-aelyrien
+title: Elyssia
+section: BESTIAIRE
 ---
 
 # Elyssia
@@ -18,7 +23,7 @@ tags:
 
 **Sagesse, stratégie et raison**
 
-Elyssia incarne et influence ce domaine sans le posséder de manière absolue. Son autorité reste celle d'une divinité secondaire, très inférieure à celle d'un Primordial.
+Elyssia incarne et influence ce domaine sans le posséder de manière absolue. Elle reste une divinité païenne majeure : dans des conditions neutres, cette divinité demeure individuellement moins puissante qu'un [[Archonte]] et très inférieure à un Primordial.
 
 
 ## Statut dans le panthéon
@@ -103,3 +108,13 @@ Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et r
 ### Rencontre
 
 Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+
+<!-- SANG-DES-DIEUX-ROLE-2026-09-26:START -->
+## Rôle dans LE SANG DES DIEUX
+
+Elyssia éprouve la dépendance de Kaelor à ses nouveaux pouvoirs.
+
+Une mission doit être gagnée sans recours offensif à la foudre parce qu'un usage massif menacerait des civils et des ressources inflammables.
+
+La leçon : un pouvoir devient une faiblesse lorsqu'il empêche d'imaginer une autre solution.
+<!-- SANG-DES-DIEUX-ROLE-2026-09-26:END -->

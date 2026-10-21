@@ -2,12 +2,15 @@
 type: prophetie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - prophetie
-  - cavaliers
-  - apocalypse
+- hollow-roads
+- lore
+- prophetie
+- cavaliers
+- apocalypse
+title: Prophétie des Quatre Signes
+section: LORE
 ---
+
 # Prophétie des Quatre Signes
 
 ## Source

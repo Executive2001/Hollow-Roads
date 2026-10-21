@@ -2,8 +2,14 @@
 type: history_technology
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, histoire, fin-du-siecle]
+tags:
+- hollow-roads
+- histoire
+- fin-du-siecle
+title: Technologies et infrastructures — FIN DU SIÈCLE
+section: HISTOIRE DU MONDE
 ---
+
 # Technologies et infrastructures — FIN DU SIÈCLE
 
 ## Outils d'enquête plausibles en 1977–1979

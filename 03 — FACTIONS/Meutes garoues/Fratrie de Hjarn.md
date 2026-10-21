@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - meute_garoue
+- hollow-roads
+- factions
+- meute_garoue
+title: Fratrie de Hjarn
+section: FACTIONS
 ---
+
 # Fratrie de Hjarn
 
 ## Fiche rapide

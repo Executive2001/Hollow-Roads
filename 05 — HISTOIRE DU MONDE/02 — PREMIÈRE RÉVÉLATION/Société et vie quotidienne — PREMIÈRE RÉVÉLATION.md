@@ -1,52 +1,78 @@
 ---
 type: history_detail
 status: draft
-tags:
-  - hollow-roads
-  - histoire
-  - societe
-  - quotidien
+tags: [hollow-roads, histoire, societe]
+title: Société et vie quotidienne — PREMIÈRE RÉVÉLATION
+section: HISTOIRE DU MONDE
 ---
+
 # Société et vie quotidienne — PREMIÈRE RÉVÉLATION
 
-## Vie ordinaire
-Sociétés rurales et caravanes coexistent avec des villes fortifiées. L’écriture est réservée à une minorité. Les serments, la parenté et les obligations religieuses ont une valeur juridique majeure.
+## Avant l’Exode
 
-## Rapport au danger
+Les communautés aveshiques vivent dans des statuts variés :
+- travailleurs ;
+- bergers ;
+- artisans ;
+- soldats auxiliaires ;
+- marchands ;
+- cultivateurs ;
+- dépendants ;
+- esclaves dans certains lieux.
 
-La majorité des habitants n'est pas impliquée dans la protection surnaturelle et interprète les phénomènes selon les croyances et connaissances locales.
+## Pendant l’Exode
 
-Elle doit d'abord penser à :
-- nourriture ;
-- logement ;
-- maladie ;
-- travail ;
-- famille ;
-- autorité ;
-- guerre ;
-- dettes.
+La vie quotidienne est dominée par :
+- eau ;
+- rations ;
+- animaux ;
+- pieds blessés ;
+- grossesses ;
+- naissances ;
+- maladies ;
+- enterrements ;
+- disputes ;
+- réparations.
 
-Même lorsqu'une communauté connaît le surnaturel, elle développe souvent des habitudes simples plutôt qu'une doctrine complète :
-- ne pas traverser tel lieu de nuit ;
-- fermer une fenêtre à une date précise ;
-- laisser une offrande ;
-- éviter un nom ;
-- demander l'aide d'une personne réputée compétente.
+Les miracles n’abolissent pas ces réalités.
 
-## Témoins
+## Après la Loi
 
-Le comportement d'un témoin dépend de sa culture.
+Des fonctions se différencient :
+- juges ;
+- scribes ;
+- soignants ;
+- prêtres ;
+- gardiens ;
+- chefs militaires ;
+- responsables de camp.
 
-Il peut expliquer un même phénomène comme :
-- miracle ;
-- crime ;
-- maladie ;
-- esprit ;
-- monstre ;
-- mauvais présage.
+## Nouvelle génération
 
-## Horreur sociale
+Les enfants nés après la Sortie ne partagent pas la mémoire de l’oppression.
 
-Des familles suivent une colonne de réfugiés pendant qu’une puissance céleste provoque des phénomènes impossibles au-dessus d’eux. Dans le même temps, de vraies créatures profitent du chaos. Le personnage doit décider si un cadavre est victime d’une armée, d’une maladie ou d’une chose qui voyage avec les réfugiés.
+Cette fracture générationnelle explique pourquoi la transmission écrite devient urgente.
 
-L'horreur doit toujours laisser une trace humaine : deuil, déplacement, dette, stigmate, procès, traumatisme ou changement de comportement.
+## Règles sanitaires
+
+Beaucoup de prescriptions futures de « pureté » ont une base pratique :
+- eau ;
+- déchets ;
+- morts ;
+- aliments ;
+- quarantaines.
+
+Avec le temps, la raison peut être oubliée alors que le rite survit.
+
+## Installation
+
+La terre d’arrivée n’est pas vide.
+
+La vie quotidienne implique :
+- voisins non aveshiques ;
+- commerce ;
+- négociation ;
+- culte étranger ;
+- frontières ;
+- propriétés ;
+- nouveaux conflits de droit.

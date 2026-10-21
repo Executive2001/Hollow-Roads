@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-sceau
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER SCEAU
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Il laisse un Dossier du Dernier Sceau destiné explicitement à la génération 
 ## Épilogue
 
 Dernière Chronique avant la génération jouable de Hollow Roads. La fratrie naîtra dans les années 1980 avec exactement quatre ans d’écart.
-

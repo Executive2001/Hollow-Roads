@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: Le Cavalier sans guerre
+section: LORE
 ---
+
 # Le Cavalier sans guerre
 
 ## Région

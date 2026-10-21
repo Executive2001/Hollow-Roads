@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mort-noire
+title: Époque
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MORT NOIRE
 ---
 
 # Époque

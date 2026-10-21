@@ -2,12 +2,14 @@
 type: secret
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - secret
-  - melekhar
-  - nahrite
-  - ames
+- hollow-roads
+- lore
+- secret
+- melekhar
+- nahrite
+- ames
+title: Le Pacte des âmes de Melekhar
+section: LORE
 ---
 
 # Le Pacte des âmes de Melekhar

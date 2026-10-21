@@ -2,10 +2,13 @@
 type: nation
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - nation
+- hollow-roads
+- monde
+- nation
+title: Varennie
+section: MONDE
 ---
+
 # Varennie
 
 ## Fiche rapide
@@ -54,3 +57,9 @@ Nom, frontières, régime et chiffres restent `draft` jusqu’à validation. Les
 - [[Bureau varennais des incidents anormaux]]
 
 Voir aussi [[Gouvernements]] et [[Armées]].
+
+<!-- VARENNIE-ORIGINES-2026-10-21:START -->
+## Ve siècle — avant l'État moderne
+
+Les régions de la future Varennie reçoivent des déplacés issus des guerres auréliennes. Le duo de [[Kaelor]] et sa fille Valkae y trouve un refuge **après des années d'exil commencées en 412 EC**, sous la couverture de **réfugiés humains de l'Empire**, apparemment âgés de **22 ans et 18 ans**. Leur foyer précis est encore à définir ; l'installation **vers 420 EC** est un jalon proposé. Aucun État moderne de Varennie n'est rétro-projeté au Ve siècle. Voir [[Intégration en Edria occidentale — identité de réfugiés]].
+<!-- VARENNIE-ORIGINES-2026-10-21:END -->

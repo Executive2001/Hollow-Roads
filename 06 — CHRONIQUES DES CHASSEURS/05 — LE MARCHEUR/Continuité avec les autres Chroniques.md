@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-marcheur
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE MARCHEUR
 ---
 
 # Continuité avec les autres Chroniques

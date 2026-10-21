@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-marcheur
+title: Fins
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE MARCHEUR
 ---
 
 # Fins

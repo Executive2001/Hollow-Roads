@@ -2,11 +2,14 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - rhovanie
-  - dictature
+- hollow-roads
+- histoire
+- rhovanie
+- dictature
+title: Le dictateur-mage rhovan
+section: HISTOIRE DU MONDE
 ---
+
 # Le dictateur-mage rhovan
 
 ## Principe
@@ -68,3 +71,8 @@ La défaite du dirigeant ne détruit pas automatiquement :
 - les idées.
 
 L'après-guerre doit donc traiter le problème de la récupération et de la responsabilité.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/12 — GUERRE OCCULTE/GUERRE OCCULTE|GUERRE OCCULTE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/12 — GUERRE OCCULTE/Événements majeurs — GUERRE OCCULTE|Événements majeurs]]

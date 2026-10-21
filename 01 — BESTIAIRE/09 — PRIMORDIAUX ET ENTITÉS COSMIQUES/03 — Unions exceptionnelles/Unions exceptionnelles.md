@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Unions exceptionnelles
+section: BESTIAIRE
 ---
 
 # Unions exceptionnelles
@@ -18,7 +20,7 @@ Certaines unions dépassent les règles ordinaires de reproduction des monstres.
 
 ## Types
 
-- [[Cambion — Infernal + Humain]] — Infernal + Humain.
+- [[Cambion — Conception via hôte humain]] — deux humains, dont un hôte d’un Infernal au moment de la conception.
 - [[Éclipsar — Céleste + Infernal]] — Céleste + Infernal ; aucun avant Hollow Roads.
 - [[Noxéen — Ténèbre + Humain]] — Noctis + Humain ; possible selon les choix.
 - [[Théandrin — Dieu + Humain]] — Theon + Humain ; Eliam est l'unique cas connu.
@@ -69,3 +71,7 @@ Cette fiche est volontairement conservée comme base de travail lorsqu'un détai
 
 > [!important]
 > Ne pas combler une inconnue par une précision chiffrée ou un événement historique inventé. Une inconnue clairement indiquée vaut mieux qu'un faux canon.
+
+## Catégorie parente
+
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/PRIMORDIAUX ET ENTITÉS COSMIQUES|PRIMORDIAUX ET ENTITÉS COSMIQUES]]

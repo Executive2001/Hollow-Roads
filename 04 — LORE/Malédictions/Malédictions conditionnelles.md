@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - malediction
+- hollow-roads
+- lore
+- malediction
+title: Malédictions conditionnelles
+section: LORE
 ---
+
 # Malédictions conditionnelles
 
 

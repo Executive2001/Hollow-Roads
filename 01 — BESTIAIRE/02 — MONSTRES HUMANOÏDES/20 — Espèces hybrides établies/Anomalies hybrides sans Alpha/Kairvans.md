@@ -1,47 +1,68 @@
 ---
 type: hybrid_anomaly
-status: draft
+status: canon
 tags:
 - hollow-roads
 - bestiaire
 - hybrides
 - sans-alpha
+- reproduction
+- kairnides
 origine_1: Kairnide
 origine_2: autre espèce compatible
+title: Kairvans
+section: BESTIAIRE
+developpement: draft
+revision_bestiaire: '2026-09-25'
 ---
 
 # Kairvans
 
 ## Origines
 
-**Kairnide × autre espèce compatible**
+Désignation de terrain pour des descendants issus d'un **Kairnide et d'une partenaire féminine surnaturelle compatible**, lorsque le fils exprime simultanément des traits secondaires maternels sans perdre la transmission kairnide fondamentale.
 
 ## Statut
 
-Hybride rare **sans Alpha connu**.
+Catégorie hybride rare **sans Alpha propre connu**.
 
-Le nom est une désignation de terrain et ne prouve pas l'existence d'une espèce stable.
+Le descendant reste toujours :
+- masculin ;
+- rattaché au Clan de Sang de son père ;
+- porteur de la signature kairnide patrilinéaire.
 
-## Pourquoi aucun Alpha
+« Kairvan » décrit donc une combinaison atypique, pas une nouvelle espèce remplaçant les Kairnides.
 
-Nom de travail tant que la biologie reproductive des Kairnides n'est pas verrouillée.
+## Limites
 
-Les individus connus ou théoriques ne forment pas encore une lignée reproductivement stable.
+- une mère [[Valkaes|Valkae]] est exclue : l'union Valkae/Kairnide est naturellement incompatible dans le canon actuel ;
+- toutes les espèces surnaturelles ne sont pas biologiquement compatibles ;
+- les pouvoirs maternels ne se transmettent pas automatiquement dans leur intégralité ;
+- la signature divine du Clan Kairnide reste structurellement dominante pour la filiation.
 
 ## Apparence
 
-Aucune apparence canonique ne doit être fixée avant la définition complète des Kairnides.
+Le descendant conserve la stature et les caractéristiques kairnides fondamentales.
+
+Sa [[Forme de Guerre]] peut intégrer des traits secondaires de l'ascendance maternelle sans perdre la logique propre à son Clan de Sang.
 
 ## Transmission
 
-Les descendants éventuels peuvent :
-- perdre l'un des ensembles de traits ;
-- présenter une combinaison différente ;
-- être infertiles ;
-- revenir vers l'une des espèces parentes.
+Un Kairvan transmet d'abord son **Clan de Sang Kairnide** à ses fils lorsque la signature kairnide s'exprime.
+
+Les traits hybrides secondaires peuvent :
+- persister ;
+- s'atténuer ;
+- réapparaître par atavisme ;
+- ne pas être transmis.
 
 ## Danger
 
-L'instabilité ne signifie pas automatiquement agressivité.
+L'hybridité ne détermine ni agressivité ni moralité.
 
-Le risque vient surtout des besoins physiologiques, de transformations imprévisibles et des réactions des autres factions.
+Le risque vient d'interactions physiologiques ou surnaturelles réellement incompatibles, pas du simple fait d'avoir deux ascendances.
+
+
+## Croissance
+
+Lorsque la signature Kairnide reste structurellement dominante, elle conserve la règle de croissance de la lignée mère : **maturité biologique adulte en environ quatre jours après la naissance**. La maturation neurologique structurelle est accélérée, mais l'expérience et les compétences doivent toujours être acquises.

@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - armes
+- hollow-roads
+- lore
+- armes
+title: Armes anti-spirituelles
+section: LORE
 ---
+
 # Armes anti-spirituelles
 
 

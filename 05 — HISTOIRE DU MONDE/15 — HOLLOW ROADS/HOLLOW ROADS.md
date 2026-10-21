@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: HOLLOW ROADS
+section: HISTOIRE DU MONDE
 ---
+
 # HOLLOW ROADS
 
 ## Période

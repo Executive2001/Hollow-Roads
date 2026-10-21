@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: Les Cendres de Rhovanie
+section: LORE
 ---
+
 # Les Cendres de Rhovanie
 
 ## Région

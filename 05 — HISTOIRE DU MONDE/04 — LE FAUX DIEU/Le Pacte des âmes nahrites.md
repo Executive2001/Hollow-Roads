@@ -3,12 +3,15 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - melekhar
-  - ames
-  - nahrite
+- hollow-roads
+- histoire
+- melekhar
+- ames
+- nahrite
+title: Le Pacte des âmes nahrites
+section: HISTOIRE DU MONDE
 ---
+
 # Le Pacte des âmes nahrites
 
 ## Canon

@@ -5,24 +5,33 @@ tags:
 - hollow-roads
 - chroniques
 - le-marcheur
+title: Factions
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE MARCHEUR
 ---
 
 # Factions
 
-## Groupes impliqués
+## Empire aurélien
 
-- disciples d’Eliam
-- autorités impériales
-- institutions religieuses
-- réseaux infernaux
+Présent par ses garnisons, routes, fiscalité et administration. L’Empire ne cherche pas initialement à supprimer Eliam : il veut d’abord comprendre l’impact politique d’un prédicateur capable de phénomènes réels.
 
-## Relations
+## Institutions aveshiques
 
-Au minimum trois relations doivent être jouables :
-- coopération par nécessité ;
-- conflit d'intérêts ;
-- information asymétrique.
+Ensemble non homogène autour d’[[Orath]], du Second Sanctuaire, des écoles, juristes et autorités communautaires. Les réactions à Eliam vont de l’adhésion à l’hostilité.
 
-## Échelle
+## Réseaux anti-impériaux
 
-Les factions doivent disposer de moyens réalistes pour leur époque : argent, relais, messagers, navires, archives, soldats, clercs ou réseaux criminels selon le contexte.
+Groupes aveshiques opposés à la domination aurélienne. Certains espèrent transformer Eliam en chef de libération malgré son refus.
+
+## Cercle d’Eliam
+
+Compagnons permanents, disciples locaux, soutiens matériels, malades, curieux et foules. Ces catégories ne forment pas encore une institution religieuse unique.
+
+## Panthéon et cultes provinciaux
+
+[[Panthéon Aelyrien|Dieux aelyriens]] et divinités locales réelles. Leur intérêt pour Eliam est religieux et cosmologique, pas automatiquement hostile.
+
+## Réseaux infernaux
+
+Des Infernaux peuvent exploiter peur, violence et réputation, mais ils ne doivent pas remplacer les causes humaines lorsque celles-ci suffisent à expliquer une crise.

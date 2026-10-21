@@ -1,23 +1,37 @@
 ---
 type: monument
-status: draft
+status: canon
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Palais des Tablettes
+section: MONDE
 ---
+
 # Palais des Tablettes
 
 - **Localisation :** Qarash, Arqash
-- **Fonction publique :** ancien dépôt d’archives royales et commerciales
+- **Fonction publique :** complexe patrimonial construit autour de dépôts d'archives royales, civiques et commerciales successifs
 
 ## Description
 
-Ensemble de salles de brique reconstruit autour de dépôts archéologiques protégés.
+Le Palais des Tablettes n'est pas un bâtiment resté intact depuis l'Antiquité la plus reculée.
+
+Il s'agit d'un complexe reconstruit, agrandi et réoccupé autour de plusieurs générations de dépôts de [[Qarash]].
+
+Ses différentes couches comprennent des espaces d'époques :
+- civiques ;
+- royales ;
+- impériales ;
+- postérieures.
+
+Certaines salles modernes recouvrent des dépôts beaucoup plus anciens.
+
 
 ## Importance historique
 
-Le monument s’inscrit dans une histoire humaine ordinaire : construction, financement, réparations, conflits de propriété, tourisme ou usage religieux.
+Le monument résulte d'une histoire humaine ordinaire de construction, destructions, agrandissements, réparations, changements de régime et réemplois. Il donne une continuité archivistique à Qarash sans supposer une continuité architecturale miraculeuse.
 
 ## Couche surnaturelle
 

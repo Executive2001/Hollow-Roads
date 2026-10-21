@@ -7,6 +7,9 @@ tags:
 - l-age-de-fer
 periode: 1891–1895 EC
 protagoniste: Miriam Vesper
+title: L’ÂGE DE FER
+section: CHRONIQUES DES CHASSEURS
+chronicle: L’ÂGE DE FER
 ---
 
 # L’ÂGE DE FER

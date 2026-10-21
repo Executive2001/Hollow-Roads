@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - l-age-de-fer
+title: Lieux principaux
+section: CHRONIQUES DES CHASSEURS
+chronicle: L’ÂGE DE FER
 ---
 
 # Lieux principaux

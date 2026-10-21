@@ -2,11 +2,14 @@
 type: book
 status: draft
 tags:
-  - hollow-roads
-  - objets
-  - livres
-  - vesper
+- hollow-roads
+- objets
+- livres
+- vesper
+title: Bestiaire de Miriam
+section: OBJETS ET ÉQUIPEMENTS
 ---
+
 # Bestiaire de Miriam
 
 ## Auteure

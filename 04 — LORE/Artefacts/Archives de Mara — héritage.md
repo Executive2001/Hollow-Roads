@@ -2,11 +2,14 @@
 type: artefact_lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - artefact
-  - histoire
+- hollow-roads
+- lore
+- artefact
+- histoire
+title: Archives de Mara — héritage
+section: LORE
 ---
+
 # Archives de Mara — héritage
 
 

@@ -2,11 +2,14 @@
 type: cosmology
 status: canon
 tags:
-  - hollow-roads
-  - monde
-  - cosmologie
-  - ames
+- hollow-roads
+- monde
+- cosmologie
+- ames
+title: Âmes
+section: MONDE
 ---
+
 # Âmes
 
 ## Définition

@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Métamorphe
 origine_2: Goule consciente
+title: Morfanges
+section: BESTIAIRE
 ---
 
 # Morfanges

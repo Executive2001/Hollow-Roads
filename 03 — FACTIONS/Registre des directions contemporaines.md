@@ -3,10 +3,13 @@ type: faction_registry
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - factions
-  - dirigeants
+- hollow-roads
+- factions
+- dirigeants
+title: Registre des directions contemporaines
+section: FACTIONS
 ---
+
 # Registre des directions contemporaines
 
 ## Fonction

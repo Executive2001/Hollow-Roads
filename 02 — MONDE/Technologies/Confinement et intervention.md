@@ -2,11 +2,14 @@
 type: technology
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - technologie
-  - confinement
+- hollow-roads
+- monde
+- technologie
+- confinement
+title: Confinement et intervention
+section: MONDE
 ---
+
 # Confinement et intervention
 
 ## Confinement physique

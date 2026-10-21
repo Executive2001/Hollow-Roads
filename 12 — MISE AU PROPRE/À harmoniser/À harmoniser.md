@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - mise-au-propre
+- hollow-roads
+- mise-au-propre
+title: À harmoniser
+section: MISE AU PROPRE
 ---
 
 # À harmoniser

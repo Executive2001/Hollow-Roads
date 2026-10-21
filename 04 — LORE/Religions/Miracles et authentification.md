@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - miracles
+- hollow-roads
+- lore
+- religion
+- miracles
+title: Miracles et authentification
+section: LORE
 ---
+
 # Miracles et authentification
 
 ## Problème

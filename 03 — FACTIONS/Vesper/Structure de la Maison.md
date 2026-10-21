@@ -2,11 +2,14 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - vesper
-  - structure
+- hollow-roads
+- factions
+- vesper
+- structure
+title: Structure de la Maison
+section: FACTIONS
 ---
+
 # Structure de la Maison
 
 ## Absence de hiérarchie militaire permanente

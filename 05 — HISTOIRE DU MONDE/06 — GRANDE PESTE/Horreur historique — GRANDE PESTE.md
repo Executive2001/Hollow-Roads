@@ -2,11 +2,14 @@
 type: creative_direction
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - horreur
-  - histoire
+- hollow-roads
+- histoire
+- horreur
+- histoire
+title: Horreur historique — GRANDE PESTE
+section: HISTOIRE DU MONDE
 ---
+
 # Horreur historique — GRANDE PESTE
 
 ## Direction

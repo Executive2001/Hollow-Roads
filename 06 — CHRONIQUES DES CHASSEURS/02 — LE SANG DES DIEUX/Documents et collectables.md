@@ -1,35 +1,56 @@
 ---
 type: chronicle_collectibles
-status: draft
+status: canon
 tags:
+- canon-finalise
 - hollow-roads
 - chroniques
 - le-sang-des-dieux
+title: Documents et collectables
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SANG DES DIEUX
 ---
 
 # Documents et collectables
 
-## Familles de documents
+## Sources adaptées à l'époque
 
-- archives familiales ;
-- documents ordinaires de l'époque ;
-- témoignages contradictoires ;
-- preuves surnaturelles ;
-- traces infernales ;
+- inscriptions civiques ;
+- listes militaires ;
+- tablettes administratives ;
+- comptes ;
+- dédicaces ;
+- correspondances transportées physiquement ;
+- objets votifs ;
+- inscriptions funéraires ;
+- matériel d'entraînement ;
 - objets personnels.
 
-## Pièces spécifiques
+## Objet familial déjà défini
 
-- lance de Kaelor
-- tablettes de Nemeon
-- sceau familial qui réapparaîtra sous des formes simplifiées
+### Fibule d'Oryn
 
-## Règle
+Petite fibule de bronze conservée par [[Myréa]] puis remise à Kaelor lors de son départ.
 
-Un collectable doit apporter :
-- information ;
-- caractérisation ;
-- contexte historique ;
-- ou conséquence de gameplay.
+Elle doit rester un objet humain crédible.
 
-Éviter les textes qui répètent seulement le résumé de la quête.
+Elle peut devenir un indice sur Oryon sans fonctionner comme une preuve magique immédiate.
+
+## Collectables historiques verrouillés
+
+Les collectables historiques principaux sont désormais définis :
+- [[Fibule d’Oryn]] ;
+- [[Épée du Premier Service]] ;
+- [[Stèle du Traité de Thérakos]] ;
+- [[Fragments de Doria]].
+
+Des documents secondaires peuvent comprendre :
+- lettres de soldats ;
+- listes de ravitaillement ;
+- rapports de patrouille ;
+- cartes de la [[Voie d’Aster]] ;
+- listes de morts aelyriennes et khemaries ;
+- fragments de chants mythologisant le [[Duel d’Argéon]].
+
+Ces éléments secondaires ne sont pas tous garantis comme survivants jusqu’à l’époque moderne.
+

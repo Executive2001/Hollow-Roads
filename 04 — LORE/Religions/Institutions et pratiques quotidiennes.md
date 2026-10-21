@@ -3,11 +3,14 @@ type: lore_reference
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - lore
-  - religions
-  - institutions
+- hollow-roads
+- lore
+- religions
+- institutions
+title: Institutions et pratiques quotidiennes
+section: LORE
 ---
+
 # Institutions et pratiques quotidiennes
 
 ## Pourquoi cette page existe

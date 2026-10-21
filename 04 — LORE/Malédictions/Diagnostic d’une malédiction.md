@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - malediction
+- hollow-roads
+- lore
+- malediction
+title: Diagnostic d’une malédiction
+section: LORE
 ---
+
 # Diagnostic d’une malédiction
 
 

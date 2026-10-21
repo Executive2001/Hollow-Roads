@@ -2,12 +2,15 @@
 type: lore
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - celestes
-  - infernaux
-  - ames
+- hollow-roads
+- lore
+- celestes
+- infernaux
+- ames
+title: Apprentissage des sentiments par les entités
+section: LORE
 ---
+
 # Apprentissage des sentiments par les entités
 
 ## Avant les âmes humaines

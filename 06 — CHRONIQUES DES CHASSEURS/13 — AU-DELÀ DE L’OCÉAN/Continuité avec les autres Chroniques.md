@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - au-dela-de-l-ocean
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: AU-DELÀ DE L’OCÉAN
 ---
 
 # Continuité avec les autres Chroniques

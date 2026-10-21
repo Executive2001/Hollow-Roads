@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Armes
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # Armes
@@ -21,3 +23,12 @@ Armes ordinaires ou surnaturelles adaptées à des espèces précises. La prépa
 - contre-mesures ;
 - propriétaires ;
 - chronologie.
+
+## Fiches du dossier
+
+- [[09 — OBJETS ET ÉQUIPEMENTS/Armes/Lame de l’Aube Rouge|Lame de l’Aube Rouge]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Armes/Épée du Premier Service|Épée du Premier Service]]
+
+## Navigation
+
+- Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]

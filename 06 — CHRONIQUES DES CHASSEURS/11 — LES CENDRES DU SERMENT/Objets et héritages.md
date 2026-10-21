@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-du-serment
+title: Objets et héritages
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DU SERMENT
 ---
 
 # Objets et héritages

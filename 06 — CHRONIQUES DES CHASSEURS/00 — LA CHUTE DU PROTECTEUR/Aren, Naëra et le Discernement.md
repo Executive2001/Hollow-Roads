@@ -1,49 +1,98 @@
 ---
 type: chronicle_lore
 status: canon
+title: Aren, Naëra et le Discernement
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- aren
+- naera
+- discernement
+- chroniques
+- la-chute-du-protecteur
+- lore
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Aren, Naëra et le Discernement
 
-## Premiers Éveillés
+## Origine
 
-Aren et Naëra ne sont pas les premiers Homo sapiens biologiques.
+[[Aren — Premier Éveillé|Aren]] et [[Naëra — Première Éveillée|Naëra]] appartiennent à une humanité déjà ancienne.
 
-Ils sont les premiers humains que Theon choisit d'élever directement sous protection céleste.
+Ils ne sont ni les premiers Homo sapiens ni les seuls humains de leur époque.
 
-Les mythes ultérieurs simplifieront cela jusqu'à les présenter comme « premier homme » et « première femme ».
+En documentation de production, ils possèdent un phénotype caucasien.
 
-## Relation
+Le terme n'est pas utilisé comme nom ethnique diégétique.
 
-Aren et Naëra possèdent une relation affective et reproductive réelle.
+---
 
-La Chronique ne transforme pas cette relation en système de romance jouable : Aurelian reste le protagoniste.
+# Personnalités
 
-## Discernement
+## Aren
 
-L'Arbre du Discernement n'accorde pas l'intelligence.
+Curieux, analytique, fasciné par les mécanismes et les réponses qu'on lui refuse.
 
-Il stabilise chez eux une capacité morale consciente :
-**évaluer un ordre indépendamment du statut de celui qui le donne.**
+Aurelian le touche parce qu'il lui parle du **possible**.
 
-## Intervention d'Aurelian
+## Naëra
 
-Aurelian ne leur ordonne pas directement de désobéir.
+Plus attentive aux conséquences humaines.
 
-Il les pousse à formuler la question :
-> Pourquoi ne pourrions-nous pas décider nous-mêmes ?
+Sa question instinctive est moins « est-ce possible ? » que « qu'arrive-t-il après ? ».
 
-Le joueur choisit son ton :
-- sincère ;
-- manipulateur ;
-- provocateur ;
-- protecteur.
+---
 
-Le résultat canonique reste leur désobéissance.
+# Sanctuaire d’Ilmar
 
-## Bannissement
+[[Sanctuaire d’Ilmar]] n'est pas un Eden isolé du reste de l'humanité.
 
-Theon les exile du Sanctuaire d'Ilmar.
+C'est un environnement moral et culturel protégé :
+- ressources abondantes ;
+- pression des prédateurs réduite ;
+- maladies limitées ;
+- protections surnaturelles ;
+- conflits humains toujours possibles.
 
-Ils rejoignent des populations humaines extérieures.
+Ilmar se situe dans une région de ce monde correspondant approximativement, dans nos repères de conception, à l'Afrique orientale terrestre. Le nom « Afrique » n'existe pas dans le lore.
 
-Cette transition devient le noyau historique de plusieurs mythes ultérieurs de « chute ».
+---
+
+# Arbre du Discernement
+
+L'[[Arbre du Discernement]] est un organisme vivant terrestre profondément modifié par Theon.
+
+Son fruit ne donne pas une liste de « bien » et de « mal ».
+
+Il augmente la capacité à :
+- imaginer plusieurs futurs ;
+- comprendre qu'on aurait pu agir autrement ;
+- anticiper les implications morales d'une décision ;
+- conceptualiser sa propre responsabilité.
+
+---
+
+# Intervention d’Aurelian
+
+Aurelian dit une vérité essentielle :
+
+> ils peuvent désobéir.
+
+Mais il cache une partie des conséquences, notamment la possibilité d'expulsion.
+
+Il se persuade qu'indiquer toutes les conséquences influencerait trop leur choix.
+
+En réalité, cacher de l'information influence également leur choix.
+
+---
+
+# Deux décisions indépendantes
+
+Aren choisit le premier.
+
+Naëra refuse d'abord, observe, réfléchit, puis accomplit sa propre décision.
+
+Elle ne suit pas simplement Aren.
+
+La transgression repose donc sur **deux actes de volonté distincts**.

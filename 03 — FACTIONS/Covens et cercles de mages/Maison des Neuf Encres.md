@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - coven
+- hollow-roads
+- factions
+- coven
+title: Maison des Neuf Encres
+section: FACTIONS
 ---
+
 # Maison des Neuf Encres
 
 ## Fiche rapide

@@ -2,11 +2,14 @@
 type: history
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - histoire
-  - taluk
+- hollow-roads
+- monde
+- histoire
+- taluk
+title: Histoire de Taluk
+section: MONDE
 ---
+
 # Histoire de Taluk
 
 ### Peuplement ancien

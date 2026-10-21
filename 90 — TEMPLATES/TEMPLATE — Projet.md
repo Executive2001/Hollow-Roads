@@ -1,12 +1,14 @@
 ---
 type: project
 status: draft
-media:
-era:
-protagonist:
+media: null
+era: null
+protagonist: null
 tags:
-  - hollow-roads
-  - projet
+- hollow-roads
+- projet
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

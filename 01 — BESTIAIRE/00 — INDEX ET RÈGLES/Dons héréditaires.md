@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Dons héréditaires
+section: BESTIAIRE
 ---
 
 # Dons héréditaires
@@ -28,7 +30,13 @@ Un don peut être :
 
 ## Interaction avec la magie
 
-Un porteur peut apprendre toutes les sources et disciplines accessibles aux autres mages. Le don n'impose ni alignement ni spécialité.
+Un porteur peut apprendre les sources et disciplines auxquelles son accès magique lui donne droit. Le don n'impose ni alignement ni spécialité.
+
+### Ascendance divine
+
+La descendance véritable d'un Dieu païen constitue un cas particulier : demi-dieux et descendants possèdent **toujours** un accès naturel à la magie grâce au lien persistant avec le Panthéon d'origine.
+
+Cela garantit la capacité magique, mais pas nécessairement le même don spécialisé, la même puissance ou les mêmes techniques que l'ancêtre divin.
 
 ## Exemples de familles de dons
 

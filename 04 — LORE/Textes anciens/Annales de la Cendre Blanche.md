@@ -2,10 +2,13 @@
 type: texte_ancien
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - textes
+- hollow-roads
+- lore
+- textes
+title: Annales de la Cendre Blanche
+section: LORE
 ---
+
 # Annales de la Cendre Blanche
 
 

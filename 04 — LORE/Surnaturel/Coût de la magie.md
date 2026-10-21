@@ -2,17 +2,26 @@
 type: rule
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - magie
-  - cout
+- hollow-roads
+- lore
+- surnaturel
+- magie
+- cout
+title: Coût de la magie
+section: LORE
 ---
+
 # Coût de la magie
 
 ## Principe
 
-Un effet surnaturel stable doit avoir un coût proportionné non seulement à sa puissance, mais aussi à sa durée, sa précision et la résistance de sa cible.
+Toute magie possède des **limites**, mais toute magie n'exige pas un prix douloureux ou matériel.
+
+Une magie simple, peu puissante et correctement maîtrisée peut n'avoir pour contraintes que :
+- une durée d'utilisation limitée ;
+- un temps d'attente / récupération avant de pouvoir être répétée efficacement.
+
+Les coûts physiques, cognitifs, spirituels, matériels ou contractuels deviennent surtout pertinents lorsque l'effet gagne en puissance, complexité, durée, précision ou dépend d'une source externe.
 
 ## Coûts physiques
 

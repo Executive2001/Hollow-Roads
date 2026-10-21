@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - coven
+- hollow-roads
+- factions
+- coven
+title: Cercle d’Asteron
+section: FACTIONS
 ---
+
 # Cercle d’Asteron
 
 ## Fiche rapide

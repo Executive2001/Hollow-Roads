@@ -7,6 +7,9 @@ tags:
 - la-guerre-des-archives
 periode: 1962–1968 EC
 protagoniste: Mara Vesper
+title: LA GUERRE DES ARCHIVES
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE DES ARCHIVES
 ---
 
 # LA GUERRE DES ARCHIVES

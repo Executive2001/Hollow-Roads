@@ -5,11 +5,13 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Dieux païens"
-alpha: "[[Alpha — Oloran]]"
+categorie: Dieux païens
+alpha: '[[Alpha — Oloran]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Panthéon Orannai
+section: BESTIAIRE
 ---
 
 # Panthéon Orannai
@@ -53,9 +55,9 @@ Le panthéon ne fonctionne pas comme une administration parfaitement unifiée. L
 - [[Yaro]] — messager demi-divin d'Esharan.
 - [[Ashani]] — guérisseuse descendante de Nanaya.
 
-## Rapport à Theon et aux Célestes
+## Rapport au Créateur et aux Célestes
 
-Les prêtres orannais n'interprètent pas nécessairement Theon et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
+Les prêtres orannais n'interprètent pas nécessairement le Créateur et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
 
 ## Statut moderne
 
@@ -112,3 +114,8 @@ L'existence objective des dieux ne rend pas l'institution humaine infaillible. L
 - statut juridique des sanctuaires ;
 - place exacte du panthéon dans l'éducation et la vie publique ;
 - relations institutionnelles avec les autres religions.
+
+## Navigation interne
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Dieux/Dieux|Dieux]]
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Demi-dieux/Demi-dieux|Demi-dieux]]

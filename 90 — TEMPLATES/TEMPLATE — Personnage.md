@@ -1,14 +1,16 @@
 ---
 type: character
 status: draft
-nature:
-faction:
-epoque:
-birth:
-death:
+nature: null
+faction: null
+epoque: null
+birth: null
+death: null
 tags:
-  - hollow-roads
-  - personnage
+- hollow-roads
+- personnage
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

@@ -1,11 +1,13 @@
 ---
 type: quest
 status: draft
-project:
-act:
+project: null
+act: null
 tags:
-  - hollow-roads
-  - quete
+- hollow-roads
+- quete
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

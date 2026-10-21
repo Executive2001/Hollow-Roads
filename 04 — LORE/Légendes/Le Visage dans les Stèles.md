@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: Le Visage dans les Stèles
+section: LORE
 ---
+
 # Le Visage dans les Stèles
 
 ## Région

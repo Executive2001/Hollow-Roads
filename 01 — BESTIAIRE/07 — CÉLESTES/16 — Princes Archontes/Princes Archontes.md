@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Princes Archontes
+section: BESTIAIRE
 ---
 
 # Princes Archontes
@@ -30,7 +32,7 @@ Les sept Princes Archontes forment le sommet de la hiérarchie céleste **active
 7. [[Caladrya — Seuils]]
 8. [[Judraël — Jugement]]
 
-Theon accorda à Aurelian un libre arbitre exceptionnel. Cette singularité explique pourquoi il put servir d'ancre vivante à la Marque.
+Aurelian est le premier Archonte créé. Il n'est pas créé avec une compréhension achevée du libre arbitre : cette compréhension émerge progressivement après la Marque et son lien avec Noctis. Il devient le premier Céleste à formaliser explicitement le choix et peut ensuite transmettre ce cadre mental à d'autres Célestes. Son rôle d'ancre vivante de la Marque repose d'abord sur son rang, sa puissance, sa stabilité et sa fonction protectrice.
 
 ## Les Sept actifs
 
@@ -82,3 +84,27 @@ Les signes doivent renvoyer à la **fonction** du rang et non à une apparence s
 ### Comparaison hiérarchique
 
 Un rang supérieur n'est pas automatiquement meilleur dans chaque situation : spécialisation, préparation et domaine comptent. En revanche, l'écart entre un rang ordinaire et un **Prince** doit rester immense conformément au canon.
+
+## Signatures oculaires et formes supérieures
+
+Les huit Princes Archontes originels possèdent des signatures oculaires uniques.
+
+Elles restent toujours anatomiquement simples :
+- couleur uniforme ;
+- ou iris + pupille ronde.
+
+Aucun motif géométrique ou symbole n’apparaît dans l’œil.
+
+Les Princes peuvent manifester une forme supérieure extrêmement puissante mais peuvent également conserver l’apparence humaine de leur hôte.
+
+Voir [[04 — LORE/Surnaturel/Manifestations oculaires|Manifestations oculaires]].
+
+## Nom véritable du Créateur
+
+Dans la hiérarchie céleste, les **huit Princes Archontes originels** sont les seuls Célestes à connaître le nom véritable du Créateur : **Theon**.
+
+Cette connaissance est une marque de proximité et de rang, pas un nom liturgique public.
+
+Après la chute d’Aurelian, les sept Princes restés au Paradis conservent ce savoir ; Aurelian le connaissait déjà comme membre originel du groupe.
+
+Les autres rangs célestes, y compris les Messagers ordinaires comme [[Sairiel]], utilisent des titres tels que **le Père** ou **le Créateur** et ne connaissent pas ce nom sauf exception future explicitement canonisée.

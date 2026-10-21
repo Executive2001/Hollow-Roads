@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: GRANDES EXPLORATIONS
+section: HISTOIRE DU MONDE
 ---
+
 # GRANDES EXPLORATIONS
 
 ## Période

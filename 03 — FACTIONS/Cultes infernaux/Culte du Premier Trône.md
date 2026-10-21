@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - culte_infernal
+- hollow-roads
+- factions
+- culte_infernal
+title: Culte du Premier Trône
+section: FACTIONS
 ---
+
 # Culte du Premier Trône
 
 ## Fiche rapide

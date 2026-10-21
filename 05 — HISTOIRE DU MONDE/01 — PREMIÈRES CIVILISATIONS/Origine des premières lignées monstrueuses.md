@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - bestiaire
+- hollow-roads
+- histoire
+- bestiaire
+title: Origine des premières lignées monstrueuses
+section: HISTOIRE DU MONDE
 ---
+
 # Origine des premières lignées monstrueuses
 
 ## Aren et Eshmara
@@ -38,3 +41,8 @@ Elles se développent au fil des millénaires par :
 ## Importance
 
 Cette origine commune explique les croisements biologiques possibles entre plusieurs espèces humanoïdes conscientes.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/01 — PREMIÈRES CIVILISATIONS/PREMIÈRES CIVILISATIONS|PREMIÈRES CIVILISATIONS]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/01 — PREMIÈRES CIVILISATIONS/Événements majeurs — PREMIÈRES CIVILISATIONS|Événements majeurs]]

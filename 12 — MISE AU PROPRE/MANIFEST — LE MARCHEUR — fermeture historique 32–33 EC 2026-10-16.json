@@ -1,0 +1,61 @@
+{
+  "title": "LE MARCHEUR — fermeture historique 32–33 EC",
+  "date": "2026-10-16",
+  "base_archive": "Hollow_Roads_LE_MARCHEUR_FERMETURE_30_31_EC_2026-10-11.zip",
+  "status": "completed",
+  "historical_chronicle_status": "closed",
+  "closed_historical_blocks": [
+    "32 EC",
+    "33 EC",
+    "LE MARCHEUR 29–33 EC"
+  ],
+  "new_files": [
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/32 EC — L’homme qu’ils veulent utiliser.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/33 EC — Le tombeau.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Principes protecteurs — genèse 32–33 EC.md"
+  ],
+  "modified_core_files": [
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Chronologie 29–33 EC.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Histoire principale.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Conséquences canoniques.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/Compagnons et relations.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Arrestation et exécution d’Eliam.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Résurrection d’Eliam.md",
+    "05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Cassian et Eliam.md",
+    "08 — PERSONNAGES/Historiques/Cassian Varel.md",
+    "08 — PERSONNAGES/Célestes/Eliam.md",
+    "08 — PERSONNAGES/Primordiaux/Theon.md",
+    "08 — PERSONNAGES/Primordiaux/Mort.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Entités cosmiques/Eliam — Théandrin.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort.md",
+    "04 — LORE/Surnaturel/Mort, résurrection et retour.md",
+    "04 — LORE/Artefacts/Journal de Cassian — trajectoire.md",
+    "04 — LORE/Textes anciens/Journal de Cassian — tradition textuelle.md",
+    "09 — OBJETS ET ÉQUIPEMENTS/Objets Vesper/Journal de Cassian.md",
+    "11 — BIBLE DU CANON/CANON — Règles immuables.md",
+    "11 — BIBLE DU CANON/CANON — Mort.md",
+    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md"
+  ],
+  "open_nomenclature": [
+    "noms définitifs des compagnons encore de travail",
+    "lieu et identité du rappel à la vie de 32 EC",
+    "nom juridique aurélien du supplice",
+    "tombeau exact",
+    "derniers mots d’Eliam",
+    "ordre exact des premiers témoins",
+    "premières paroles post-résurrection et gestuelle de Cassian",
+    "cicatrices exactes d’Eliam"
+  ],
+  "audit": {
+    "files": 8476,
+    "markdown": 2703,
+    "wikilinks": 10450,
+    "unresolved": 0,
+    "ambiguities": 0,
+    "invalid_yaml": 0,
+    "invalid_json_canvas": 0,
+    "invalid_base": 0,
+    "encoded_paths": 0
+  }
+}

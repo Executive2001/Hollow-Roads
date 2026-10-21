@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Équipement de Chasseurs
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # Équipement de Chasseurs
@@ -21,3 +23,7 @@ Kits, protections, armes, outils de diagnostic et équipements adaptés aux diff
 - contre-mesures ;
 - propriétaires ;
 - chronologie.
+
+## Navigation
+
+- Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]

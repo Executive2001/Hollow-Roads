@@ -1,14 +1,16 @@
 ---
 type: nation
 status: draft
-continent:
-capital:
-government:
-population:
+continent: null
+capital: null
+government: null
+population: null
 tags:
-  - hollow-roads
-  - monde
-  - nation
+- hollow-roads
+- monde
+- nation
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

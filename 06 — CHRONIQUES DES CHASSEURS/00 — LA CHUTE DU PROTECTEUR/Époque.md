@@ -1,7 +1,16 @@
 ---
 type: chronicle_era
 status: canon
+title: Époque
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- epoque
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Époque
 
 ## Étendue
@@ -62,3 +71,7 @@ Les humains utilisent :
 - premières structures sociales complexes.
 
 Aucun document écrit n'existe dans la Chronique.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

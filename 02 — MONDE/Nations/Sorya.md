@@ -2,10 +2,13 @@
 type: nation
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - nation
+- hollow-roads
+- monde
+- nation
+title: Sorya
+section: MONDE
 ---
+
 # Sorya
 
 ## Fiche rapide

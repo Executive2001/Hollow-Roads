@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: Les Dieux païens sont réels
+section: LORE
 ---
+
 # Les Dieux païens sont réels
 
 ## Vérité

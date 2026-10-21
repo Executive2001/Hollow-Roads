@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-serment-de-fer
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SERMENT DE FER
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Il rédige une doctrine distinguant comportement, nature et culpabilité, qui su
 ## Épilogue
 
 Prépare directement la crise qui mènera un siècle plus tard à la destruction de l’ordre et à la naissance des vrais Chasseurs.
-

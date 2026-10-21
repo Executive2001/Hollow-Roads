@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-des-innocentes
+title: Choix et conséquences
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DES INNOCENTES
 ---
 
 # Choix et conséquences

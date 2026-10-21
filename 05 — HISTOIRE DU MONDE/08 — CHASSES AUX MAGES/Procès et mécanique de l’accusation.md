@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - mages
-  - proces
+- hollow-roads
+- histoire
+- mages
+- proces
+title: Procès et mécanique de l’accusation
+section: HISTOIRE DU MONDE
 ---
+
 # Procès et mécanique de l’accusation
 
 ## Comment une accusation devient condamnation
@@ -31,3 +34,8 @@ Les meilleurs chasseurs deviennent enquêteurs de fait :
 - vérifier scène ;
 - comparer blessures ;
 - identifier faux témoignage.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/08 — CHASSES AUX MAGES/CHASSES AUX MAGES|CHASSES AUX MAGES]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/08 — CHASSES AUX MAGES/Événements majeurs — CHASSES AUX MAGES|Événements majeurs]]

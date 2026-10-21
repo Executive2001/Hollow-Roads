@@ -1,158 +1,130 @@
 ---
 type: espece
-status: draft
-direction_horrifique: true
-couche_realiste: true
-developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-alpha: "[[Alpha — Le Premier Kairnide]]"
-tags:
-  - hollow-roads
-  - bestiaire
+status: canon
+developpement: locked
+revision_bestiaire: 2026-09-25
+categorie: Monstres humanoïdes
+alpha: '[[Alpha — Le Premier Kairnide]]'
+tags: [hollow-roads, bestiaire, kairnides, eshmara, varkhanes]
+title: Kairnides
+section: BESTIAIRE
 ---
 
 # Kairnides
 
 ## Définition
 
-Kairnides est une espèce de Monstres humanoïdes. Espèce humanoïde ancienne liée aux minéraux, aux cavités terrestres et à une physiologie fortement minéralisée.
+Les Kairnides sont une lignée humanoïde masculine issue d'[[Eshmara]] et des dieux masculins majeurs du [[Panthéon Varkhane]].
 
-## Alpha
+Ils constituent le pendant masculin des [[Valkaes]] sans être une simple version masculine de celles-ci.
 
-[[Alpha — Le Premier Kairnide]]
+La différence fondamentale provient de la signature divine varkhane.
 
-## Morphologie
+## Morphologie humaine
 
-Aspect humain au repos ; plaques minérales, lignes cristallines ou durcissement osseux apparaissent lors de l'effort.
+- environ **2,10 m** en moyenne ;
+- ossature très massive ;
+- musculature surnaturellement dense ;
+- grande capacité pulmonaire ;
+- résistance élevée aux traumatismes ;
+- traits encore humains mais présence physique immédiatement anormale.
 
-## Capacités fondamentales
+## Forme de Guerre
 
-- ossature extrêmement dense.
-- durcissement local de la peau.
-- perception des vibrations du sol.
-- orientation souterraine.
-- capacité à conserver des impressions mémorielles dans certaines pierres.
+Tous les Kairnides possèdent une transformation consciente appelée [[Forme de Guerre]].
 
-## Faiblesses et limites
+Selon le Clan peuvent apparaître :
+- cornes ;
+- plaques osseuses ;
+- griffes ;
+- crocs ;
+- épaississement cutané ;
+- croissance musculaire ;
+- modification de la mâchoire ;
+- structures dorsales ;
+- yeux surnaturels ;
+- posture partiellement bestiale.
 
-- poids élevé.
-- mauvaise flottabilité.
-- attaques vibratoires ou sonores ciblées.
-- épuisement minéral nécessitant une alimentation spécifique.
+La transformation n'implique pas une perte automatique de raison.
+
+## Origine
+
+Chaque dieu masculin majeur du Panthéon Varkhane possède un fils fondateur avec Eshmara.
+
+La matrice eshmarienne stabilise le corps.
+
+La signature varkhane pousse cette matrice vers :
+- combat ;
+- adaptation ;
+- survie ;
+- dépassement physique.
+
+## Règle de puissance
+
+Plus le dieu père est puissant, plus le potentiel maximal de la lignée est élevé.
 
 ## Reproduction
 
-Héréditaire ; un enfant Humain + Kairnide est Kairnide.
+La transmission est patrilinéaire.
 
-## Société
+Lorsqu'une descendance viable exprime pleinement la signature kairnide, l'enfant est masculin.
 
-Communautés de carrières, montagnes, villes souterraines ou diasporas urbaines. Les pierres-mémoires jouent souvent un rôle culturel important.
+Le fils hérite du Clan de Sang de son père.
 
-## Rapport aux humains
+## Clans de Sang
 
-Les individus peuvent être hostiles, neutres ou intégrés à la société humaine. L'espèce ne possède pas d'alignement moral obligatoire.
+- [[Clan Korvakh]] — [[Varkhûn]].
+- [[Clan Ghorven]] — [[Ghorak]].
+- [[Clan Draekar]] — [[Draeven]].
+- [[Clan Kharvek]] — [[Kharvok]].
+- [[Clan Morvath]] — [[Morvhan]].
+- [[Clan Zhauren]] — [[Zhaurak]].
 
-## Notes pour les Chasseurs
+## Clan de Serment
 
-Les armes de pénétration ordinaires sont peu efficaces sur les zones durcies ; viser articulations, yeux et tissus non minéralisés.
+Un Kairnide peut être adopté par un autre Clan.
 
-## Statut du canon
+Il faut distinguer :
+- **Clan de Sang** ;
+- **Clan de Serment**.
 
-Les règles biologiques fondamentales sont une base de travail. Les origines historiques précises seront reliées aux époques de la chronologie globale.
+Dans certaines cultures varkhanes, le Clan de Serment peut être socialement plus important que la naissance.
 
-## Formes et apparence détaillée
+## Croissance accélérée
 
-### État de repos et présence discrète
+La croissance kairnide est **extrêmement accélérée après la naissance**.
 
-L'aspect humain au repos masque mal les effets matériels de la densité : une marche résonne, un siège travaille et une passerelle exige de la prudence. L'individu peut contrôler ses déplacements pour limiter ces traces. Le poids ne permet cependant pas à lui seul d'établir une nature surnaturelle.
+Un Kairnide atteint une **maturité biologique adulte complète en environ quatre jours (≈ 96 heures)**. Au terme du quatrième jour, il possède normalement :
+- sa stature adulte ou quasi adulte, autour de 2,10 m selon sa lignée ;
+- une ossature, une musculature et des organes adultes ;
+- une maturité neurologique structurelle ;
+- une maturité reproductive ;
+- la capacité biologique d'accéder à sa [[Forme de Guerre]], même si son contrôle réel dépend encore de son apprentissage.
 
-### Apparence horrifique
+Cette maturation accélérée n'accorde pas automatiquement des connaissances, une maîtrise martiale ou une expérience sociale. Un Kairnide de quatre jours est biologiquement adulte, mais son vécu personnel reste celui de quatre jours.
 
-Des lignes minérales apparaissent sous la peau puis soulèvent des plaques irrégulières autour des épaules et de la mâchoire. Les tissus restent visibles dans les jointures, ce qui rend la matière vivante plus inquiétante qu'une simple statue. Lorsqu'une main se ferme, les surfaces durcies frottent avec un bruit de pierre mouillée.
+La phase de croissance mobilise une quantité massive d'énergie. La matrice eshmarienne et la signature varkhane en fournissent une part surnaturelle, tandis que les besoins alimentaires, hydriques et de repos restent exceptionnellement élevés.
 
-### Passage entre les états
+## Vieillissement après maturité
 
-Le durcissement est local et lié à l'effort ; il n'implique ni transformation complète en roche ni invulnérabilité. Déployer une protection peut restreindre la souplesse de la région concernée. La récupération exige de reconstituer les ressources minérales consommées.
+Après cette croissance initiale de quatre jours, les Kairnides vieillissent beaucoup plus lentement que les humains, avec des variations selon les Clans et la densité de leur signature divine.
 
-## Physiologie et contraintes quotidiennes
+Ils ne possèdent pas l'immortalité biologique d'Eshmara.
 
-Le logement, les moyens de transport et les zones de repos doivent supporter une masse inhabituelle. La mauvaise flottabilité rend l'eau profonde dangereuse même pour un individu très résistant. Les pierres-mémoires conservent certaines impressions ; elles ne constituent pas des enregistrements complets et infaillibles de tout événement.
+## Rapport à Eshmara
 
-## Signes de présence et enquête
+Eshmara est l'ancêtre commune et la source de la matrice corporelle.
 
-Petits éclats, empreintes lourdes et fissures aux endroits où quelqu'un s'est appuyé peuvent suivre un trajet humain. La perception vibratoire dépend du contact avec le support : une rupture de sol modifie les informations disponibles. Les archives culturelles doivent être distinguées des mesures physiques.
+Les pouvoirs directement issus du dieu père ne lui appartiennent pas rétroactivement.
 
-## Exemple de rencontre
+## Rapport aux dieux
 
-*Situation proposée pour le jeu, sans événement historique ajouté au canon.*
+Les Kairnides peuvent refuser leur dieu ancestral.
 
-Une personne retient une porte de cave tandis que sa peau se fend en plaques sombres. Les jointures restent de chair. Ce corps terrifiant peut protéger le groupe d'une menace derrière la porte plutôt que préparer une attaque.
+L'ascendance divine n'annule jamais leur libre arbitre.
 
+## Incompatibilité Valkae
 
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Dossier de terrain — horreur et réalisme
+La signature valkae et la signature kairnide imposent des logiques sexuelles de transmission contradictoires.
 
-> [!note]
-> Les précisions de cette section servent de **direction de conception**. Elles détaillent comment l'espèce fonctionne dans un monde réaliste sans ajouter automatiquement un événement historique au canon.
-
-### Place dans le monde ordinaire
-
-Ces espèces peuvent interagir directement avec la société humaine, parfois sous une apparence entièrement humaine, parfois par dissimulation partielle seulement. Administration, logement, travail, famille, argent, transport et soins restent des contraintes réelles dès lors qu'un individu vit parmi les humains.
-
-### Forme passive, discrète ou de repos
-
-Au repos, un Kairnide peut paraître humain. Sa densité se manifeste matériellement : appuis lourds, choix de mobilier, prudence sur certaines structures et difficulté dans l'eau.
-
-### Forme monstrueuse ou manifestation de chasse
-
-Lors du durcissement, des lignes minérales soulèvent la peau en plaques irrégulières. Les articulations restent faites de tissus souples entre des zones qui ressemblent à de la roche vivante. Le contraste entre mobilité humaine et matière minérale doit être plus inquiétant qu'une transformation en statue.
-
-### Physiologie et limites matérielles
-
-Ossature dense, durcissement local et perception vibratoire ont des contreparties : poids, faible flottabilité, rigidité temporaire et besoins minéraux. Les pierres-mémoires ne sont pas des enregistrements absolus.
-
-### Habitat, ressources et logistique
-
-Mines, carrières, montagnes, sous-sols renforcés et quartiers adaptés sont plausibles, mais les Kairnides peuvent vivre en ville. Logement et transport doivent simplement prendre en compte leur masse et leurs besoins.
-
-### Traces exploitables par une enquête
-
-Empreintes lourdes, fissures localisées, petits éclats minéraux, dommages sur mobilier et trajectoires favorisant les surfaces continues sont des indices cohérents.
-
-### Erreurs d'identification à éviter
-
-Une personne lourde ou une construction endommagée n'est pas une preuve. Il faut établir le durcissement surnaturel ou la perception vibratoire.
-
-### Principes de mise en scène horrifique
-
-- révéler d'abord **un détail impossible**, puis seulement une partie de la forme complète ;
-- laisser le décor réagir à la masse, à la chaleur, aux griffes, à l'eau, au son ou au déplacement ;
-- conserver une possibilité de lecture du comportement : faim, garde, peur, territoire, curiosité, mission ;
-- ne jamais transformer l'apparence monstrueuse en preuve automatique de malveillance ;
-- faire exister une issue autre que le combat lorsque l'intelligence et la situation le permettent.
-
-### Questions à verrouiller plus tard
-
-- origine historique exacte ;
-- répartition géographique ;
-- âge maximal et rythme de vieillissement ;
-- limites chiffrées des capacités ;
-- fréquence réelle de l'espèce à l'époque de Hollow Roads ;
-- relations avec les Vesper et les autres factions.
-
-## Hybridation interespèces
-
-Cette espèce remplit le critère général d'intelligence/conscience permettant une hybridation **si** le partenaire est lui aussi un monstre humanoïde conscient et si la compatibilité biologique du couple est établie.
-
-La possibilité d'un descendant ne garantit ni fertilité ni apparition d'une lignée avec Alpha. Voir [[Matrice de compatibilité hybride]].
-
-## Biologie détaillée
-
-Voir [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/16 — Kairnides/Biologie des Kairnides|Biologie des Kairnides]] pour :
-- minéralisation ;
-- squelette ;
-- nutrition ;
-- reproduction ;
-- médecine ;
-- critères d'hybridation.
+Aucune descendance naturelle viable Valkae/Kairnide n'est connue dans le canon actuel.

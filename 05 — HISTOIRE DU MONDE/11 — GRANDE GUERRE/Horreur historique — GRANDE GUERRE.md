@@ -2,11 +2,14 @@
 type: creative_direction
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - horreur
-  - histoire
+- hollow-roads
+- histoire
+- horreur
+- histoire
+title: Horreur historique — GRANDE GUERRE
+section: HISTOIRE DU MONDE
 ---
+
 # Horreur historique — GRANDE GUERRE
 
 ## Direction

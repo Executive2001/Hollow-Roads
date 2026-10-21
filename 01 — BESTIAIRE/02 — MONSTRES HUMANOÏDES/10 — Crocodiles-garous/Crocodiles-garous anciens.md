@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-espece: "Crocodiles-garous"
+categorie: Monstres humanoïdes
+espece: Crocodiles-garous
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Crocodiles-garous anciens
+section: BESTIAIRE
 ---
 
 # Crocodiles-garous anciens
@@ -20,7 +22,7 @@ Sous-type de [[Crocodiles-garous]].
 
 ## Identité
 
-Lignées à croissance lente atteignant une masse et une longévité hors norme.
+Lignées anciennes atteignant une masse hors norme ; leur durée de vie individuelle reste normalement comparable à celle d’un humain.
 
 ## Traits conservés de l'espèce
 

@@ -4,82 +4,82 @@ status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Morts, esprits et revenants"
-alpha: "[[Alpha — Le Premier Revenu]]"
+revision_bestiaire: 2026-10-16
+categorie: Morts, esprits et revenants
+alpha: '[[Alpha — Le Premier Revenu]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Revenants
+section: BESTIAIRE
 ---
 
 # Revenants
 
-## Définition
+## Définition canonique
 
-Les Revenants sont des morts ayant retrouvé une existence **physique**. Leur corps peut être le cadavre d'origine, un corps restauré, une enveloppe reconstruite ou une structure façonnée par magie.
+Les **Revenants** sont des morts réancrés dans une existence physique de manière **incomplète, défectueuse ou volontairement altérée**.
+
+Ils ne sont pas des personnes pleinement ressuscitées au sens normal, même lorsqu'ils conservent leur conscience et leurs souvenirs.
+
+## Distinction avec les Fantômes
+
+- [[Fantômes|Fantôme]] : âme désincarnée demeurée dans le monde matériel.
+- **Revenant** : âme ou identité réancrée à un corps, une enveloppe ou une structure physique de manière anormale.
+
+## Formation
+
+Les causes principales incluent :
+- résurrection mal exécutée ;
+- restauration interrompue ;
+- nécromancie ;
+- pacte ;
+- malédiction ;
+- réancrage forcé ;
+- volonté ou promesse extrême agissant comme ancre ;
+- phénomène collectif ou rituel défectueux.
+
+## États possibles
+
+### Revenant conscient
+Conserve personnalité, mémoire et jugement ; peut être pacifique.
+
+### Revenant dégradé
+Identité ou perception partiellement endommagée.
+
+### Revenant agressif
+Réanchrage ou dégradation produisant violence, pulsions ou territorialité.
+
+### Revenant asservi
+La nécromancie peut volontairement réancrer une âme de manière à créer un lien de contrôle. Un Revenant peut alors rester conscient tout en étant incapable de désobéir.
+
+## Corps
+
+Le corps peut être :
+- le cadavre d'origine ;
+- un corps partiellement restauré ;
+- une enveloppe reconstruite ;
+- une structure façonnée par magie.
+
+Son activité n'implique pas nécessairement respiration, circulation ou métabolisme humains normaux.
+
+## Libération
+
+Détruire le corps ne garantit pas toujours la résolution du problème. Selon l'ancrage, l'âme peut :
+- être enfin libérée et prise en charge par une Faucheuse ;
+- devenir Fantôme ;
+- rester liée à un objet ou maître ;
+- être rappelée de nouveau.
+
+Il faut donc identifier le mécanisme de retour avant de choisir une réponse.
 
 ## Alpha
 
 [[Alpha — Le Premier Revenu]]
 
-## Distinction avec les Fantômes
-
-Un Revenant peut être touché, blessé, entravé et disséqué. Son existence ne dépend cependant pas toujours des fonctions biologiques normales : certains n'ont plus besoin de respirer, de manger ou de faire circuler du sang.
-
-## Formation
-
-- retour spontané après une mort anormale ;
-- promesse ou volonté extrême ;
-- nécromancie ;
-- sacrifice ;
-- malédiction ;
-- phénomène collectif ;
-- pacte.
-
-## Capacités communes
-
-- résistance à la douleur ;
-- fonctionnement malgré des blessures graves ;
-- force supérieure à celle d'un corps humain ordinaire ;
-- mémoire variable ;
-- résistance aux maladies et poisons biologiques.
-
-## Faiblesses
-
-La destruction du corps peut suffire chez certains, mais d'autres nécessitent la rupture d'un rituel, d'une ancre ou d'un lien magique.
-
 ## Sous-types
 
 [[Revenants conscients]], [[Revenants traqueurs]], [[Revenants cousus]], [[Revenants nécromantiques]], [[Revenants de promesse]], [[Revenants légionnaires]], [[Revenants familiaux]], [[Revenants sacrifiés]], [[Revenants gardiens]], [[Revenants sans visage]], [[Revenants de fosse]], [[Revenants d’exécution]], [[Noyé]].
-
-## Formes et apparence détaillée
-
-### État de repos et présence discrète
-
-Un corps restauré peut sembler humain ; un cadavre dégradé peut seulement rester immobile sous des vêtements. La discrétion varie selon l'origine du retour, et il n'existe pas de phase humaine saine garantie.
-
-### Apparence horrifique
-
-Le mouvement ne correspond plus à l'état des tissus. Un torse s'affaisse sans interrompre la marche, des articulations raides sont tirées par une force persistante et une voix reconnaissable passe à travers une gorge qui ne devrait plus fonctionner. La décomposition, la reconstruction ou les marques de mort doivent rester cohérentes avec le corps documenté.
-
-### Passage entre les états
-
-Le passage inquiétant est souvent une remise en mouvement plutôt qu'une métamorphose. Un Revenant peut se relever sans reprendre une respiration normale. Une résistance surnaturelle ne répare pas nécessairement tendons, os et points d'appui : un corps peut continuer à vouloir agir sans pouvoir se déplacer correctement.
-
-## Physiologie et contraintes quotidiennes
-
-Le lien qui maintient le retour et l'entretien du corps sont deux questions différentes. Certains individus doivent protéger leurs tissus ou renouveler une stabilisation magique. La personnalité peut survivre assez bien pour permettre une vie relationnelle ; l'absence de fonctions biologiques humaines ne prouve pas l'absence de volonté.
-
-## Signes de présence et enquête
-
-Relier identité, décès, état du corps et mécanisme de retour. Vérifier si une neutralisation matérielle suffit ou si une ancre permet une reprise ultérieure. La bonne stratégie peut consister à interrompre une commande extérieure ou à accomplir une obligation plutôt qu'à détruire la personne revenue.
-
-## Exemple de rencontre
-
-*Situation proposée pour le jeu, sans événement historique ajouté au canon.*
-
-Un défunt reconnaît sa famille, mais son corps recommence chaque nuit un trajet qu'il affirme ne pas vouloir suivre. L'enquête porte sur la source du mouvement et la possibilité de lui rendre son autonomie.
-
 
 <!-- REVISION-HORREUR-REALISME-V2 -->
 ## Dossier de terrain — horreur et réalisme

@@ -1,12 +1,14 @@
 ---
 type: artifact
 status: draft
-origin:
-owner:
-danger:
+origin: null
+owner: null
+danger: null
 tags:
-  - hollow-roads
-  - objet
+- hollow-roads
+- objet
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

@@ -1,0 +1,50 @@
+{
+  "title": "APRÈS LE TOMBEAU — Éliamisme, Mort et Faucheuses",
+  "date": "2026-10-16",
+  "base_archive": "Hollow_Roads_LE_MARCHEUR_FERMETURE_HISTORIQUE_29_33_EC_2026-10-16.zip",
+  "status": "completed",
+  "chronicle_status": "draft",
+  "new_files": [
+    "11 — BIBLE DU CANON/CANON — Faucheuses.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Entités cosmiques/Faucheuses.md",
+    "06 — CHRONIQUES DES CHASSEURS/06 — APRÈS LE TOMBEAU/33 EC — Premiers jours après le tombeau.md"
+  ],
+  "modified_core_files": [
+    "11 — BIBLE DU CANON/CANON — Mort.md",
+    "11 — BIBLE DU CANON/CANON — Religions.md",
+    "11 — BIBLE DU CANON/CANON — Cosmologie.md",
+    "11 — BIBLE DU CANON/CANON — Règles immuables.md",
+    "02 — MONDE/Cosmologie/Mort et après-vie.md",
+    "08 — PERSONNAGES/Primordiaux/Mort.md",
+    "08 — PERSONNAGES/Primordiaux/Theon.md",
+    "08 — PERSONNAGES/Célestes/Eliam.md",
+    "04 — LORE/Surnaturel/Mort, résurrection et retour.md",
+    "04 — LORE/Religions/Voie d’Eliam.md",
+    "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/01 — Fantômes/Fantômes.md",
+    "01 — BESTIAIRE/01 — MORTS, ESPRITS ET REVENANTS/02 — Revenants/Revenants.md",
+    "06 — CHRONIQUES DES CHASSEURS/06 — APRÈS LE TOMBEAU/APRÈS LE TOMBEAU.md",
+    "06 — CHRONIQUES DES CHASSEURS/06 — APRÈS LE TOMBEAU/Histoire principale.md",
+    "06 — CHRONIQUES DES CHASSEURS/06 — APRÈS LE TOMBEAU/Conséquences canoniques.md",
+    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md"
+  ],
+  "open_nomenclature": [
+    "identité des Premières Faucheuses",
+    "nombre exact des Premières Faucheuses",
+    "nom définitif des passages funéraires — Chemins Funèbres reste un nom de travail",
+    "identité de la première Faucheuse rencontrée par Cassian",
+    "noms définitifs Ioram, Serah, Dorian et Baran si la passe de nomenclature les modifie",
+    "détails exacts de la rencontre Eliam–Mirea",
+    "structure ultérieure complète d’APRÈS LE TOMBEAU"
+  ],
+  "audit": {
+    "files": 8482,
+    "markdown": 2708,
+    "wikilinks": 10490,
+    "unresolved": 0,
+    "ambiguities": 0,
+    "invalid_yaml": 0,
+    "invalid_json_canvas": 0,
+    "invalid_base": 0,
+    "encoded_paths": 0
+  }
+}

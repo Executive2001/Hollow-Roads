@@ -2,10 +2,13 @@
 type: village
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - village
+- hollow-roads
+- monde
+- village
+title: Vezna
+section: MONDE
 ---
+
 # Vezna
 
 - **Pays :** [[Vezdaria]]

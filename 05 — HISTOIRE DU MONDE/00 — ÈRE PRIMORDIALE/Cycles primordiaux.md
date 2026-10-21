@@ -3,11 +3,14 @@ type: era_detail
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - theon
-  - noctis
+- hollow-roads
+- histoire
+- theon
+- noctis
+title: Cycles primordiaux
+section: HISTOIRE DU MONDE
 ---
+
 # Cycles primordiaux
 
 ## Fonctionnement

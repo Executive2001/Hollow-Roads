@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - langues
-  - index
+- hollow-roads
+- monde
+- langues
+- index
+title: Langues
+section: MONDE
 ---
+
 # Langues
 
 ## Principe

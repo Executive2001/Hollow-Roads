@@ -2,10 +2,13 @@
 type: culture
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - culture
+- hollow-roads
+- monde
+- culture
+title: Khemaris
+section: MONDE
 ---
+
 # Khemaris
 
 ## Aire principale
@@ -51,3 +54,20 @@ Patrimoine monumental, tourisme, mégapoles et agriculture intensive du fleuve c
 ## Règle de représentation
 
 Cette culture ne doit pas être réduite à son panthéon, à ses monstres ou à une époque ancienne. La majorité de ses membres vivent une vie ordinaire et ne possèdent aucune connaissance surnaturelle spécialisée.
+
+<!-- GUERRE-AELYRIENNE-2026-09-26:START -->
+## LE SANG DES DIEUX — période de guerre avec les Aelyriens
+
+Une guerre majeure oppose une partie du monde khemari aux cités aelyriennes après une crise de routes et de droits de passage autour de [[Thérakos]].
+
+La culture khemarie ne doit pas être réduite au camp ennemi. Ses institutions centralisées, sa bureaucratie, son irrigation et sa logistique produisent une manière différente d'organiser la guerre.
+
+### Doctrine militaire de travail
+
+- forte administration logistique ;
+- importance des archers ;
+- chars légers utilisés pour reconnaissance, commandement et harcèlement ;
+- capacité à réorganiser des forces après une défaite locale.
+
+[[Naresh]] représente le commandement humain avant l'escalade panthéonique. [[Setari]] intervient ensuite comme fils direct d'[[Akar-Re]].
+<!-- GUERRE-AELYRIENNE-2026-09-26:END -->

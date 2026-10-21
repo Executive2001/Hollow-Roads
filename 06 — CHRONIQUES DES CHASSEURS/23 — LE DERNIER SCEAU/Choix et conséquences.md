@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-sceau
+title: Choix et conséquences
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER SCEAU
 ---
 
 # Choix et conséquences

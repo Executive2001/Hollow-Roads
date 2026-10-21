@@ -2,11 +2,14 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - politique
-  - geopolitique
+- hollow-roads
+- histoire
+- politique
+- geopolitique
+title: Contexte politique — GRANDE PESTE
+section: HISTOIRE DU MONDE
 ---
+
 # Contexte politique — GRANDE PESTE
 
 ## Situation générale

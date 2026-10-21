@@ -9,6 +9,8 @@ tags:
 origine_1: Vampire
 origine_2: Jaguar-garou
 alpha: Le Premier Zaryk
+title: Zaryks
+section: BESTIAIRE
 ---
 
 # Zaryks

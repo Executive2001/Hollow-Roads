@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - lieux
+- hollow-roads
+- lore
+- surnaturel
+- lieux
+title: Zones de résonance
+section: LORE
 ---
+
 # Zones de résonance
 
 ## Définition

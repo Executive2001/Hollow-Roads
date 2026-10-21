@@ -2,9 +2,11 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - vesper
+- hollow-roads
+- factions
+- vesper
+title: Arbre généalogique
+section: FACTIONS
 ---
 
 # Arbre généalogique

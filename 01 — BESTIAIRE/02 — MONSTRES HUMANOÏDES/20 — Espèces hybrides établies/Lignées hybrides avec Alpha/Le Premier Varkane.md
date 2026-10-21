@@ -7,6 +7,8 @@ tags:
 - hybrides
 - alpha
 - varkane
+title: Le Premier Varkane
+section: BESTIAIRE
 ---
 
 # Le Premier Varkane

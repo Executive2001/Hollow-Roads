@@ -7,6 +7,9 @@ tags:
 - la-guerre-occulte
 periode: 1942–1945 EC
 protagoniste: Elias Vesper
+title: LA GUERRE OCCULTE
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE OCCULTE
 ---
 
 # LA GUERRE OCCULTE

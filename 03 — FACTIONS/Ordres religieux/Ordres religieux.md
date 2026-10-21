@@ -2,8 +2,14 @@
 type: index
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, factions, religion]
+tags:
+- hollow-roads
+- factions
+- religion
+title: Ordres religieux
+section: FACTIONS
 ---
+
 # Ordres religieux
 
 ## Définition
@@ -50,3 +56,9 @@ Leurs ressources réelles viennent de :
 - réseaux sociaux et familiaux.
 
 Le surnaturel n'efface jamais cette base matérielle.
+
+<!-- PRECEDENT-ARQASHI-2026-09-26:START -->
+## Précédent historique
+
+- [[03 — FACTIONS/Ordres religieux/Gardiens des Noms|Gardiens des Noms]] — tradition funéraire et civique issue de la mémoire des victimes de Narakh.
+<!-- PRECEDENT-ARQASHI-2026-09-26:END -->

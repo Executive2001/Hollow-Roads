@@ -5,12 +5,14 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres humanoïdes"
-espece: "Coyotes-garous"
+categorie: Monstres humanoïdes
+espece: Coyotes-garous
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — Le Premier Coyote
+section: BESTIAIRE
 ---
 
 # Alpha — Le Premier Coyote

@@ -9,6 +9,8 @@ tags:
 origine_1: Lamie
 origine_2: Sirène
 alpha: La Première Neralis
+title: Neralis
+section: BESTIAIRE
 ---
 
 # Neralis

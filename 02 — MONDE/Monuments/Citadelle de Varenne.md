@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Citadelle de Varenne
+section: MONDE
 ---
+
 # Citadelle de Varenne
 
 - **Localisation :** Varenne, Varennie

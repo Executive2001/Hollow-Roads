@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - agence_gouvernementale
+- hollow-roads
+- factions
+- agence_gouvernementale
+title: Bureau hoshari de coordination spirituelle et catastrophes
+section: FACTIONS
 ---
+
 # Bureau hoshari de coordination spirituelle et catastrophes
 
 ## Fiche rapide

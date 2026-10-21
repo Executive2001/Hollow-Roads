@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-guerre-des-archives
+title: Conséquences canoniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE DES ARCHIVES
 ---
 
 # Conséquences canoniques

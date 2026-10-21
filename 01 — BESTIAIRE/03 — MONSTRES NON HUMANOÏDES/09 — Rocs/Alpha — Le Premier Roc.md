@@ -5,12 +5,14 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres non humanoïdes"
-espece: "Rocs"
+categorie: Monstres non humanoïdes
+espece: Rocs
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — Le Premier Roc
+section: BESTIAIRE
 ---
 
 # Alpha — Le Premier Roc

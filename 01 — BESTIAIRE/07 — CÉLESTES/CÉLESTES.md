@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: CÉLESTES
+section: BESTIAIRE
 ---
 
 # CÉLESTES
@@ -47,11 +49,11 @@ Du rang le plus modeste au plus élevé :
 - [[Caladrya — Seuils]]
 - [[Judraël — Jugement]]
 
-## Aurelian, huitième Prince originel
+## Aurelian, premier Archonte créé
 
-[[Aurelian — Gardien des Enfers]] était le huitième Prince Archonte originel et le Porteur de Lumière.
+[[Aurelian — Gardien des Enfers]] est le **premier Archonte créé par Theon** et le premier des huit Princes Archontes originels. Il porte le titre de Porteur de Lumière.
 
-Theon lui accorda un libre arbitre exceptionnel.
+Aurelian n'est **pas créé avec une compréhension achevée du libre arbitre**. La Marque, son lien avec Noctis, ses expériences et ses conflits font émerger progressivement cette compréhension. Il devient ensuite le premier Céleste à la formaliser explicitement et peut aider d'autres Célestes à reconnaître la possibilité du refus.
 
 Après sa chute et son bannissement, le Paradis ne compte plus que sept Princes Archontes actifs.
 
@@ -61,7 +63,7 @@ Après la résurrection d'[[Eliam — Théandrin|Eliam]], Theon et Eliam quitten
 
 ## Néphilim
 
-Une union entre un Céleste et un humain produit un [[Néphilim]]. Le rang du parent céleste détermine le potentiel maximal de l'enfant, sans fixer sa moralité ni sa puissance finale.
+Un [[Néphilim]] peut naître par la voie de deux humains dont l’un accueille un Céleste au moment de la conception ; exceptionnellement, une ascendance de monstre humanoïde intelligent compatible peut aussi participer à sa conception. L’hôte reste le parent biologique ; le Céleste transmet l’ascendance métaphysique. Le Néphilim dépasse toujours ce parent surnaturel en puissance, sur une échelle déterminée par son rang.
 
 ## Libre arbitre
 

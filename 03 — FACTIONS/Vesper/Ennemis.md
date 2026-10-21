@@ -3,11 +3,14 @@ type: faction_lore
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - factions
-  - vesper
-  - relations
+- hollow-roads
+- factions
+- vesper
+- relations
+title: Ennemis
+section: FACTIONS
 ---
+
 # Ennemis
 
 ## Principe

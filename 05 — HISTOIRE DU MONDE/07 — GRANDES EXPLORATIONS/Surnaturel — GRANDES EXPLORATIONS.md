@@ -2,10 +2,13 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - surnaturel
+- hollow-roads
+- histoire
+- surnaturel
+title: Surnaturel — GRANDES EXPLORATIONS
+section: HISTOIRE DU MONDE
 ---
+
 # Surnaturel — GRANDES EXPLORATIONS
 
 ## Situation
@@ -13,7 +16,7 @@ Les Européens analogues découvrent panthéons, meutes, sanctuaires et créatur
 
 ## Niveau de connaissance
 
-Les catégories modernes du [[BESTIAIRE]] ne doivent pas être projetées artificiellement dans le passé.
+Les catégories modernes du [[01 — BESTIAIRE/BESTIAIRE|BESTIAIRE]] ne doivent pas être projetées artificiellement dans le passé.
 
 Les témoins disposent de mots locaux.
 

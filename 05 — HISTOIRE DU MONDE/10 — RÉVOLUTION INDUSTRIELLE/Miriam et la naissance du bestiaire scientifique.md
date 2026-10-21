@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - miriam
-  - bestiaire
+- hollow-roads
+- histoire
+- miriam
+- bestiaire
+title: Miriam et la naissance du bestiaire scientifique
+section: HISTOIRE DU MONDE
 ---
+
 # Miriam et la naissance du bestiaire scientifique
 
 ## Avant Miriam

@@ -5,12 +5,14 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres non humanoïdes"
-espece: "Arachnides anciennes"
+categorie: Monstres non humanoïdes
+espece: Arachnides anciennes
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — La Première Tisseuse
+section: BESTIAIRE
 ---
 
 # Alpha — La Première Tisseuse

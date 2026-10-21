@@ -2,10 +2,13 @@
 type: city_network
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - enfer
+- hollow-roads
+- monde
+- enfer
+title: Domaines des Princes Archidémons
+section: MONDE
 ---
+
 # Domaines des Princes Archidémons
 
 ## Position

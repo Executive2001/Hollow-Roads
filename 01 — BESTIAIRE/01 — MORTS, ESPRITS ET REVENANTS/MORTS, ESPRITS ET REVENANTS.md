@@ -5,10 +5,12 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-alpha: "[[Alpha — L’Outre-Mort]]"
+alpha: '[[Alpha — L’Outre-Mort]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: MORTS, ESPRITS ET REVENANTS
+section: BESTIAIRE
 ---
 
 # MORTS, ESPRITS ET REVENANTS

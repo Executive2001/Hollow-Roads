@@ -5,10 +5,12 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Infernaux"
+categorie: Infernaux
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Dévoreurs d’âmes
+section: BESTIAIRE
 ---
 
 # Dévoreurs d’âmes
@@ -41,7 +43,7 @@ Deux individus du même rang peuvent différer fortement selon :
 
 ## Cambion correspondant
 
-Une union viable avec un humain produit un Cambion du rang correspondant. Voir [[Cambions]].
+Lorsqu’il possède un humain au moment où cet hôte conçoit un enfant avec un autre humain, sa signature peut produire un Cambion du rang correspondant. Voir [[Cambions]].
 
 ## Présence contenue
 

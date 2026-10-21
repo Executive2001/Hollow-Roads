@@ -1,15 +1,20 @@
 ---
 type: dieu_paien
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+revision_bestiaire: '2026-09-25'
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+- dieux-paiens
+- aelyriens
+- pantheon-aelyrien
+title: Thalerya
+section: BESTIAIRE
 ---
 
 # Thalerya
@@ -18,7 +23,7 @@ tags:
 
 **Mers, tempêtes et navigation**
 
-Thalerya incarne et influence ce domaine sans le posséder de manière absolue. Son autorité reste celle d'une divinité secondaire, très inférieure à celle d'un Primordial.
+Thalerya incarne et influence ce domaine sans le posséder de manière absolue. Elle reste une divinité païenne majeure : dans des conditions neutres, cette divinité demeure individuellement moins puissante qu'un [[Archonte]] et très inférieure à un Primordial.
 
 
 ## Statut dans le panthéon
@@ -103,3 +108,11 @@ Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et r
 ### Rencontre
 
 Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+
+## L’ODYSSÉE DU TONNERRE
+
+[[Néréthia]] est la grande cité tutélaire associée à Thalerya.
+
+Palette canonique dans la Chronique : vert marin et argent nacré.
+
+Après la crise du [[Kraken]], Thalerya accorde à [[L’Écume d’Aster]] une bénédiction limitée sans en faire un navire magique autonome ni indestructible.

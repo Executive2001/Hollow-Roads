@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - societe
+- hollow-roads
+- lore
+- religion
+- societe
+title: Relations interreligieuses
+section: LORE
 ---
+
 # Relations interreligieuses
 
 ## Principe

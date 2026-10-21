@@ -1,7 +1,16 @@
 ---
 type: chronicle_act
 status: canon
+title: Acte III — Le Monde sans Hommes
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- acte
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Acte III — Le Monde sans Hommes
 
 ## Époque

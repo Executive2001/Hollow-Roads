@@ -5,11 +5,13 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Dieux païens"
-alpha: "[[Alpha — Ashkar]]"
+categorie: Dieux païens
+alpha: '[[Alpha — Ashkar]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Panthéon Arqashi
+section: BESTIAIRE
 ---
 
 # Panthéon Arqashi
@@ -54,9 +56,9 @@ Le panthéon ne fonctionne pas comme une administration parfaitement unifiée. L
 - [[Shira]] — prêtresse-guerrière de Belara.
 - [[Belrek]] — bâtisseur surhumain de la lignée de Mardekh.
 
-## Rapport à Theon et aux Célestes
+## Rapport au Créateur et aux Célestes
 
-Les prêtres arqashites n'interprètent pas nécessairement Theon et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
+Les prêtres arqashites n'interprètent pas nécessairement le Créateur et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
 
 ## Statut moderne
 
@@ -113,3 +115,67 @@ L'existence objective des dieux ne rend pas l'institution humaine infaillible. L
 - statut juridique des sanctuaires ;
 - place exacte du panthéon dans l'éducation et la vie publique ;
 - relations institutionnelles avec les autres religions.
+
+## Rôle dans L’ÂGE DES MONSTRES
+
+Le Panthéon Arqashi devient l’un des principaux acteurs divins de la transition entre l’Âge des Monstres et les premières civilisations structurées.
+
+La Chronique [[06 — CHRONIQUES DES CHASSEURS/01 — L’ÂGE DES MONSTRES/L’ÂGE DES MONSTRES|L’ÂGE DES MONSTRES]] met particulièrement en avant :
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Ashkar|Ashkar]] — ordre, souveraineté et organisation ;
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Kadar|Kadar]] — connaissance, archives et émergence de la magie humaine structurée ;
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Zarik|Zarik]] — contrats, dette et différence entre pacte légitime et manipulation ;
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Eresh|Eresh]] — mémoire des morts et serments funéraires.
+
+Les dieux n’inventent pas la civilisation humaine.
+
+Ils accélèrent, structurent ou protègent des évolutions déjà humaines.
+
+<!-- ACTE-IV-2026-09-26:START -->
+## Acte IV — premier accord urbain
+
+Après avoir découvert une magie humaine simple, Narek comprend qu'elle ne suffit pas pour vaincre Vezrakh et les Cambions loyaux.
+
+Il demande au Panthéon des connaissances plus avancées.
+
+Ashkar formule la condition principale : les Kalem doivent commencer à transformer le [[02 — MONDE/Sites surnaturels/Haut-Lieu d’Arqash|Haut-Lieu d’Arqash]], jusque-là lieu de rassemblement saisonnier, en première cité permanente liée à son culte.
+
+Narek ne promet pas son peuple. Il retourne consulter les Kalem.
+
+Après leur accord, les travaux d'[[02 — MONDE/Villes/Ashkarim|Ashkarim]] commencent. Le Panthéon transmet alors à Narek les premières connaissances panthéoniques qui seront utilisées dans l'Acte V.
+
+### Héritage
+
+Ashkarim devient le précédent.
+
+Au fil des générations suivantes, les habitants et leurs descendants fondent d'autres cités liées aux autres divinités arqashies, participant à la naissance d'une civilisation urbaine panthéonique.
+<!-- ACTE-IV-2026-09-26:END -->
+
+<!-- ACTE-V-2026-09-26:START -->
+## Acte V — alliance fondatrice
+
+Le Panthéon honore l’accord lorsque la fondation d’Ashkarim devient réelle.
+
+Ashkar, Kadar, Zarik et Eresh transmettent à Narek une magie spécialisée qui permet de :
+- protéger ;
+- stabiliser ;
+- lire ;
+- délier ;
+- analyser des engagements ;
+- rompre certains liens ;
+- neutraliser les traces rituelles des morts ;
+- distinguer momentanément Kharan de Vezrakh.
+
+Cette transmission ne crée pas un sorcier omniscient. Narek reste un humain récemment formé qui maîtrise quelques outils très adaptés à une situation précise.
+
+## Héritage urbain
+
+Ashkarim devient le précédent à partir duquel d’autres cités associées aux membres du Panthéon seront fondées sur plusieurs générations.
+
+Le Panthéon ne crée pas seul la civilisation : il accélère, encadre et influence des institutions construites par les populations humaines elles-mêmes.
+<!-- ACTE-V-2026-09-26:END -->
+
+## Navigation interne
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Dieux/Dieux|Dieux]]
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/04 — Panthéon Arqashi/Demi-dieux/Demi-dieux|Demi-dieux]]

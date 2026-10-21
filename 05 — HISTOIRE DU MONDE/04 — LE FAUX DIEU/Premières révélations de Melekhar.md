@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - melekhar
-  - nahrite
+- hollow-roads
+- histoire
+- melekhar
+- nahrite
+title: Premières révélations de Melekhar
+section: HISTOIRE DU MONDE
 ---
+
 # Premières révélations de Melekhar
 
 ## Opportunité
@@ -48,3 +51,8 @@ Il ment surtout sur :
 Les premiers croyants ne savent pas qu'ils parlent à Melekhar.
 
 Leurs valeurs morales, structures sociales et débats sont humains.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]

@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_celeste
+- hollow-roads
+- factions
+- organisation_celeste
+title: Dissidents de l’Aube
+section: FACTIONS
 ---
+
 # Dissidents de l’Aube
 
 ## Fiche rapide

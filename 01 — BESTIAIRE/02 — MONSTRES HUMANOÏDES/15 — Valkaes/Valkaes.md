@@ -1,157 +1,170 @@
 ---
 type: espece
-status: draft
-direction_horrifique: true
-couche_realiste: true
-developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-alpha: "[[Alpha — La Première Valkae]]"
-tags:
-  - hollow-roads
-  - bestiaire
+status: canon
+developpement: locked
+revision_bestiaire: 2026-09-25
+categorie: Monstres humanoïdes
+alpha: '[[Alpha — La Première Valkae]]'
+tags: [hollow-roads, bestiaire, valkaes, eshmara, aelyriens]
+title: Valkaes
+section: BESTIAIRE
 ---
 
 # Valkaes
 
 ## Définition
 
-Valkaes est une espèce de Monstres humanoïdes. Ancienne espèce humanoïde prédatrice dont l'identité exacte reste volontairement ouverte. Le canon de travail les définit comme des êtres capables de percevoir et de perturber les rythmes vitaux plutôt que de consommer sang ou âme.
+Les Valkaes sont une lignée humanoïde consciente issue de [[Eshmara]] et des dieux masculins majeurs du [[Panthéon Aelyrien]].
 
-## Alpha
+Elles constituent l'équivalent interne à Hollow Roads des grandes traditions d'« Amazones », mais le mot n'est pas nécessairement utilisé diégétiquement.
 
-[[Alpha — La Première Valkae]]
+Elles ne sont pas visuellement monstrueuses.
+
+## Origine
+
+Chaque dieu masculin majeur du Panthéon Aelyrien a une fille fondatrice avec Eshmara.
+
+La matrice eshmarienne :
+- rend la conception viable ;
+- stabilise une physiologie surnaturelle ;
+- impose une transmission féminine.
+
+La signature du dieu père :
+- fournit les pouvoirs de lignée ;
+- définit une partie du potentiel ;
+- fixe un plafond métaphysique.
+
+## Règle de puissance
+
+Plus le dieu père est puissant, plus le potentiel moyen de la lignée est élevé.
+
+Cela ne garantit jamais qu'un individu batte automatiquement un autre :
+- âge ;
+- expérience ;
+- entraînement ;
+- reliques ;
+- circonstances ;
+- talent personnel
+
+restent déterminants.
 
 ## Morphologie
 
-Humanoïdes élancés, pupilles capables de se contracter en motifs anormaux et réseau vasculaire visible lors de l'usage de leurs pouvoirs.
+- apparence très proche d'une humaine ;
+- taille moyenne autour de **1,75 m** ;
+- constitution athlétique ;
+- densité musculaire supérieure à l'humain ;
+- grande résistance osseuse et articulaire ;
+- beauté physique statistiquement exceptionnelle.
 
-## Capacités fondamentales
+Cette beauté est biologique et surnaturellement stabilisée, mais aucune Valkae n'atteint naturellement le contrôle morphique total d'Eshmara.
 
-- perception du rythme cardiaque et de la tension musculaire.
-- accélération temporaire de leurs propres réflexes.
-- capacité à perturber l'équilibre ou la coordination par contact.
-- grande précision physique.
-- longévité supérieure à l'humain.
+## Croissance accélérée
 
-## Faiblesses et limites
+La croissance valkae est **extrêmement accélérée après la naissance**.
 
-- surcharge sensorielle.
-- coût métabolique élevé après accélération.
-- faible efficacité sur les créatures dépourvues de physiologie normale.
-- blessures internes difficiles à régénérer.
+Une Valkae passe du stade néonatal à une **maturité biologique adulte complète en environ quatre jours (≈ 96 heures)**. À la fin du quatrième jour, son organisme a atteint :
+- sa taille adulte ou quasi adulte ;
+- une musculature et une ossature fonctionnellement adultes ;
+- une maturité neurologique structurelle ;
+- une maturité reproductive ;
+- une apparence correspondant approximativement à une humaine d'environ **25 ans**.
+
+Cette croissance ne lui donne pas des souvenirs, une culture ou une expérience qu'elle n'a pas vécus. Une Valkae de quatre jours possède donc un cerveau biologiquement adulte et une capacité d'apprentissage extrêmement élevée, mais seulement quelques jours d'expérience personnelle.
+
+La phase de croissance exige une dépense énergétique considérable. La matrice eshmarienne et la signature divine fournissent une partie de cette énergie, mais la jeune Valkae présente également des besoins très élevés en nourriture, hydratation et repos pendant ces quatre jours.
+
+## Vieillissement après maturité
+
+Une fois la maturité atteinte au terme de ces quatre jours, le vieillissement ralentit presque jusqu'à l'arrêt sans disparaître complètement.
+
+Repères de conception :
+- née vers -500 : apparence possible autour de 27 ans à l'époque moderne ;
+- née vers -1000 : apparence possible autour de 32 ans.
+
+Ces valeurs sont indicatives, pas une formule mathématique absolue. La croissance initiale accélérée et le vieillissement ultérieur sont deux phénomènes distincts.
 
 ## Reproduction
 
-Héréditaire ; l'enfant d'un humain et d'une Valkae est Valkae.
+Une Valkae ne donne naissance qu'à des **filles**.
+
+La transmission est matrilinéaire.
+
+Une fille hérite de la Maison de Sang de sa mère lorsque la signature valkae s'exprime.
+
+Un père humain peut transmettre des traits physiques ou psychologiques, mais il ne remplace pas la signature divine de la Maison.
+
+## Maisons de Sang
+
+- [[Oryonides]] — [[Oryon]].
+- [[Varkéides]] — [[Varkéon]].
+- [[Damarides]] — [[Damaros]].
+- [[Héliorides]] — [[Helior]].
+- [[Thérakides]] — [[Therak]].
+- [[Ilyrides]] — [[Ilyros]].
+- [[Phaérides]] — [[Phaeron]].
+
+## Maison d’Adoption
+
+Une Valkae peut être élevée par une autre Maison.
+
+Il faut alors distinguer :
+- **Maison de Sang** ;
+- **Maison d'Adoption**.
+
+La Maison d'Adoption peut être plus importante culturellement sans modifier la signature biologique.
 
 ## Société
 
-Maisons anciennes centrées sur la discipline corporelle, la mémoire des lignées et la maîtrise de soi.
+Les sociétés valkaes sont généralement matrilinéaires, mais pas nécessairement uniformes.
 
-## Rapport aux humains
+Toutes les Valkaes ne sont pas guerrières.
 
-Les individus peuvent être hostiles, neutres ou intégrés à la société humaine. L'espèce ne possède pas d'alignement moral obligatoire.
+Elles peuvent être :
+- dirigeantes ;
+- érudites ;
+- prêtresses ;
+- artisanes ;
+- médecins ;
+- diplomates ;
+- exploratrices ;
+- marchandes ;
+- artistes.
 
-## Notes pour les Chasseurs
+Le mythe de « peuple de guerrières » vient surtout de la visibilité de leurs armées.
 
-Leur danger vient de la précision plus que de la force brute. Les combats prolongés réduisent progressivement leur avantage.
+## Rapport à Eshmara
 
-## Statut du canon
+Eshmara est leur ancêtre commune, mais pas leur déesse.
 
-Les règles biologiques fondamentales sont une base de travail. Les origines historiques précises seront reliées aux époques de la chronologie globale.
+Elle reconnaît dans leur organisme :
+- sa propre matrice ;
+- des éléments divins qu'elle ne possédait pas elle-même.
 
-## Formes et apparence détaillée
+## Rapport aux dieux
 
-### État de repos et présence discrète
+Une Valkae n'appartient jamais à son dieu ancestral.
 
-Le corps élancé paraît humain tant que ses accélérations restent contenues. L'individu peut orienter son attention vers le cou, la poitrine ou les mains d'un interlocuteur pour lire tension et rythme. Cette observation ne donne pas accès à ses pensées, à ses intentions certaines ni à une connaissance médicale parfaite.
+Elle peut refuser :
+- un ordre ;
+- une mission ;
+- une tradition ;
+- un culte.
 
-### Apparence horrifique
+## Incompatibilité Kairnide
 
-Le réseau vasculaire se dessine sous la peau comme une carte en train de se remplir. Les pupilles se contractent en motifs irréguliers tandis que le visage conserve une immobilité presque cérémonieuse. Un doigt se pose au bon endroit et la victime perd un appui ; le geste semble beaucoup trop petit pour la réaction qu'il provoque.
+La transmission Valkae impose une descendance féminine.
 
-### Passage entre les états
+La transmission [[Kairnides|Kairnide]] impose une descendance masculine.
 
-Il s'agit d'une activation physiologique inquiétante, pas nécessairement d'une seconde anatomie géante. Les accélérations sont temporaires et le contact reste requis pour les perturbations décrites. Aucun arrêt cardiaque à distance ni contrôle universel du vivant n'est ajouté à l'espèce.
+Une union Valkae/Kairnide ne produit donc normalement aucune descendance naturelle viable.
 
-## Physiologie et contraintes quotidiennes
+## Classification morale
 
-Discipline, repos et alimentation soutiennent les séquences d'accélération. Une surcharge de signaux ou des rythmes difficiles à distinguer peuvent réduire la précision. Les êtres sans physiologie ordinaire offrent peu de prises ; une blessure interne conserve des conséquences durables.
+Origine monstrueuse ne signifie pas apparence monstrueuse ni malveillance.
 
-## Signes de présence et enquête
+Les Valkaes illustrent explicitement cette règle du Bestiaire.
 
-Des témoins décrivent une chute après un contact bref alors que le lieu montre peu de dommages. La répétition du même placement de main et l'épuisement après plusieurs interventions sont plus informatifs qu'une silhouette étrange. L'origine et l'identité complètes de l'espèce restent ouvertes.
-
-## Exemple de rencontre
-
-*Situation proposée pour le jeu, sans événement historique ajouté au canon.*
-
-Un agresseur rate plusieurs fois son geste parce que ses jambes ne suivent plus son intention. Face à lui, la Valkae respire de plus en plus difficilement sous un visage calme. Le danger et la limite deviennent visibles dans la même scène.
-
-
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Dossier de terrain — horreur et réalisme
-
-> [!note]
-> Les précisions de cette section servent de **direction de conception**. Elles détaillent comment l'espèce fonctionne dans un monde réaliste sans ajouter automatiquement un événement historique au canon.
-
-### Place dans le monde ordinaire
-
-Ces espèces peuvent interagir directement avec la société humaine, parfois sous une apparence entièrement humaine, parfois par dissimulation partielle seulement. Administration, logement, travail, famille, argent, transport et soins restent des contraintes réelles dès lors qu'un individu vit parmi les humains.
-
-### Forme passive, discrète ou de repos
-
-Une Valkae peut paraître humaine. Sa discrétion repose sur le contrôle : elle observe respiration, posture et tension musculaire avec une précision qui peut sembler clinique mais ne donne pas accès aux pensées.
-
-### Forme monstrueuse ou manifestation de chasse
-
-Sous activation, le réseau vasculaire devient visible, les pupilles se contractent selon des motifs irréguliers et les mouvements paraissent trop courts pour les effets produits. Un simple contact à un point précis peut faire perdre l'équilibre à une cible, ce qui rend l'écart entre geste et conséquence particulièrement inquiétant.
-
-### Physiologie et limites matérielles
-
-Accélération des réflexes et perturbation par contact ont un coût métabolique élevé. Les êtres sans physiologie ordinaire réduisent leur avantage. Blessures internes et surcharge sensorielle doivent rester des faiblesses importantes.
-
-### Habitat, ressources et logistique
-
-Les Valkaes peuvent s'intégrer à des professions demandant discipline et précision sans que cela constitue un stéréotype obligatoire. Leurs communautés ont besoin de lieux de repos et de méthodes de contrôle sensoriel.
-
-### Traces exploitables par une enquête
-
-Peu de dommages visibles mais chutes répétées après contact, timing impossible, fatigue brutale de l'agresseur et gestes identiques sur plusieurs victimes peuvent orienter l'enquête.
-
-### Erreurs d'identification à éviter
-
-Leur pouvoir ne doit pas devenir un arrêt cardiaque à distance ou une télépathie médicale. La portée et le contact comptent.
-
-### Principes de mise en scène horrifique
-
-- révéler d'abord **un détail impossible**, puis seulement une partie de la forme complète ;
-- laisser le décor réagir à la masse, à la chaleur, aux griffes, à l'eau, au son ou au déplacement ;
-- conserver une possibilité de lecture du comportement : faim, garde, peur, territoire, curiosité, mission ;
-- ne jamais transformer l'apparence monstrueuse en preuve automatique de malveillance ;
-- faire exister une issue autre que le combat lorsque l'intelligence et la situation le permettent.
-
-### Questions à verrouiller plus tard
-
-- origine historique exacte ;
-- répartition géographique ;
-- âge maximal et rythme de vieillissement ;
-- limites chiffrées des capacités ;
-- fréquence réelle de l'espèce à l'époque de Hollow Roads ;
-- relations avec les Vesper et les autres factions.
-
-## Hybridation interespèces
-
-Cette espèce remplit le critère général d'intelligence/conscience permettant une hybridation **si** le partenaire est lui aussi un monstre humanoïde conscient et si la compatibilité biologique du couple est établie.
-
-La possibilité d'un descendant ne garantit ni fertilité ni apparition d'une lignée avec Alpha. Voir [[Matrice de compatibilité hybride]].
-
-## Biologie détaillée
-
-Voir [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/15 — Valkaes/Biologie des Valkaes|Biologie des Valkaes]] pour :
-- tissus spécialisés ;
-- coût métabolique ;
-- reproduction ;
-- médecine ;
-- critères d'hybridation.
+<!-- MAJ-FILLE-KAELOR-2026-10-21:START -->
+La fille de [[Kaelor]] née d’une mère Valkae hérite de la **Maison de Sang maternelle** et de la marque du père demi-dieu, ce qui lui confère une **puissance de niveau Alpha**. Sa maturité biologique en quatre jours ne lui donne pas les connaissances d’une adulte expérimentée. Voir [[Fille valkae de Kaelor]] et [[CANON — Marques divines et filiations composites]].
+<!-- MAJ-FILLE-KAELOR-2026-10-21:END -->

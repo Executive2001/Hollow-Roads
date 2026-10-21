@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - meute_garoue
+- hollow-roads
+- factions
+- meute_garoue
+title: Rieurs d’Oranna
+section: FACTIONS
 ---
+
 # Rieurs d’Oranna
 
 ## Fiche rapide

@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-cendres-du-serment
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DU SERMENT
 ---
 
 # Présence infernale

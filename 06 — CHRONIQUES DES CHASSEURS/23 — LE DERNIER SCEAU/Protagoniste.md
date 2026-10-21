@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-sceau
+title: Protagoniste
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER SCEAU
 ---
 
 # Protagoniste

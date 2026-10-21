@@ -1,61 +1,50 @@
 ---
 type: plane
 status: canon
-tags:
-  - hollow-roads
-  - monde
-  - cosmologie
-  - infernaux
+tags: [hollow-roads, monde, cosmologie, infernaux]
+title: Royaume démoniaque
+section: MONDE
 ---
+
 # Royaume démoniaque
 
-## Nature originelle
+## Nature
 
-Theon crée le Royaume démoniaque comme contrepoids au Royaume céleste.
+Le Royaume démoniaque existe avant toute civilisation organisée.
 
-Au commencement, il contient :
-- matière infernale ;
+Il contient d'abord :
 - reliefs ;
-- flux d'énergie ;
-- proto-infernaux.
+- matières infernales ;
+- flux énergétiques ;
+- [[Proto-infernaux]].
 
-Il ne possède pas encore de civilisation organisée.
+## Civilisations
 
-## Nelyrion
+### Célestes infernaux
 
-Après son bannissement, Aurelian construit [[02 — MONDE/Dimensions/Nelyrion|Nelyrion]] comme copie déformée d'[[02 — MONDE/Dimensions/Elyrion|Elyrion]].
+[[Aurelian]] et les Bannis fondent [[Nelyrion]], puis [[Vhariel]], [[Mnemoriel]], [[Thaelune]] et [[Cyrathis]].
 
-Les Bannis y trouvent refuge.
+Ces villes restent culturellement célestes.
 
-## Kharoth
+### Infernaux natifs
 
-Le Royaume engendre ensuite [[Melekhar — Premier Infernal|Melekhar]], première conscience infernale souveraine.
+[[Melekhar]] règne depuis [[Kharoth]].
 
-Melekhar fait émerger [[02 — MONDE/Dimensions/Kharoth|Kharoth]], première cité véritablement native du plan.
+Les Princes Archidémons possèdent leurs propres territoires, les [[Domaines des Princes Archidémons]].
 
-## Territoires
+### Panthéons païens
 
-L'Enfer se structure progressivement en :
-- Nelyrion ;
-- cités des Célestes infernaux ;
-- [[02 — MONDE/Dimensions/Rempart Cramoisi|Rempart Cramoisi]] ;
-- [[02 — MONDE/Dimensions/Domaines des Princes Archidémons|Domaines des Princes Archidémons]] ;
-- Kharoth.
+Certains panthéons choisissent ou développent un domaine compatible avec le Royaume démoniaque sans devenir des Infernaux.
 
-## Âmes humaines
+Le [[Panthéon Varkhane]] possède ainsi [[Varkhara]].
 
-Après l'apparition de la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]], certaines âmes atteignent le Royaume démoniaque.
+## Frontière
 
-Aurelian en protège une partie dans ses territoires.
+Le [[Rempart Cramoisi]] empêche surtout les mouvements militaires massifs.
 
-## Autorité
+## Âmes
 
-Melekhar reste l'autorité naturelle des Infernaux.
-
-Aurelian contrôle certains seuils et territoires sans devenir leur véritable roi.
-
-## Loi de l'Ancrage
-
-Après Sairn, les Infernaux ne peuvent plus maintenir durablement leur vraie forme sur Terre sans hôte ou ancrage.
-
-Aurelian subit en plus son propre sceau personnel.
+Certaines âmes orientées vers ce Royaume peuvent :
+- vivre dans les territoires infernaux ;
+- être protégées dans les cités des Célestes infernaux ;
+- rejoindre volontairement certains domaines païens compatibles.

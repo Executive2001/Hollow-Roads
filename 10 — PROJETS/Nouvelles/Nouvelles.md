@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - projets
+- hollow-roads
+- projets
+title: Nouvelles
+section: PROJETS
 ---
 
 # Nouvelles

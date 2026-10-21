@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - infernaux
+title: Présence infernale obligatoire
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Présence infernale obligatoire

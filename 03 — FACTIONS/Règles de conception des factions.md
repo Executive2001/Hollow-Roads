@@ -2,10 +2,13 @@
 type: rule
 status: canon
 tags:
-  - hollow-roads
-  - factions
-  - regles
+- hollow-roads
+- factions
+- regles
+title: Règles de conception des factions
+section: FACTIONS
 ---
+
 # Règles de conception des factions
 
 ## 1. Une faction est une organisation, pas un concept

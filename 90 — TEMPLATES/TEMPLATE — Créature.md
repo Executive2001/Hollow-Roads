@@ -1,15 +1,17 @@
 ---
 type: creature
 status: draft
-categorie:
-espece:
-alpha:
-origine:
-habitat:
-danger:
+categorie: null
+espece: null
+alpha: null
+origine: null
+habitat: null
+danger: null
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

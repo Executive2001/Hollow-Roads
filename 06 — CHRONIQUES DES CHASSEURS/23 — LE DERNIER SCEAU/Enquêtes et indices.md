@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-dernier-sceau
+title: Enquêtes et indices
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE DERNIER SCEAU
 ---
 
 # Enquêtes et indices

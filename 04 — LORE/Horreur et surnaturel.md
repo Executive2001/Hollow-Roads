@@ -2,11 +2,14 @@
 type: direction
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - horreur
-  - realisme
+- hollow-roads
+- lore
+- horreur
+- realisme
+title: Horreur et surnaturel
+section: LORE
 ---
+
 # Horreur et surnaturel
 
 ## Principe esthétique

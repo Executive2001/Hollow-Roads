@@ -5,25 +5,21 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Mise en scène
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
-# Mise en scène
+# Mise en scène — conception `draft`
 
-## Ton
+## Ouverture historique à préserver
 
-conspiration religieuse, horreur du vide, fuite
+Après le tombeau, Cassian retrouve les compagnons et Eliam ressuscité, puis les enjeux de l'Éliamisme, d'Ioram, des Faucheuses et de Mirea. **Il ne découvre pas dès 33 EC que Theon a disparu du Paradis** : Theon y demeure jusqu'à la fin de la mission fondatrice vers 41 EC.
 
-## Ouverture visuelle
+## Motifs
 
-Après la résurrection, Cassian cherche Eliam et découvre que les Célestes eux-mêmes ne savent plus où se trouve Theon.
+Vies ordinaires menacées, institutions qui se construisent, témoignages imparfaits, dangers humains et surnaturels non interchangeables. Les premières missions doivent montrer que protéger ne signifie pas systématiquement tuer. Ne pas utiliser systématiquement apparitions divines, batailles cosmiques ou scènes de fin du monde à la place d'un travail humain méthodique.
 
-## Principes
+## Ouverts
 
-- privilégier les détails de vie quotidienne avant la manifestation ;
-- montrer les conséquences physiques d'un événement ;
-- réserver les formes monstrueuses complètes aux moments où elles ont un poids ;
-- utiliser son, distance et obscurité comme information de gameplay.
-
-## Infernal
-
-La mise en scène infernale doit avoir une signature propre à la Chronique et ne pas se réduire systématiquement à flammes rouges et cornes.
+Scénario, tableaux de scènes, direction horrifique, musique, cinématiques et jouabilité restent `draft`.

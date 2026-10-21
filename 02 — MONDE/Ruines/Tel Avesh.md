@@ -2,10 +2,13 @@
 type: ruin
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ruine
+- hollow-roads
+- monde
+- ruine
+title: Tel Avesh
+section: MONDE
 ---
+
 # Tel Avesh
 
 - **Localisation :** [[Avesh]]

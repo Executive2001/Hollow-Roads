@@ -2,12 +2,15 @@
 type: lore
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - ame
-  - identite
+- hollow-roads
+- lore
+- surnaturel
+- ame
+- identite
+title: Âme, identité et mémoire
+section: LORE
 ---
+
 # Âme, identité et mémoire
 
 ## Âme

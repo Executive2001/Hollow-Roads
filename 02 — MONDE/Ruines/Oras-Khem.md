@@ -2,10 +2,13 @@
 type: ruin
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ruine
+- hollow-roads
+- monde
+- ruine
+title: Oras-Khem
+section: MONDE
 ---
+
 # Oras-Khem
 
 - **Localisation :** [[Khemar]]

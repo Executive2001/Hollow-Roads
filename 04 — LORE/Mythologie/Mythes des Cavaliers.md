@@ -2,12 +2,15 @@
 type: mythologie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - mythologie
-  - cavaliers
-  - apocalypse
+- hollow-roads
+- lore
+- mythologie
+- cavaliers
+- apocalypse
+title: Mythes des Cavaliers
+section: LORE
 ---
+
 # Mythes des Cavaliers
 
 ## Motif commun

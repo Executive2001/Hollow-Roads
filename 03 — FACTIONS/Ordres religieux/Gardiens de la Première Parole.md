@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - ordre_religieux
+- hollow-roads
+- factions
+- ordre_religieux
+title: Gardiens de la Première Parole
+section: FACTIONS
 ---
+
 # Gardiens de la Première Parole
 
 ## Fiche rapide

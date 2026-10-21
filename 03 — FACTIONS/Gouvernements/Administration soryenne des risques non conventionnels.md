@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - agence_gouvernementale
+- hollow-roads
+- factions
+- agence_gouvernementale
+title: Administration soryenne des risques non conventionnels
+section: FACTIONS
 ---
+
 # Administration soryenne des risques non conventionnels
 
 ## Fiche rapide

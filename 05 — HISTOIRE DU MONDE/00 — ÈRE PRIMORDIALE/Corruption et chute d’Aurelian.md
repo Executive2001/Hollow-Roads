@@ -3,11 +3,14 @@ type: era_detail
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - aurelian
-  - marque
+- hollow-roads
+- histoire
+- aurelian
+- marque
+title: Corruption et chute d’Aurelian
+section: HISTOIRE DU MONDE
 ---
+
 # Corruption et chute d’Aurelian
 
 ## Processus

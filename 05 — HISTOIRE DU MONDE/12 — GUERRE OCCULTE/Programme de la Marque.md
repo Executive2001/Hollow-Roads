@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - marque
-  - guerre-occulte
+- hollow-roads
+- histoire
+- marque
+- guerre-occulte
+title: Programme de la Marque
+section: HISTOIRE DU MONDE
 ---
+
 # Programme de la Marque
 
 ## Découverte

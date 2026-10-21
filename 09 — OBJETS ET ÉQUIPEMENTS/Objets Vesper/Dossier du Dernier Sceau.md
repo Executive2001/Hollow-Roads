@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - objet
 - vesper
+title: Dossier du Dernier Sceau
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # Dossier du Dernier Sceau

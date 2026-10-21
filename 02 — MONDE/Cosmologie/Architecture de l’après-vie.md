@@ -2,10 +2,13 @@
 type: cosmology
 status: canon
 tags:
-  - hollow-roads
-  - cosmologie
-  - apres-vie
+- hollow-roads
+- cosmologie
+- apres-vie
+title: Architecture de l'après-vie
+section: MONDE
 ---
+
 # Architecture de l'après-vie
 
 ## Royaume céleste

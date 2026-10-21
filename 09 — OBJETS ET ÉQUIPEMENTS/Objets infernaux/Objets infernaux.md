@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Objets infernaux
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # Objets infernaux
@@ -21,3 +23,7 @@ Objets issus des Enfers ou de pactes infernaux. Beaucoup reposent sur une dette 
 - contre-mesures ;
 - propriétaires ;
 - chronologie.
+
+## Navigation
+
+- Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]

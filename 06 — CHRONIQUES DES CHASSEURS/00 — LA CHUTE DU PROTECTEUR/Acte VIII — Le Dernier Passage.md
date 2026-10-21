@@ -1,57 +1,85 @@
 ---
 type: chronicle_act
 status: canon
+title: Acte VIII — Le Dernier Passage
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- sairn
+- marque
+- chroniques
+- la-chute-du-protecteur
+- acte
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Acte VIII — Le Dernier Passage
 
 ## Sairn
 
-Plusieurs générations humaines ont passé.
+[[Sairn]] appartient à la grande lignée humaine issue des Premiers Éveillés.
 
-[[Sairn — Archidémon de la Marque|Sairn]] commet un meurtre volontaire majeur.
+Il tue son frère [[Oran]] au terme d'un conflit humain.
 
-Aurelian voit en lui un humain capable de survivre au transfert de la Marque.
+Aucun démon ne contrôle son geste.
 
-## Motivation
+## Pourquoi Aurelian le choisit
 
-Cette fois, Aurelian ne cherche pas à prouver quelque chose à Theon.
+Aurelian détecte chez Sairn une compatibilité exceptionnelle avec la [[La Marque|Marque]].
 
-Il veut se libérer.
+Sairn possède :
+- volonté très forte ;
+- refus viscéral d'être dominé ;
+- structure d'âme capable de supporter une pression métaphysique inhabituelle.
 
-Noctis comprend immédiatement qu'il choisit surtout de transférer sa prison à quelqu'un d'autre.
+## Consentement manipulé
+
+Aurelian lui propose un moyen de ne plus jamais être dominé.
+
+Il explique :
+- que la Marque donne de la puissance ;
+- qu'elle constitue un fardeau.
+
+Il **ne révèle pas complètement** :
+- la nature de la prison ;
+- la fonction de verrou de Noctis ;
+- l'ampleur exacte du transfert.
+
+Sairn consent donc sans consentement pleinement informé.
 
 ## Transfert
 
-Aurelian atteint une dernière fois la Terre.
+Sairn devient [[Sairn|Archidémon de la Marque]].
 
-Il transmet la Marque à Sairn.
+Il n'est pas créé par [[Melekhar]] et ne lui appartient pas.
 
-Le corps humain de Sairn s'adapte progressivement à une prison faite pour contenir une Primordiale.
+## Aurelian après la Marque
 
-## Aurelian
+La présence constante de [[Noctis]] disparaît.
 
-Ses déformations régressent.
+[[La Chambre de Ténèbre]] s'effondre.
 
-Sa structure redevient archontique.
+Aurelian récupère progressivement :
+- stabilité ;
+- lumière ;
+- structure archontique.
 
-Sa lumière reste rouge.
+Toutes les fractures ne guérissent pas.
 
-## Colère de Theon
+## Sceau personnel
 
-Theon répond par deux nouvelles restrictions.
+Le [[Sceau d’Aurelian]] associe :
+1. refus de sa signature par les anciens seuils célestes ;
+2. incompatibilité spécifique avec une manifestation complète sur Terre.
 
-### Sceau d'Aurelian
-Les passages capables de reconnaître Aurelian sont fermés.
+## Loi de l’Ancrage
 
-Aurelian ne peut plus quitter réellement le Royaume démoniaque.
+La [[02 — MONDE/Cosmologie/Loi de l’Ancrage|Loi de l’Ancrage]] généralise ensuite l'instabilité des grandes manifestations célestes et infernales dans le monde matériel.
 
-### Loi de l'Ancrage
-Célestes et Infernaux ne peuvent plus maintenir durablement leur vraie forme sur Terre sans hôte, corps préparé ou incarnation compatible.
+## Révélation morale
 
-## Fin
+Libéré du bruit de Noctis, Aurelian doit reconnaître que toutes ses décisions n'étaient pas imposées.
 
-Aurelian comprend que sa libération a provoqué une restriction cosmique nouvelle.
+Il reste opposé à Theon.
 
-Il ne revient pourtant pas vers Theon.
-
-Il conclut que l'autorité du Créateur doit un jour être brisée.
+Il ne peut plus transformer Noctis en explication absolue.

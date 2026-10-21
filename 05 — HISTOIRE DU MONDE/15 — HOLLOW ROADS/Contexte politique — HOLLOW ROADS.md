@@ -2,11 +2,14 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - politique
-  - geopolitique
+- hollow-roads
+- histoire
+- politique
+- geopolitique
+title: Contexte politique — HOLLOW ROADS
+section: HISTOIRE DU MONDE
 ---
+
 # Contexte politique — HOLLOW ROADS
 
 ## Situation générale

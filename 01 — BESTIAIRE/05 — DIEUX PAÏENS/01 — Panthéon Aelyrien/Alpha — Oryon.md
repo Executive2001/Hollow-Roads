@@ -1,79 +1,69 @@
 ---
 type: alpha_pantheon
-status: draft
-developpement: draft
-revision_bestiaire: 2026-09-22
-direction_horrifique: true
-couche_realiste: true
-categorie: "Dieux païens"
+status: canon
+developpement: locked
+revision_bestiaire: 2026-09-25
+categorie: Dieux païens
 unique: true
-tags:
-  - hollow-roads
-  - bestiaire
+tags: [hollow-roads, bestiaire, aelyriens]
+title: Alpha — Oryon
+section: BESTIAIRE
 ---
 
 # Alpha — Oryon
 
 ## Domaine
 
-**Ciel, foudre et souveraineté**
+Ciel, foudre et souveraineté.
 
-Oryon incarne et influence ce domaine sans le posséder de manière absolue. Son autorité reste celle d'une divinité secondaire, très inférieure à celle d'un Primordial.
+## Statut
 
+Oryon est l'Alpha et la figure souveraine du [[Panthéon Aelyrien]].
 
-## Statut dans le panthéon
-Oryon est **l'Alpha du Panthéon Aelyrien**. Ce statut en fait l'origine ou le point de référence de la nature divine de ce panthéon, sans signifier qu'il contrôle chaque dieu comme un subordonné.
-
-## Manifestations
-
-Les récits aelyriens décrivent plusieurs formes possibles : apparition anthropomorphe idéale, manifestation symbolique et avatar destiné à interagir avec les mortels. Une manifestation complète exige davantage de puissance qu'un simple avatar.
+Il reste un dieu païen majeur et donc, dans des conditions neutres, inférieur à un [[Archonte]].
 
 ## Pouvoirs
 
-Les pouvoirs de Oryon s'expriment principalement à travers :
-- contrôle ou influence sur **ciel, foudre et souveraineté** ;
-- perception des événements touchant directement son domaine ;
-- bénédictions accordées aux fidèles, prêtres, héros ou lieux consacrés ;
-- malédictions ciblées contre ceux qui profanent son domaine ;
-- création d'artefacts, marques ou serviteurs divins à puissance limitée.
+- contrôle de la foudre ;
+- influence atmosphérique ;
+- vents de haute altitude ;
+- bénédictions de souveraineté ;
+- serments divins ;
+- perception accrue des événements touchant son domaine.
+
+## Domaine propre
+
+Dans [[Aelyra]], son pouvoir est fortement amplifié.
+
+## Descendance avec Eshmara
+
+Oryon et [[Eshmara]] ont pour fille fondatrice [[Aelthéa]], première grande Valkae de la lignée [[Oryonides]].
+
+Parce qu'Oryon est le dieu aelyrien le plus puissant, les Oryonides possèdent le plafond de puissance moyen le plus élevé parmi les Maisons Valkaes.
 
 ## Limites
 
-Oryon ne peut pas réécrire librement les lois du monde. Son pouvoir diminue hors des lieux, périodes ou situations liés à son domaine, et peut être contré par d'autres divinités, des sceaux ou des forces supérieures.
+Oryon ne possède pas l'autorité cosmique d'un Prince Archonte, d'un Primordial ou de Mort.
 
-## Culte
+## Descendance humaine — Kaelor
 
-Symbole traditionnel : **éclair brisé**.  
-Animal sacré fréquent : **aigle**.
+Avec [[Myréa]], Oryon a pour fils direct [[Kaelor]], demi-dieu de première génération. Kaelor hérite naturellement du ciel, de la foudre et de la souveraineté, mais grandit sans connaître l'identité réelle de son père.
+## Rencontre avec Cassian pendant LE MARCHEUR — 31 EC
 
-Les rites insistent sur les aspects sociaux du domaine plutôt que sur une simple adoration de puissance.
+En **31 EC**, [[Cassian Varel]] cherche volontairement une manifestation fiable d’Oryon après deux années de marche auprès d’[[Eliam — Théandrin|Eliam]].
 
-## Relations avec les mortels
+Oryon confirme que la protection militaire antérieure dont Cassian lui attribuait l’origine relevait réellement de son intervention ou de sa faveur : cette relation n’est pas un faux souvenir ni une action cachée de Theon.
 
-Oryon peut répondre par rêves, présages, avatars ou bénédictions. Les interventions directes sont rares afin d'éviter les conflits ouverts entre panthéons.
+Oryon reconnaît aussi plusieurs limites : il n’est pas omniscient, n’a pas créé le monde, ne possède pas une connaissance complète de l’origine cosmique et ne sait pas classifier entièrement Eliam. Il perçoit qu’Eliam est réellement humain tout en portant quelque chose qui n’appartient pas à la catégorie des dieux aelyriens ordinaires.
 
-## Demi-dieux
+Oryon ne considère pas Eliam comme son ennemi et ne se présente pas comme supérieur cosmologiquement au Créateur dont Eliam parle. La rencontre ne l’humilie pas et ne l’oblige pas à se soumettre : elle montre qu’un dieu réel, puissant et digne peut reconnaître honnêtement les limites de sa propre connaissance.
 
-Une union avec un mortel peut produire un demi-dieu. Le descendant hérite d'une part du domaine mais ne devient pas automatiquement une divinité complète.
-
-## Rapport aux Chasseurs
-
-Les Chasseurs classent Oryon comme **divinité païenne majeure**, non comme Céleste. Toute intervention contre son culte exige de distinguer une véritable manifestation divine d'un esprit, d'un démon ou d'un mage se faisant passer pour lui.
+Pour Cassian, cette rencontre distingue définitivement **réalité divine**, **gratitude**, **respect** et **souveraineté cosmique ultime**.
 
 
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Rôle d’Alpha du panthéon
 
-L'Alpha du panthéon est l'origine ou la figure divine fondatrice de cette tradition. Ce statut n'implique pas nécessairement une monarchie absolue : les autres dieux peuvent contester, négocier, se retirer ou agir selon leur propre domaine.
+## Cassian après 31 EC
 
-### Apparence et horreur sacrée
+En 32 EC, Cassian cesse progressivement de vouer à Oryon l’adoration qu’il lui accordait auparavant. Il conserve toutefois son symbole comme marque de gratitude pour une protection réellement reçue.
 
-Une manifestation doit conserver des signes du domaine personnel de l'Alpha tout en donnant l'impression d'une autorité reconnue par les autres divinités. L'horreur vient de la certitude que la mythologie a une présence réelle, pas d'une obligation de représenter l'Alpha comme monstrueux.
-
-### Limites
-
-L'Alpha reste un dieu païen, donc inférieur aux Primordiaux. Il peut être très puissant dans son panthéon sans posséder l'autorité de Theon sur la Création ou de Mort sur la Fin.
-
-### Traces historiques
-
-Les changements de culte, schismes, temples détruits et réinterprétations humaines peuvent masquer la place réelle de l'Alpha. Les archives doivent distinguer religion historique et vérité surnaturelle.
+La résurrection d’Eliam en 33 EC manifeste une puissance très supérieure à celle d’Oryon sans invalider l’histoire, les actes ou la dignité du dieu. Oryon n’est ni humilié ni rétroactivement présenté comme faux.

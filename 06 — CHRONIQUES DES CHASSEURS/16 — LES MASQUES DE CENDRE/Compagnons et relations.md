@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-masques-de-cendre
+title: Compagnons et relations
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES MASQUES DE CENDRE
 ---
 
 # Compagnons et relations

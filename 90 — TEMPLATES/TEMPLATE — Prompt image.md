@@ -1,11 +1,13 @@
 ---
 type: image_prompt
 status: draft
-subject:
-source_file:
+subject: null
+source_file: null
 tags:
-  - hollow-roads
-  - image
+- hollow-roads
+- image
+title: '{{title}}'
+section: TEMPLATES
 ---
 
 # {{title}}

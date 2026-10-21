@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - vesper
+- hollow-roads
+- personnage
+- vesper
+title: Ysabeau Vesper
+section: PERSONNAGES
 ---
 
 # Ysabeau Vesper

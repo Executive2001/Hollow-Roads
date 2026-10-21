@@ -1,41 +1,49 @@
 ---
 type: character
-status: draft
-tags:
-  - hollow-roads
-  - personnage
-  - célestes
+status: canon
+tags: [hollow-roads, celeste, prince-archonte, loi]
+title: Solvaris
+section: PERSONNAGES
 ---
 
 # Solvaris
 
 ## Identité
-- **Nom :** Solvaris
-- **Nature :** Prince Archonte
-- **Période principale :** ancien
-- **Âge :** immortel
-- **Origine / nationalité :** céleste
 
-## Rôle
-Prince Archonte de la Loi et plus puissant des Sept.
+Prince Archonte de la Loi.
 
-## Personnalité
-Rigoureux, institutionnel, préoccupé par la stabilité du Royaume céleste.
+Il devient le principal adversaire **politique et philosophique** d'Aurelian pendant la Révolte.
 
-## Héritage / importance
-Principal détenteur de l’autorité en l’absence de Theon.
+## Doctrine
 
-## Connaissances
-À distinguer de la vérité du canon. Cette section doit être complétée avec ce que le personnage sait réellement à chaque étape de son histoire.
+Solvaris ne nie pas nécessairement qu'un individu puisse choisir.
 
-## Relations
-À compléter par liens vers les autres personnages.
+Il craint qu'une institution dans laquelle chacun décide seul quelles règles méritent d'être suivies ne puisse plus protéger la Création.
 
-## Capacités
-À détailler selon la nature, l’entraînement, la magie et l’époque.
+Il représente donc la question :
 
-## Faiblesses
-Inclure limites physiques, psychologiques, morales, politiques et surnaturelles.
+> comment conserver un ordre collectif lorsque l'obéissance cesse d'être automatique ?
 
-## Statut
-Les détails non explicitement verrouillés restent `draft`.
+## Révolte
+
+Il construit la base juridique de l'accusation contre [[Aurelian]].
+
+[[Maroviel]] dirige l'effort militaire ; Solvaris n'est pas réduit au rôle de boss martial.
+
+## Cité
+
+[[Solmérion]] exprime :
+- géométrie ;
+- stabilité ;
+- proportions ;
+- lois rendues visibles dans l'espace.
+
+## Après la Chute
+
+Solvaris reste l'une des principales autorités du Royaume céleste.
+
+Voir [[CANON — Célestes]].
+
+## Gouvernement céleste après le départ — vers 41 EC
+
+Theon et Eliam demeurent au Paradis après la résurrection de 33 EC ; la délégation permanente commence **vers 41 EC**, lorsqu'ils partent ensemble incognito parmi les humains. **Solvaris** coordonne alors le gouvernement des **sept Princes Archontes actifs** : Solvaris, Seraphyna, Maroviel, Elyndra, Oryndel, Caladrya et Judraël. Ils conservent leurs compétences et règles antérieures ; ils ne deviennent ni Primordiaux ni omniscients et ne connaissent pas nécessairement le lieu de séjour secret de Theon. Voir [[41 EC — Mission accomplie et adieux]].

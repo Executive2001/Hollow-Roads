@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - rituel
-  - index
+- hollow-roads
+- lore
+- rituel
+- index
+title: Rituels
+section: LORE
 ---
+
 # Rituels
 
 ## Définition

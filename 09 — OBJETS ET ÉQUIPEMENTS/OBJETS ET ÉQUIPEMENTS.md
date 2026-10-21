@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: OBJETS ET ÉQUIPEMENTS
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # OBJETS ET ÉQUIPEMENTS
@@ -12,4 +14,16 @@ tags:
 
 Objets, armes, reliques et documents importants de l’univers.
 
-Voir [[00 — Index des objets]].
+Voir [[Index des objets]].
+
+## Catégories
+
+- [[09 — OBJETS ET ÉQUIPEMENTS/Armes/Armes|Armes]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Artefacts/Artefacts|Artefacts]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Livres/Livres|Livres]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Objets Vesper/Objets Vesper|Objets Vesper]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Objets célestes/Objets célestes|Objets célestes]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Objets infernaux/Objets infernaux|Objets infernaux]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Objets maudits/Objets maudits|Objets maudits]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Reliques/Reliques|Reliques]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Équipement de Chasseurs/Équipement de Chasseurs|Équipement de Chasseurs]]

@@ -7,6 +7,9 @@ tags:
 - la-mort-noire
 periode: 1348–1352 EC
 protagoniste: Ysabeau Vesper
+title: LA MORT NOIRE
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MORT NOIRE
 ---
 
 # LA MORT NOIRE

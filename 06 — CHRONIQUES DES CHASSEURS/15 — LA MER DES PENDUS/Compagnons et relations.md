@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mer-des-pendus
+title: Compagnons et relations
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MER DES PENDUS
 ---
 
 # Compagnons et relations

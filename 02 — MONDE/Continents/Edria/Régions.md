@@ -2,11 +2,14 @@
 type: geography_index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - edria
+- hollow-roads
+- monde
+- geographie
+- edria
+title: Régions de Edria
+section: MONDE
 ---
+
 # Régions de Edria
 
 ## Découpage de travail
@@ -33,3 +36,14 @@ Une région n’est pas une simple « biome de monstre ». Chaque zone doit poss
 ## Échelle
 
 Les régions correspondent à de grands ensembles géographiques et peuvent contenir plusieurs nations, provinces ou cultures.
+
+## Navigation
+
+- Continent : [[02 — MONDE/Continents/Edria/Edria|Edria]]
+- Géographie : [[02 — MONDE/Continents/Edria/Géographie|Géographie de Edria]]
+
+<!-- VARENNIE-ACCUEIL-2026-10-21:START -->
+## Façade varennienne au Ve siècle
+
+Espace occidental d'[[Edria]] correspondant à l'équivalent géographique/culturel de la future France. La [[Varennie]] moderne n'existe pas encore sous sa forme contemporaine en 412–420 EC. Les populations connaissent des guerres, migrations, chefferies et autorités locales variables. [[Kaelor]] et sa fille s'y font passer pour des **humains déplacés de l'Empire**, père d'apparence **22 ans** et fille d'apparence **18 ans**. Accueil, langues, travail, logement et secret surnaturel forment une partie structurante de leur Chronique. Voir [[Intégration en Edria occidentale — identité de réfugiés]].
+<!-- VARENNIE-ACCUEIL-2026-10-21:END -->

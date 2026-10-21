@@ -2,11 +2,14 @@
 type: supernatural_site
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - site-surnaturel
-  - horreur
+- hollow-roads
+- monde
+- site-surnaturel
+- horreur
+title: Champ des Cendres Blanches
+section: MONDE
 ---
+
 # Champ des Cendres Blanches
 
 - **Localisation :** Rhovanie

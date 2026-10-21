@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - mythologie
-  - comparaison
+- hollow-roads
+- lore
+- mythologie
+- comparaison
+title: Cosmogonies comparées
+section: LORE
 ---
+
 # Cosmogonies comparées
 
 ## But

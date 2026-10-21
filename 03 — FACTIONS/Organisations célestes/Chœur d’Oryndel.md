@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_celeste
+- hollow-roads
+- factions
+- organisation_celeste
+title: Chœur d’Oryndel
+section: FACTIONS
 ---
+
 # Chœur d’Oryndel
 
 ## Fiche rapide

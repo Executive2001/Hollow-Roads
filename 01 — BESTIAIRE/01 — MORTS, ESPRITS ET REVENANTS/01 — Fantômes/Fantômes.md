@@ -4,94 +4,79 @@ status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Morts, esprits et revenants"
-alpha: "[[Alpha — Le Premier Mort Lié]]"
+revision_bestiaire: 2026-10-16
+categorie: Morts, esprits et revenants
+alpha: '[[Alpha — Le Premier Mort Lié]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Fantômes
+section: BESTIAIRE
 ---
 
 # Fantômes
 
-## Définition
+## Définition canonique
 
-Les Fantômes sont des manifestations désincarnées provenant d'un défunt. Ils peuvent conserver une âme complète, seulement une partie de la personnalité ou parfois une empreinte répétitive dépourvue de véritable conscience.
+Un **Fantôme**, au sens cosmologique strict, est l'âme persistante d'un défunt restée dans le monde matériel parce qu'elle n'a pas été correctement accompagnée vers l'après-vie.
+
+Les [[Faucheuses]] empêchent normalement cette situation en prenant en charge les âmes après la mort.
+
+Certaines empreintes répétitives, échos mémoriels ou phénomènes spirituels peuvent ressembler à un Fantôme sans contenir une âme complète. Les traditions humaines les regroupent souvent sous le même nom, mais le canon distingue les deux phénomènes.
+
+## Formation
+
+Un Fantôme peut apparaître lorsqu'une Faucheuse n'atteint pas l'âme ou lorsque son passage est empêché par :
+- magie ;
+- malédiction ;
+- ancrage à un lieu ou objet ;
+- nécromancie ;
+- entité qui retient l'âme ;
+- perturbation surnaturelle ;
+- catastrophe ou saturation locale ;
+- attachement exceptionnel qui complique le désancrage.
+
+## Évolution
+
+Un Fantôme récent peut conserver :
+- personnalité ;
+- mémoire ;
+- raisonnement ;
+- attachement à ses proches ;
+- capacité de coopération.
+
+Il n'est donc pas automatiquement hostile.
+
+Cependant, le monde matériel n'est pas un état stable pour une âme désincarnée. Avec le temps, la persistance déforme ses perceptions, rigidifie ses obsessions et amplifie certaines émotions. **Un Fantôme qui demeure trop longtemps finit par devenir dangereux ou agressif**, même s'il ne l'était pas initialement.
+
+La vitesse de cette dégradation dépend de l'âme, du lieu, de l'ancrage et des influences surnaturelles ; aucune durée universelle n'est fixée.
+
+## Anatomie surnaturelle
+
+Un Fantôme n'a pas de corps biologique fonctionnel. Sa forme perceptible est une manifestation de son identité, de ses souvenirs et de son état spirituel.
+
+Il peut agir sur le monde selon sa puissance et son ancrage : sons, froid, rêves, déplacements d'objets, apparition, influence mentale ou manifestations plus physiques.
+
+## Résolution
+
+Le but n'est pas toujours de « détruire » le Fantôme.
+
+Une solution peut consister à :
+- rompre ou résoudre l'ancrage ;
+- protéger les vivants ;
+- restaurer sa capacité à comprendre son état ;
+- appeler ou laisser intervenir une Faucheuse ;
+- accomplir un rite adapté.
+
+Les Fantômes très anciens peuvent résister activement au passage.
 
 ## Alpha
 
 [[Alpha — Le Premier Mort Lié]]
 
-## Formation
-
-Un Fantôme apparaît le plus souvent lorsqu'une mort laisse un attachement suffisamment puissant pour empêcher une disparition complète :
-- meurtre ou mort brutale ;
-- promesse inachevée ;
-- culpabilité ;
-- amour ou haine extrême ;
-- lien avec un lieu ou un objet ;
-- malédiction ;
-- rituel ;
-- intervention magique.
-
-## Anatomie surnaturelle
-
-Un Fantôme ne possède pas de corps fonctionnel. Sa « forme » visible est une projection de mémoire, d'identité ou de volonté.
-
-Il peut toutefois accumuler assez d'énergie pour :
-- refroidir l'air ;
-- déplacer de petits objets ;
-- produire des sons ;
-- provoquer des hallucinations ;
-- apparaître brièvement ;
-- influencer des rêves.
-
-Les sous-types les plus puissants peuvent devenir beaucoup plus physiques.
-
-## Faiblesses
-
-Il n'existe pas de faiblesse universelle simple. La méthode la plus fiable consiste à identifier l'ancre et la cause de la persistance.
-
-Les outils courants sont :
-- exorcisme ;
-- magie spirituelle ;
-- rites funéraires ;
-- purification ;
-- destruction ou résolution de l'ancre ;
-- accomplissement d'une promesse.
-
 ## Sous-types
 
 [[Fantômes simples]], [[Âmes liées]], [[Esprits vengeurs]], [[Dames blanches]], [[Enfants spectres]], [[Morts répétitifs]], [[Murmureurs]], [[Spectres domestiques]], [[Spectres de guerre]], [[Spectres errants]], [[Veuves de sel]], [[Ombres errantes]], [[Écorchés du souvenir]], [[Égarés de brouillard]], [[Porte-voix]], [[Veilleurs de tombe]], [[Mort lié]], [[Poltergeist]].
-
-## Formes et apparence détaillée
-
-### État de repos et présence discrète
-
-La présence peut être invisible ou reprendre une silhouette du défunt, assez ordinaire pour être confondue un instant avec un vivant. Il s'agit d'une projection, pas d'un corps humain dormant sous un monstre.
-
-### Apparence horrifique
-
-Le visage reste reconnaissable tandis que des détails cessent de suivre : les yeux regardent encore après que la tête s'est tournée, les vêtements répètent un mouvement sans vent ou une blessure apparaît puis s'efface. Les formes les plus altérées privilégient des lacunes de mémoire et de continuité plutôt qu'une anatomie biologique arbitraire.
-
-### Passage entre les états
-
-L'intensification dépend de l'ancre, de la volonté disponible et des circonstances. Une apparition ne signifie pas matérialisation complète ; il faut distinguer ce que l'on voit, ce qui touche la matière et ce qui affecte seulement la perception.
-
-## Physiologie et contraintes quotidiennes
-
-La persistance dépend d'un lien plutôt que d'une alimentation humaine ordinaire. Une âme consciente peut dialoguer ; une empreinte répétitive peut ne disposer d'aucune capacité de réponse. La mort violente ne produit pas automatiquement un Fantôme et la résolution d'un lien n'est pas une opération interchangeable entre les cas.
-
-## Signes de présence et enquête
-
-Établir une chronologie des manifestations, séparer les témoignages et rechercher un déclencheur commun. Courants d'air, défauts d'un bâtiment et objets déplacés par des vivants restent des explications à vérifier. Une ancre détruite sans compréhension peut compromettre l'identification au lieu de résoudre la présence.
-
-## Exemple de rencontre
-
-*Situation proposée pour le jeu, sans événement historique ajouté au canon.*
-
-Une personne remonte chaque soir le même escalier et s'arrête devant une porte disparue. Le joueur doit découvrir si elle attend une réponse ou si le bâtiment ne fait que rejouer un souvenir.
-
 
 <!-- REVISION-HORREUR-REALISME-V2 -->
 ## Dossier de terrain — horreur et réalisme

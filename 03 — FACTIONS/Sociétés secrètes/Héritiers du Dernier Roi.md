@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - societe_secrete
+- hollow-roads
+- factions
+- societe_secrete
+title: Héritiers du Dernier Roi
+section: FACTIONS
 ---
+
 # Héritiers du Dernier Roi
 
 ## Fiche rapide

@@ -1,63 +1,64 @@
 ---
 type: chronicle_character
 status: canon
+title: Protagoniste
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- aurelian
+- chroniques
+- la-chute-du-protecteur
+- personnage
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Protagoniste
 
 ## Aurelian
 
 - **Nature :** Céleste
-- **Rang :** premier Archonte créé
+- **Rang :** premier Prince Archonte créé
 - **Titre initial :** Porteur de Lumière
 - **Fonction initiale :** Protecteur de la Création
-- **État final :** Gardien des Enfers, banni, lumière rouge
-- **Particularité :** seul Céleste créé avec la connaissance consciente du libre arbitre
+- **État post-Chute :** Céleste infernal, fondateur de Nelyrion
+- **Particularité :** premier Céleste à développer puis formaliser une compréhension consciente du libre arbitre
 
-## Puissance
+## Puissance initiale
 
-Aurelian peut :
-- voler librement ;
-- traverser certains seuils ;
-- imposer son autorité à des structures célestes ;
-- générer des armes de lumière ;
-- survivre à des environnements mortels ;
-- combattre plusieurs entités majeures.
+Aurelian intact est l'un des êtres créés les plus puissants de son ordre.
 
-## Vulnérabilités
+## Après la Chute
 
-La Chronique ne le rend pas artificiellement fragile.
+Il est affaibli par :
+- blessures métaphysiques ;
+- Marque ;
+- rupture avec Elyrion ;
+- environnement infernal.
 
-Ses limites sont :
-- Theon lui est supérieur ;
-- plusieurs Princes réunis peuvent le contenir ;
-- la Marque agit de l'intérieur ;
-- protéger un allié ou un écosystème limite la force utilisable ;
-- Melekhar peut soutenir un affrontement à son échelle ;
-- les conséquences de ses choix sont impossibles à frapper avec une épée.
+Dans cet état, [[Melekhar]] peut réellement rivaliser avec lui.
 
 ## Libre arbitre
 
-Aurelian n'est pas le seul Céleste techniquement capable de choix.
+Aurelian ne crée pas la capacité de choisir chez les autres.
 
-Il est le seul créé avec **la connaissance du concept**.
+Il leur apprend à identifier et conceptualiser cette capacité.
 
-Il peut donc apprendre aux autres à reconnaître ce qu'ils font déjà parfois instinctivement.
+Le [[Premier Refus]] d'[[Ilyraen]] prouve que cette idée peut survivre indépendamment de lui.
 
 ## Responsabilité
 
-La Marque le corrompt sans l'innocenter.
+La Marque et Noctis influencent Aurelian sans l'innocenter.
 
-Il reste responsable :
-- d'avoir utilisé Aren et Naëra ;
-- d'avoir forcé les protections de la Terre ;
-- d'avoir provoqué indirectement Eshmara et Urveth ;
-- d'avoir transféré la Marque à Sairn.
+Il est responsable notamment :
+- de la guerre qu'il choisit de mener ;
+- de la manière dont il manipule Aren et Naëra ;
+- d'avoir forcé les protections d'Ilmar ;
+- de l'accident créant Eshmara et Urveth ;
+- d'avoir transmis la Marque à Sairn sans consentement pleinement informé.
 
-## État final
+## Arc moral
 
-Après Sairn :
-- morphologie archontique restaurée ;
-- lumière rouge permanente ;
-- hostilité consciente envers Theon ;
-- refus de nier ses propres fautes ;
-- désir futur de déclencher l'Apocalypse pour briser le système de Theon.
+Le joueur peut modifier les méthodes, jamais l'issue fondamentale.
+
+Aurelian finit par comprendre :
+**défendre le choix n'autorise pas à contrôler l'information dont les autres ont besoin pour choisir.**

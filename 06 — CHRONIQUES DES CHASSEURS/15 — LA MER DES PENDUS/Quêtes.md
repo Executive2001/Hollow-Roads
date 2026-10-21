@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mer-des-pendus
+title: Quêtes
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MER DES PENDUS
 ---
 
 # Quêtes

@@ -2,9 +2,11 @@
 type: faction_lore
 status: canon
 tags:
-  - hollow-roads
-  - factions
-  - chasseurs
+- hollow-roads
+- factions
+- chasseurs
+title: Relations entre ordres
+section: FACTIONS
 ---
 
 # Relations entre ordres

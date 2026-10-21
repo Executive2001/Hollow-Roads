@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mer-des-pendus
+title: Antagonistes et menaces
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MER DES PENDUS
 ---
 
 # Antagonistes et menaces

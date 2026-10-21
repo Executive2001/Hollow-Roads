@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Vampire
 origine_2: Goule consciente
+title: Mordryns
+section: BESTIAIRE
 ---
 
 # Mordryns

@@ -1,15 +1,17 @@
 ---
 type: entite_unique
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres non humanoïdes"
+categorie: Monstres non humanoïdes
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Kraken
+section: BESTIAIRE
 ---
 
 # Kraken
@@ -20,7 +22,7 @@ tags:
 
 ## Nature
 
-Le Kraken est un unique organisme marin colossal dont l'anatomie rappelle un céphalopode, mais dont la taille, la longévité et la physiologie dépassent toute espèce naturelle.
+Le Kraken est un unique organisme marin colossal dont l'anatomie rappelle un céphalopode, mais dont la taille et la physiologie dépassent toute espèce naturelle. Sa durée de vie reste approximativement rattachée à celle d’un grand céphalopode, sauf exception future explicitement canonisée.
 
 ## Anatomie
 
@@ -98,3 +100,11 @@ La première scène doit éviter l'exposition totale. Un signe, une réaction du
 ### Canon
 
 Aucune descendance, seconde occurrence ou 'sous-espèce' ne doit être ajoutée sans décision explicite, puisque l'unicité est une propriété canonique.
+
+## L’ODYSSÉE DU TONNERRE
+
+Dans [[L’ODYSSÉE DU TONNERRE]], le Kraken se rapproche des routes de [[Néréthia]], détruit plusieurs navires puis menace directement les quais extérieurs.
+
+Kaelor participe à une opération maritime collective qui exploite les faiblesses déjà établies de l'entité.
+
+**Le Kraken unique meurt à Néréthia.** Cette mort est canonique et ne crée ni seconde occurrence ni sous-espèce.

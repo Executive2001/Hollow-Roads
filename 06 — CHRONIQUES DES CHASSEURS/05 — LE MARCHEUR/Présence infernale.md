@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - le-marcheur
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE MARCHEUR
 ---
 
 # Présence infernale

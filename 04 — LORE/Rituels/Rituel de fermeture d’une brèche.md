@@ -2,10 +2,13 @@
 type: rituel
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - rituel
+- hollow-roads
+- lore
+- rituel
+title: Rituel de fermeture d’une brèche
+section: LORE
 ---
+
 # Rituel de fermeture d’une brèche
 
 

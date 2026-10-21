@@ -3,50 +3,70 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - eliam
-  - resurrection
+- hollow-roads
+- histoire
+- eliam
+- resurrection
+title: Résurrection d’Eliam
+section: HISTOIRE DU MONDE
 ---
+
 # Résurrection d’Eliam
 
 ## Événement
 
-Eliam revient à la vie.
+Après une mort réelle et **deux nuits complètes**, Eliam revient au **troisième matin**.
 
-Il ne revient pas comme Revenant.
+La résurrection ne crée pas une copie, un avatar ou un Revenant. L’être qui revient est le même Eliam que [[Cassian Varel]] a connu et vu mourir.
 
-Il ne devient pas un Céleste.
+## Continuité corporelle
 
-Sa résurrection révèle sa nature de [[Théandrin — Dieu + Humain|Théandrin]].
+Le corps ressuscité est le **même corps exécuté**, restauré et transformé afin de supporter l’accès complet d’Eliam à sa puissance.
 
-## Corps
+Des traces de l’exécution peuvent subsister ; leur forme exacte reste NON ÉTABLIE.
 
-Le corps ressuscité peut se manifester matériellement mais n'est plus limité exactement comme avant.
+Cette continuité est importante dans les témoignages : Cassian vérifie l’identité personnelle tandis qu’un témoin médical compétent peut constater une continuité corporelle impossible à expliquer par les catégories ordinaires.
 
-Eliam reste reconnaissable tout en devenant difficile à classer.
+## Différence avec 32 EC
 
-## Réaction céleste
+En 32 EC, Eliam avait accompli son premier retour à la vie connu sur une personne morte depuis très peu de temps, au prix d’un effort extrême et avec une maîtrise limitée.
 
-Les Célestes comprennent qu'une catégorie d'être existe hors de leur hiérarchie.
+En 33 EC, sa propre résurrection survient après mort incontestable, évolution normale d’un corps mort, deux nuits complètes et scellement funéraire. Les deux phénomènes ne sont pas équivalents, mais la différence ne dépend pas d’une loi interdisant toute résurrection tardive.
 
-Cette découverte provoque :
-- fascination ;
-- peur ;
-- débat sur l'autorité ;
-- interrogations sur Theon.
+## Theon et le verrou
 
-## Cassian
+Pendant la vie humaine d’Eliam, [[Theon]] limite volontairement l’accès à son héritage de Création. Le verrou reste actif pendant l’exécution.
 
-Cassian demeure l'un des rares humains à voir Eliam après sa résurrection dans un contexte non liturgique.
+Au troisième matin, Theon le lève totalement.
 
+Theon avait fortement favorisé cette trajectoire et estimait le retour extrêmement probable, mais il n’est pas omniscient : la résurrection est un résultat réellement accompli, pas la lecture d’un futur déjà écrit.
 
-## Équivalence cosmique
+## Mort
 
-La résurrection place Eliam dans un état où il peut se tenir face à Theon comme un **équivalent cosmique** au sens relationnel et ontologique.
+[[08 — PERSONNAGES/Primordiaux/Mort|La Mort]] connaît déjà le phénomène de résurrection et peut elle-même ramener certains morts.
 
-Cela ne signifie pas que les deux possèdent exactement la même puissance.
+Elle n’est donc ni vaincue ni dépossédée lorsque Eliam revient. Ce qui attire son attention est l’état théandrin inédit d’Eliam après la levée du verrou de Theon, pas le simple fait qu’un mort ait été ressuscité.
 
-Eliam ne devient pas un Primordial.
+## Niveau cosmique
 
-Il reste l'unique Théandrin connu : une entité issue à la fois de Theon et de l'humanité, désormais extérieure à la hiérarchie céleste ordinaire.
+La résurrection fait d’Eliam l’**être non primordial connu le plus puissant**, immédiatement sous l’ordre des quatre Primordiaux : Theon, Noctis, Mort et le Vide.
+
+Il dépasse les Célestes, Infernaux, dieux païens, demi-dieux et autres entités non primordiales connues en puissance potentielle.
+
+Il ne devient ni Primordial, ni omnipotent, ni omniscient. Il doit encore apprendre son nouvel état et ne connaît pas un futur fixe.
+
+## Premiers témoins
+
+L’ordre exact des tout premiers témoins reste NON ÉTABLI et peut faire l’objet de traditions concurrentes.
+
+Cassian appartient cependant incontestablement aux premiers compagnons à rencontrer durablement Eliam ressuscité. Il ne conclut pas immédiatement à une résurrection : dans Hollow Roads, possession, illusion, Revenant ou substitution sont des hypothèses rationnelles à tester.
+
+Après vérifications personnelles et corporelles, Cassian reconnaît le même Eliam qu’il a vu mourir.
+
+Les premières paroles exactes et la gestuelle de cette reconnaissance restent NON ÉTABLIES.
+
+## Place dans LE MARCHEUR
+
+La reconnaissance certaine d’Eliam ressuscité par Cassian constitue la **fin historique de [[LE MARCHEUR]]**.
+
+La relation post-résurrection avec Theon, les réactions cosmiques détaillées, Ioram et le départ ultérieur relèvent de [[APRÈS LE TOMBEAU]].

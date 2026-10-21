@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-frontiere-des-damnes
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA FRONTIÈRE DES DAMNÉS
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Nathaniel choisit comment arrêter le projet sans prétendre arrêter l’expans
 ## Épilogue
 
 Relie les Vesper aux réseaux avarriens et aux premières infrastructures continentales.
-

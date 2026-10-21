@@ -7,6 +7,9 @@ tags:
 - les-cendres-du-serment
 periode: 1307–1315 EC
 protagoniste: Maëlys de Varenne
+title: LES CENDRES DU SERMENT
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DU SERMENT
 ---
 
 # LES CENDRES DU SERMENT

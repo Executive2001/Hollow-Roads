@@ -2,10 +2,13 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - hub
-  - dashboard
+- hollow-roads
+- hub
+- dashboard
+title: Dashboards
+section: HUB
 ---
+
 # Dashboards
 
 ## Fonction
@@ -41,3 +44,7 @@ Lorsqu'un nouveau type de frontmatter devient important, il faut :
 1. vérifier qu'il est utilisé de façon cohérente ;
 2. décider s'il mérite un champ dans les dashboards ;
 3. éviter de créer plusieurs noms de propriétés pour la même information.
+
+## Navigation
+
+- Hub : [[00 — HUB/HUB|HUB]]

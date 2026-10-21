@@ -2,10 +2,13 @@
 type: texte_ancien
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - textes
+- hollow-roads
+- lore
+- textes
+title: Livre des Portes de Kiyora
+section: LORE
 ---
+
 # Livre des Portes de Kiyora
 
 

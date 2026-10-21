@@ -3,12 +3,15 @@ type: event
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - histoire
-  - mara
-  - espionnage
-  - archives
+- hollow-roads
+- histoire
+- mara
+- espionnage
+- archives
+title: Mara et la guerre des archives
+section: HISTOIRE DU MONDE
 ---
+
 # Mara et la guerre des archives
 
 ## Contexte

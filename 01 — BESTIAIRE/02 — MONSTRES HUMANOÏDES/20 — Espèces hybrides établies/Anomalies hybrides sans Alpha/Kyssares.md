@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Girtablilu
 origine_2: Kitsune
+title: Kyssares
+section: BESTIAIRE
 ---
 
 # Kyssares

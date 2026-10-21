@@ -9,6 +9,8 @@ tags:
 origine_1: Vampire
 origine_2: Hyène-garou
 alpha: La Première Kheros
+title: Kheros
+section: BESTIAIRE
 ---
 
 # Kheros

@@ -2,11 +2,14 @@
 type: technology
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - technologie
-  - surveillance
+- hollow-roads
+- monde
+- technologie
+- surveillance
+title: Surveillance numérique et secret
+section: MONDE
 ---
+
 # Surveillance numérique et secret
 
 ## Problème contemporain

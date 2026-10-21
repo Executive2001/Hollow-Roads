@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mer-des-pendus
+title: Lieux principaux
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MER DES PENDUS
 ---
 
 # Lieux principaux

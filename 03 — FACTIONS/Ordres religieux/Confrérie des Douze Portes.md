@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - ordre_religieux
+- hollow-roads
+- factions
+- ordre_religieux
+title: Confrérie des Douze Portes
+section: FACTIONS
 ---
+
 # Confrérie des Douze Portes
 
 ## Fiche rapide

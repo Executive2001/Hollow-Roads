@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_moderne
+- hollow-roads
+- factions
+- organisation_moderne
+title: Lattice Signal Labs
+section: FACTIONS
 ---
+
 # Lattice Signal Labs
 
 ## Fiche rapide

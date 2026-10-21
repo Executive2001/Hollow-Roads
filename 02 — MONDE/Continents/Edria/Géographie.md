@@ -2,11 +2,14 @@
 type: geography
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - edria
+- hollow-roads
+- monde
+- geographie
+- edria
+title: Géographie de Edria
+section: MONDE
 ---
+
 # Géographie de Edria
 
 ## Principes physiques

@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - infernal
-  - princes
+- hollow-roads
+- histoire
+- infernal
+- princes
+title: Naissance des Sept Princes Archidémons
+section: HISTOIRE DU MONDE
 ---
+
 # Naissance des Sept Princes Archidémons
 
 ## Réaction secondaire

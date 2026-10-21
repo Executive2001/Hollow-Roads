@@ -2,11 +2,14 @@
 type: supernatural_site
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - site-surnaturel
-  - horreur
+- hollow-roads
+- monde
+- site-surnaturel
+- horreur
+title: Fosse des Noms
+section: MONDE
 ---
+
 # Fosse des Noms
 
 - **Localisation :** Khemar

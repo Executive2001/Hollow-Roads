@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - clan_vampirique
+- hollow-roads
+- factions
+- clan_vampirique
+title: Cour de Lysenne
+section: FACTIONS
 ---
+
 # Cour de Lysenne
 
 ## Fiche rapide

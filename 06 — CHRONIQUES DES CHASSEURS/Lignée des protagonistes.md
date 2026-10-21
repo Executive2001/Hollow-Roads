@@ -6,6 +6,8 @@ tags:
 - chroniques
 - vesper
 - genealogie
+title: Lignée des protagonistes
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Lignée des protagonistes

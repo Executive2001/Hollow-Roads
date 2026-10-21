@@ -2,11 +2,14 @@
 type: history
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - histoire
-  - veyra
+- hollow-roads
+- monde
+- histoire
+- veyra
+title: Histoire de Veyra
+section: MONDE
 ---
+
 # Histoire de Veyra
 
 ### Antiquité

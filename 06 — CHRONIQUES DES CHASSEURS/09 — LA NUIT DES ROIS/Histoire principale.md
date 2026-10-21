@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-nuit-des-rois
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA NUIT DES ROIS
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Elle détruit le nœud infernal et quitte la lignée directe pour ne pas mettre 
 ## Épilogue
 
 Permet qu’un personnage jouable ancien puisse réapparaître physiquement dans Hollow Roads, sous réserve de sa survie canonique finale.
-

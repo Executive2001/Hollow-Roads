@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mer-des-pendus
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MER DES PENDUS
 ---
 
 # Continuité avec les autres Chroniques

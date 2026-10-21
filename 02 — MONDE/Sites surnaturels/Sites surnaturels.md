@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - sites-surnaturels
-  - index
+- hollow-roads
+- monde
+- sites-surnaturels
+- index
+title: Sites surnaturels
+section: MONDE
 ---
+
 # Sites surnaturels
 
 ## Définition

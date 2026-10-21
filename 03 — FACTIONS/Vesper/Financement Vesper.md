@@ -2,11 +2,14 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - vesper
-  - financement
+- hollow-roads
+- factions
+- vesper
+- financement
+title: Financement Vesper
+section: FACTIONS
 ---
+
 # Financement Vesper
 
 ## Sources

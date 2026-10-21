@@ -2,9 +2,11 @@
 type: character
 status: draft
 tags:
-  - hollow-roads
-  - personnage
-  - primordiaux
+- hollow-roads
+- personnage
+- primordiaux
+title: Le Vide
+section: PERSONNAGES
 ---
 
 # Le Vide
@@ -39,3 +41,7 @@ Inclure limites physiques, psychologiques, morales, politiques et surnaturelles.
 
 ## Statut
 Les détails non explicitement verrouillés restent `draft`.
+
+## Navigation
+
+- Catégorie : [[08 — PERSONNAGES/Primordiaux/Primordiaux|Primordiaux]]

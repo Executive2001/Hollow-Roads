@@ -5,12 +5,14 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres humanoïdes"
-espece: "Hyènes-garous"
+categorie: Monstres humanoïdes
+espece: Hyènes-garous
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — La Première Hyène
+section: BESTIAIRE
 ---
 
 # Alpha — La Première Hyène

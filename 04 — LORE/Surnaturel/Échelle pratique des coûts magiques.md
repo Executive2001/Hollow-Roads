@@ -3,11 +3,14 @@ type: lore_rule
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - lore
-  - magie
-  - cout
+- hollow-roads
+- lore
+- magie
+- cout
+title: Échelle pratique des coûts magiques
+section: LORE
 ---
+
 # Échelle pratique des coûts magiques
 
 ## Objectif

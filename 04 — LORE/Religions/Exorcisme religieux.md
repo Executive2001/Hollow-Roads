@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - exorcisme
+- hollow-roads
+- lore
+- religion
+- exorcisme
+title: Exorcisme religieux
+section: LORE
 ---
+
 # Exorcisme religieux
 
 ## Fonction

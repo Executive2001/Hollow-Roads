@@ -7,6 +7,9 @@ tags:
 - les-rois-sans-ciel
 periode: 412–439 EC
 protagoniste: Livia Varel
+title: LES ROIS SANS CIEL
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES ROIS SANS CIEL
 ---
 
 # LES ROIS SANS CIEL
@@ -17,7 +20,7 @@ protagoniste: Livia Varel
 - **Protagoniste :** [[Livia Varel]]
 - **Nature :** Humaine
 - **Rôle :** médecin, administratrice municipale et héritière d’archives familiales
-- **Région :** Edria occidentale pendant la fragmentation d’un empire
+- **Région :** Edria occidentale pendant la fragmentation de l’Empire Aurélien
 - **Genre :** chute impériale, horreur urbaine, survie politique
 - **Thème central :** les institutions meurent plus lentement que les gens qu’elles prétendent protéger
 
@@ -84,3 +87,15 @@ Montre pourquoi les Vesper apprennent très tôt que les catastrophes humaines n
 - [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Mise en scène|Mise en scène]]
 - [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Rythme et progression|Rythme et progression]]
 - [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Continuité avec les autres Chroniques|Continuité avec les autres Chroniques]]
+
+<!-- MAJ-ROIS-SANS-CIEL-2026-10-21:START -->
+**Parallèle historique :** [[LE CRÉPUSCULE DU TONNERRE]] suit Kaelor et sa fille Valkae sur la période de chute d'Oryssia, fermeture des portails aelyriens et chasse aux êtres divins. Les intrigues sont distinctes.
+
+**Mise à jour :** Livia demeure une humaine non guerrière, porteuse de la marque de [[Kaelor]] activable par apprentissage seulement ; elle n'est pas magicienne maîtrisée au début. Elle traverse massacres, raids humains, monstres et dangers de captivité, puis atteint **toujours** le Nord (équivalent futur de la France). Les issues relationnelles sont variables et une descendance surnaturelle marquée peut posséder le niveau Alpha. Le traitement des violences sexuelles possibles est non graphique et centré sur leurs conséquences. [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
+<!-- MAJ-ROIS-SANS-CIEL-2026-10-21:END -->
+
+<!-- ROIS-EXIL-KAELOR-2026-10-21:START -->
+## Synchronisation historique nouvelle
+
+[[Oryssia]] est dévastée **en 412 EC**. La fuite de Kaelor et de sa fille commence cette année-là, sur plusieurs années, et se termine dans la future [[Varennie]], où ils se présentent comme des **réfugiés humains de l'Empire** (apparences 22 ans / 18 ans). Cette insertion sociale forme l'épilogue propre à [[LE CRÉPUSCULE DU TONNERRE]], non un arc imposé à Livia. [[Livia Varel]], humaine non guerrière, vit une catastrophe plus longue, **412–439 EC**, et parvient toujours aux terres du Nord selon ses propres choix.
+<!-- ROIS-EXIL-KAELOR-2026-10-21:END -->

@@ -7,6 +7,9 @@ tags:
 - le-faux-dieu
 periode: 624–632 EC
 protagoniste: Azar Nahir
+title: LE FAUX DIEU
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE FAUX DIEU
 ---
 
 # LE FAUX DIEU

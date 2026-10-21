@@ -5,10 +5,12 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Célestes"
+categorie: Célestes
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Archontes
+section: BESTIAIRE
 ---
 
 # Archontes
@@ -35,7 +37,7 @@ Un Céleste peut se manifester sous forme d'avatar compréhensible pour un humai
 
 ## Descendance
 
-Une union avec un humain produit un Néphilim correspondant à ce rang. Voir [[Néphilim]].
+Lorsqu’il possède un humain au moment où cet hôte conçoit un enfant avec un autre humain, sa signature peut produire un Néphilim correspondant à ce rang. Voir [[Néphilim]].
 
 ## Présence contenue
 
@@ -80,3 +82,15 @@ Les signes doivent renvoyer à la **fonction** du rang et non à une apparence s
 ### Comparaison hiérarchique
 
 Un rang supérieur n'est pas automatiquement meilleur dans chaque situation : spécialisation, préparation et domaine comptent. En revanche, l'écart entre un rang ordinaire et un **Prince** doit rester immense conformément au canon.
+
+## Possession et manifestation
+
+Un Archonte constitue le rang de référence à partir duquel une signature oculaire individuelle peut remplacer le blanc uniforme des Célestes de rang inférieur.
+
+Un Archonte utilisant un hôte :
+- a besoin du consentement réel de celui-ci pour un ancrage stable ;
+- peut conserver intégralement son apparence humaine ;
+- peut révéler uniquement ses yeux lors de la canalisation ;
+- peut, s’il le décide et si l’ancrage le permet, manifester une [[04 — LORE/Surnaturel/Formes supérieures|forme supérieure]].
+
+La forme supérieure est facultative.

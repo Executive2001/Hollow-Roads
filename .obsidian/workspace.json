@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "c101cb07e78805a7",
+        "id": "1c9453704244bf93",
         "type": "tabs",
         "children": [
           {
-            "id": "241bf6dbcd0d9dc7",
+            "id": "a04d81d16beefa0f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Acte I — Le Protecteur.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Acte I — Le Protecteur"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vue graphique"
             }
           }
         ]
@@ -41,7 +37,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -83,7 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 317.5
   },
   "right": {
     "id": "0a0fcab49d618d86",
@@ -99,7 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00 — HUB/📌 ÉTAT DU PROJET.md",
+                "file": "03 — FACTIONS/Échelle organisationnelle et ressources.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +114,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "00 — HUB/📌 ÉTAT DU PROJET.md",
+                "file": "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Thérian.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -189,9 +185,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "canvas:Créer un nouveau canvas": false,
       "switcher:Ouvrir le sélecteur rapide": false,
       "graph:Ouvrir la vue graphique": false,
-      "canvas:Créer une nouvelle toile": false,
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
@@ -202,49 +198,48 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "241bf6dbcd0d9dc7",
+  "active": "6948d7e3d750f581",
   "lastOpenFiles": [
-    "01 — BESTIAIRE/07 — CÉLESTES/Célestes infernaux.md",
-    "03 — FACTIONS/Communautés hybrides/Varkanes — structure sociale.md",
-    "03 — FACTIONS/Communautés hybrides/Communautés hybrides.md",
-    "03 — FACTIONS/Communautés hybrides/Anomalies hybrides et isolement.md",
-    "03 — FACTIONS/Communautés hybrides",
-    "06 — CHRONIQUES DES CHASSEURS/09 — L’ÂGE DES MONSTRES/01 — Époque.md",
+    "Hollow Roads.zip",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Thérian.md",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Melios.md",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Lysara.md",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Kaelor.md",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Demi-dieux.md",
+    "01 — BESTIAIRE/05 — DIEUX PAÏENS/Alpha — Aionor, le Premier Dieu.md",
     "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Noctis — Ténèbre.md",
-    "05 — HISTOIRE DU MONDE/13 — GUERRE FROIDE/Mara obtient le Registre des Trônes Vides.md",
-    "05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Scellement de Melekhar — datation.md",
-    "04 — LORE/Religions/Schismes et courants institutionnels.md",
-    "04 — LORE/Religions/Institutions et pratiques quotidiennes.md",
-    "04 — LORE/Religions/Calendriers, fêtes et rythmes religieux.md",
-    "04 — LORE/Légendes/Registre des vérités partielles.md",
-    "03 — FACTIONS/Registre des directions contemporaines.md",
-    "02 — MONDE/Dimensions/Correspondance des seuils terrestres.md",
-    "02 — MONDE/Cartographie/Distances et temps de trajet.md",
-    "02 — MONDE/Cartographie/Cartographie.md",
-    "02 — MONDE/Cartographie/Axes, frontières et ruptures de continuité.md",
-    "02 — MONDE/Cartographie",
-    "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/16 — Kairnides/Biologie des Kairnides.md",
-    "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/15 — Valkaes/Biologie des Valkaes.md",
-    "00 — HUB/✅ CORRECTIONS DE L’AUDIT — 2026-09-23.md",
-    "Hollow Roads — Audit corrigé — HUB à Chroniques.zip",
-    "Non confirmé 203907.crdownload",
-    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Théandrin — Dieu + Humain.md",
-    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Unions exceptionnelles.md",
-    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Noxéen — Ténèbre + Humain.md",
-    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Éclipsar — Céleste + Infernal.md",
-    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Unions exceptionnelles/Cambion — Infernal + Humain.md",
-    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Entités cosmiques/Eliam — Théandrin.md",
-    "Hollow Roads.rar",
-    "Hollow Roads — Hybrides + Audit HUB à Chroniques.zip",
-    "Non confirmé 540001.crdownload",
-    "Hollow Roads — Chroniques des Chasseurs complet détaillé.zip",
-    "Non confirmé 153736.crdownload",
-    "Hollow Roads — Histoire du Monde complet détaillé.zip",
-    "00 — HUB/Canvas/Relations des factions.canvas",
-    "00 — HUB/Canvas/Cosmologie.canvas",
-    "00 — HUB/Canvas/Arbre des Vesper.canvas",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Alliance aveshite — événement fondateur.md",
+    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Confédération des Juges aveshiques.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Traité final et institutions.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Vocabulaire divin — le nom du Créateur.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Géographie politique — Acte V.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/LA PREMIÈRE ALLIANCE.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Après 1243 AEC — première génération.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Choix et conséquences.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Chronologie finale — Acte V.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Acte V — La Terre de l’Alliance.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Époque.md",
+    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Factions.md",
+    "06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Theon — Le Créateur.md",
+    "06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/LES ROIS SANS CIEL.md",
+    "00 — HUB/🕸️ VUE GRAPHIQUE — GUIDE.md",
+    "00 — HUB/HUB.md",
+    "03 — FACTIONS/Armées/Armée d’Oryssia.md",
+    "00 — HUB/Dashboards/Dashboard — Bestiaire.base",
     "00 — HUB/Canvas/Univers complet.canvas",
+    "00 — HUB/Canvas/Arbre des Vesper.canvas",
+    "00 — HUB/Canvas/Relations des factions.canvas",
     "00 — HUB/Canvas/Religions et surnaturel.canvas",
+    "00 — HUB/Dashboards/Dashboard — Événements.base",
+    "00 — HUB/Dashboards/Dashboard — Époques.base",
+    "00 — HUB/Dashboards/Dashboard — Personnages.base",
+    "00 — HUB/Dashboards/Dashboard — Objets.base",
+    "00 — HUB/Dashboards/Dashboard — Notes à revoir.base",
+    "00 — HUB/Dashboards/Dashboard — Lore.base",
+    "00 — HUB/Dashboards/Dashboard — Lieux.base",
+    "00 — HUB/Dashboards/Dashboard — Factions.base",
+    "00 — HUB/Canvas/Cosmologie.canvas",
     "00 — HUB/Canvas/Chronologie globale.canvas",
     "Hollow208020Bestiaire%20complet/Hollow Roads/00 — HUB/Canvas/Univers complet.canvas",
     "Hollow208020Bestiaire%20complet/Hollow Roads/00 — HUB/Canvas/Religions et surnaturel.canvas",

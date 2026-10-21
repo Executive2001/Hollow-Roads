@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - flore
-  - index
+- hollow-roads
+- monde
+- flore
+- index
+title: Flore
+section: MONDE
 ---
+
 # Flore
 
 ## Principe

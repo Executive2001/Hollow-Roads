@@ -2,10 +2,13 @@
 type: dimension_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - dimensions
+- hollow-roads
+- monde
+- dimensions
+title: Proximité dimensionnelle
+section: MONDE
 ---
+
 # Proximité dimensionnelle
 
 ## Concept

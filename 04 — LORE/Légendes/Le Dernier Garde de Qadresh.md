@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: Le Dernier Garde de Qadresh
+section: LORE
 ---
+
 # Le Dernier Garde de Qadresh
 
 ## Région

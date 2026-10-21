@@ -2,11 +2,14 @@
 type: rule
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - preuve
-  - methode
+- hollow-roads
+- lore
+- preuve
+- methode
+title: Preuve et incertitude
+section: LORE
 ---
+
 # Preuve et incertitude
 
 ## Principe

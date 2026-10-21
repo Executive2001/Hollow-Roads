@@ -1,61 +1,61 @@
 ---
 type: infernal_unique
 status: canon
-tags:
-  - hollow-roads
-  - bestiaire
-  - archidemon
-  - sairn
+tags: [hollow-roads, bestiaire, archidemon, sairn]
+title: Sairn — Archidémon de la Marque
+section: BESTIAIRE
 ---
+
 # Sairn — Archidémon de la Marque
 
 ## Statut
 
-Sairn est un humain transformé par la Marque.
+Sairn est un humain transformé par la [[La Marque|Marque]].
 
-Il n'est pas un Infernal de naissance et n'appartient pas à la lignée naturelle de Melekhar.
+Il n'est :
+- ni Infernal de naissance ;
+- ni création de [[Melekhar]] ;
+- ni membre des Sept Princes Archidémons.
 
-## Origine
+## Oran
 
-Aurelian lui transmet la Marque pendant les premières générations humaines.
+Sairn tue son frère [[Oran]] au terme d'un conflit humain.
 
-La prison de Noctis force son corps et son âme à s'adapter.
+Le meurtre n'est pas causé par :
+- possession ;
+- malédiction ;
+- ordre démoniaque ;
+- manipulation directe d'Aurelian.
+
+Cette responsabilité personnelle est essentielle à son personnage.
+
+## Transfert de la Marque
+
+[[Aurelian]] lui propose un moyen de ne plus jamais être dominé.
+
+Il lui révèle qu'il s'agit d'un fardeau et d'une source de puissance.
+
+Il cache cependant la fonction complète de prison et de serrure liée à [[Noctis]].
+
+Sairn donne donc un **consentement réel mais manipulé**.
 
 ## Transformation
 
-Progressivement :
 - force surnaturelle ;
 - régénération ;
-- résistance infernale ;
-- déformation de l'âme ;
-- longévité extrême ;
-- apparence archidémoniaque sous pression.
+- longévité quasi illimitée ;
+- résistance élevée ;
+- signes noirs et rouges sous la peau ;
+- transformation archidémoniaque sous pression.
 
-## Forme humaine
+## Ancrage
 
-Contrairement aux Infernaux soumis à la Loi de l'Ancrage, Sairn est né matériellement humain.
+Sairn est né matériellement humain.
 
-Son corps lui appartient.
-
-Il n'a pas besoin d'hôte pour rester sur Terre.
-
-## Forme monstrueuse
-
-Lorsque la Marque est active :
-- lignes sombres et rouges sous la peau ;
-- croissance osseuse ;
-- halo inversé ou lumière noire ;
-- déformation des proportions ;
-- projection partielle de la présence de Noctis.
-
-## Autorité
-
-Sa puissance peut atteindre le niveau d'un Archidémon majeur.
-
-Il ne devient pas automatiquement l'un des Sept Princes Archidémons.
+Il n'a pas besoin d'hôte pour exister sur Terre.
 
 ## Noctis
 
-La Marque le relie à Noctis comme elle reliait auparavant Aurelian.
+La Marque fait de lui la nouvelle serrure vivante de Noctis.
 
-La qualité de cette relation peut toutefois différer en raison de sa nature humaine.
+Sa relation psychique avec elle n'est pas nécessairement identique à celle d'Aurelian.

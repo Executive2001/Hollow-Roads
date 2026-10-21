@@ -2,10 +2,13 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - surnaturel
+- hollow-roads
+- histoire
+- surnaturel
+title: Surnaturel — ÂGE DES ORDRES
+section: HISTOIRE DU MONDE
 ---
+
 # Surnaturel — ÂGE DES ORDRES
 
 ## Situation
@@ -13,7 +16,7 @@ Reliques, exorcistes, mages et créatures sont intégrés clandestinement aux ca
 
 ## Niveau de connaissance
 
-Les catégories modernes du [[BESTIAIRE]] ne doivent pas être projetées artificiellement dans le passé.
+Les catégories modernes du [[01 — BESTIAIRE/BESTIAIRE|BESTIAIRE]] ne doivent pas être projetées artificiellement dans le passé.
 
 Les témoins disposent de mots locaux.
 

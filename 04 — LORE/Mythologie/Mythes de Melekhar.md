@@ -2,11 +2,14 @@
 type: mythologie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - mythologie
-  - melekhar
+- hollow-roads
+- lore
+- mythologie
+- melekhar
+title: Mythes de Melekhar
+section: LORE
 ---
+
 # Mythes de Melekhar
 
 ## Noms historiques

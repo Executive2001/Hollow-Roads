@@ -2,11 +2,14 @@
 type: fauna_region
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - faune
-  - edria
+- hollow-roads
+- monde
+- faune
+- edria
+title: Faune de Edria
+section: MONDE
 ---
+
 # Faune de Edria
 
 ## Vue générale

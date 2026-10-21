@@ -7,6 +7,9 @@ tags:
 - la-grande-guerre
 periode: 1916–1918 EC
 protagoniste: Gabriel Vesper
+title: LA GRANDE GUERRE
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GRANDE GUERRE
 ---
 
 # LA GRANDE GUERRE

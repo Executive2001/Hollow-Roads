@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - meute_garoue
+- hollow-roads
+- factions
+- meute_garoue
+title: Poussière Rouge
+section: FACTIONS
 ---
+
 # Poussière Rouge
 
 ## Fiche rapide

@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - symboles
+- hollow-roads
+- lore
+- symboles
+title: Marques de chasseurs
+section: LORE
 ---
+
 # Marques de chasseurs
 
 

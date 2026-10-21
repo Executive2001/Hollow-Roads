@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Garou
 origine_2: Goule consciente
+title: Grivakhs
+section: BESTIAIRE
 ---
 
 # Grivakhs

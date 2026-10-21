@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Monstres humanoïdes"
-espece: "Crocodiles-garous"
+categorie: Monstres humanoïdes
+espece: Crocodiles-garous
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Crocodiles-garous albinos
+section: BESTIAIRE
 ---
 
 # Crocodiles-garous albinos

@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: Le Roi qui ne mourait pas
+section: LORE
 ---
+
 # Le Roi qui ne mourait pas
 
 ## Région

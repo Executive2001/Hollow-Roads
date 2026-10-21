@@ -6,6 +6,8 @@ tags:
 - chroniques
 - chasseurs
 - vesper
+title: Naissance des Chasseurs
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Naissance des Chasseurs

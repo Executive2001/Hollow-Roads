@@ -2,11 +2,14 @@
 type: fauna_region
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - faune
-  - veyra
+- hollow-roads
+- monde
+- faune
+- veyra
+title: Faune de Veyra
+section: MONDE
 ---
+
 # Faune de Veyra
 
 ## Vue générale

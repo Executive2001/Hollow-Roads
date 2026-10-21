@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - armes
+- hollow-roads
+- lore
+- armes
+title: Armes de confinement
+section: LORE
 ---
+
 # Armes de confinement
 
 

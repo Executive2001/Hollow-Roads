@@ -1,7 +1,16 @@
 ---
 type: chronicle_investigation
 status: canon
+title: Enquêtes et indices
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- enquete
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Enquêtes et indices
 
 ## Aucun système d'enquête
@@ -33,3 +42,7 @@ Aurelian peut mal interpréter :
 - l'effet futur de ses propres actes.
 
 Cette distinction justifie que les Vesper doivent encore enquêter des millions d'années plus tard.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

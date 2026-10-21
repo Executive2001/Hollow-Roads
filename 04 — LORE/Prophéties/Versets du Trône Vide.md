@@ -2,12 +2,15 @@
 type: prophetie
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - prophetie
-  - theon
-  - paradis
+- hollow-roads
+- lore
+- prophetie
+- theon
+- paradis
+title: Versets du Trône Vide
+section: LORE
 ---
+
 # Versets du Trône Vide
 
 ## Description

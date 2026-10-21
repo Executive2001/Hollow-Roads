@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - symboles
+- hollow-roads
+- lore
+- symboles
+title: Marques Vesper
+section: LORE
 ---
+
 # Marques Vesper
 
 
@@ -36,3 +39,7 @@ Peinture, restauration, corrosion, gravure ou simple déplacement d'un objet peu
 ## Erreur fréquente
 
 Reconnaître une esthétique sans reconnaître une fonction. Deux traditions peuvent employer des formes proches pour des usages opposés.
+
+<!-- MAJ-MARQUES-VESPER-2026-10-21:START -->
+**Retcon 2026-10-21 :** les Vesper contemporains portent toutes les **marques divines héréditaires cumulables** (accès nécessitant activation et apprentissage). Cela ne doit pas être confondu avec l’artefact cosmologique singulier [[La Marque — histoire occulte|La Marque]]. Voir [[CANON — Marques divines et filiations composites]].
+<!-- MAJ-MARQUES-VESPER-2026-10-21:END -->

@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - projet-principal
-  - mysteres
+- hollow-roads
+- lore
+- projet-principal
+- mysteres
+title: Mystères
+section: HOLLOW ROADS
 ---
+
 # Mystères
 
 ## Fonction
@@ -53,3 +56,7 @@ Comparer [[Archives Vesper]], [[Archives de Mara]] et [[Dossier du Dernier Sceau
 Les révélations devraient d'abord produire davantage de questions.
 
 La résolution complète n'arrive qu'après recoupement de sources provenant de factions qui ne se font pas confiance.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

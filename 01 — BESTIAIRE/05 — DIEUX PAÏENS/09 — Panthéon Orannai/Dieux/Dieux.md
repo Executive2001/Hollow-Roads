@@ -6,8 +6,10 @@ revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Dieux
+section: BESTIAIRE
 ---
 
 # Dieux
@@ -71,3 +73,7 @@ Cette fiche est volontairement conservée comme base de travail lorsqu'un détai
 
 > [!important]
 > Ne pas combler une inconnue par une précision chiffrée ou un événement historique inventé. Une inconnue clairement indiquée vaut mieux qu'un faux canon.
+
+## Panthéon parent
+
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/09 — Panthéon Orannai/Panthéon Orannai|Panthéon Orannai]]

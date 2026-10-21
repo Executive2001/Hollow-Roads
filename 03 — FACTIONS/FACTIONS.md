@@ -2,10 +2,13 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - factions
-  - factions
+- hollow-roads
+- factions
+- factions
+title: FACTIONS
+section: FACTIONS
 ---
+
 # FACTIONS
 
 ## Fonction du dossier

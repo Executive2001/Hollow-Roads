@@ -2,10 +2,13 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - index
+- hollow-roads
+- lore
+- index
+title: LORE
+section: LORE
 ---
+
 # LORE
 
 ## Fonction du dossier
@@ -13,9 +16,9 @@ tags:
 Le Lore contient les **règles de sens** de Hollow Roads : ce que les cultures racontent, ce que les institutions croient, ce que les chasseurs ont observé et ce qui est réellement vrai dans le canon.
 
 Le dossier ne remplace pas :
-- le [[BESTIAIRE]] pour la biologie et les capacités d'espèces ;
+- le [[01 — BESTIAIRE/BESTIAIRE|BESTIAIRE]] pour la biologie et les capacités d'espèces ;
 - [[MONDE]] pour la géographie, les sociétés et les institutions civiles ;
-- [[FACTIONS]] pour les organisations ;
+- [[03 — FACTIONS/FACTIONS|FACTIONS]] pour les organisations ;
 - [[HISTOIRE DU MONDE]] pour la chronologie ;
 - [[OBJETS ET ÉQUIPEMENTS]] pour les fiches techniques d'objets.
 
@@ -65,4 +68,4 @@ Une manifestation importante produit toujours des conséquences matérielles.
 
 ## Navigation
 
-Voir [[00 — Index du Lore]].
+Voir [[Index du Lore]].

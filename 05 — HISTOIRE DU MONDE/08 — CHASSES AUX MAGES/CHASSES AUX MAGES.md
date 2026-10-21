@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: CHASSES AUX MAGES
+section: HISTOIRE DU MONDE
 ---
+
 # CHASSES AUX MAGES
 
 ## Période

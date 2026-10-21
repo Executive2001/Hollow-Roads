@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - heritage
+title: Transmission entre les Chroniques
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Transmission entre les Chroniques
@@ -34,3 +36,7 @@ Une information peut être :
 Le fait qu'un ancêtre ait découvert une faiblesse ne signifie pas que tous ses descendants la connaissent automatiquement.
 
 Les archives doivent survivre matériellement et être retrouvées.
+
+## Navigation
+
+- Ensemble : [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES DES CHASSEURS|CHRONIQUES DES CHASSEURS]]

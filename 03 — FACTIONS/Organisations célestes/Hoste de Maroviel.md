@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_celeste
+- hollow-roads
+- factions
+- organisation_celeste
+title: Hoste de Maroviel
+section: FACTIONS
 ---
+
 # Hoste de Maroviel
 
 ## Fiche rapide

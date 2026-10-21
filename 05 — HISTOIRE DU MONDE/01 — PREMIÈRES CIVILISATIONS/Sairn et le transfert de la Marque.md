@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - sairn
+- hollow-roads
+- histoire
+- sairn
+title: Sairn et le transfert de la Marque
+section: HISTOIRE DU MONDE
 ---
+
 # Sairn et le transfert de la Marque
 
 ## Contexte

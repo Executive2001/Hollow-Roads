@@ -1,122 +1,109 @@
 ---
 type: entite_unique
 status: canon
-direction_horrifique: true
-couche_realiste: true
-developpement: draft
-revision_bestiaire: 2026-09-22
+developpement: locked
+revision_bestiaire: 2026-09-25
 unique: true
-tags:
-  - hollow-roads
-  - bestiaire
+tags: [hollow-roads, bestiaire, melekhar, infernal]
+title: Melekhar — Premier Infernal
+section: BESTIAIRE
 ---
 
 # Melekhar — Premier Infernal
 
-## Titres
+## Statut
 
-- **Premier Infernal**
-- **Prince Archidémon Originel** dans certains textes anciens
-- **Le Faux Créateur**
-- **Le Roi sous les chaînes**
-- équivalent du « Satan » de cet univers
+Premier Infernal conscient et première grande souveraineté native du [[Royaume démoniaque]].
 
-## Nature
+Il n'est pas un Céleste déchu.
 
-Melekhar est le premier être infernal connu. Il ne descend pas d'Aurelian et n'est pas un Céleste déchu.
+## Rapport à Satan
 
-Après l'emprisonnement de Noctis, le Royaume démoniaque réagit au déséquilibre cosmique et engendre spontanément Melekhar. Les sept Princes Archidémons apparaissent dans la même réaction ou immédiatement après lui.
+Melekhar remplit dans l'imaginaire de Hollow Roads la fonction qui rappelle le plus les représentations de Satan.
 
-Il est supérieur en puissance aux sept Princes Archidémons et suffisamment dangereux pour qu'Aurelian lui-même le craigne.
+Sa vraie forme pousse toutefois cette iconographie vers une bestialité et une puissance beaucoup plus extrêmes.
 
-## Premier affrontement avec Aurelian
+## Vraie forme
 
-Melekhar rencontre Aurelian peu après le bannissement de celui-ci. Leur conflit porte sur le contrôle des portes du Royaume démoniaque. Aurelian conserve une autorité territoriale limitée ; Melekhar demeure la première autorité naturelle reconnue par les Infernaux.
+- taille habituelle de puissance : environ 5 à 6 m ;
+- torse humanoïde massif ;
+- jambes digitigrades ;
+- sabots fendus ;
+- queue lourde ;
+- cinq doigts aux griffes sombres ;
+- deux ailes membraneuses ;
+- deux grandes cornes principales ;
+- quatre cornes secondaires formant une couronne naturelle ;
+- peau presque noire ;
+- fissures rouges lumineuses ;
+- plaques naturelles d'armure.
 
-## L'imposture divine
+## Bestialité
 
-Au VIIe siècle de la chronologie de travail, Melekhar se manifeste auprès d'un peuple du désert en se faisant passer pour [[Theon — Le Créateur]].
+Pendant un affrontement majeur, Melekhar peut :
+- allonger ses membres ;
+- adopter une posture de plus en plus quadrupède ;
+- accroître mâchoire, cornes et ailes ;
+- manifester des structures secondaires d'ombre ou de feu.
 
-Il exploite :
-- miracles authentiquement surnaturels ;
-- guérisons ;
-- visions ;
-- victoires improbables ;
-- révélations partiellement vraies.
+Il ne perd jamais son intelligence.
 
-Son objectif n'est pas seulement d'être adoré : il construit autour de son culte une structure rituelle capable d'accumuler puissance, obéissance et présence.
+Sa bestialité est une autre manière d'utiliser son corps.
 
+## Puissance
 
-## Le Pacte des âmes
+**Melekhar ≈ Aurelian déchu.**
 
-L'imposture nahrite contient une dimension plus grave que la simple adoration.
+[[Aurelian]] intact lui est supérieur.
 
-Melekhar insère dans la révélation fondatrice une clause métaphysique : toute personne qui entre volontairement dans le pacte religieux et prie dans le cadre de la Foi nahrite lie son âme au Premier Infernal ; à sa mort, Melekhar la revendique.
+À [[Kharoth]], Melekhar bénéficie d'un avantage environnemental.
 
-Après son scellement, ce mécanisme continue parce qu'il est inscrit dans le pacte lui-même.
+À [[Nelyrion]] ou dans une zone préparée par Aurelian, l'équilibre se resserre.
 
-Les croyants ne sont pas des complices conscients. Ils sont les victimes d'une fraude cosmique capable de détourner même une prière sincère.
+## Philosophie
 
-Au moment de sa libération, Melekhar peut donc disposer de millions d'âmes humaines liées à son autorité.
+Melekhar considère qu'un être se définit par ce qu'il peut imposer au réel.
 
-## Le scellement
+Cette philosophie s'oppose directement à la conviction d'Aurelian qu'un être doit pouvoir choisir ce qu'il devient.
 
-Un Chasseur finit par comprendre que la voix n'est pas celle de Theon. Il échoue à empêcher l'émergence de la nouvelle religion, mais réussit à **sceller Melekhar dans un monument religieux majeur**.
+## Kharoth
 
-Les fidèles des siècles suivants ignorent la véritable nature de l'entité originelle ; leur foi, leur culture et leur morale évoluent indépendamment de Melekhar.
+Melekhar règne depuis [[Kharoth]] et la [[Citadelle de la Gueule]].
 
-## Pouvoirs
+## Princes Archidémons
 
-- autorité instinctive sur de nombreux Infernaux ;
-- puissance magique infernale extrême ;
-- capacité à se faire percevoir comme une présence divine ;
-- manipulation des révélations, serments et croyances ;
-- résistance exceptionnelle aux sceaux ordinaires ;
-- capacité à corrompre des structures religieuses sans exiger une cruauté explicite de chaque fidèle.
+Il reste supérieur aux sept Princes Archidémons et conserve une autorité native profonde sur les Infernaux.
 
-## Apocalypse
+## Imposture nahrite
 
-Sa libération est l'un des tournants majeurs de l'Apocalypse.
+Ses événements historiques ultérieurs concernant la Foi nahrite restent canoniques et distincts de son rôle primordial.
 
-Aurelian découvre alors que :
-- les Princes Archidémons n'obéissent plus ;
-- de larges portions de l'armée infernale reconnaissent Melekhar ;
-- l'Apocalypse qu'il voulait provoquer n'est plus sous son contrôle.
+## Limite cosmique
 
-Cette rupture pousse Aurelian vers une alliance avec les Vesper.
+Melekhar n'est pas un Primordial.
 
-## Limites
+Il reste inférieur à Theon, Noctis, Mort et au Vide dans leurs fonctions fondamentales.
 
-Melekhar n'est pas un Primordial. Il reste inférieur à Theon, Noctis, Mort et au Vide dans leur domaine fondamental. Son immense puissance n'est pas une autorité cosmique absolue.
+## Signature oculaire
 
-## Présence et manifestation horrifique
+Melekhar possède :
+- sclérotique noire ;
+- iris rouge incandescent ;
+- pupille ronde noire.
 
-L’avatar peut produire une impression divine rassurante, nécessaire à son imposture historique. La manifestation infernale conserve ce visage au-dessus de couches de puissance et de contrainte qui rendent la révérence elle-même oppressante.
+À très forte intensité, le centre de l’iris peut paraître presque blanc par luminosité.
 
-## Fonctionnement et limites à préserver
+Aucun symbole ou motif géométrique n’apparaît dans ses yeux.
 
-Sa puissance dépasse les Sept Princes sans devenir primordiale. Son ancien titre de Prince Archidémon Originel ne le fait pas entrer dans leur décompte. Les miracles peuvent être réels alors que l’identité annoncée est fausse.
+## Projet Cambion de Narakh
 
-## Situation de rencontre proposée
+Pendant L’ÂGE DES MONSTRES, Melekhar est informé de l’expérience conduite sur Terre par [[08 — PERSONNAGES/Infernaux/Vezrakh — Le Brûlé-des-Foyers|Vezrakh]] à [[02 — MONDE/Villages/Narakh|Narakh]].
 
-Un signe de libération provoque une réorientation de loyautés avant qu’il soit physiquement visible. Les croyants actuels ne sont pas présumés complices : leurs pratiques et leurs vies ont évolué indépendamment de l’imposteur originel.
+Il autorise la poursuite du projet parce qu’il démontre trois intérêts stratégiques :
+- des humains dont les propres choix peuvent enrichir les sociétés infernales après la Pesée ;
+- des [[Cambions]] nés dans le monde matériel et donc libérés de la contrainte d’ancrage des Infernaux purs ;
+- une méthode d’implantation culturelle infernale durable sans invasion ouverte.
 
+Melekhar exige que les Cambions soient « correctement éduqués » : conscients de leur nature, capables de maîtriser leurs pouvoirs, formés au combat et à Kharoth, et idéalement loyaux envers l’ordre infernal.
 
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Dossier d’entité unique
-
-### Principe de manifestation
-
-Melekhar doit pouvoir produire une impression de divinité crédible lorsqu'il se fait passer pour Theon. Sa forme infernale complète doit au contraire révéler que cette autorité n'est pas celle de la Création : le lieu obéit par peur, serment et puissance infernale, pas parce que les lois du monde émanent de lui.
-
-### Réalisme des conséquences
-
-Une entité unique de grande puissance ne peut pas apparaître pleinement dans un espace humain sans conséquence. Accès fermés, témoins, infrastructures, météo locale, archives, mouvements de population ou réactions d'autres factions doivent refléter l'échelle réelle de l'événement.
-
-### Horreur
-
-La première scène doit éviter l'exposition totale. Un signe, une réaction du décor ou la peur d'un personnage qui connaît son identité peut précéder l'apparition. L'unicité donne du poids à chaque détail : rien ne doit donner l'impression d'un ennemi générique reproductible.
-
-### Canon
-
-Aucune descendance, seconde occurrence ou 'sous-espèce' ne doit être ajoutée sans décision explicite, puisque l'unicité est une propriété canonique.
+Il comprend toutefois qu’ils possèdent un libre arbitre complet : leur loyauté doit être produite par l’éducation et la culture, non imposée métaphysiquement.

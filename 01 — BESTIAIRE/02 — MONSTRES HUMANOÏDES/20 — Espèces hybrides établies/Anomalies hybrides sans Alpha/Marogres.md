@@ -8,6 +8,8 @@ tags:
 - sans-alpha
 origine_1: Sirène
 origine_2: Goule consciente
+title: Marogres
+section: BESTIAIRE
 ---
 
 # Marogres

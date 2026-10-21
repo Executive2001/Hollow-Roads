@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: Melekhar est le Faux Créateur
+section: LORE
 ---
+
 # Melekhar est le Faux Créateur
 
 ## Vérité

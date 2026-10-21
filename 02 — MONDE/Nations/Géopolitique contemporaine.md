@@ -2,10 +2,13 @@
 type: geopolitics
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geopolitique
+- hollow-roads
+- monde
+- geopolitique
+title: Géopolitique contemporaine
+section: MONDE
 ---
+
 # Géopolitique contemporaine
 
 ## Structure générale

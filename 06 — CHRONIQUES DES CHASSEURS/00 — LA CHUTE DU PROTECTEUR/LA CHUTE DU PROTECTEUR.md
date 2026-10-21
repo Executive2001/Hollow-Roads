@@ -2,44 +2,78 @@
 type: chronicle
 status: canon
 tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - aurelian
-  - primordial
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- aurelian
+- primordial
+- chronique
+title: LA CHUTE DU PROTECTEUR
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # LA CHUTE DU PROTECTEUR
 
 ## Identité
 
-- **Protagoniste :** [[Aurelian — Gardien des Enfers|Aurelian]]
-- **Période :** de l'ère primordiale aux premières générations humaines, avec des ellipses de millions puis de milliards d'années
-- **Espaces :** [[02 — MONDE/Dimensions/Elyrion|Elyrion]], [[Royaume céleste]], Terre jurassique, [[02 — MONDE/Dimensions/Nelyrion|Nelyrion]], [[02 — MONDE/Dimensions/Kharoth|Kharoth]], [[Royaume démoniaque]], [[02 — MONDE/Sites surnaturels/Sanctuaire d’Ilmar|Sanctuaire d’Ilmar]] et [[La Chambre de Ténèbre]]
-- **Genre :** tragédie cosmique, horreur métaphysique, action surnaturelle de très haute puissance
-- **Particularité :** seule Chronique dont le protagoniste n'appartient pas à la lignée Vesper
-- **Durée cible :** 15–20 h en histoire principale ; 22–25 h avec toutes les séquences relationnelles et missions optionnelles
+- **Protagoniste :** [[Aurelian]]
+- **Période :** de l'ère primordiale aux premières grandes conséquences humaines de la Chute
+- **Espaces :** [[Elyrion]], monde matériel préhumain, [[Royaume démoniaque]], [[Nelyrion]], [[Kharoth]], [[Sanctuaire d’Ilmar]], [[La Chambre de Ténèbre]]
+- **Genre :** tragédie cosmique, horreur métaphysique, guerre surnaturelle, drame moral
+- **Durée cible :** environ **18 h** pour l'histoire principale ; **23 à 25 h** pour une complétion approfondie
+- **Particularité :** seule Chronique fondatrice dont le protagoniste n'appartient pas à la future lignée Vesper
 
-## Promesse
+## Promesse centrale
 
-Le joueur incarne le premier Archonte créé : le protecteur favori de Theon, Porteur de Lumière et seul Céleste créé avec la connaissance consciente du libre arbitre.
+Le joueur n'empêche pas les grands faits historiques. Il détermine **comment Aurelian les traverse, qui il protège, quelles méthodes il emploie et quel héritage relationnel il laisse**.
 
-La campagne explique l'origine de plusieurs structures fondamentales de Hollow Roads :
+La Chronique explique notamment :
+- la naissance consciente du choix chez les Célestes ;
+- le Premier Refus d'[[Ilyraen]] ;
+- la Révolte céleste ;
+- la survie de [[Vaelor]], [[Ilyraen]], [[Therael]] et [[Cyrane]] ;
+- la fondation de [[Nelyrion]] et des quatre cités alliées ;
+- la rivalité Aurelian / [[Melekhar]] ;
+- l'Éveil de [[Aren — Premier Éveillé|Aren]] et [[Naëra — Première Éveillée|Naëra]] ;
+- la création accidentelle d'[[Eshmara]] et d'[[Urveth — La Première Bête|Urveth]] ;
+- l'origine de l'âme humaine persistante et de la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] ;
+- le transfert de la Marque à [[Sairn]] ;
+- la naissance du [[Sceau d’Aurelian]] et de la [[02 — MONDE/Cosmologie/Loi de l’Ancrage|Loi de l’Ancrage]].
 
-- la dissidence céleste ;
-- les [[Célestes infernaux]] ;
-- [[02 — MONDE/Dimensions/Nelyrion|Nelyrion]], miroir déformé d'[[02 — MONDE/Dimensions/Elyrion|Elyrion]] ;
-- l'opposition entre Aurelian et [[Melekhar — Premier Infernal]] ;
-- l'apparition de [[Eshmara — La Mère des Monstres|Eshmara]] et [[Urveth — La Première Bête|Urveth]] ;
-- les premières lignées de monstres humanoïdes ;
-- la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] ;
-- l'organisation du Royaume céleste et du Royaume démoniaque pour accueillir les âmes humaines ;
-- le transfert de la Marque à [[Sairn — Archidémon de la Marque|Sairn]] ;
-- le [[02 — MONDE/Cosmologie/Sceau d’Aurelian|Sceau d’Aurelian]] ;
-- la [[02 — MONDE/Cosmologie/Loi de l’Ancrage|Loi de l’Ancrage]].
+## Arc d’Aurelian
 
-## Arc d'Aurelian
+**Protecteur parfait → porteur endommagé → être qui découvre le choix → dissident → rebelle → exilé → fondateur → adversaire de Melekhar → expérimentateur moral sur les humains → responsable involontaire de nouvelles lignées surnaturelles → manipulateur de Sairn → être libéré de la Marque forcé d'assumer ses propres décisions.**
 
-**Protecteur parfait → porteur de la Marque → dissident → rebelle → exilé → bâtisseur de Nelyrion → corrupteur des Premiers Éveillés → responsable involontaire de la naissance des monstres → porteur désespéré → libéré de la Marque mais définitivement anti-Theon.**
+La conclusion morale n'est pas « Aurelian avait tort de défendre le libre arbitre ».
+
+Elle est :
+
+> **Il avait raison sur le choix, mais certaines méthodes employées pour le prouver ont violé le principe même qu'il défendait.**
+
+## Grands faits fixes
+
+- Aurelian chute.
+- Les quatre compagnons survivent.
+- Nelyrion est fondée.
+- Melekhar survit à l'affrontement primordial.
+- Aren et Naëra choisissent le Discernement.
+- Eshmara est transformée.
+- Urveth apparaît.
+- Sairn tue Oran.
+- Aurelian transmet la Marque à Sairn.
+- Aurelian ne se réconcilie pas avec Theon.
+
+## Variables de joueur
+
+Le joueur peut influer sur :
+- la confiance des quatre compagnons envers Aurelian ;
+- les pertes secondaires de la Révolte ;
+- l'état de certains quartiers d'Elyrion et Nelyrion ;
+- la manière dont Aurelian traite Noctis ;
+- certains propriétaires ou emplacements de reliques ;
+- les séquelles secondaires de la guerre contre Melekhar ;
+- la perception ultérieure d'Aurelian par ses alliés.
 
 ## Structure
 
@@ -54,14 +88,35 @@ La campagne explique l'origine de plusieurs structures fondamentales de Hollow R
 9. [[Acte VIII — Le Dernier Passage]]
 10. [[Épilogue — La Lumière Rouge]]
 
-## Règles narratives
+## Références canoniques
 
-- Aurelian reste extrêmement puissant.
-- La Marque influence mais n'annule jamais son agence.
-- Noctis n'est ni une « vraie méchante » ni une conseillère infaillible.
-- Theon n'est pas combattu comme boss pendant cette Chronique.
-- Melekhar n'est jamais un serviteur d'Aurelian.
-- Aucun système de romance n'existe pour Aurelian.
-- Les relations humaines tardives sont des faits narratifs, pas des romances jouables.
-- Il n'existe ni enquête traditionnelle ni documents collectables.
-- Les formes véritables des Célestes et Infernaux sont visibles avant la création de la [[02 — MONDE/Cosmologie/Loi de l’Ancrage|Loi de l’Ancrage]].
+- [[CANON — Chute d’Aurelian et héritages]]
+- [[CANON — Cosmologie]]
+- [[CANON — Chronologie]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Compagnons et relations|Compagnons et relations]]
+- [[Cités des deux Royaumes]]
+- [[Après-vie et Pesée des Choix]]
+- [[Eshmara et Urveth]]
+
+## Navigation Obsidian
+
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Antagonistes et menaces|Antagonistes et menaces]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Choix et conséquences|Choix et conséquences]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Direction horrifique|Direction horrifique]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Documents et collectables|Documents et collectables]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Enquêtes et indices|Enquêtes et indices]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Factions|Factions]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Fins|Fins]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Histoire principale|Histoire principale]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Lieux principaux|Lieux principaux]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Loi de l’Ancrage|Loi de l’Ancrage]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Mise en scène|Mise en scène]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Objets et héritages|Objets et héritages]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Personnages|Personnages]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Pitch|Pitch]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Présence infernale|Présence infernale]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Quêtes|Quêtes]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Rythme et progression|Rythme et progression]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Structure des actes|Structure des actes]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Transformation d’Aurelian|Transformation d’Aurelian]]
+- [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/Époque|Époque]]

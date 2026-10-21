@@ -1,29 +1,37 @@
 ---
 type: chronicle_infernal
-status: draft
-contrainte_canon: presence_infernale_obligatoire
+status: canon
 tags:
+- canon-finalise
 - hollow-roads
 - chroniques
 - le-sang-des-dieux
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SANG DES DIEUX
 ---
 
 # Présence infernale
 
-## Présence obligatoire
+## Statut actuel
 
-Un Archidémon subalterne de Malrhen organise des oracles contradictoires pour transformer les conflits humains en preuve supposée de la faillite des dieux.
+Aucune présence infernale structurante n'est actuellement canonisée pour LE SANG DES DIEUX.
 
-## Fonction
+La précédente version du projet utilisait un culte du Faux Oracle et un Archidémon manipulant la guerre. Cette direction est **supersédée**.
 
-L'Infernal de cette Chronique doit laisser :
-- un motif comportemental ;
-- une trace rituelle ou matérielle ;
-- une conséquence humaine ;
-- au moins un élément reconnaissable plus tard par les Vesper.
+## Règle de conception
 
-## Limite
+La guerre doit posséder ses propres causes :
+- politiques ;
+- territoriales ;
+- économiques ;
+- religieuses ;
+- humaines.
 
-Les démons ne remplacent pas les responsabilités humaines propres à l'époque.
+Une future présence infernale ne pourra être ajoutée que si elle enrichit cette histoire sans devenir la cause secrète de toutes les décisions humaines et divines.
 
-Ils peuvent profiter d'une guerre, d'un crime, d'une épidémie ou d'une persécution sans l'avoir créée.
+À ce stade, elle n'est pas nécessaire au squelette de la Chronique.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]]

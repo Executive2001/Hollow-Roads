@@ -5,18 +5,21 @@ tags:
 - hollow-roads
 - chroniques
 - chronologie
+title: Chronologie des Chroniques
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Chronologie des Chroniques
 
 - **ère primordiale — avant l’univers matériel** — [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]] — [[Aurelian]]
 - **vers 7200–6800 AEC — datation de travail** — [[06 — CHRONIQUES DES CHASSEURS/01 — L’ÂGE DES MONSTRES/L’ÂGE DES MONSTRES|L’ÂGE DES MONSTRES]] — [[Narek Kalem]]
-- **vers 1750–1690 AEC — datation de travail** — [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]] — [[Kaelor]]
-- **vers 1600–1540 AEC — datation de travail** — [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/LE DERNIER HÉROS|LE DERNIER HÉROS]] — [[Kaelor]]
+- **vers 1750–1743 AEC** — [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]] — [[Kaelor]] (15 à 22 ans)
+- **vers 1743–1719/1718 AEC ; épilogue jusqu’à ~1710 AEC** — [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/L’ODYSSÉE DU TONNERRE|L’ODYSSÉE DU TONNERRE]] — [[Kaelor]] (22 à 45–46 ans ; ~55 ans dans l’épilogue)
 - **1258–1243 AEC** — [[06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/LA PREMIÈRE ALLIANCE|LA PREMIÈRE ALLIANCE]] — [[Narel Avesh]]
 - **29–33 EC** — [[06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR|LE MARCHEUR]] — [[Cassian Varel]]
 - **33–41 EC** — [[06 — CHRONIQUES DES CHASSEURS/06 — APRÈS LE TOMBEAU/APRÈS LE TOMBEAU|APRÈS LE TOMBEAU]] — [[Cassian Varel]]
 - **412–439 EC** — [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/LES ROIS SANS CIEL|LES ROIS SANS CIEL]] — [[Livia Varel]]
+- **Ve siècle EC, en parallèle** — [[06 — CHRONIQUES DES CHASSEURS/07 bis — LE CRÉPUSCULE DU TONNERRE/LE CRÉPUSCULE DU TONNERRE|LE CRÉPUSCULE DU TONNERRE]] (titre de travail) — [[Kaelor]] et [[Fille valkae de Kaelor]]
 - **624–632 EC** — [[06 — CHRONIQUES DES CHASSEURS/08 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]] — [[Azar Nahir]]
 - **872–889 EC** — [[06 — CHRONIQUES DES CHASSEURS/09 — LA NUIT DES ROIS/LA NUIT DES ROIS|LA NUIT DES ROIS]] — [[Runa Varel]]
 - **1187–1193 EC** — [[06 — CHRONIQUES DES CHASSEURS/10 — LE SERMENT DE FER/LE SERMENT DE FER|LE SERMENT DE FER]] — [[Aldric de Varenne]]
@@ -39,3 +42,13 @@ tags:
 La génération actuelle des Chroniques s'arrête avec **LE DERNIER SCEAU (1977–1979)**.
 
 Aucun récit de ce dossier ne doit empiéter sur la naissance de la future fratrie jouable, qui intervient dans les années 1980 avec quatre ans d'écart entre les deux enfants.
+
+## Canonisation historique complémentaire — APRÈS LE TOMBEAU
+
+[[APRÈS LE TOMBEAU]] (33–41 EC) est historiquement **fermée** : instructions distinctes d'Eliam aux Apôtres et à Cassian ; fondation du premier ordre protecteur (34) ; autonomisation des patrouilles et contrôle du commandement (36–40) ; **départ volontaire conjoint de Theon et Eliam vers 41 EC**, et non dès la résurrection ; gouvernement céleste assumé par les sept Princes Archontes. Les fichiers de conception jouable restent `draft` et le nom de l'ordre n'est pas fixé. Voir [[Chronologie 33–41 EC — APRÈS LE TOMBEAU]].
+
+<!-- CHRONIQUES-412-2026-10-21:START -->
+## Rectification majeure de 412 EC
+
+[[LE CRÉPUSCULE DU TONNERRE]] débute par une **catastrophe en quelques semaines en 412 EC** : naissance de la fille, meurtre de sa mère Valkae par des chasseurs de pouvoirs divins, fermeture des portails aelyriens et destruction d'[[Oryssia]]. Kaelor et sa fille fuient vers la future [[Varennie]] pendant **plusieurs années** (parcours 412–420 **proposé**). Au terme de leur exil ils passent pour un **père et sa fille humains, réfugiés de l'Empire** : Kaelor **22 ans apparents**, fille **18 ans apparents**. [[LES ROIS SANS CIEL]] reste fixée à **412–439 EC**. Voir [[Chronologie 412–420 EC — exil de Kaelor et Thaelys]].
+<!-- CHRONIQUES-412-2026-10-21:END -->

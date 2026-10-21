@@ -2,11 +2,14 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - vesper
-  - equipement
+- hollow-roads
+- factions
+- vesper
+- equipement
+title: Arsenal Vesper
+section: FACTIONS
 ---
+
 # Arsenal Vesper
 
 ## Philosophie

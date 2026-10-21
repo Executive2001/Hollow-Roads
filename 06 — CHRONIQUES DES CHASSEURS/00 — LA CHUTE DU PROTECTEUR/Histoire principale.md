@@ -1,14 +1,23 @@
 ---
 type: chronicle_story
 status: canon
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- histoire
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Histoire principale
 
 ## Prologue — Le Premier Archonte
 
 Theon crée Aurelian à Elyrion.
 
-Aurelian reçoit la lumière blanche, une fonction de protection et la connaissance consciente du libre arbitre.
+Aurelian reçoit la lumière blanche, une fonction de protection et l'autorité sur certains seuils. Il possède personnalité et jugement, mais ne conceptualise pas encore le libre arbitre comme doctrine consciente.
 
 Il assiste ensuite à la création des sept autres Princes Archontes.
 
@@ -44,7 +53,7 @@ La Marque lui révèle une puissance rouge plus brutale que sa lumière originel
 
 ## Acte IV — Le Premier Choix
 
-Aurelian comprend que les autres Célestes ignorent comment penser le libre arbitre.
+Aurelian parvient à formaliser ce qu'il découvre depuis la Marque et sa relation avec Noctis : un ordre peut être accepté ou refusé, et l'obéissance elle-même engage la responsabilité.
 
 Il leur apprend à poser la question du choix.
 
@@ -68,7 +77,7 @@ Ils sont bannis.
 
 Le Royaume démoniaque est encore presque vide d'architecture.
 
-Aurelian construit Nelyrion comme une copie de son foyer perdu.
+Aurelian fonde Nelyrion comme une cité céleste en exil. Les premières structures reprennent volontairement certains principes d'Elyrion, mais l'architecture évolue rapidement vers un style propre : vertical, défensif et adapté à la matière du Royaume démoniaque.
 
 Le Royaume démoniaque engendre alors Melekhar, puis les Princes Archidémons.
 
@@ -92,13 +101,13 @@ Theon les bannit.
 
 Noctis confronte Aurelian : il vient d'utiliser des humains comme Theon l'a utilisé.
 
-Le passage d'Aurelian provoque une décharge qui transforme Eshmara et crée Urveth.
+Le passage d'Aurelian provoque une décharge qui transforme accidentellement Eshmara et crée Urveth.
 
 Aren développe plus tard une relation avec Eshmara.
 
 Leurs descendants produisent plusieurs premières lignées monstrueuses humanoïdes.
 
-Les premières morts humaines poussent Theon à créer la Pesée des Choix et des cités d'après-vie.
+À mesure que l'âme humaine persistante se diffuse, Theon organise la Pesée des Choix et les cités d'après-vie ; Mort garantit la séparation irréversible entre corps et âme sans devenir juge moral.
 
 Aurelian transforme Nelyrion en refuge partiel pour certaines âmes infernales.
 
@@ -129,3 +138,7 @@ Il comprend ce que la Marque lui a fait, mais refuse de croire que Theon avait r
 Il conclut que le système du Créateur doit être brisé.
 
 À Kharoth, des Infernaux commencent à compiler ce qui deviendra le Livre de la Chute.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

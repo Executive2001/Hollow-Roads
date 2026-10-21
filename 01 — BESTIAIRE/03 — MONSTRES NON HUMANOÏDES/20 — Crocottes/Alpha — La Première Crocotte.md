@@ -5,12 +5,14 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Monstres non humanoïdes"
-espece: "Crocottes"
+categorie: Monstres non humanoïdes
+espece: Crocottes
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Alpha — La Première Crocotte
+section: BESTIAIRE
 ---
 
 # Alpha — La Première Crocotte

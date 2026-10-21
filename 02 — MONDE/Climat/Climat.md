@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - climat
-  - index
+- hollow-roads
+- monde
+- climat
+- index
+title: Climat
+section: MONDE
 ---
+
 # Climat
 
 ## Principe

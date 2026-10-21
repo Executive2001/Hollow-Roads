@@ -1,7 +1,16 @@
 ---
 type: chronicle_creatures
 status: canon
+title: Créatures
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- creatures
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Créatures
 
 ## Phase cosmique

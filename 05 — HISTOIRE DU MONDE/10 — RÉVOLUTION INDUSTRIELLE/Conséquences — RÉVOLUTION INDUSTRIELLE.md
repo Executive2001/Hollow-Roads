@@ -2,10 +2,13 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - consequences
+- hollow-roads
+- histoire
+- consequences
+title: Conséquences — RÉVOLUTION INDUSTRIELLE
+section: HISTOIRE DU MONDE
 ---
+
 # Conséquences — RÉVOLUTION INDUSTRIELLE
 
 ## Héritage direct

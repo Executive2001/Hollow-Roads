@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - prophetie
-  - magie
+- hollow-roads
+- lore
+- prophetie
+- magie
+title: Mécanique des prophéties
+section: LORE
 ---
+
 # Mécanique des prophéties
 
 ## Sources possibles
@@ -61,3 +64,14 @@ Une faction qui croit connaître le futur peut devenir plus dangereuse que le ph
 ## Usage narratif
 
 La prophétie doit ouvrir plusieurs décisions plausibles plutôt que dicter une unique solution.
+
+## Règle cosmologique verrouillée
+
+Aucune prophétie ne provient d'une omniscience réelle. Même les Primordiaux travaillent à partir de perception, de calcul, de probabilités ou d'interventions causales.
+
+Une entité peut annoncer un événement avec une certitude apparente parce qu'elle :
+- estime sa probabilité extrêmement élevée ;
+- a l'intention de provoquer elle-même le résultat ;
+- contrôle déjà plusieurs causes déterminantes.
+
+Un détail non prévu peut néanmoins faire diverger la trajectoire. Voir [[CANON — Avenir, prédiction et causalité]].

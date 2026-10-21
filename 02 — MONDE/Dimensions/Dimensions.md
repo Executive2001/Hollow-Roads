@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - dimensions
-  - index
+- hollow-roads
+- monde
+- dimensions
+- index
+title: Dimensions
+section: MONDE
 ---
+
 # Dimensions
 
 ## Définition

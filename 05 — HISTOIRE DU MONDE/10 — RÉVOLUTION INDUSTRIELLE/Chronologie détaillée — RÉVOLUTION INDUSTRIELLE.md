@@ -2,11 +2,14 @@
 type: timeline
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
-  - chronologie
+- hollow-roads
+- histoire
+- epoque
+- chronologie
+title: Chronologie détaillée — RÉVOLUTION INDUSTRIELLE
+section: HISTOIRE DU MONDE
 ---
+
 # Chronologie détaillée — RÉVOLUTION INDUSTRIELLE
 
 ## Période couverte

@@ -2,10 +2,13 @@
 type: culture
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - culture
+- hollow-roads
+- monde
+- culture
+title: Varenniens
+section: MONDE
 ---
+
 # Varenniens
 
 ## Aire principale

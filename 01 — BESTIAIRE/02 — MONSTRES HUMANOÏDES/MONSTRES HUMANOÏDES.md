@@ -5,10 +5,12 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-alpha: "[[Eshmara — La Mère des Monstres]]"
+alpha: '[[Eshmara — La Mère des Monstres]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: MONSTRES HUMANOÏDES
+section: BESTIAIRE
 ---
 
 # MONSTRES HUMANOÏDES
@@ -80,3 +82,20 @@ Son union avec [[Aren — Premier Éveillé|Aren]] produit plusieurs Alphas fond
 Cette origine explique une partie de la compatibilité biologique entre humains et monstres humanoïdes.
 
 Toutes les espèces actuelles ne sont cependant pas des enfants directs d'Eshmara : certaines apparaissent plus tard par transformation, magie, symbiose ou diversification.
+
+<!-- CANON-DUREE-VIE-2026-09-25:START -->
+## Durée de vie — règle canonique générale
+
+Sauf exception explicitement canonisée, un **monstre humanoïde possède une durée de vie biologique comparable à celle d’un humain**.
+
+La nature surnaturelle n’implique donc pas automatiquement une vie pluriséculaire. Une espèce peut connaître enfance, maturité, vieillissement et mort naturelle sur une échelle humaine.
+
+### Exceptions
+
+- les **Alphas**, dont la biologie et la longévité doivent être définies individuellement ;
+- les [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/01 — Vampires/Vampires|Vampires]], selon leur règle d’éveil et d’arrêt du vieillissement ;
+- les [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/15 — Valkaes/Valkaes|Valkaes]] et [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/16 — Kairnides/Kairnides|Kairnides]], qui conservent intégralement leurs règles propres ;
+- toute autre espèce seulement si une exception est explicitement verrouillée dans sa fiche canonique.
+
+Une ancienne lignée peut donc exister depuis des millénaires sans que ses membres individuels aient vécu pendant toute cette période.
+<!-- CANON-DUREE-VIE-2026-09-25:END -->

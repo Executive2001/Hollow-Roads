@@ -1,15 +1,19 @@
 ---
 type: pantheon
-status: draft
-developpement: draft
-revision_bestiaire: 2026-09-22
-direction_horrifique: true
-couche_realiste: true
-categorie: "Dieux païens"
-alpha: "[[Alpha — Oryon]]"
+status: canon
+developpement: locked
+revision_bestiaire: 2026-09-25
+categorie: Dieux païens
+alpha: '[[Alpha — Oryon]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+- dieux-paiens
+- aelyriens
+- pantheon-aelyrien
+- valkaes
+title: Panthéon Aelyrien
+section: BESTIAIRE
 ---
 
 # Panthéon Aelyrien
@@ -20,99 +24,151 @@ tags:
 
 ## Cadre culturel
 
-Le Panthéon Aelyrien appartient aux Aelyriens, civilisations maritimes de cités rivales, philosophes, navigateurs, artisans et armées citoyennes.
+Le Panthéon Aelyrien appartient aux civilisations aelyriennes : cités maritimes rivales, navigation, philosophie, artisanat, armées citoyennes, débats civiques et compétition entre lignées.
 
-## Thèmes religieux
+Il remplit dans Hollow Roads une fonction culturelle proche de celle de certains panthéons méditerranéens antiques de notre monde, sans être une copie de la mythologie grecque.
 
-ciel, mer, guerre civique, beauté, raison, destin personnel et compétition entre cités.
+## Domaine divin
 
-## Alpha du panthéon
+Le panthéon possède un domaine autonome nommé [[Aelyra]] dans le [[Royaume céleste]].
 
-[[Alpha — Oryon]]
+Aelyra n'est pas une cité céleste d'Archontes :
+- elle appartient aux dieux aelyriens ;
+- son architecture suit leur propre culture ;
+- les Célestes n'en contrôlent pas l'administration.
+
+## Puissance
+
+Un dieu aelyrien majeur reste individuellement **moins puissant qu'un Archonte** dans des conditions neutres.
+
+Dans Aelyra, son propre domaine renforce fortement son influence.
 
 ## Organisation
 
-Le panthéon ne fonctionne pas comme une administration parfaitement unifiée. Les dieux disposent de domaines propres, de cultes rivaux et de relations qui évoluent selon les époques.
+Le panthéon n'est pas une administration parfaitement unifiée.
+
+Les dieux disposent de :
+- domaines particuliers ;
+- cultes rivaux ;
+- alliances ;
+- querelles ;
+- sanctuaires ;
+- clientèles humaines.
+
+[[Oryon]] reste la figure souveraine et l'Alpha du panthéon.
 
 ## Dieux
 
+### Membres masculins
+
 - [[Oryon]] — ciel, foudre et souveraineté.
-- [[Thalerya]] — mers, tempêtes et navigation.
 - [[Varkéon]] — guerre, courage et victoire.
-- [[Elyssia]] — sagesse, stratégie et raison.
-- [[Myriana]] — amour, beauté et désir.
 - [[Damaros]] — forge, feu et artisanat.
-- [[Nymera]] — lune, chasse et animaux nocturnes.
 - [[Helior]] — soleil, vérité et serments publics.
 - [[Therak]] — morts, tombeaux et jugement funéraire.
-- [[Gaelia]] — récoltes, saisons et fertilité.
 - [[Ilyros]] — voyages, messages et commerce.
-- [[Kasmera]] — justice, lois et équilibre.
 - [[Phaeron]] — fêtes, ivresse, théâtre et inspiration.
 
-## Demi-dieux connus
+### Membres féminins
 
-- [[Kaelor]] — héros des murailles, fils de Varkéon et d'une générale mortelle.
-- [[Lysara]] — navigatrice inspirée par Thalerya, capable de sentir les tempêtes.
-- [[Thérian]] — chasseur lunaire lié à Nymera.
-- [[Melios]] — artisan demi-divin de la lignée de Damaros.
+- [[Thalerya]] — mers, tempêtes et navigation.
+- [[Elyssia]] — sagesse, stratégie et raison.
+- [[Myriana]] — amour, beauté et désir.
+- [[Nymera]] — lune, chasse et animaux nocturnes.
+- [[Gaelia]] — récoltes, saisons et fertilité.
+- [[Kasmera]] — justice, lois et équilibre.
 
-## Rapport à Theon et aux Célestes
+## Descendance avec Eshmara
 
-Les prêtres aelyriens n'interprètent pas nécessairement Theon et les Célestes de la même manière que les religions monothéistes. Le fait que les dieux païens soient réels ne signifie pas qu'ils soient les créateurs du monde.
+Chaque dieu masculin majeur possède au moins une descendance fondatrice avec [[Eshmara]].
 
-## Statut moderne
+La matrice d'Eshmara et l'essence aelyrienne produisent toujours une **fille Valkae**.
 
-religion minoritaire mais visible dans certaines régions d’Aelyrion ; forte dimension patrimoniale et renouveau urbain.
+Le dieu père transmet :
+- une signature divine ;
+- une partie de son domaine ;
+- un plafond de puissance ;
+- une affinité métaphysique.
 
-Ce statut reste `draft` tant que la cartographie religieuse détaillée du pays n'est pas verrouillée.
+Plus le dieu est puissant, plus le potentiel maximal de la lignée est élevé.
+
+### Sept lignées majeures
+
+| Dieu père | Première fille | Maison Valkae | Héritage dominant |
+|---|---|---|---|
+| [[Oryon]] | [[Aelthéa]] | [[Oryonides]] | foudre, ciel, souveraineté |
+| [[Varkéon]] | [[Kalyra]] | [[Varkéides]] | guerre, courage, puissance martiale |
+| [[Damaros]] | [[Damarya]] | [[Damarides]] | feu, forge, résistance thermique |
+| [[Helior]] | [[Hélia]] | [[Héliorides]] | lumière, vérité, serments |
+| [[Therak]] | [[Théressa]] | [[Thérakides]] | perception des morts, tombeaux, résistance spirituelle |
+| [[Ilyros]] | [[Ilyssara]] | [[Ilyrides]] | vitesse, routes, langues, déplacement |
+| [[Phaeron]] | [[Phaeryn]] | [[Phaérides]] | émotion, inspiration, présence, altération sensorielle |
+
+## Croissance de la descendance
+
+La combinaison de la matrice d'[[Eshmara]] et de la signature divine du panthéon provoque chez les [[Valkaes]] une croissance postnatale extrêmement accélérée : **maturité biologique adulte en environ quatre jours**. Cette propriété est héréditaire dans les lignées où la signature surnaturelle s'exprime pleinement.
+
+## Rapport aux Valkaes
+
+Les Valkaes ne sont pas la propriété de leur ancêtre divin.
+
+Un dieu peut :
+- protéger ;
+- conseiller ;
+- exiger ;
+- offrir une relique ;
+- influencer.
+
+Une Valkae peut refuser.
+
+## Demi-dieux ordinaires
+
+Le panthéon produit également des demi-dieux avec des humains ordinaires.
+
+Cette descendance n'est pas automatiquement Valkae.
+
+Le statut Valkae dépend de la matrice d'Eshmara.
+
+## Religion humaine
+
+Les religions aelyriennes peuvent :
+- interpréter correctement certains phénomènes ;
+- déformer d'anciens événements ;
+- confondre avatar, manifestation et mythe ;
+- être traversées de rivalités politiques.
+
+L'existence objective des dieux ne rend pas leurs institutions humaines infaillibles.
 
 
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Implantation culturelle et réalisme du panthéon
+## Kaelor
 
-### Monde humain associé
+[[Kaelor]] est le fils direct d'[[Oryon]] et de l'humaine [[Myréa]].
 
-Ce panthéon s'inscrit dans **cités maritimes, commerce, navigation, philosophie et rivalités civiques**. Il doit être développé comme une religion vécue : calendrier, rites familiaux, temples, métiers sacerdotaux, pratiques locales et désaccords théologiques.
+Il n'est pas Valkae : la lignée Valkae d'Oryon reste fondée par [[Aelthéa]] avec [[Eshmara]].
 
-### Divinités réelles et religion humaine
+Kaelor hérite naturellement des domaines d'Oryon et devient progressivement une figure majeure du Panthéon au cours de ses Chroniques.
 
-L'existence réelle des dieux ne signifie pas que toutes les doctrines humaines soient exactes. Mythes, propagande royale, traductions et syncrétismes peuvent déformer des événements surnaturels authentiques.
+<!-- SANG-DES-DIEUX-MILITAIRE-2026-09-26:START -->
+## LE SANG DES DIEUX
 
-### Manifestation
+Les Valkaes du Panthéon servent directement les dieux et ne font pas partie de l'armée humaine d'Oryssia. Une Valkae peut aider une campagne sur mission divine sans entrer dans la hiérarchie militaire humaine.
 
-Les dieux peuvent utiliser avatars, signes, rêves ou présences directes. Une manifestation complète doit être rare et laisser des conséquences politiques, matérielles ou religieuses.
+Pendant la guerre contre les Khemaris, l'implication divine augmente progressivement à partir d'un conflit initialement humain. [[Oryon]] et [[Akar-Re]] ne commencent pas comme ennemis personnels.
+<!-- SANG-DES-DIEUX-MILITAIRE-2026-09-26:END -->
 
-### Horreur
+## Navigation interne
 
-L'horreur païenne doit rester **sacrée et ambiguë** : un dieu peut protéger une ville tout en exigeant une règle incompréhensible, répondre à une prière de façon littérale ou révéler à un humain l'échelle minuscule de sa vie sans être un antagoniste.
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Dieux|Dieux]]
+- [[01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Demi-dieux|Demi-dieux]]
 
-### Demi-dieux
+## Héritage dans l’Empire aurélien
 
-Les demi-dieux possibles de ce panthéon doivent posséder une ascendance ou une faveur claire. Ils ne sont pas automatiquement immortels ni égaux aux dieux.
-## Institutions religieuses — modèle de travail
+Après l'expansion politique aurélienne, le Panthéon Aelyrien devient le principal panthéon de référence de l'[[Auréliens impériaux|Empire aurélien]]. Cette adoption ne transforme pas les dieux en créations de l'État : les Auréliens héritent de puissances réelles dont les limites et personnalités existaient avant l'Empire.
 
-**Structure :** réseau de temples civiques, sanctuaires portuaires, cultes domestiques et confréries professionnelles.
+L'intégration est réciproque : l'Empire adopte profondément la culture aelyrienne tandis que les cultes aelyriens acquièrent des titres, sanctuaires et fonctions impériales.
 
-**Personnel religieux :** prêtres civiques élus ou nommés, gardiens de sanctuaire, devins et officiants familiaux.
+### Limite d'échelle
 
-**Calendrier :** calendriers locaux liés aux récoltes, départs maritimes, compétitions civiques et fêtes propres aux cités.
+L'Empire finit par couvrir un espace trop vaste pour que les dieux aelyriens puissent le protéger partout de manière directe. Ils ne sont ni omniprésents ni omniscients. Des sanctuaires provinciaux et des cultes locaux servent de relais religieux et politiques, sans abolir les limites propres à chaque dieu.
 
-**Courants internes :** tension entre cultes civiques traditionnels, pratiquants philosophiques et groupes cherchant un contact direct avec les dieux.
-
-### Règle de réalisme
-
-L'existence objective des dieux ne rend pas l'institution humaine infaillible. Les temples peuvent :
-- se tromper sur une manifestation ;
-- rivaliser pour des ressources ;
-- cacher une erreur historique ;
-- transformer un ancien rite en tradition symbolique ;
-- être traversés par des débats politiques ou générationnels.
-
-### Ce qui reste à verrouiller
-
-- nombre de fidèles contemporains ;
-- fêtes nationales éventuelles ;
-- statut juridique des sanctuaires ;
-- place exacte du panthéon dans l'éducation et la vie publique ;
-- relations institutionnelles avec les autres religions.
+Le résultat est un empire politiquement plus unifié que son paysage surnaturel : son administration peut être centrale alors que sa protection divine reste distribuée.

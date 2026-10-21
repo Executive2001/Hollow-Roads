@@ -2,10 +2,13 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - symboles
+- hollow-roads
+- lore
+- symboles
+title: Sigils, sceaux et glyphes
+section: LORE
 ---
+
 # Sigils, sceaux et glyphes
 
 

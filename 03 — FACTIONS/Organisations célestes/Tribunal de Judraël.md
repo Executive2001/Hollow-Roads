@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_celeste
+- hollow-roads
+- factions
+- organisation_celeste
+title: Tribunal de Judraël
+section: FACTIONS
 ---
+
 # Tribunal de Judraël
 
 ## Fiche rapide

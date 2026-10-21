@@ -7,6 +7,9 @@ tags:
 - les-cendres-des-innocentes
 periode: 1611–1616 EC
 protagoniste: Eleanor Vesper
+title: LES CENDRES DES INNOCENTES
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES CENDRES DES INNOCENTES
 ---
 
 # LES CENDRES DES INNOCENTES

@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - cultures
-  - index
+- hollow-roads
+- monde
+- cultures
+- index
+title: Cultures
+section: MONDE
 ---
+
 # Cultures
 
 ## Principe

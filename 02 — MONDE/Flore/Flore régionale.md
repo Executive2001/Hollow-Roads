@@ -2,10 +2,13 @@
 type: flora_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - flore
+- hollow-roads
+- monde
+- flore
+title: Flore régionale
+section: MONDE
 ---
+
 # Flore régionale
 
 ## Edria

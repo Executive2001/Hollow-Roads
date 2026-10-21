@@ -2,11 +2,14 @@
 type: religion
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - nahrite
+- hollow-roads
+- lore
+- religion
+- nahrite
+title: Foi nahrite
+section: LORE
 ---
+
 # Foi nahrite
 
 ## Origine humaine

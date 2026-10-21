@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-masques-de-cendre
+title: Protagoniste
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES MASQUES DE CENDRE
 ---
 
 # Protagoniste

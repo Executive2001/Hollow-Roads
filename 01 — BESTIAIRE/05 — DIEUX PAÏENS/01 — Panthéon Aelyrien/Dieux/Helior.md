@@ -1,15 +1,21 @@
 ---
 type: dieu_paien
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+revision_bestiaire: '2026-09-25'
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+- dieux-paiens
+- aelyriens
+- valkaes
+- pantheon-aelyrien
+title: Helior
+section: BESTIAIRE
 ---
 
 # Helior
@@ -18,7 +24,7 @@ tags:
 
 **Soleil, vérité et serments publics**
 
-Helior incarne et influence ce domaine sans le posséder de manière absolue. Son autorité reste celle d'une divinité secondaire, très inférieure à celle d'un Primordial.
+Helior incarne et influence ce domaine sans le posséder de manière absolue. Il reste une divinité païenne majeure : dans des conditions neutres, il demeure individuellement moins puissant qu'un [[Archonte]] et très inférieur à un Primordial.
 
 
 ## Statut dans le panthéon
@@ -51,6 +57,20 @@ Les rites insistent sur les aspects sociaux du domaine plutôt que sur une simpl
 ## Relations avec les mortels
 
 Helior peut répondre par rêves, présages, avatars ou bénédictions. Les interventions directes sont rares afin d'éviter les conflits ouverts entre panthéons.
+
+## Descendance avec Eshmara
+
+Avec [[Eshmara]], Helior a pour fille fondatrice [[Hélia]], ancêtre de la Maison Valkae [[Héliorides]].
+
+La lignée hérite principalement de : **lumière, vérité et serments**.
+
+Cette filiation est canonique :
+- Eshmara fournit la matrice eshmarienne et la stabilité corporelle ;
+- Helior fournit la signature divine et une partie de son domaine ;
+- plus la puissance du dieu fondateur est élevée, plus le plafond métaphysique moyen de sa lignée est important ;
+- les descendantes restent libres de refuser le dieu ancestral.
+
+Les unions de Helior avec des mortelles ordinaires peuvent produire des demi-dieux, mais **seule la matrice d'Eshmara fonde la lignée Valkae correspondante**.
 
 ## Demi-dieux
 
@@ -103,3 +123,13 @@ Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et r
 ### Rencontre
 
 Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+
+<!-- SANG-DES-DIEUX-ROLE-2026-09-26:START -->
+## Rôle dans LE SANG DES DIEUX
+
+Helior éprouve Kaelor sur la vérité publique après une bataille.
+
+Kaelor peut protéger des secrets militaires réels, mais refuse de transformer une erreur en exploit ou d'effacer les morts pour produire un récit plus glorieux.
+
+Cette épreuve prépare le thème central de la légende qui déforme ensuite les exploits de Kaelor.
+<!-- SANG-DES-DIEUX-ROLE-2026-09-26:END -->

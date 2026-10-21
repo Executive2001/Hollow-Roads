@@ -6,6 +6,8 @@ tags:
 - bestiaire
 - hybrides
 - index
+title: Espèces hybrides établies
+section: BESTIAIRE
 ---
 
 # Espèces hybrides établies

@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - sairn
+- hollow-roads
+- histoire
+- sairn
+title: Transformation de Sairn
+section: HISTOIRE DU MONDE
 ---
+
 # Transformation de Sairn
 
 ## Transformation progressive
@@ -33,3 +36,8 @@ Il devient l'une des rares entités capables de relier :
 - Noctis ;
 - Aurelian ;
 - histoire des Archidémons.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/01 — PREMIÈRES CIVILISATIONS/PREMIÈRES CIVILISATIONS|PREMIÈRES CIVILISATIONS]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/01 — PREMIÈRES CIVILISATIONS/Événements majeurs — PREMIÈRES CIVILISATIONS|Événements majeurs]]

@@ -1,97 +1,133 @@
 ---
 type: canon
 status: locked
-tags:
-  - hollow-roads
-  - canon
-  - infernaux
+tags: [hollow-roads, canon, infernaux]
+title: CANON — Démons
+section: BIBLE DU CANON
 ---
 
 # CANON — Démons
 
 ## Origine
 
-Le Royaume démoniaque existe avant les Infernaux.
+Le [[Royaume démoniaque]] existe avant la civilisation infernale et contient d'abord des matières, flux et [[Proto-infernaux]].
 
-Le Royaume démoniaque produit dès son existence des **formes proto-infernales** : manifestations et organismes démoniaques dépourvus d'une véritable civilisation consciente.
-
-Après l'emprisonnement de Noctis puis la révolte et le bannissement d'Aurelian, le Royaume démoniaque atteint un nouvel état d'équilibre. Il engendre alors sa première conscience infernale souveraine : Melekhar, puis les sept Princes Archidémons.
-
-Melekhar reste le **Premier Infernal conscient** et la première autorité naturelle du Royaume démoniaque.
-
-## Premier Infernal
-
-[[Melekhar — Premier Infernal]] est le premier être infernal et la figure équivalente au Satan de l'univers.
-
-Il n'est ni un Céleste déchu ni une création directe de Theon.
+[[Melekhar]] est le Premier Infernal conscient et la première souveraineté native majeure du plan.
 
 ## Hiérarchie
+
 Melekhar > Princes Archidémons > Archidémons > Démons majeurs > autres castes.
 
-## Princes Archidémons
-- Varkhaz — Domination — le plus puissant
-- Draevor — Guerre
-- Nerezha — Peste
-- Korvath — Famine
-- Selythra — Désir
-- Malrhen — Mensonge
-- Othmara — Désespoir
+Les sept Princes Archidémons sont :
+- [[Varkhaz]] — Domination ;
+- [[Draevor]] — Guerre ;
+- [[Nerezha]] — Peste ;
+- [[Korvath]] — Famine ;
+- [[Selythra]] — Désir ;
+- [[Malrhen]] — Mensonge ;
+- [[Othmara]] — Désespoir.
 
-## Guerre primordiale des portes
+## Melekhar
 
-Après son bannissement, Aurelian et ses alliés affrontent Melekhar pour le contrôle de plusieurs seuils infernaux. Aurelian obtient une autorité territoriale sur certaines portes sans devenir le souverain naturel des Infernaux.
+Melekhar est la figure qui rappelle le plus le Satan des représentations humaines, mais sa vraie forme est plus bestiale, massive et souveraine.
 
-## Aurelian
-Aurelian n'est pas un Infernal d'espèce.
+Caractéristiques :
+- environ 5 à 6 m dans sa forme habituelle de puissance ;
+- jambes digitigrades et sabots fendus ;
+- queue massive ;
+- grandes cornes principales et cornes secondaires formant une couronne naturelle ;
+- deux ailes membraneuses majeures ;
+- peau presque noire traversée de fissures rouges ;
+- plaques d'armure organiques ;
+- capacité à adopter une posture de plus en plus bestiale sans perdre son intelligence.
 
-Après le scellement de Melekhar en 632, Aurelian devient progressivement gardien fonctionnel des Enfers et exerce une autorité sur de nombreuses légions.
+Sa bestialité est une **maîtrise du corps**, pas une perte de raison.
 
-Cette autorité n'efface jamais la loyauté profonde des Infernaux envers Melekhar.
+## Rapport à Aurelian
 
-À la libération de Melekhar, Aurelian perd le contrôle de l'armée infernale.
+Melekhar possède une puissance globale comparable à [[Aurelian]] après sa Chute.
 
-## Foi nahrite et âmes
+- Aurelian intact : supérieur.
+- Aurelian déchu : équivalent global.
+- À Kharoth : avantage environnemental à Melekhar.
+- À Nelyrion ou dans une zone préparée : Aurelian peut compenser par technique, seuils et architecture.
 
-Lors de son imposture comme Theon, Melekhar inscrit un pacte métaphysique dans la fondation de la Foi nahrite.
+## Kharoth
 
-Les personnes qui entrent volontairement dans ce pacte et prient dans le cadre de la Foi nahrite voient leur âme liée à Melekhar ; à leur mort, elle est revendiquée par lui et attirée vers le Royaume démoniaque.
+[[Kharoth]] est une civilisation native, jamais une version corrompue d'Elyrion.
 
-Les croyants ne sont pas moralement mauvais pour autant : ils sont victimes d'une fraude cosmique.
+Architecture :
+- basalte ;
+- obsidienne ;
+- métal sombre ;
+- structures osseuses de proto-infernaux ;
+- reliefs utilisés plutôt que corrigés.
 
-## Hybrides
-Infernal + Humain = Cambion.
-Chaque caste infernale peut produire un Cambion de potentiel différent.
+## Cités archidémoniaques
 
-## Présence dans l'histoire
+Les cités des Archidémons ordinaires suivent un modèle infernal relativement uniforme.
 
-Les Infernaux sont présents pendant **toute l'histoire humaine documentée**, y compris la Préhistoire.
+Les domaines et cités des Princes Archidémons reflètent beaucoup plus fortement leur personnalité et leur concept.
 
-Avant les grandes religions, ils peuvent être pris pour :
-- esprits ;
-- ancêtres ;
-- dieux locaux ;
-- protecteurs ;
-- puissances de territoire.
+## Célestes infernaux
 
-Leur aide peut produire un résultat réel mais repose sur corruption, dette, domination ou intérêt.
+Aurelian et ses compagnons ne deviennent pas des Infernaux d'espèce.
 
-## Règle des Chroniques
+Ils sont des Célestes exilés ayant adapté leur civilisation au Royaume démoniaque.
 
-Toutes les Chroniques contiennent une présence infernale significative.
+## Ancrage
 
-Cette règle n'autorise pas à réécrire toutes les catastrophes comme complots démoniaques.
+Après Sairn, les Infernaux ont besoin d'un hôte ou d'un ancrage pour demeurer durablement dans le monde matériel.
 
-Exemples :
-- Nerezha exploite une peste biologique sans nécessairement l'avoir créée ;
-- Draevor exploite une guerre humaine sans l'avoir déclenchée ;
-- Malrhen exploite désinformation et archives sans être l'origine de tout conflit politique.
+Une possession forcée est possible mais moins stable qu'une possession acceptée.
 
-## Loi de l'Ancrage
+Voir [[CANON — Chute d’Aurelian et héritages]].
 
-Après Sairn, les Infernaux ne peuvent plus maintenir durablement leur vraie forme sur Terre sans hôte.
+## Possession, yeux et formes supérieures
 
-Cette règle explique pourquoi les possessions deviennent centrales à l'époque humaine.
+### Possession
 
-Melekhar et les Princes restent soumis à cette loi tant qu'ils tentent d'agir dans le Monde matériel.
+Un Infernal peut forcer une possession sans obtenir la permission de l’hôte.
 
-Aurelian subit en plus un sceau personnel qui lui interdit même la solution ordinaire de l'hôte.
+La résistance de l’hôte peut compliquer l’occupation, mais ne constitue pas une interdiction métaphysique absolue.
+
+Une possession consentie demeure plus stable.
+
+### Apparence contenue
+
+Un possédé peut conserver intégralement son apparence humaine.
+
+Une possession stable suspend le vieillissement biologique de l’hôte tant qu’elle est maintenue.
+
+### Yeux
+
+Lorsqu’un Infernal inférieur/intermédiaire canalise activement sa puissance à travers un hôte, les yeux deviennent entièrement noirs.
+
+À partir du rang d’[[Archidémons|Archidémon]], la signature oculaire peut devenir individuelle.
+
+Les sept Princes Archidémons possèdent chacun une signature unique, à définir dans leurs dossiers propres.
+
+### Forme supérieure
+
+À partir d’Archidémon, une manifestation plus proche de la véritable forme infernale peut être déployée à travers l’hôte.
+
+Cette transformation reste facultative : un Archidémon ou Prince peut conserver un visage entièrement humain et n’afficher que ses yeux surnaturels.
+
+### Melekhar
+
+Melekhar possède :
+- sclérotique noire ;
+- iris rouge incandescent ;
+- pupille ronde noire.
+
+Voir [[04 — LORE/Surnaturel/Manifestations oculaires|Manifestations oculaires]] et [[04 — LORE/Surnaturel/Formes supérieures|Formes supérieures]].
+
+## Cambions et implantation terrestre
+
+Les Cambions nés sur Terre constituent une exception stratégique majeure à la Loi de l’Ancrage : ils possèdent leur propre corps matériel et n’ont pas besoin d’hôte pour demeurer dans le monde physique.
+
+Une conception viable peut se produire par l’intermédiaire d’un humain possédé de manière stable : le parent humain fournit la filiation biologique et l’Infernal fournit la signature métaphysique.
+
+Le projet de Narakh durant L’ÂGE DES MONSTRES est le premier programme historiquement détaillé dans le canon où Melekhar encourage explicitement la formation de Cambions comme force potentielle du monde matériel.
+
+Melekhar ne possède cependant ni leur âme ni leur volonté. Leur loyauté dépend de l’éducation, de la culture et des choix individuels.

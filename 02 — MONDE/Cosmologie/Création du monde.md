@@ -2,10 +2,13 @@
 type: cosmology
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - cosmologie
+- hollow-roads
+- monde
+- cosmologie
+title: Création du monde
+section: MONDE
 ---
+
 # Création du monde
 
 ## Ce qui est certain

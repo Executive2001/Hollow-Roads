@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - l-age-de-fer
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: L’ÂGE DE FER
 ---
 
 # Présence infernale

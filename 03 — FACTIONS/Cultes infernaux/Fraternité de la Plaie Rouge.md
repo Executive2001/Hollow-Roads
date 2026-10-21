@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - culte_infernal
+- hollow-roads
+- factions
+- culte_infernal
+title: Fraternité de la Plaie Rouge
+section: FACTIONS
 ---
+
 # Fraternité de la Plaie Rouge
 
 ## Fiche rapide

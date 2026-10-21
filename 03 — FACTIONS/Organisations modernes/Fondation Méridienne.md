@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - organisation_moderne
+- hollow-roads
+- factions
+- organisation_moderne
+title: Fondation Méridienne
+section: FACTIONS
 ---
+
 # Fondation Méridienne
 
 ## Fiche rapide

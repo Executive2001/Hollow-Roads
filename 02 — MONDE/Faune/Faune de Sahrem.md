@@ -2,11 +2,14 @@
 type: fauna_region
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - faune
-  - sahrem
+- hollow-roads
+- monde
+- faune
+- sahrem
+title: Faune de Sahrem
+section: MONDE
 ---
+
 # Faune de Sahrem
 
 ## Vue générale

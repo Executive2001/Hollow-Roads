@@ -1,7 +1,16 @@
 ---
 type: chronicle_pacing
 status: draft
+title: Rythme et progression
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- rythme
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Rythme et progression
 
 ## Phase 1 — Domination
@@ -59,3 +68,7 @@ Silence.
 Aucune victoire triomphale.
 
 Le joueur voit Aurelian enfin libéré de la Marque, mais enfermé dans l'Enfer qu'il a contribué à structurer.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monuments
-  - index
+- hollow-roads
+- monde
+- monuments
+- index
+title: Monuments
+section: MONDE
 ---
+
 # Monuments
 
 ## Fonction

@@ -2,11 +2,14 @@
 type: rule
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - rituel
-  - magie
+- hollow-roads
+- lore
+- rituel
+- magie
+title: Anatomie d’un rituel
+section: LORE
 ---
+
 # Anatomie d’un rituel
 
 ## 1. Objectif

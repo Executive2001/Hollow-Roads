@@ -7,6 +7,8 @@ tags:
 - hybrides
 - avec-alpha
 - garous
+title: Khyraes
+section: BESTIAIRE
 ---
 
 # Khyraes

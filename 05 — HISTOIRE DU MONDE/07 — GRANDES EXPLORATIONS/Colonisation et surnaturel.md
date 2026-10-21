@@ -2,11 +2,14 @@
 type: era_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - colonisation
-  - avarra
+- hollow-roads
+- histoire
+- colonisation
+- avarra
+title: Colonisation et surnaturel
+section: HISTOIRE DU MONDE
 ---
+
 # Colonisation et surnaturel
 
 ## Expansion
@@ -37,3 +40,8 @@ Les violences de conquête restent humaines et politiques.
 ## Héritage
 
 Des conflits modernes sur terres, reliques et souveraineté trouvent leur origine ici.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/07 — GRANDES EXPLORATIONS/GRANDES EXPLORATIONS|GRANDES EXPLORATIONS]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/07 — GRANDES EXPLORATIONS/Événements majeurs — GRANDES EXPLORATIONS|Événements majeurs]]

@@ -2,10 +2,13 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - relations
+- hollow-roads
+- factions
+- relations
+title: Matrice des relations
+section: FACTIONS
 ---
+
 # Matrice des relations
 
 ## Lecture

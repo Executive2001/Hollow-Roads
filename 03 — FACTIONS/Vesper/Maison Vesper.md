@@ -2,10 +2,13 @@
 type: faction
 status: canon
 tags:
-  - hollow-roads
-  - factions
-  - vesper
+- hollow-roads
+- factions
+- vesper
+title: Maison Vesper
+section: FACTIONS
 ---
+
 # Maison Vesper
 
 ## Nature

@@ -2,10 +2,13 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - diplomatie
+- hollow-roads
+- factions
+- diplomatie
+title: Diplomatie occulte
+section: FACTIONS
 ---
+
 # Diplomatie occulte
 
 ## Définition

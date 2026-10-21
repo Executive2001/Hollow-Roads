@@ -6,6 +6,8 @@ tags:
 - hub
 - bestiaire
 - hybrides
+title: 🧬 HYBRIDES — NAVIGATION
+section: HUB
 ---
 
 # 🧬 HYBRIDES — NAVIGATION

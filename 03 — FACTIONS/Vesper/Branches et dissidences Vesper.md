@@ -2,11 +2,14 @@
 type: faction_lore
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - vesper
-  - dissidence
+- hollow-roads
+- factions
+- vesper
+- dissidence
+title: Branches et dissidences Vesper
+section: FACTIONS
 ---
+
 # Branches et dissidences Vesper
 
 ## Origine des divisions

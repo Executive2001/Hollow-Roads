@@ -2,11 +2,14 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - societe
-  - quotidien
+- hollow-roads
+- histoire
+- societe
+- quotidien
+title: Société et vie quotidienne — GUERRE OCCULTE
+section: HISTOIRE DU MONDE
 ---
+
 # Société et vie quotidienne — GUERRE OCCULTE
 
 ## Vie ordinaire

@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-guerre-occulte
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA GUERRE OCCULTE
 ---
 
 # Présence infernale

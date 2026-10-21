@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - coven
+- hollow-roads
+- factions
+- coven
+title: Veille de Kiyora
+section: FACTIONS
 ---
+
 # Veille de Kiyora
 
 ## Fiche rapide

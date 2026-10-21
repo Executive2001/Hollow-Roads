@@ -6,11 +6,14 @@ revision_bestiaire: 2026-09-23
 direction_horrifique: true
 couche_realiste: true
 tags:
-  - hollow-roads
-  - bestiaire
-  - magie
-  - heredite
+- hollow-roads
+- bestiaire
+- magie
+- heredite
+title: Index des dons héréditaires
+section: BESTIAIRE
 ---
+
 # Index des dons héréditaires
 
 ## Fonction
@@ -71,3 +74,8 @@ Aucun **don héréditaire humain autonome** n'est encore verrouillé. Cette abse
 - [[01 — BESTIAIRE/00 — INDEX ET RÈGLES/Dons héréditaires|Dons héréditaires — règle générale]]
 - [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/20 — Espèces hybrides établies/Transmission héréditaire Kitsune|Transmission héréditaire Kitsune]]
 - [[04 — LORE/Surnaturel/Fonctionnement de la magie|Fonctionnement de la magie]]
+
+## Navigation
+
+- Vue générale : [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/03 — Dons héréditaires/Dons héréditaires|Dons héréditaires]]
+- Catégorie : [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/SORCELLERIE ET OCCULTISME|SORCELLERIE ET OCCULTISME]]

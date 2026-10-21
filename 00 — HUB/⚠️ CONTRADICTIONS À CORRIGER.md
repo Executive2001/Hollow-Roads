@@ -1,84 +1,85 @@
 ---
 type: contradictions
 status: canon
-updated: 2026-09-23
+updated: '2026-09-25'
 tags:
-  - hollow-roads
-  - hub
-  - coherence
+- hollow-roads
+- hub
+- coherence
+title: ⚠️ CONTRADICTIONS À CORRIGER
+section: HUB
 ---
+
 # ⚠️ CONTRADICTIONS À CORRIGER
 
-## Problèmes actifs
+## État de cette passe
 
-Cette section doit rester courte. Une question ouverte n'est pas automatiquement une contradiction.
+Les contradictions structurelles connues entre le canon actuel et les anciens fichiers ont été corrigées lors de la passe Obsidian du 24 septembre 2026.
 
-### Princes Archontes : huit à l'origine, sept actifs
+Cette page conserve uniquement les **points de vigilance** qui pourraient recréer une contradiction lors d'une future écriture.
 
-Le canon de travail est désormais :
+## Garde-fous anti-régression
 
-- Theon crée **huit Princes Archontes** ;
-- Aurelian est le huitième et le Porteur de Lumière ;
-- après la Marque, sa chute et son bannissement, la hiérarchie céleste conserve **sept Princes Archontes actifs**.
+### Aurelian et les Princes Archontes
+- Aurelian est le **premier Archonte créé**, pas le huitième dans l'ordre chronologique.
+- Le groupe originel compte huit Princes : Aurelian + sept autres.
+- Après son bannissement, sept Princes demeurent actifs au Paradis.
+- Aurelian est le premier Céleste à développer puis formaliser une compréhension consciente du libre arbitre ; il peut ensuite enseigner ce concept.
 
-Une page qui affirme que Theon n'a jamais créé que sept Princes est donc obsolète.
+### Melekhar
+- des proto-infernaux existent avant Melekhar ;
+- Melekhar reste le **Premier Infernal conscient** ;
+- il n'est ni Aurelian, ni un Céleste déchu, ni une création d'Aurelian ;
+- Aurelian peut contrôler des portes infernales sans devenir l'autorité naturelle des Infernaux.
 
-### Chronologie de Melekhar
+### Premiers humains
+- l'humanité apparaît par évolution ;
+- Aren et Naëra ne sont pas les deux premiers Homo sapiens biologiques ;
+- ils sont les Premiers Éveillés choisis par Theon.
 
-Le récit `624–632` est stable, mais la date exacte du scellement est encore une **datation de travail**. Voir [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Scellement de Melekhar — datation|Scellement de Melekhar — datation]].
+### Monstres
+- Eshmara est la Mère des Monstres humanoïdes conscients ;
+- Urveth est la Première Bête, origine de la grande branche non humanoïde ;
+- les monstres historiques humains n'existent pas encore sur la Terre jurassique.
+
+### Chasseurs
+- aucun véritable ordre indépendant de Chasseurs n'existe avant 1307–1315 ;
+- les figures antiques sont des précurseurs, protecteurs, gardiens, mages ou exorcistes ;
+- la Veille est le premier ordre indépendant issu des survivants de la purge.
+
+### Loi de l'Ancrage
+Après le transfert de la Marque à Sairn :
+- Célestes, Infernaux et Célestes infernaux ont besoin d'un hôte ou d'un ancrage compatible pour demeurer durablement sur Terre ;
+- Aurelian subit en plus un scellement personnel qui l'enferme dans le Royaume démoniaque.
 
 ### Hybrides
-
 Ne pas confondre :
 - possibilité biologique ;
 - individu hybride ;
 - lignée stable ;
-- espèce stable avec Alpha.
+- nouvelle espèce stable avec Alpha.
 
-Un Alpha hybride n'existe que lorsqu'une lignée stable possède un premier membre fondateur. Il est toujours plus puissant que chacun des deux Alphas parentaux.
+Tout Alpha hybride est toujours plus puissant que chacun des Alphas parentaux, sans perdre automatiquement leurs faiblesses ou coûts.
 
-## Corrections déjà appliquées — garde-fous anti-régression
+### Foi nahrite
+La religion humaine ne doit jamais être traitée comme un culte infernal conscient. Les croyants sont victimes d'une fraude cosmique de Melekhar, tandis que leur religion possède sa propre histoire humaine.
 
-### Aurelian
-« Lucifer » n'est qu'une ancienne comparaison de travail. Le nom du personnage est **Aurelian**.
+## Points encore ouverts mais non contradictoires
 
-### Melekhar
-Melekhar est le **Premier Infernal**. Il ne faut pas recréer un second équivalent de Satan sous un autre nom.
+Voir [[00 — HUB/❓ QUESTIONS À RÉSOUDRE|❓ QUESTIONS À RÉSOUDRE]].
 
-### Panthère-garou
-Espèce supprimée. Les félins-garous conservés comprennent notamment Jaguar, Lion et Tigre.
+## Résolutions du 25 septembre 2026
 
-### Rugaru
-Sous-type de Loup-garou, pas espèce autonome.
+Les éléments suivants ne sont plus des contradictions ouvertes :
+- Aurelian n'est pas créé avec une compréhension achevée du libre arbitre ; il la développe progressivement après la Marque, Noctis et ses propres expériences ;
+- Ilyraen accomplit le Premier Refus explicitement conscient ;
+- Vaelor, Ilyraen, Therael et Cyrane survivent tous les quatre ;
+- Nelyrion est une cité céleste d'exil ayant développé une identité architecturale autonome ;
+- Melekhar possède une puissance globale comparable à Aurelian après la Chute, tandis qu'Aurelian intact lui est supérieur ;
+- Eshmara est biologiquement immortelle face à la vieillesse, matrice des lignées humanoïdes issues d'elle et détentrice de leurs capacités eshmariennes sans leurs faiblesses de spécialisation ;
+- les Valkaes et Kairnides ont une généalogie divine verrouillée ;
+- la compatibilité Valkae/Kairnide est verrouillée comme naturellement non viable dans le canon actuel ;
+- les domaines païens, Aelyra et Varkhara sont intégrés à la cosmologie ;
+- « Afrique », « Asie orientale » et « Proche-Orient ancien » restent uniquement des repères de conception non diégétiques.
 
-### Peaux-creuses
-Espèce supprimée.
-
-### Sangs-vides
-Vampires dont la transformation a échoué partiellement, pas espèce indépendante.
-
-### Striges
-Sous-type vampirique se nourrissant d'énergie vitale plutôt que de sang.
-
-### Morts liés, Poltergeists et Noyés
-- Mort lié : sous-type de Fantôme ;
-- Poltergeist : sous-type de Fantôme ;
-- Noyé : sous-type de Revenant ;
-- une seule fiche générique pour chacun.
-
-### Kitsunes
-Un Kitsune transmet biologiquement la **capacité à accueillir un esprit-renard**. Le pouvoir précis dépend de l'esprit effectivement lié au porteur.
-
-### Wendigos et hybridation
-Le Wendigo n'est pas un parent hybride valide : il ne possède plus une conscience humaine fonctionnelle et traite les autres êtres comme proies ou menaces.
-
-### Références au monde réel
-Les analogues historiques doivent être reformulés avec les peuples, États et religions fictifs du monde lors de la mise au propre.
-
-## Règle d'entretien
-
-Lorsqu'une contradiction est résolue :
-1. corriger toutes les pages sources ;
-2. déplacer le point dans « Corrections déjà appliquées » ;
-3. conserver une phrase courte comme garde-fou ;
-4. ne pas laisser une ancienne formulation contradictoire ailleurs dans le vault.
+Toute occurrence active contraire doit être corrigée selon [[CANON — Chute d’Aurelian et héritages]].

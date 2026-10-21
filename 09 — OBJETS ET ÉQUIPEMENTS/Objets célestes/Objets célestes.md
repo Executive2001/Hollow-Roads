@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Objets célestes
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # Objets célestes
@@ -21,3 +23,11 @@ Objets créés, bénis ou utilisés par des Célestes. Leur origine ne garantit 
 - contre-mesures ;
 - propriétaires ;
 - chronologie.
+
+## Fiches du dossier
+
+- [[09 — OBJETS ET ÉQUIPEMENTS/Objets célestes/Armure du Premier Protecteur|Armure du Premier Protecteur]]
+
+## Navigation
+
+- Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]

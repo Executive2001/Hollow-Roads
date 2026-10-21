@@ -1,7 +1,16 @@
 ---
 type: chronicle_structure
 status: canon
+title: Structure des actes
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- structure
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Structure des actes
 
 | Partie | Époque | Fonction dramatique | Menace dominante | État d'Aurelian |
@@ -36,3 +45,7 @@ Elles permettent :
 - de passer d'une Terre primitive au Jurassique ;
 - d'assister bien plus tard à l'apparition d'Homo sapiens ;
 - de conserver la continuité d'entités pour lesquelles des millions d'années ne constituent pas une vie entière.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

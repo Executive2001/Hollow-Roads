@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - villages
-  - index
+- hollow-roads
+- monde
+- villages
+- index
+title: Villages
+section: MONDE
 ---
+
 # Villages
 
 ## Fonction

@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - projet-principal
+- hollow-roads
+- projet-principal
+title: Ennemis
+section: HOLLOW ROADS
 ---
 
 # Ennemis
@@ -17,3 +19,7 @@ Antagonistes et menaces du projet.
 - Princes ;
 - Melekhar ;
 - Theon.
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

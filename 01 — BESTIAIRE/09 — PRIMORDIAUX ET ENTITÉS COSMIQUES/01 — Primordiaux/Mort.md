@@ -4,90 +4,92 @@ status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
+revision_bestiaire: 2026-10-16
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Mort
+section: BESTIAIRE
 ---
 
 # Mort
 
 ## Nature
 
-Mort est la Primordiale de la **Fin**.
+La Mort est la Primordiale de la **Fin et du passage**.
 
-Elle représente la règle selon laquelle une existence créée peut cesser d'être vivante, active ou incarnée.
+Elle émerge des cycles anciens où [[Theon — Le Créateur|Theon]] crée et [[Noctis — Ténèbre|Noctis]] détruit ; l'irréversibilité et la possibilité qu'une existence cesse deviennent progressivement un principe conscient.
+
+Elle n'est pas la cause personnelle de chaque décès.
+
+## Identité
+
+La Mort est féminine.
+
+### Manifestation humaine
+
+Auprès des humains, elle peut se présenter comme **Mirea**, femme d'environ **35 ans**. Cette apparence est stable et volontairement ordinaire.
+
+### Forme primordiale pure
+
+Sa forme primordiale est un **squelette intégral**, sans chair ni décomposition. Il s'agit de sa manifestation la plus directe, pas d'une forme monstrueuse temporaire.
 
 ## Moralité
 
-Mort n'est pas maléfique. Elle ne tue pas nécessairement par plaisir et ne cherche pas à augmenter le nombre de morts.
+La Mort n'est pas maléfique. Elle ne cherche pas à augmenter le nombre de morts et ne considère pas automatiquement une fin comme juste ou nécessaire.
 
-Sa fonction rend possible :
-- la fin biologique ;
-- la cessation d'un cycle ;
-- le passage de l'âme ;
-- la distinction entre vie limitée et immortalité.
-
-## Relation avec les morts-vivants
-
-Fantômes et Revenants n'annulent pas Mort : quelque chose d'eux persiste après que leur existence biologique a pris fin.
-
-[[Alpha — L’Outre-Mort]] représente précisément cette persistance, pas un rival absolu de Mort.
-
-## Cavalier de Mort
-
-[[Cavalier de Mort]] est une entité distincte chargée d'une fonction apocalyptique.
-
-Le Cavalier peut exécuter une mort dans le cadre de sa mission ; Mort définit pourquoi la mort peut exister.
+Elle ne juge pas moralement les âmes.
 
 ## Pouvoirs
 
-Son autorité est hors échelle. Elle peut percevoir les fins, reconnaître les immortels artificiels et distinguer une vraie résurrection d'une simple revenance.
+Son autorité est hors échelle ordinaire dans son domaine. Elle peut notamment :
+- percevoir et comprendre des transitions de mort ;
+- distinguer une résurrection réelle d'une revenance ou d'une animation ;
+- agir sur des liens entre âme, corps et après-vie ;
+- libérer certains ancrages ;
+- **ramener réellement des morts à la vie** ;
+- intervenir sur certaines anomalies post-mortem.
+
+Elle peut ressusciter une personne même après son passage dans l'après-vie si l'âme existe encore et peut être rappelée.
 
 ## Limites
 
-Mort ne possède pas automatiquement les volontés des morts. Les âmes, fantômes et après-vies suivent leurs propres règles.
+La Mort :
+- n'est pas omnisciente ;
+- ne possède pas les âmes ;
+- ne décide pas seule de leur destination ;
+- ne peut pas interdire automatiquement une résurrection accomplie par une autre puissance ;
+- ne restaure pas nécessairement une âme ou une Faucheuse dont l'essence a été réellement détruite.
 
-## Présence et manifestation horrifique
+## Faucheuses
 
-Une présence anthropomorphe est une proposition de représentation, pas une biologie établie. L’apparence peut rester presque ordinaire alors que les phénomènes autour d’elle arrivent à leur terme : une oscillation cesse, une flamme finit de se consumer.
+Les [[Faucheuses]] servent directement La Mort. Elles assurent la majorité des passages des âmes et empêchent indirectement la multiplication des Fantômes.
 
-## Fonctionnement et limites à préserver
+## Fantômes et Revenants
 
-La Fin n’est ni l’Absence ni la persistance post-mortem. Mort ne reçoit pas automatiquement les volontés de tous les défunts, et son existence ne fait pas de toute apparition de squelette une manifestation primordiale.
+Un [[Fantômes|Fantôme]] est au sens strict une âme demeurée désincarnée dans le monde matériel parce que son passage n'a pas été correctement achevé.
 
-## Situation de rencontre proposée
+Un [[Revenants|Revenant]] est un mort réancré dans une forme corporelle ou matérielle de façon imparfaite, altérée ou volontairement nécromantique.
 
-Un Revenant demande si sa persistance lui appartient encore. La peur repose sur la compréhension d’une limite réelle, sans transformer Mort en tueuse sadique ni en Cavalier apocalyptique.
+La Mort peut parfois libérer un Fantôme, défaire un lien nécromantique ou achever correctement une restauration, mais elle n'intervient pas personnellement dans chaque cas.
 
+## Eliam
 
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Dossier de manifestation primordiale
+La Mort connaît déjà le phénomène de résurrection. Elle-même peut le produire.
 
-### Forme
+La singularité d'[[Eliam — Théandrin|Eliam]] tient à sa nature de Théandrin, à sa mort humaine réelle, à la continuité de son corps et de son identité, à la levée complète du verrou de Theon et à l'échelle de puissance atteinte après son retour.
 
-Mort doit être ressentie comme la possibilité que quelque chose s'achève. Une manifestation peut être sobre : silence physiologique, arrêt d'un processus, disparition d'une lutte. Elle n'a pas besoin d'une apparence de cadavre pour être terrifiante.
+Sa résurrection n'est pas un duel gagné contre La Mort.
 
-### Hors biologie
+## Distinctions
 
-Un Primordial n'est pas une espèce : il n'a ni Alpha, ni sous-type, ni physiologie reproductible. Les descriptions corporelles sont des **modes de perception** ou des choix de manifestation, pas nécessairement son anatomie véritable.
+- [[Alpha — L’Outre-Mort|L’Outre-Mort]] représente la persistance post-mortem.
+- [[Cavalier de Mort]] est une entité apocalyptique distincte.
+- La Mort est le Primordial de la Fin et du passage.
 
-### Hors échelle ordinaire
+## Navigation
 
-La puissance se mesure par autorité sur un principe fondamental, pas par un score de force. Les limitations doivent venir de lois cosmiques, engagements, relations entre Primordiaux, conditions du plan de Theon ou choix volontaires.
-
-### Horreur
-
-Le joueur doit sentir que le monde ordinaire n'est qu'un cas particulier autour de l'entité. L'horreur peut rester calme : une phrase, une absence, une lumière ou la fin d'un processus peuvent suffire.
-
-### Prudence de canon
-
-Ne pas ajouter d'autres Primordiaux, de descendance régulière ou de hiérarchie biologique sans validation explicite.
-
-
-## Origine cosmologique verrouillée
-
-Mort n'est pas créée volontairement.
-
-Elle émerge des milliards de cycles où Theon crée et Noctis détruit. L'accumulation d'irréversibilité donne naissance au principe de la Fin, qui devient conscient.
+- [[11 — BIBLE DU CANON/CANON — Mort|CANON — Mort]]
+- [[08 — PERSONNAGES/Primordiaux/Mort|Mirea / La Mort]]
+- [[11 — BIBLE DU CANON/CANON — Faucheuses|CANON — Faucheuses]]

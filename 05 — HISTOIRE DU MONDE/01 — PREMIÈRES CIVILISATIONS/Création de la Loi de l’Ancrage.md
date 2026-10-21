@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - loi-cosmique
+- hollow-roads
+- histoire
+- loi-cosmique
+title: Création de la Loi de l'Ancrage
+section: HISTOIRE DU MONDE
 ---
+
 # Création de la Loi de l'Ancrage
 
 ## Déclencheur
@@ -30,3 +33,8 @@ il est enfermé dans le Royaume démoniaque.
 ## Conséquence historique
 
 Les possessions, incarnations et hôtes deviennent centraux dans les relations futures entre humains, Célestes et Infernaux.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/01 — PREMIÈRES CIVILISATIONS/PREMIÈRES CIVILISATIONS|PREMIÈRES CIVILISATIONS]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/01 — PREMIÈRES CIVILISATIONS/Événements majeurs — PREMIÈRES CIVILISATIONS|Événements majeurs]]

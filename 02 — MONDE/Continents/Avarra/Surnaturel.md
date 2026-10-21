@@ -2,11 +2,14 @@
 type: supernatural_geography
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - surnaturel
-  - avarra
+- hollow-roads
+- monde
+- surnaturel
+- avarra
+title: Surnaturel en Avarra
+section: MONDE
 ---
+
 # Surnaturel en Avarra
 
 ## Principe

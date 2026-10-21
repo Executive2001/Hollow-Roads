@@ -2,11 +2,14 @@
 type: history_detail
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - technologie
-  - infrastructures
+- hollow-roads
+- histoire
+- technologie
+- infrastructures
+title: Technologies et infrastructures — ÂGE DES ORDRES
+section: HISTOIRE DU MONDE
 ---
+
 # Technologies et infrastructures — ÂGE DES ORDRES
 
 ## Niveau technique

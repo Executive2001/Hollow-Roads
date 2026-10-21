@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - chroniques
 - horreur
+title: Direction horrifique des Chroniques
+section: CHRONIQUES DES CHASSEURS
 ---
 
 # Direction horrifique des Chroniques
@@ -45,3 +47,7 @@ Un démon est plus inquiétant lorsqu'il sait exploiter :
 - une institution.
 
 La transformation monstrueuse reste importante mais ne remplace pas la stratégie.
+
+## Navigation
+
+- Ensemble : [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES DES CHASSEURS|CHRONIQUES DES CHASSEURS]]

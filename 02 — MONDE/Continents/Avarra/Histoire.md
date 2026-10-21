@@ -2,11 +2,14 @@
 type: history
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - histoire
-  - avarra
+- hollow-roads
+- monde
+- histoire
+- avarra
+title: Histoire de Avarra
+section: MONDE
 ---
+
 # Histoire de Avarra
 
 ### Avant 1492

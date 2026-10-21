@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - objets
+- hollow-roads
+- objets
+title: Livres
+section: OBJETS ET ÉQUIPEMENTS
 ---
 
 # Livres
@@ -21,3 +23,13 @@ Journaux, grimoires, bestiaires, textes sacrés, archives et codes utilisés dan
 - contre-mesures ;
 - propriétaires ;
 - chronologie.
+
+## Fiches du dossier
+
+- [[09 — OBJETS ET ÉQUIPEMENTS/Livres/Bestiaire de Miriam|Bestiaire de Miriam]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Livres/Fragments de Doria|Fragments de Doria]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Livres/Le Livre de la Chute|Le Livre de la Chute]]
+
+## Navigation
+
+- Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]

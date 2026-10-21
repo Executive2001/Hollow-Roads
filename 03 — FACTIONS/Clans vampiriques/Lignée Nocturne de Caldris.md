@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - clan_vampirique
+- hollow-roads
+- factions
+- clan_vampirique
+title: Lignée Nocturne de Caldris
+section: FACTIONS
 ---
+
 # Lignée Nocturne de Caldris
 
 ## Fiche rapide

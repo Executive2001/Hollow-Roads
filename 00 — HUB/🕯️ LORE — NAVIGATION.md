@@ -2,17 +2,20 @@
 type: dashboard
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - hub
-  - lore
+- hollow-roads
+- lore
+- hub
+- lore
+title: 🕯️ LORE — NAVIGATION
+section: HUB
 ---
+
 # 🕯️ LORE — NAVIGATION
 
 ## Entrée rapide
 
 - [[LORE]]
-- [[00 — Index du Lore]]
+- [[Index du Lore]]
 - [[Lore par époque]]
 - [[Lore par type d’enquête]]
 - [[Lore — éléments à valider]]

@@ -2,11 +2,14 @@
 type: lore
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - exorcisme
+- hollow-roads
+- lore
+- surnaturel
+- exorcisme
+title: Exorcisme
+section: LORE
 ---
+
 # Exorcisme
 
 ## Définition

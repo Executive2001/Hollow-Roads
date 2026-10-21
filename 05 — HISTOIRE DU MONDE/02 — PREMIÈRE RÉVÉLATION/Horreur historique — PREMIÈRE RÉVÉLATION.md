@@ -1,37 +1,79 @@
 ---
-type: creative_direction
+type: history_detail
 status: draft
-tags:
-  - hollow-roads
-  - histoire
-  - horreur
-  - histoire
+tags: [hollow-roads, histoire, horreur]
+title: Horreur historique — PREMIÈRE RÉVÉLATION
+section: HISTOIRE DU MONDE
 ---
+
 # Horreur historique — PREMIÈRE RÉVÉLATION
 
-## Direction
-Des familles suivent une colonne de réfugiés pendant qu’une puissance céleste provoque des phénomènes impossibles au-dessus d’eux. Dans le même temps, de vraies créatures profitent du chaos. Le personnage doit décider si un cadavre est victime d’une armée, d’une maladie ou d’une chose qui voyage avec les réfugiés.
+## Nature
 
-## Règle de mise en scène
+L’horreur de la période mélange :
+- déplacement de population ;
+- maladie ;
+- jugement ;
+- guerre ;
+- famine ;
+- possession ;
+- disparition ;
+- manipulation religieuse.
 
-Le surnaturel doit être intégré à un environnement matériel crédible.
+## Village du verrou
 
-Toujours préciser :
-- ce que la victime voit ;
-- ce qu'elle entend ;
-- ce qu'elle peut physiquement faire ;
-- combien de temps arrive l'aide ;
-- quelles preuves restent ;
-- ce que l'époque permet d'expliquer.
+L’horreur naît d’un village encore fonctionnel mais vidé de ses habitants.
 
-## Éviter
+## Fléaux
 
-- monstres sans conséquences ;
-- personnages historiques connaissant tout le canon ;
-- technologie anachronique ;
-- populations réduites à un décor ;
-- surnaturel utilisé pour excuser la violence humaine.
+La catastrophe est cumulative :
+- eau ;
+- bétail ;
+- nourriture ;
+- maladie ;
+- obscurité ;
+- peur.
 
-## Objectif
+La mémoire ultérieure transforme cette continuité en épisodes plus propres.
 
-Le joueur doit sentir qu'il traverse un monde vivant où l'horreur est exceptionnelle mais suffisamment réelle pour changer des vies.
+## Nuit du Jugement
+
+L’événement ne doit pas être rendu moralement confortable.
+
+Même Narel, croyant, rencontre des victimes sans responsabilité personnelle évidente.
+
+La Chronique montre sa confiance malgré l’incompréhension, pas une justification parfaite pour chaque mort.
+
+## Désert
+
+L’horreur devient intime :
+- tombes ouvertes ;
+- hôtes possédés ;
+- même phrase dans des corps différents ;
+- faux prophète exact ;
+- silence de Dieu pendant une crise.
+
+## Ciel
+
+Le sublime céleste peut effrayer par échelle et incompatibilité physique.
+
+Ce n’est pas un code visuel annonçant une malveillance cachée.
+
+## Enfer
+
+L’horreur infernale est souvent relationnelle :
+- perte d’identité ;
+- doute ;
+- instrumentalisation de la vérité ;
+- contamination de la confiance.
+
+## Terre d’installation
+
+La guerre doit montrer :
+- civils ;
+- prisonniers ;
+- maisons ;
+- blessés ;
+- conséquences de la victoire.
+
+Le récit ne doit pas transformer une promesse religieuse en anesthésie morale.

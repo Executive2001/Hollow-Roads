@@ -2,8 +2,10 @@
 type: rule
 status: canon
 tags:
-  - hollow-roads
-  - hub
+- hollow-roads
+- hub
+title: 📜 RÈGLES DU CANON
+section: HUB
 ---
 
 # 📜 RÈGLES DU CANON
@@ -31,9 +33,17 @@ En cas de contradiction, appliquer cet ordre :
 
 ## Retcons
 
-Tout retcon important doit être noté dans [[RETCONS]] avec :
+Tout retcon important doit être noté dans [[11 — BIBLE DU CANON/RETCONS|RETCONS]] avec :
 - ancienne version ;
 - nouvelle version ;
 - raison ;
 - fichiers à mettre à jour ;
 - date de décision.
+
+## Règles de source dans Obsidian
+
+- Le statut YAML `locked` prévaut sur `canon`, qui prévaut sur `draft`.
+- Une page de Chronique décrit la vérité vécue ou reconstruite par cette Chronique ; elle ne remplace une règle cosmologique `locked` que si la Bible du Canon est modifiée en même temps.
+- Les rapports datés du HUB sont des **instantanés historiques du projet**, pas des sources de canon.
+- Les liens vers des notes aux noms génériques (`Pitch`, `Gameplay`, `Fins`, etc.) doivent utiliser le chemin complet afin d'éviter les ambiguïtés.
+- Les numéros servent au tri des dossiers, pas au nom des fichiers Markdown.

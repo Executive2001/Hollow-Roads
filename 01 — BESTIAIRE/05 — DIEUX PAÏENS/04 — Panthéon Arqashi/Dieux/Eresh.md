@@ -5,11 +5,13 @@ direction_horrifique: true
 couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
-categorie: "Dieux païens"
+categorie: Dieux païens
 unique: true
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Eresh
+section: BESTIAIRE
 ---
 
 # Eresh
@@ -103,3 +105,53 @@ Sanctuaires, fêtes, objets votifs, lignées sacerdotales, tabous, archives et r
 ### Rencontre
 
 Une scène divine gagne à offrir un choix : respecter un rite, refuser une exigence, négocier une limite, comprendre un interdit ou protéger quelqu'un pris dans le domaine. Le combat frontal ne doit pas être l'unique langage disponible.
+
+## Rôle dans L’ÂGE DES MONSTRES
+
+Eresh participe à l’évolution des pratiques funéraires arqashies et à la compréhension culturelle de la persistance des morts.
+
+Il ne juge pas les âmes à la place de la Pesée des Choix et ne remplace jamais Mort.
+
+Son influence porte surtout sur :
+- rites ;
+- serments funéraires ;
+- mémoire des défunts ;
+- obligations des vivants envers les morts.
+
+Il contribue ainsi au thème général de la Chronique : faire survivre une information et une identité au-delà de la disparition physique.
+
+<!-- ROLE-ACTE-III-2026-09-25:START -->
+## Acte III — Mémoire des morts
+
+Eresh intervient autour d’un site funéraire ancien. Il ne fournit pas de carte complète de l’après-vie et ne transforme pas Narek en théologien.
+
+Son rôle porte sur la manière dont les vivants traitent les morts : nom, mémoire, dette, corps et responsabilité ne sont pas une seule chose.
+
+Face au système de Narakh, Narek comprend que le problème des sacrifices ne réside pas uniquement dans les victimes tuées : une société se transforme lorsqu’elle apprend à décider que certaines personnes peuvent être sacrifiées pour le confort des autres.
+
+Eresh renforce également le thème de Maera : une mémoire orale est puissante mais vulnérable à la disparition de celui qui la porte.
+<!-- ROLE-ACTE-III-2026-09-25:END -->
+
+<!-- ROLE-ACTE-IV-2026-09-26:START -->
+## Acte IV — les premières pierres des morts
+
+Dans le projet de cité, Eresh insiste pour que la mémoire des morts fasse partie de la fondation sociale plutôt que d'être ajoutée après coup.
+
+Les premières structures d'Ashkarim prévoient donc un espace où les noms, objets ou signes des morts peuvent être conservés.
+
+Cette décision relie directement la future ville au thème central de la Chronique : faire survivre l'information au-delà de ceux qui l'ont vécue.
+<!-- ROLE-ACTE-IV-2026-09-26:END -->
+
+<!-- ACTE-V-2026-09-26:START -->
+## Acte V — morts et séparation
+
+Eresh transmet deux structures :
+
+### Repos
+Neutralise des traces rituelles liées à des morts sans commander leur âme.
+
+### Séparation
+Renforce temporairement la distinction entre deux volontés partageant un même corps.
+
+Séparation devient décisif face à Kharan : le sort ne chasse pas Vezrakh, mais peut rendre quelques instants de contrôle réel à Kharan afin que son choix présent soit entendu.
+<!-- ACTE-V-2026-09-26:END -->

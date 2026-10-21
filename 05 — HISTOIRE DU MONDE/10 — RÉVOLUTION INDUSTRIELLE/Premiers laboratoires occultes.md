@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - laboratoires
-  - science
+- hollow-roads
+- histoire
+- laboratoires
+- science
+title: Premiers laboratoires occultes
+section: HISTOIRE DU MONDE
 ---
+
 # Premiers laboratoires occultes
 
 ## Transition
@@ -58,3 +61,8 @@ Les institutions qui les traitent comme « spécimens » créent les méthodes q
 ## Influence sur Miriam
 
 Miriam Vesper adopte les outils de la science mais rejette l'idée que la mesure autorise l'exploitation.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/10 — RÉVOLUTION INDUSTRIELLE/RÉVOLUTION INDUSTRIELLE|RÉVOLUTION INDUSTRIELLE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/10 — RÉVOLUTION INDUSTRIELLE/Événements majeurs — RÉVOLUTION INDUSTRIELLE|Événements majeurs]]

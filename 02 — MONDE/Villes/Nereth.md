@@ -2,10 +2,13 @@
 type: city
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ville
+- hollow-roads
+- monde
+- ville
+title: Nereth
+section: MONDE
 ---
+
 # Nereth
 
 ## Fiche

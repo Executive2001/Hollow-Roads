@@ -2,10 +2,13 @@
 type: era
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
+- hollow-roads
+- histoire
+- epoque
+title: GUERRE FROIDE
+section: HISTOIRE DU MONDE
 ---
+
 # GUERRE FROIDE
 
 ## Période

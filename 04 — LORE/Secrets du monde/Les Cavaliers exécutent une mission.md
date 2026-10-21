@@ -3,10 +3,13 @@ type: secret
 status: canon
 spoiler: true
 tags:
-  - hollow-roads
-  - lore
-  - secrets
+- hollow-roads
+- lore
+- secrets
+title: Les Cavaliers exécutent une mission
+section: LORE
 ---
+
 # Les Cavaliers exécutent une mission
 
 ## Vérité

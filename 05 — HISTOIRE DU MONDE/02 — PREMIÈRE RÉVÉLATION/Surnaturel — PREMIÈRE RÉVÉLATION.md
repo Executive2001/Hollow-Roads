@@ -1,47 +1,66 @@
 ---
 type: history_detail
 status: draft
-tags:
-  - hollow-roads
-  - histoire
-  - surnaturel
+tags: [hollow-roads, histoire, surnaturel]
+title: Surnaturel — PREMIÈRE RÉVÉLATION
+section: HISTOIRE DU MONDE
 ---
+
 # Surnaturel — PREMIÈRE RÉVÉLATION
 
 ## Situation
-Les Célestes se manifestent plus ouvertement qu’aux périodes ultérieures. Theon exige une relation exclusive, alors que de nombreux Aveshites continuent d’honorer des dieux locaux. Les miracles sont réels mais politiquement utilisés.
 
-## Niveau de connaissance
+Les Célestes se manifestent plus ouvertement qu’aux périodes ultérieures.
 
-Les catégories modernes du [[BESTIAIRE]] ne doivent pas être projetées artificiellement dans le passé.
+Le Créateur exige une fidélité exclusive alors que plusieurs Dieux païens répondent réellement aux communautés humaines.
 
-Les témoins disposent de mots locaux.
+Le tournant n’est donc pas d’abord :
 
-Une même créature peut recevoir des noms différents selon :
-- langue ;
-- religion ;
-- région ;
-- comportement observé.
+> « Les autres dieux n’existent pas. »
 
-## Présence visible
+Mais :
 
-À cette époque, certaines manifestations peuvent être plus connues localement qu'à l'époque moderne.
+> **« Ils ne sont pas le Créateur et ne prennent pas sa place dans cette Alliance. »**
 
-Cela ne signifie pas que les humains comprennent leur origine.
+## Perception de la Chronique
 
-## Interaction avec la société
+Les Célestes apparaissent globalement comme :
+- protecteurs ;
+- disciplinés ;
+- puissants ;
+- parfois sublimes ou terrifiants ;
+- crédibles dans leur volonté de défendre les humains.
 
-Le surnaturel peut affecter :
-- rites funéraires ;
-- architecture ;
-- déplacements ;
-- droit ;
-- guerre ;
-- médecine ;
-- folklore.
+La vérité complète sur le Ciel n’est pas accessible.
 
-## Principe
+## Nom du Créateur
 
-Les créatures conscientes restent des individus.
+Les humains et les Célestes ordinaires ne connaissent pas nécessairement le nom véritable.
 
-Aucune espèce ne doit être rendue moralement uniforme par le contexte historique.
+Dans la règle actuelle, seuls les huit Princes Archontes originels connaissent le nom Theon.
+
+## Miracles
+
+Un miracle peut :
+- provoquer une chaîne écologique ;
+- déplacer des animaux ;
+- attirer une créature ;
+- créer des conséquences politiques.
+
+Il ne faut pas compter chaque conséquence comme une nouvelle intervention divine.
+
+## Dieux païens
+
+Le dieu du Taureau répond réellement.
+
+Un dieu local peut également protéger une cité de l’Acte V sans être Infernal.
+
+## Infernaux
+
+Leur rôle principal est :
+- possession ;
+- manipulation ;
+- information vraie utilisée à mauvaise fin ;
+- radicalisation des conflits.
+
+Ils ne contrôlent pas l’Histoire entière.

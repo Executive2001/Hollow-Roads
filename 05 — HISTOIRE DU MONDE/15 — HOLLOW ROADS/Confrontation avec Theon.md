@@ -3,11 +3,14 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - theon
-  - final
+- hollow-roads
+- histoire
+- theon
+- final
+title: Confrontation avec Theon
+section: HISTOIRE DU MONDE
 ---
+
 # Confrontation avec Theon
 
 ## Ennemi final

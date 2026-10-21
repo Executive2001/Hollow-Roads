@@ -2,8 +2,10 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - templates
+- hollow-roads
+- templates
+title: TEMPLATES
+section: TEMPLATES
 ---
 
 # TEMPLATES

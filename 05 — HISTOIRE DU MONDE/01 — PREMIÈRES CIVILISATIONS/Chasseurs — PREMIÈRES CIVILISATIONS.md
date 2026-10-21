@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - histoire
 - precurseurs
+title: Précurseurs — PREMIÈRES CIVILISATIONS
+section: HISTOIRE DU MONDE
 ---
 
 # Précurseurs — PREMIÈRES CIVILISATIONS

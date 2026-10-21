@@ -1,141 +1,110 @@
 ---
 type: entite_unique
 status: canon
-direction_horrifique: true
-couche_realiste: true
-developpement: draft
-revision_bestiaire: 2026-09-22
+developpement: locked
+revision_bestiaire: 2026-09-25
 unique: true
-tags:
-  - hollow-roads
-  - bestiaire
+tags: [hollow-roads, bestiaire, aurelian, celeste-infernal]
+title: Aurelian — Gardien des Enfers
+section: BESTIAIRE
 ---
 
 # Aurelian — Gardien des Enfers
 
 ## Titres
 
-- **Gardien des Enfers**
-- **Le Banni**
-- **Prince Archonte originel**
-- **Porteur de Lumière**
+- Gardien des Enfers
+- Le Banni
+- Prince Archonte originel
+- Porteur de Lumière
 
-## Origine
+## Nature
 
-Aurelian est le **premier Archonte créé par Theon** et le premier des huit Princes Archontes originels.
+Aurelian est le **premier Prince Archonte créé**.
 
-Il reçoit le titre de **Porteur de Lumière** et une singularité unique : la connaissance consciente du libre arbitre. Il peut ensuite enseigner ce concept à d'autres Célestes.
+Il reste de nature céleste après la Chute.
 
-Lorsque Theon décide d'emprisonner [[Noctis — Ténèbre]], Aurelian devient le premier porteur de [[La Marque]]. La Marque transforme progressivement sa lumière blanche en lumière rouge et déforme sa morphologie jusqu'à lui donner une apparence démoniaque sans changer son origine céleste.
+Il n'est ni un Infernal de naissance ni le créateur des démons.
 
-## La chute
+## Libre arbitre
 
-Aurelian finit par transmettre la Marque à [[Sairn — Archidémon de la Marque|Sairn]]. Une fois libéré de son influence, son esprit redevient progressivement lucide.
+Aurelian n'est plus défini comme ayant reçu une compréhension achevée du libre arbitre dès sa création.
 
-Cette lucidité n'efface pas ce qu'il a commis. Il demeure banni du Paradis.
+La [[La Marque|Marque]], [[Noctis]], son observation du monde matériel et ses propres conflits l'amènent progressivement à conceptualiser le choix.
 
+Il devient le premier Céleste à :
+- le formaliser ;
+- l'enseigner ;
+- construire une doctrine autour de la responsabilité individuelle.
 
-## Les huit Princes originels
+[[Ilyraen]] accomplit le Premier Refus parmi les Célestes qu'il a convaincus.
 
-Aurelian appartenait au même rang originel que Solvaris, Seraphyna, Maroviel, Elyndra, Oryndel, Caladrya et Judraël.
+## Marque
 
-Sa chute explique pourquoi les textes célestes postérieurs ne parlent plus que de **sept Princes Archontes actifs**.
+Aurelian est le premier porteur de la Marque.
 
-## Les bannis et les Célestes infernaux
+Theon connaissait l'existence d'un risque pour son porteur mais en sous-estimait la gravité.
 
-Plusieurs Célestes choisissent Aurelian après avoir appris le concept de libre arbitre. Ils sont bannis avec lui et deviennent progressivement les premiers [[Célestes infernaux]].
+La Marque :
+- altère son émotion ;
+- fragilise son identité ;
+- ouvre une connexion psychique avec Noctis ;
+- affecte sa lumière et sa forme.
 
-## Affrontement primordial avec Melekhar
+Elle n'annule jamais son agence.
 
-Après son bannissement, Aurelian affronte [[Melekhar — Premier Infernal]] pour le contrôle des seuils. Il peut tenir certaines portes mais ne devient jamais le souverain naturel des Infernaux.
+## Quatre compagnons
 
-## Autorité infernale dans le temps
+- [[Vaelor]]
+- [[Ilyraen]]
+- [[Therael]]
+- [[Cyrane]]
 
-Avant le scellement de Melekhar, Aurelian ne règne pas souverainement sur les Infernaux.
+Les quatre survivent et deviennent les dirigeants de quatre cités majeures des Célestes infernaux.
 
-Après **632 EC**, l'emprisonnement du Premier Infernal crée un vide de commandement. Aurelian devient progressivement le gardien fonctionnel des Enfers et finit par confondre l'obéissance de nombreuses légions avec une loyauté véritable.
+## Nelyrion
 
-La libération de Melekhar détruit cette illusion.
+Après la Chute, Aurelian fonde [[Nelyrion]].
 
-## Gardien des Enfers
+La ville conserve un style fondamentalement céleste adapté au Royaume démoniaque.
 
-Aurelian est le seul Déchu disposant d'une véritable autorité sur les Enfers. Cette autorité provient d'un rôle laissé ou prévu par Theon, faisant de lui un pion malgré sa volonté de se libérer du plan divin.
+## Puissance
 
-Il n'est pas le premier Infernal et n'a créé aucun démon.
+Aurelian intact est plus puissant que [[Melekhar]].
 
-## Objectif avant l'Apocalypse
+Aurelian déchu et affaibli devient globalement comparable à lui.
 
-Aurelian veut :
-- rouvrir entièrement les Enfers ;
-- circuler librement entre Enfer et monde matériel ;
-- lancer l'Apocalypse selon ses propres termes ;
-- briser le plan de Theon avant son accomplissement.
+## Après Sairn
 
-Il croit pour cela pouvoir utiliser les légions infernales.
+Aurelian transfère la Marque à [[Sairn — Archidémon de la Marque|Sairn]] sur la base d'un consentement manipulé et incomplet.
 
-## Rupture
-
-Lorsque [[Melekhar — Premier Infernal]] est libéré, Aurelian perd le contrôle d'une grande partie de l'armée. Il comprend que l'autorité qu'il exerçait n'était jamais la loyauté profonde des Infernaux.
-
-## Alliance avec les Vesper
-
-Cette prise de conscience transforme Aurelian :
-**ennemi majeur → rival → allié de nécessité → allié possible**.
-
-Il ne devient pas moralement pur pour autant. Il coopère parce que Melekhar puis le plan de Theon représentent une menace qu'il ne peut plus affronter seul.
-
-## Pouvoirs
-
-- puissance d'Archonte ;
-- maîtrise exceptionnelle des passages infernaux ;
-- connaissance des sceaux célestes et infernaux ;
-- magie de lumière dégradée mais non perdue ;
-- résistance à la corruption supérieure depuis la perte de la Marque ;
-- expérience de plusieurs millénaires.
-
-## Faiblesses
-
-- bannissement du Paradis ;
-- culpabilité et décisions passées exploitables ;
-- autorité infernale fortement réduite face à Melekhar ;
-- absence d'omnipotence malgré sa réputation.
-
-## Présence et manifestation horrifique
-
-L’avatar peut conserver une noblesse céleste usée. Le déploiement laisse voir des structures de lumière dégradée au milieu de signes de bannissement et de contraintes infernales ; l’anatomie ne doit pas le transformer en Infernal de naissance.
-
-## Fonctionnement et limites à préserver
-
-La Marque a été transmise à Sairn : elle ne doit pas être représentée comme encore activement portée après cette transmission. Lucidité retrouvée, culpabilité et bannissement coexistent. Son autorité fonctionnelle sur les Enfers change au retour de Melekhar.
-
-## Situation de rencontre proposée
-
-Une porte lui obéit encore alors que les soldats qui la gardent cessent de répondre. Cette rupture donne une forme matérielle à la perte de contrôle et rend son alliance possible sans effacer ses actes antérieurs.
-
-
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Dossier d’entité unique
-
-### Principe de manifestation
-
-Aurelian doit conserver des traces de sa nature céleste même lorsqu'il agit depuis les Enfers. Sa monstruosité vient d'une lumière abîmée, du bannissement et des conséquences de la Marque, pas d'une transformation en Infernal de naissance.
-
-### Réalisme des conséquences
-
-Une entité unique de grande puissance ne peut pas apparaître pleinement dans un espace humain sans conséquence. Accès fermés, témoins, infrastructures, météo locale, archives, mouvements de population ou réactions d'autres factions doivent refléter l'échelle réelle de l'événement.
-
-### Horreur
-
-La première scène doit éviter l'exposition totale. Un signe, une réaction du décor ou la peur d'un personnage qui connaît son identité peut précéder l'apparition. L'unicité donne du poids à chaque détail : rien ne doit donner l'impression d'un ennemi générique reproductible.
-
-### Canon
-
-Aucune descendance, seconde occurrence ou 'sous-espèce' ne doit être ajoutée sans décision explicite, puisque l'unicité est une propriété canonique.
+Une fois séparé de Noctis :
+- sa morphologie archontique se stabilise ;
+- une partie de sa lumière revient ;
+- certaines fractures persistent ;
+- il doit reconnaître que toutes ses fautes ne venaient pas de Noctis.
 
 ## Sceau personnel
 
-Après qu'Aurelian a transmis la Marque à Sairn, Theon crée le [[02 — MONDE/Cosmologie/Sceau d’Aurelian|Sceau d’Aurelian]].
+Le [[Sceau d’Aurelian]] l'empêche ensuite de revenir normalement dans le monde matériel.
 
-Aurelian ne peut plus quitter le Royaume démoniaque par une incarnation ou un hôte ordinaire.
+Dans Hollow Roads, plusieurs fractures cosmiques doivent se combiner pour permettre son retour.
 
-Cette prison explique pourquoi l'Apocalypse devient, à terme, son seul moyen réaliste de revenir physiquement sur Terre.
+## Position morale
+
+Aurelian peut devenir un allié des Vesper sans devenir « pur ».
+
+Il reste opposé à Theon et porte la responsabilité de plusieurs décisions majeures.
+
+Voir [[CANON — Chute d’Aurelian et héritages]].
+
+## Signature oculaire
+
+Aurelian possède une signature unique de Prince Archonte.
+
+- Avant l’altération profonde de la Marque : iris or extrêmement clair, pupille ronde.
+- Après la Chute : rouge sombre mêlé naturellement à l’or dans l’iris.
+
+La structure reste celle d’un œil : aucun symbole ou motif géométrique.
+
+Il peut manifester une forme supérieure céleste mais n’est pas obligé de l’utiliser lorsqu’il dispose d’un hôte.

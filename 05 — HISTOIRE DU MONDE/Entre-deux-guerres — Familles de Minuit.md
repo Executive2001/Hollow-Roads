@@ -6,6 +6,8 @@ tags:
 - histoire
 - entre-deux-guerres
 - crime
+title: Entre-deux-guerres — Familles de Minuit
+section: HISTOIRE DU MONDE
 ---
 
 # Entre-deux-guerres — Familles de Minuit

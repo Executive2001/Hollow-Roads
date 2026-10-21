@@ -9,6 +9,8 @@ tags:
 origine_1: Vampire
 origine_2: Crocodile-garou
 alpha: Le Premier Sarykh
+title: Sarykhs
+section: BESTIAIRE
 ---
 
 # Sarykhs

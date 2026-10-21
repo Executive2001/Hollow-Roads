@@ -1,7 +1,16 @@
 ---
 type: chronicle_continuity
 status: canon
+title: Continuité avec les autres Chroniques
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- continuite
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Continuité avec les autres Chroniques
 
 ## Chronique suivante

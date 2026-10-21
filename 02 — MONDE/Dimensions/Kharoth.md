@@ -1,42 +1,42 @@
 ---
 type: city_plane
 status: canon
-tags:
-  - hollow-roads
-  - monde
-  - royaume-demoniaque
-  - melekhar
+tags: [hollow-roads, monde, infernaux, melekhar]
+title: Kharoth
+section: MONDE
 ---
+
 # Kharoth
 
-## Définition
+## Nature
 
-Kharoth est la capitale de Melekhar et la première cité véritablement native du Royaume démoniaque.
+Kharoth est la grande cité native de [[Melekhar]].
 
-## Opposition à Nelyrion
-
-Kharoth n'imite aucune ville céleste.
-
-Elle semble croître plutôt qu'être construite.
+Elle n'imite jamais [[Elyrion]] ou [[Nelyrion]].
 
 ## Architecture
 
-- matière semblant à la fois osseuse, minérale et métallique ;
-- circulations qui s'ouvrent selon la puissance ;
-- structures vivantes ou semi-vivantes ;
-- volumes réorganisés par la présence de Melekhar ;
-- absence de rues au sens humain.
+La ville suit le relief au lieu de le corriger.
 
-## Fonction
+Matériaux :
+- basalte noir ;
+- obsidienne rouge ;
+- fer et métaux sombres ;
+- roches volcaniques ;
+- os ou structures de très grands proto-infernaux.
 
-Kharoth devient :
-- siège de Melekhar ;
-- centre des Infernaux les plus anciens ;
-- destination d'âmes fortement liées à l'Infernal ;
-- symbole de la souveraineté native des Infernaux.
+Certaines constructions paraissent sculptées ; d'autres donnent l'impression d'avoir poussé hors de la montagne.
 
-## Relation avec Aurelian
+## Citadelle de la Gueule
 
-Aurelian peut contrôler des portes et une partie du Royaume démoniaque.
+Le siège de Melekhar est creusé dans un massif dont l'entrée évoque une mâchoire.
 
-Kharoth rappelle qu'il n'en est pas le souverain naturel.
+Son « trône » est une plate-forme de pierre noire entourée de structures semblables à des côtes.
+
+Melekhar considère qu'un souverain qui a besoin d'un siège pour paraître puissant ne l'est pas réellement.
+
+## Civilisation
+
+Kharoth est antérieure à l'arrivée des âmes humaines et fonctionne déjà comme une société infernale.
+
+Elle devient le centre naturel des légions et des lignées infernales fidèles à Melekhar.

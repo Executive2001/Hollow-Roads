@@ -2,11 +2,14 @@
 type: geography_index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - veyra
+- hollow-roads
+- monde
+- geographie
+- veyra
+title: Régions de Veyra
+section: MONDE
 ---
+
 # Régions de Veyra
 
 ## Découpage de travail
@@ -32,3 +35,8 @@ Une région n’est pas une simple « biome de monstre ». Chaque zone doit poss
 ## Échelle
 
 Les régions correspondent à de grands ensembles géographiques et peuvent contenir plusieurs nations, provinces ou cultures.
+
+## Navigation
+
+- Continent : [[02 — MONDE/Continents/Veyra/Veyra|Veyra]]
+- Géographie : [[02 — MONDE/Continents/Veyra/Géographie|Géographie de Veyra]]

@@ -3,12 +3,15 @@ type: event
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - histoire
-  - archives
-  - mages
-  - lineage
+- hollow-roads
+- histoire
+- archives
+- mages
+- lineage
+title: Destruction des archives de lignées
+section: HISTOIRE DU MONDE
 ---
+
 # Destruction des archives de lignées
 
 ## Contexte

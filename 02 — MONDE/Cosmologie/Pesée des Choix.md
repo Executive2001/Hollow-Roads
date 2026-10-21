@@ -2,10 +2,13 @@
 type: cosmology_rule
 status: canon
 tags:
-  - hollow-roads
-  - cosmologie
-  - ames
+- hollow-roads
+- cosmologie
+- ames
+title: Pesée des Choix
+section: MONDE
 ---
+
 # Pesée des Choix
 
 ## Définition
@@ -53,3 +56,7 @@ Les âmes orientées vers le Royaume démoniaque peuvent atteindre :
 Un pacte suffisamment puissant peut détourner ou revendiquer une âme.
 
 Le Pacte nahrite de Melekhar constitue l'exemple historique majeur de détournement de la Pesée.
+
+## Synthèse de lore
+
+Voir également [[04 — LORE/Surnaturel/Pesée des Choix|Pesée des Choix — synthèse de lore]] pour la lecture transversale du mécanisme.

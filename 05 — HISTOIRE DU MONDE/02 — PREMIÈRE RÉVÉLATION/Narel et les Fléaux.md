@@ -2,40 +2,63 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - narel
-  - fléaux
+- hollow-roads
+- histoire
+- narel
+- fléaux
+title: Narel et les Fléaux
+section: HISTOIRE DU MONDE
 ---
+
 # Narel et les Fléaux
 
-## Les « fléaux »
+## Les « Dix Fléaux »
 
-Les traditions religieuses regroupent plusieurs catastrophes sous une narration de jugement divin.
+La tradition religieuse ordonne plus tard la crise en dix Signes mémorables.
 
-La reconstruction historique distingue :
-- épidémies ;
-- infestations ;
-- crises agricoles ;
-- phénomènes célestes ;
-- attaques de créatures.
+La reconstruction historique de la Chronique retient :
+1. Eaux Rouges ;
+2. Rampants ;
+3. Vermine ;
+4. Bêtes Affolées ;
+5. Mort des Troupeaux ;
+6. Plaies de Chair ;
+7. Grêle de Feu ;
+8. Dévoreurs ;
+9. Ténèbres ;
+10. Nuit du Jugement.
 
-## Enquête de Narel
+Les événements vécus se chevauchent davantage que le récit religieux ultérieur.
 
-Narel découvre que certains événements considérés comme envoyés par Theon sont exploités par des prédateurs.
+## Méthode de Narel
 
-Exemple de logique :
-1. maladie tue du bétail ;
-2. carcasses attirent des Goules ;
-3. disparition de personnes ;
-4. prêtres déclarent un nouveau châtiment ;
-5. panique aggrave la crise.
+Narel distingue :
+- Signe ;
+- Conséquence ;
+- Présence ;
+- Fraude ;
+- Cause inconnue.
 
-## Conséquence doctrinale
+Exemple :
+1. crise animale ;
+2. carcasses ;
+3. Goules attirées ;
+4. disparitions ;
+5. prédicateur qui parle d’un nouveau jugement.
 
-Narel commence à séparer :
-- signe ;
-- cause ;
-- opportuniste.
+Narel démontre qu’un danger supplémentaire n’est pas nécessairement une nouvelle intervention divine.
 
-Cette distinction devient un ancêtre direct de la méthode Vesper.
+## Conclusion religieuse
+
+Cette méthode renforce sa foi.
+
+Pour lui, refuser d’attribuer au Créateur ce qu’il n’a pas fait est une forme d’honnêteté religieuse.
+
+## Dossier détaillé
+
+[[06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Les Dix Fléaux — reconstruction historique|Les Dix Fléaux — reconstruction historique]]
+
+## Navigation
+
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/PREMIÈRE RÉVÉLATION|PREMIÈRE RÉVÉLATION]]
+- [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Événements majeurs — PREMIÈRE RÉVÉLATION|Événements majeurs]]

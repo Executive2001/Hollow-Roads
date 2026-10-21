@@ -2,10 +2,13 @@
 type: climate_lore
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - climat
+- hollow-roads
+- monde
+- climat
+title: Saisons, vents et courants
+section: MONDE
 ---
+
 # Saisons, vents et courants
 
 ## Circulation générale

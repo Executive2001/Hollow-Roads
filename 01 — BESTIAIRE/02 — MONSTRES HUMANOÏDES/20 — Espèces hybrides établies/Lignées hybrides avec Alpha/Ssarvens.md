@@ -9,6 +9,8 @@ tags:
 origine_1: Lamie
 origine_2: Crocodile-garou
 alpha: La Première Ssarven
+title: Ssarvens
+section: BESTIAIRE
 ---
 
 # Ssarvens

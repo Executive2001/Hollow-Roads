@@ -1,45 +1,88 @@
 ---
 type: city_plane
 status: canon
-tags:
-  - hollow-roads
-  - monde
-  - royaume-demoniaque
-  - aurelian
+tags: [hollow-roads, monde, royaume-demoniaque, aurelian]
+title: Nelyrion
+section: MONDE
 ---
+
 # Nelyrion
 
 ## Définition
 
-Nelyrion est la cité fondée par Aurelian et les Bannis après leur exil.
+Nelyrion est la capitale fondée par [[Aurelian]] après la Chute.
 
-Son nom et son plan rappellent volontairement Elyrion.
+Elle est construite dans le [[Royaume démoniaque]] mais conserve une identité **fondamentalement céleste**.
 
-## Origine
+Nelyrion n'est pas Kharoth avec des anges.
 
-Aurelian ne connaît qu'un modèle de civilisation : le Royaume céleste.
+C'est une civilisation céleste exilée qui refuse de devenir infernale.
 
-Il tente donc de reconstruire un foyer.
+## Philosophie architecturale
 
-Le Royaume démoniaque refuse cependant la géométrie parfaite d'Elyrion.
+Aurelian commence en reproduisant ce qu'il connaît d'[[Elyrion]].
 
-## Apparence
+La ville développe ensuite sa propre esthétique :
+- plus sombre ;
+- plus défensive ;
+- plus verticale ;
+- moins parfaitement symétrique ;
+- toujours tournée vers l'élévation.
 
-- tours sombres traversées de lumière rouge ;
-- avenues droites qui se courbent imperceptiblement ;
-- structures célestes transformées par une matière infernale ;
-- seuils qui fonctionnent selon des règles mixtes.
+Le résultat est un **gothique céleste infernal**.
 
-## Fonction
+## Matériaux
 
-Nelyrion devient :
-- refuge des Bannis ;
-- siège d'Aurelian ;
-- zone de contrôle des Portes Rouges ;
-- plus tard, premier refuge infernal pour certaines âmes humaines.
+### [[Pierre d’Aube Cendrée]]
 
-## Âmes
+Pierre ivoire-grise rappelant les matériaux célestes sans atteindre leur blancheur parfaite.
 
-Les âmes envoyées en Enfer mais jugées les moins dangereuses ou les plus récupérables peuvent être protégées à Nelyrion.
+### [[Aurichalque noir]]
 
-Aurelian n'annule pas la Pesée des Choix ; il limite ce que les Infernaux peuvent infliger sur son territoire.
+Métal noir aux reflets dorés internes, excellent conducteur d'énergie céleste.
+
+### [[Verre sidéral]]
+
+Verre bleu-noir donnant l'impression de contenir un ciel nocturne.
+
+### [[Cristal de Seuil]]
+
+Cristal argenté ou violet utilisé pour stabiliser les passages.
+
+### Basalte infernal
+
+Employé surtout dans les fondations puis recouvert de matières célestes.
+
+## Architecture
+
+- flèches monumentales ;
+- arches très hautes ;
+- ponts aériens ;
+- terrasses suspendues ;
+- cloîtres ouverts ;
+- puits de lumière ;
+- rosaces géométriques ;
+- anneaux et halos architecturaux.
+
+## Centre politique
+
+La [[Citadelle de l’Aube Brisée]] domine la ville.
+
+Son sommet est marqué par un anneau fracturé, symbole des Célestes infernaux.
+
+Aurelian ne porte pas de couronne.
+
+## Districts
+
+- **Haut-Nelyrion** — institutions et diplomatie.
+- **Terrasses du Banni** — anciennes Cohortes et infrastructures défensives.
+- **Quartier des Mortels** — apparaît après l'arrivée des âmes humaines.
+- **Archives du Refus** — textes interdits ou contestés d'Elyrion.
+- **Jardins sans Soleil** — végétation céleste adaptée au Royaume démoniaque.
+- **Porte Cramoisie** — route principale vers le [[Rempart Cramoisi]].
+
+## Relations
+
+Nelyrion forme avec [[Vhariel]], [[Mnemoriel]], [[Thaelune]] et [[Cyrathis]] le cœur de la civilisation des [[Célestes infernaux]].
+
+Ces villes ne sont pas de simples colonies : elles disposent d'une autonomie reconnue.

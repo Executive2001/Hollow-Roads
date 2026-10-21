@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - armes
-  - index
+- hollow-roads
+- lore
+- armes
+- index
+title: Armes surnaturelles
+section: LORE
 ---
+
 # Armes surnaturelles
 
 ## Principe

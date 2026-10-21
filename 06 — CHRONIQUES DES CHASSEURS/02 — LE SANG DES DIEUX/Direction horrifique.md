@@ -1,29 +1,51 @@
 ---
 type: chronicle_horror
-status: draft
+status: canon
 tags:
+- canon-finalise
 - hollow-roads
 - chroniques
 - le-sang-des-dieux
+title: Direction horrifique
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SANG DES DIEUX
 ---
 
 # Direction horrifique
 
-## Motifs
+## Identité
 
-- corps héroïque capable de survivre trop longtemps mais pas de repousser une lame au cœur
-- temples où les statues bougent seulement hors du regard
-- monstres intelligents traités comme trophées par les cités
+La Chronique n'est pas centrée sur une menace infernale.
 
-## Règle visuelle
+L'horreur vient principalement de :
+- disproportion entre humains et puissances divines ;
+- guerre ;
+- corps humains face à des demi-dieux ;
+- pression politique des lignées ;
+- perte de contrôle d'un pouvoir inné ;
+- transformation d'un jeune soldat en symbole public.
 
-La peur vient d'abord d'un détail crédible qui devient impossible.
+## Guerre
 
-Éviter :
-- le gore permanent ;
-- les monstres toujours en pleine lumière ;
-- les transformations identiques pour toutes les espèces.
+Les conséquences physiques restent visibles :
+- blessures ;
+- infections ;
+- amputations ;
+- fatigue ;
+- morts rapides.
 
-## Corps
+Un pouvoir divin spectaculaire ne doit pas effacer la vulnérabilité des soldats ordinaires.
 
-Les blessures, transformations et contaminations doivent conserver des conséquences physiques adaptées à l'époque.
+## Kaelor
+
+Son corps est supérieur à celui d'un humain, mais la peur peut aussi venir du moment où il réalise qu'un geste instinctif pourrait tuer quelqu'un qu'il voulait seulement repousser.
+
+## Dieux
+
+Une présence divine n'est pas horrifique parce que le dieu est mauvais.
+
+La peur vient aussi d'une puissance capable de modifier l'environnement sans effort apparent.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]]

@@ -6,6 +6,8 @@ tags:
 - lore
 - demi-dieux
 - vesper
+title: Héritage divin dilué
+section: LORE
 ---
 
 # Héritage divin dilué
@@ -35,3 +37,19 @@ La trace peut justifier de rares compatibilités avec certains artefacts ou mani
 Elle ne doit pas expliquer toutes leurs réussites.
 
 Le savoir Vesper vient surtout des archives et de la pratique.
+
+<!-- MAGIE-2026-09-26:START -->
+## Accès à la magie
+
+Une véritable descendance divine conserve l'accès naturel à la magie même lorsque le sang divin devient très dilué.
+
+La dilution peut réduire :
+- puissance brute ;
+- manifestations spécifiques ;
+- résistance ;
+- dons liés au domaine.
+
+Elle ne retire pas automatiquement la faculté fondamentale de pratiquer la magie.
+
+Cette règle explique pourquoi certaines lignées produisent proportionnellement davantage de sorciers que les 10 % observés dans la population humaine sans ascendance divine.
+<!-- MAGIE-2026-09-26:END -->

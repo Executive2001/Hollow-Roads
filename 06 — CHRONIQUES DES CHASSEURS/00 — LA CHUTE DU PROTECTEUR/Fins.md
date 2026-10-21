@@ -1,7 +1,16 @@
 ---
 type: chronicle_endings
 status: canon
+title: Fins
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- fins
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Fins
 
 ## Pas de fins alternatives absolues
@@ -51,3 +60,7 @@ Il veut provoquer la rupture des sceaux qui :
 - rendent possible le plan final du Créateur.
 
 Cette intention peut produire des conséquences catastrophiques même si sa motivation n'est pas l'anéantissement.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

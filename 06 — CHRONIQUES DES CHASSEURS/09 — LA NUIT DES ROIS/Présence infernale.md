@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-nuit-des-rois
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA NUIT DES ROIS
 ---
 
 # Présence infernale

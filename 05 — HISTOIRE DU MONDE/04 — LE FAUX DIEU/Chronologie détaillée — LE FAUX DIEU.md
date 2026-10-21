@@ -2,11 +2,14 @@
 type: timeline
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - epoque
-  - chronologie
+- hollow-roads
+- histoire
+- epoque
+- chronologie
+title: Chronologie détaillée — LE FAUX DIEU
+section: HISTOIRE DU MONDE
 ---
+
 # Chronologie détaillée — LE FAUX DIEU
 
 ## Période couverte

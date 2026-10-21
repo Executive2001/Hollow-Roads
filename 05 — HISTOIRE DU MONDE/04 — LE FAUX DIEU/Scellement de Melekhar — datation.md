@@ -3,11 +3,14 @@ type: chronology_note
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - histoire
-  - melekhar
-  - datation
+- hollow-roads
+- histoire
+- melekhar
+- datation
+title: Scellement de Melekhar — datation
+section: HISTOIRE DU MONDE
 ---
+
 # Scellement de Melekhar — datation
 
 ## Datation de travail

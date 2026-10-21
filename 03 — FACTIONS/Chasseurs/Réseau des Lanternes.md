@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - ordre_de_chasseurs
+- hollow-roads
+- factions
+- ordre_de_chasseurs
+title: Réseau des Lanternes
+section: FACTIONS
 ---
+
 # Réseau des Lanternes
 
 ## Fiche rapide

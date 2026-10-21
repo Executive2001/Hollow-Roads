@@ -2,10 +2,13 @@
 type: history_event
 status: canon
 tags:
-  - hollow-roads
-  - histoire
-  - ames
+- hollow-roads
+- histoire
+- ames
+title: Création de la Pesée des Choix
+section: HISTOIRE DU MONDE
 ---
+
 # Création de la Pesée des Choix
 
 ## Problème
@@ -33,3 +36,8 @@ Aurelian transforme Nelyrion en refuge pour certaines d'entre elles.
 ## Héritage
 
 La Pesée devient l'un des mécanismes les plus importants de l'après-vie humaine.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/01 — PREMIÈRES CIVILISATIONS/PREMIÈRES CIVILISATIONS|PREMIÈRES CIVILISATIONS]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/01 — PREMIÈRES CIVILISATIONS/Événements majeurs — PREMIÈRES CIVILISATIONS|Événements majeurs]]

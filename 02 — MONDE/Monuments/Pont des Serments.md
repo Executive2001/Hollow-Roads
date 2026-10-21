@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Pont des Serments
+section: MONDE
 ---
+
 # Pont des Serments
 
 - **Localisation :** Skeldmark, vallée intérieure

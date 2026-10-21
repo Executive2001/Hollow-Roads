@@ -5,27 +5,29 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-categorie: "Célestes"
+categorie: Célestes
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Néphilim
+section: BESTIAIRE
 ---
 
 # Néphilim
 
 ## Définition
 
-Les Néphilim sont les descendants d'une union entre un Céleste et un humain.
+Les Néphilim naissent de **deux parents humains**, dont l’un est possédé par un Céleste au moment de la conception. Le Céleste peut occuper aussi bien la mère biologique que le père biologique.
 
-Ils possèdent une double nature réelle : humaine et céleste. Ils ne sont ni de simples humains bénis, ni des Célestes incomplets.
+L’hôte reste le véritable parent biologique ; le Céleste transmet une ascendance métaphysique. Le Néphilim possède son propre corps, sa propre âme et une double nature réelle : humaine et céleste. Il n’est ni un humain béni, ni une possession, ni un Céleste incomplet.
 
 ## Classement
 
-Le type de Néphilim dépend du rang du parent céleste. Cette ascendance fixe surtout le **potentiel maximal**, pas la puissance garantie.
+Le type de Néphilim dépend du rang du Céleste dont provient la signature. À maturité de sa nature, un Néphilim est **toujours plus puissant que ce parent surnaturel**, mais l’échelle absolue de sa puissance reste déterminée par celle de ce parent.
 
 ## Traits communs
 
-- longévité supérieure à l'humain ;
+- contrôle potentiel du vieillissement lorsque la puissance individuelle le permet ;
 - sensibilité aux signatures célestes ;
 - résistance partielle à la possession et à certaines corruptions ;
 - capacité d'apprendre la magie céleste avec une facilité accrue ;
@@ -66,3 +68,32 @@ Un Néphilim peut avoir famille, profession, documents, logement et relations hu
 ### Identification
 
 Aucun test physique banal ne suffit. L'enquête doit établir une manifestation surnaturelle, une lignée ou une signature énergétique fiable avant de classer quelqu'un comme Néphilim.
+
+## Conception canonique
+
+La voie de conception initialement décrite est biologique entre deux humains, dont l’un sert d’hôte à un Céleste au moment de la conception (mère ou père). **Elle reste valide mais n’est pas exclusive :** une ascendance biologique de monstre humanoïde intelligent et compatible peut exceptionnellement participer à une conception Néphilim. Voir [[CANON — Marques divines et filiations composites]] pour les règles de rareté et de transmission des pouvoirs composites.
+
+## Puissance et contrôle de l’âge
+
+Un Néphilim dépasse toujours en puissance le Céleste dont il hérite la signature, sans devenir automatiquement supérieur à tous les Célestes. Sa puissance reste basée sur le rang et la force du parent surnaturel.
+
+Le vieillissement est humain par défaut. À partir d’un certain niveau de puissance, certains Néphilim peuvent choisir de **vieillir normalement ou de bloquer leur âge**. Les individus approchant la puissance d’un Archonte peuvent, pour certains, **rajeunir ou vieillir volontairement**, par transformation biologique réelle et non par illusion. Leurs souvenirs et le temps vécu restent inchangés.
+
+## Sous-types documentés
+
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Chérubin du Seuil|Néphilim de Chérubin du Seuil]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Domination|Néphilim de Domination]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Gardien mineur|Néphilim de Gardien mineur]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Lieur|Néphilim de Lieur]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Messager|Néphilim de Messager]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Miséricordieux|Néphilim de Miséricordieux]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Porteur du Trône|Néphilim de Porteur du Trône]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Prince Archonte|Néphilim de Prince Archonte]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Principat|Néphilim de Principat]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Puissance|Néphilim de Puissance]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Scribe|Néphilim de Scribe]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Trône Vivant|Néphilim de Trône Vivant]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Veilleur|Néphilim de Veilleur]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim de Vertu|Néphilim de Vertu]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim d’Archonte|Néphilim d’Archonte]]
+- [[01 — BESTIAIRE/07 — CÉLESTES/17 — Néphilim/Néphilim d’Ardent|Néphilim d’Ardent]]

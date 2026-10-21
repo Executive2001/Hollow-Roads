@@ -5,26 +5,20 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Rythme et progression
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
-# Rythme et progression
+# Rythme et progression — adaptation jouable `draft`
 
-## Progression narrative
+La chronologie historiquement fermée s'organise autour de six phases, **sans imposer six actes jouables** :
 
-- **Segment 1 :** Cassian protège les témoins de la résurrection contre autorités et groupes surnaturels.
-- **Segment 2 :** Il découvre des messages célestes contradictoires et comprend que le Paradis masque l’absence de Theon.
-- **Segment 3 :** Un démon crée un faux mouvement prophétique annonçant une apocalypse immédiate.
-- **Segment 4 :** Cassian rassemble des documents qui montrent que des dernières missions ont été laissées avant le départ de Theon et Eliam.
-- **Segment 5 :** Il choisit comment disperser ses archives afin qu’aucune institution ne puisse toutes les détruire.
+1. **33 EC :** retour d'Eliam, Ioram, premières communautés, Faucheuse et Mirea.
+2. **33–34 EC :** transmission des deux mandats, départ d'Eliam vers le Paradis **sans coupure immédiate** du lien avec Cassian ; premiers membres et maison.
+3. **35–36 EC :** opérations contre Fantôme et Revenant, première patrouille autonome.
+4. **37–38 EC :** relais et conflit sur la non-instrumentalisation politique.
+5. **39–40 EC :** abus interne, enquête, Conseil, Trois Routes et succession.
+6. **Vers 41 EC :** mission fondatrice accomplie, adieux, coupure du contact et **départ clandestin de Theon et d'Eliam**. Les Archontes assurent le gouvernement céleste.
 
-## Courbe de connaissance
-
-Le protagoniste doit d'abord identifier **le problème**, puis **la nature du surnaturel**, puis **l'intérêt des factions**, avant de comprendre la dimension infernale complète.
-
-## Progression de puissance
-
-L'augmentation de puissance reste secondaire à :
-- l'accès à de meilleures informations ;
-- des alliés ;
-- des outils adaptés ;
-- l'expérience du joueur.
+Les mécanismes jouables, embranchements, rencontres obligatoires et récompenses ne sont pas canonisés par ce résumé. Voir [[Chronologie 33–41 EC — APRÈS LE TOMBEAU]].

@@ -5,24 +5,21 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Antagonistes et menaces
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
-# Antagonistes et menaces
+# Antagonistes et menaces — adaptation `draft`
 
-## Antagonistes principaux
+## Menaces historiquement attestées
 
-- faux prophète
-- agents impériaux
-- Céleste voulant saisir les archives au nom de l’ordre
+- **35 EC :** Fantôme ancien piégé par un rite protecteur défectueux.
+- **36 EC :** criminels employant un Revenant conscient asservi par nécromancie.
+- **38 EC :** menace infernale hostile réelle, exploitée par un administrateur pour viser des opposants.
+- **39 EC :** faute de discernement grave d'un protecteur prestigieux ; l'ordre doit enquêter sur ses propres abus.
+- **40 EC :** menaces simultanées, créatures déplacées, Fantômes, danger infernal.
 
-## Menaces environnementales
+## Non établis
 
-- silence d’un Paradis supposé omniscient
-- doutes religieux intimes
-- poursuite administrative et surnaturelle
-
-## Hiérarchie
-
-Tous les obstacles ne doivent pas dépendre du même antagoniste.
-
-Une catastrophe naturelle, une institution humaine et un démon peuvent simultanément menacer le protagoniste sans coordination.
+Espèces, noms, adversaires principaux de la version jouable, sous-quêtes et antagoniste final. Une « absence de Theon depuis 33 EC » ne peut plus être l'élément déclencheur de l'histoire canonique : son départ se situe vers 41 EC.

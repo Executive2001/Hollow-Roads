@@ -1,147 +1,75 @@
 ---
-type: biologie_espece
-status: draft
-developpement: draft
-revision_bestiaire: 2026-09-23
-espece: "[[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/16 — Kairnides/Kairnides|Kairnides]]"
-tags:
-  - hollow-roads
-  - bestiaire
-  - kairnides
-  - biologie
+type: biology
+status: canon
+tags: [hollow-roads, bestiaire, kairnides]
+title: Biologie des Kairnides
+section: BESTIAIRE
 ---
+
 # Biologie des Kairnides
 
-## Objectif
+## Base physiologique
 
-Cette fiche fixe un modèle biologique de travail suffisamment précis pour comprendre :
-- leur densité ;
-- leur durcissement ;
-- leurs besoins minéraux ;
-- les contraintes d'une éventuelle hybridation.
+Combinaison de :
+- matrice d'[[Eshmara]] ;
+- essence divine varkhane ;
+- génétique humaine acquise au fil des générations.
 
-## Tissus minéralisés
+## Taille et masse
 
-Un Kairnide ne possède pas un corps « fait de pierre ».
+Environ 2,10 m en moyenne, avec une masse largement supérieure à un humain de même taille.
 
-Ses tissus restent vivants. Ils contiennent cependant des structures minérales organisées dans :
-- l'os ;
-- certaines couches dermiques ;
-- tendons spécialisés ;
-- plaques temporaires formées pendant l'activation.
+La masse vient surtout :
+- du squelette ;
+- des muscles ;
+- de tissus surnaturels qui se densifient pendant la [[Forme de Guerre]].
 
-Cette organisation explique pourquoi une zone durcie peut être très résistante tout en restant vascularisée et douloureuse.
 
-## Squelette
+## Croissance postnatale
 
-Le squelette est :
-- plus dense ;
-- plus résistant à la compression ;
-- plus lourd.
+La croissance d'un Kairnide est comprimée sur environ **quatre jours après la naissance**.
 
-Cette masse crée des contraintes réelles :
-- fatigue des articulations ;
-- mauvaise flottabilité ;
-- nécessité de mobilier solide ;
-- risques supplémentaires lors d'une chute dans l'eau.
+Au terme d'environ 96 heures, il possède normalement :
+- sa stature adulte ou quasi adulte ;
+- son ossature et sa musculature adultes ;
+- une maturation neurologique structurelle adulte ;
+- une maturité reproductive ;
+- l'architecture biologique permettant la [[Forme de Guerre]].
 
-## Durcissement actif
+Cette maturation ne transmet pas de souvenirs, de culture, de maîtrise martiale ou de contrôle automatique de la transformation. Ces éléments doivent être appris.
 
-Lorsqu'un Kairnide active sa défense :
-1. des microstructures minérales s'alignent ;
-2. la peau se rigidifie localement ;
-3. des plaques soulèvent les tissus ;
-4. la mobilité diminue dans la zone protégée.
+Cette croissance provoque des besoins énergétiques et nutritionnels extrêmes pendant les quatre premiers jours.
 
-Le durcissement complet de tout le corps serait extrêmement coûteux et dangereux. Il n'est pas le comportement normal.
+## Vieillissement
 
-## Perception vibratoire
+Après cette maturation accélérée, le vieillissement devient extrêmement lent, avec des variations selon le Clan et la densité de la signature divine. Il ne s'arrête pas complètement comme chez [[Eshmara]].
 
-La perception du sol exige :
-- contact direct ou structure continue ;
-- vibrations assez nettes ;
-- distance limitée par le matériau et le bruit ambiant.
+## Forme de Guerre
 
-Elle devient moins fiable :
-- sur matériaux isolants ;
-- dans un véhicule ;
-- sur eau ;
-- au milieu de machines lourdes.
+La transformation est réversible et consciente.
 
-## Pierres-mémoires
+Elle exploite une architecture latente spécifique au Clan.
 
-Certains Kairnides peuvent imprimer ou lire des **traces partielles** dans des matrices minérales préparées.
+## Régénération
 
-Ce phénomène ne crée pas une caméra parfaite du passé.
+Supérieure à l'humain, mais variable.
 
-Il conserve plutôt :
-- intensité émotionnelle ;
-- motifs de vibration ;
-- fragments sensoriels ;
-- répétitions.
+Les Kairnides ne doivent pas être écrits comme indestructibles.
 
-La lecture reste interprétable et peut produire des erreurs.
+## Transmission
 
-## Reproduction
+Patrilinéaire.
 
-La reproduction est sexuée et vivipare.
+La signature du dieu ancestral se transmet avec le Clan de Sang.
 
-### Kairnide + Humain
-Le descendant est Kairnide conformément à la règle Humain + Monstre.
+## Pouvoir divin
 
-### Kairnide + autre monstre humanoïde conscient
-La conception peut être possible, mais le développement embryonnaire doit supporter :
-- densification osseuse ;
-- apport minéral ;
-- éventuel second mécanisme surnaturel.
+Chaque Clan possède des capacités que [[Eshmara]] ne peut pas forcément reproduire, car elles proviennent directement de la divinité fondatrice.
 
-Les espèces dont la transformation repose sur une reconstruction corporelle violente sont particulièrement difficiles à combiner.
+## Limites
 
-## Hybridation — statut actuel
-
-Aucune lignée Kairnide hybride stable avec Alpha n'est canonisée.
-
-Un futur hybride doit conserver de vrais coûts :
-- masse ;
-- rigidité ;
-- besoin minéral ;
-- vulnérabilité aux vibrations ;
-- interaction parfois dangereuse entre minéralisation et transformation de l'autre parent.
-
-## Nutrition
-
-Le Kairnide ne « mange pas de pierres ».
-
-Son alimentation reste organique mais exige :
-- minéraux ;
-- protéines ;
-- calories ;
-- hydratation.
-
-Une carence prolongée ralentit le durcissement et fragilise les tissus.
-
-## Médecine et imagerie
-
-Radiographie et scanner peuvent révéler une densité anormale.
-
-Une exposition hospitalière constitue donc un risque de secret important.
-
-Les interventions chirurgicales sont difficiles :
-- outils ordinaires moins efficaces sur certaines zones ;
-- dosage médicamenteux compliqué par la masse ;
-- erreurs possibles d'interprétation radiologique.
-
-## Forme monstrueuse
-
-L'horreur doit rester celle d'une **chair qui se minéralise sans cesser d'être vivante**.
-
-Sous activation :
-- plaques irrégulières ;
-- fissures humides ;
-- bruit de pierre frottée ;
-- articulations de chair exposée ;
-- masse qui fait réagir le sol.
-
-## Conséquence pour le canon
-
-La biologie est désormais assez définie pour évaluer des croisements futurs. La compatibilité réelle avec chaque espèce demeure `draft` tant qu'aucune lignée n'est nécessaire au récit.
+- dépense énergétique élevée lors de la Forme de Guerre ;
+- masse accrue ;
+- besoins alimentaires importants ;
+- blessures métaphysiques potentiellement durables ;
+- pouvoir inférieur à celui du dieu fondateur.

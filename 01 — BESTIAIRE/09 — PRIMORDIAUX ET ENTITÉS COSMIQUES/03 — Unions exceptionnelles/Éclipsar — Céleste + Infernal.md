@@ -6,8 +6,10 @@ couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Éclipsar — Céleste + Infernal
+section: BESTIAIRE
 ---
 
 # Éclipsar — Céleste + Infernal

@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - prophetie
-  - desinformation
+- hollow-roads
+- lore
+- prophetie
+- desinformation
+title: Fausses prophéties
+section: LORE
 ---
+
 # Fausses prophéties
 
 ## Origines

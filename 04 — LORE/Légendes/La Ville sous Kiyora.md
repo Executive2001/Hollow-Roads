@@ -2,10 +2,13 @@
 type: legende
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - legende
+- hollow-roads
+- lore
+- legende
+title: La Ville sous Kiyora
+section: LORE
 ---
+
 # La Ville sous Kiyora
 
 ## Région

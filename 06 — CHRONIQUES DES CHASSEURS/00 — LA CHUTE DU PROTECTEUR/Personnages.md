@@ -1,7 +1,16 @@
 ---
 type: chronicle_cast
 status: canon
+title: Personnages
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- chroniques
+- la-chute-du-protecteur
+- personnages
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Personnages
 
 ## Aurelian
@@ -94,3 +103,7 @@ Humaine transformée accidentellement en Mère des Monstres.
 
 ## Sairn
 Humain devenu porteur de la Marque puis Archidémon unique.
+
+## Navigation
+
+- Chronique : [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]]

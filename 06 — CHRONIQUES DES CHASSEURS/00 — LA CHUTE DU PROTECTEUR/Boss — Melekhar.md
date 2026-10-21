@@ -1,66 +1,67 @@
 ---
 type: chronicle_boss
 status: canon
+title: Boss — Melekhar
+section: CHRONIQUES DES CHASSEURS
+tags:
+- hollow-roads
+- melekhar
+- boss
+- chroniques
+- la-chute-du-protecteur
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Boss — Melekhar
 
-## Contexte
+## Fonction narrative
 
-Aurelian vient de construire Nelyrion.
+Melekhar est l'adversaire physique majeur de la phase infernale.
 
-Il pense pouvoir transformer une partie du Royaume démoniaque en foyer pour les Bannis.
+Il n'est pas « le Diable déchu » : il est la première grande souveraineté infernale native.
 
-Melekhar apparaît comme première conscience infernale souveraine.
+## Puissance
 
-Il considère Nelyrion comme une occupation étrangère.
+[[Melekhar]] ≈ [[Aurelian]] après la Chute.
 
-## Kharoth
+Aurelian intact était plus puissant.
 
-Le combat commence à la frontière de Kharoth.
+L'affrontement reste crédible parce que :
+- Aurelian est affaibli par la Marque ;
+- son lien à Elyrion est rompu ;
+- le Royaume démoniaque ne régénère pas naturellement sa puissance comme son plan d'origine ;
+- Melekhar combat dans un milieu qui lui correspond.
 
-Contrairement à Nelyrion, la cité ne copie aucune architecture céleste.
+## Forme
 
-Elle semble pousser autour de Melekhar.
+- 5 à 6 m en forme souveraine habituelle ;
+- peau presque noire fissurée de rouge ;
+- sabots fendus ;
+- queue massive ;
+- deux ailes membraneuses ;
+- grandes cornes et couronne de cornes secondaires ;
+- armure organique ;
+- visage encore expressif ;
+- posture de plus en plus bestiale pendant le combat.
 
-## Phase I — Intrus céleste
+## Phases
 
-Melekhar attaque les structures qui relient Nelyrion aux portes.
+### Phase 1 — Souverain
 
-Aurelian doit protéger ses compagnons en combattant.
+Melekhar combat debout, mesure Aurelian, utilise puissance, ailes, queue et terrain.
 
-## Phase II — Deux catastrophes conscientes
+### Phase 2 — Prédateur
 
-Melekhar déploie sa forme véritable.
+Il allonge sa posture, utilise davantage les quatre appuis et accélère.
 
-Aurelian atteint sa forme la plus proche d'un Archidémon visuel.
+### Phase 3 — Puissance native
 
-Le duel doit montrer qu'aucun des deux n'est une créature à échelle humaine.
+L'environnement de Kharoth répond à sa présence. Il exploite fissures, chaleur et matière infernale.
 
-## Phase III — Les portes
+La bestialité n'est jamais une perte d'intelligence.
 
-Plusieurs seuils deviennent instables.
+## Résultat canonique
 
-Le joueur doit choisir :
-- frapper Melekhar ;
-- protéger Nelyrion ;
-- sauver un compagnon ;
-- fermer une porte.
+Aucun des deux ne tue l'autre.
 
-Le combat ne se résume donc pas à une barre de vie.
-
-## Résolution
-
-Aurelian ne tue pas Melekhar.
-
-Melekhar ne soumet pas Aurelian.
-
-Un équilibre territorial apparaît :
-- Aurelian conserve plusieurs portes ;
-- Melekhar reste l'autorité naturelle des Infernaux ;
-- Kharoth reste hors du contrôle d'Aurelian.
-
-## Importance future
-
-Lorsque Melekhar sera scellé des millions d'années plus tard, Aurelian pourra paraître diriger l'Enfer.
-
-Son retour démontrera que cette domination n'a jamais été totale.
+Le combat fixe leur rivalité et force la définition d'une frontière politique durable.

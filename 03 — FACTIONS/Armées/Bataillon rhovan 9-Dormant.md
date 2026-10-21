@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - unite_militaire
+- hollow-roads
+- factions
+- unite_militaire
+title: Bataillon rhovan 9-Dormant
+section: FACTIONS
 ---
+
 # Bataillon rhovan 9-Dormant
 
 ## Fiche rapide

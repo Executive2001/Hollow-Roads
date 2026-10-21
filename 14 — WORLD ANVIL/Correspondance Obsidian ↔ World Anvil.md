@@ -2,8 +2,10 @@
 type: mapping
 status: canon
 tags:
-  - hollow-roads
-  - world-anvil
+- hollow-roads
+- world-anvil
+title: Correspondance Obsidian ↔ World Anvil
+section: WORLD ANVIL
 ---
 
 # Correspondance Obsidian ↔ World Anvil

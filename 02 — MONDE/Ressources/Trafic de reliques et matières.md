@@ -2,11 +2,14 @@
 type: resource
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ressources
-  - crime
+- hollow-roads
+- monde
+- ressources
+- crime
+title: Trafic de reliques et matières
+section: MONDE
 ---
+
 # Trafic de reliques et matières
 
 ## Marché

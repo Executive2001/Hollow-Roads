@@ -6,6 +6,8 @@ tags:
 - lore
 - artefact
 - vesper
+title: Dossier du Dernier Sceau — héritage
+section: LORE
 ---
 
 # Dossier du Dernier Sceau — héritage

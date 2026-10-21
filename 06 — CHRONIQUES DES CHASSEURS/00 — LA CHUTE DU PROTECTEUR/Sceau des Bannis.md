@@ -1,36 +1,41 @@
 ---
-type: chronicle_relic
-status: draft
+type: chronicle_rule
+status: canon
+title: Sceau des Bannis
+section: CHRONIQUES DES CHASSEURS
 tags:
-  - hollow-roads
-  - chroniques
-  - la-chute-du-protecteur
-  - celestes-infernaux
+- hollow-roads
+- aurelian
+- sceau
+- chroniques
+- la-chute-du-protecteur
+- regle
+chronicle: LA CHUTE DU PROTECTEUR
 ---
+
 # Sceau des Bannis
 
-## Nature
+## Sceau personnel d’Aurelian
 
-Le Sceau des Bannis est un symbole matériel ou métaphysique créé après l'exil d'Aurelian.
+Le [[Sceau d’Aurelian]] combine deux mécanismes :
 
-Il ne s'agit pas d'un ordre donné par Aurelian mais d'un signe volontaire adopté par les Célestes ayant choisi de le suivre.
+1. les anciens seuils célestes reconnaissent sa signature et refusent de s'ouvrir pour lui ;
+2. la Terre développe une incompatibilité spécifique avec sa manifestation complète.
 
-## Fonction
+Aurelian peut encore :
+- parler ;
+- projeter une présence partielle ;
+- agir par intermédiaire ;
+- utiliser des reliques ou seuils préparés.
 
-Le Sceau peut :
-- reconnaître un membre de la dissidence originelle ;
-- ouvrir certains refuges infernaux ;
-- attester qu'un Céleste a choisi l'exil plutôt que de simplement y être jeté.
+Il ne peut pas simplement revenir dans toute sa puissance.
 
-## Apparence
+## Rupture future
 
-À définir.
+Dans [[07 — HOLLOW ROADS/HOLLOW ROADS|Hollow Roads]], le sceau s'affaiblit grâce à une combinaison de :
+- rupture du Dernier Sceau ;
+- activation des Cavaliers ;
+- libération de Melekhar ;
+- fractures générales entre plans.
 
-Il devrait mélanger :
-- géométrie céleste ;
-- fracture volontaire ;
-- lumière rouge ou sombre.
-
-## Hollow Roads
-
-Un Sceau authentique peut servir de preuve que plusieurs Célestes ont suivi Aurelian de leur propre volonté.
+Aucun de ces événements ne suffit seul.

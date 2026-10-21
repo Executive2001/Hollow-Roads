@@ -5,26 +5,16 @@ tags:
 - hollow-roads
 - chroniques
 - apres-le-tombeau
+title: Objets et héritages
+section: CHRONIQUES DES CHASSEURS
+chronicle: APRÈS LE TOMBEAU
 ---
 
-# Objets et héritages
+# Objets et héritages — conception `draft`
 
-## Objets
+- [[Journal de Cassian]] : commence en 29 EC, documente jusqu'au tombeau, puis la fondation de l'ordre et les communications volontaires avec Eliam jusqu'aux adieux vers 41 EC ; conservation matérielle précise non fixée.
+- Registres de formation, cartes de patrouilles, dossiers médicaux et témoignages contradictoires : précurseurs des archives de l'ordre.
+- Instructions aux Apôtres et mandat à Cassian : traditions distinctes dont la provenance doit être vérifiable.
+- La **preuve du départ de Theon** ne peut pas précéder **41 EC** dans cette version historique.
 
-- seconde partie du Journal de Cassian
-- sceau céleste brisé
-- liste des témoins
-
-## Héritage
-
-Fournit une partie de la preuve que l’absence de Theon n’est pas récente.
-
-## Conservation
-
-Pour qu'un objet arrive jusqu'à Hollow Roads, préciser :
-- qui le conserve ;
-- où ;
-- pourquoi il n'est pas détruit ;
-- comment son identité est vérifiée.
-
-Un objet perdu peut être plus intéressant qu'un objet transmis parfaitement.
+L'apparence exacte des reliques, caches, méthodes de transmission jusqu'à Hollow Roads et récompenses jouables reste `draft`.

@@ -2,23 +2,27 @@
 type: cosmology
 status: canon
 tags:
-  - hollow-roads
-  - monde
-  - cosmologie
-  - mort
+- hollow-roads
+- monde
+- cosmologie
+- mort
+title: Mort et après-vie
+section: MONDE
 ---
+
 # Mort et après-vie
 
-## Entités distinctes
+## Entités et mécanismes distincts
 
-- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] — Primordiale de la Fin.
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|La Mort]] — Primordiale de la Fin et du passage.
+- [[Faucheuses]] — psychopompes au service de La Mort.
 - [[Alpha — L’Outre-Mort|L’Outre-Mort]] — Alpha des morts persistants.
 - [[Cavalier de Mort]] — Cavalier apocalyptique.
-- la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] — mécanisme d'orientation des âmes humaines.
+- [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] — mécanisme d'orientation des âmes humaines.
 
 ## Mort humaine
 
-La mort biologique sépare normalement le corps de l'âme.
+La mort biologique entraîne normalement le désancrage de l'âme persistante.
 
 Cette séparation peut être perturbée par :
 - ancre ;
@@ -26,37 +30,69 @@ Cette séparation peut être perturbée par :
 - nécromancie ;
 - pacte ;
 - possession ;
-- intervention divine ou infernale.
+- intervention divine, céleste ou infernale ;
+- anomalie de lieu ou de seuil.
 
-## Orientation
+## Passage normal
 
-Une âme qui n'est pas retenue ou capturée rencontre la Pesée des Choix.
+1. le corps meurt ;
+2. l'âme se désancre ;
+3. une Faucheuse perçoit normalement la transition ;
+4. la Faucheuse stabilise l'âme et coupe si nécessaire certains ancrages ;
+5. la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] oriente l'âme ;
+6. la Faucheuse l'accompagne vers le Royaume céleste ou infernal.
 
-Elle peut être orientée vers :
-- Royaume céleste ;
-- Royaume démoniaque ;
-- situation intermédiaire ou anomalie si le processus est perturbé.
+La Mort et les Faucheuses ne décident pas moralement de la destination.
 
-## Après-vie céleste
+## Fantômes
 
-Voir [[Architecture de l’après-vie]].
+Une âme persistante qui n'est pas correctement prise en charge peut demeurer dans le monde matériel et devenir un [[Fantômes|Fantôme]].
 
-## Après-vie infernale
+Un Fantôme récent peut rester conscient, cohérent et non hostile. Une persistance prolongée détériore cependant son équilibre, ses perceptions et ses obsessions, jusqu'à le rendre dangereux ou agressif.
 
-L'Enfer n'est pas un espace homogène.
+## Revenants
 
-Nelyrion peut protéger certaines âmes tandis que Kharoth et les domaines archidémoniaques sont beaucoup plus dangereux.
+Un [[Revenants|Revenant]] est un mort réancré dans une forme corporelle ou matérielle de manière imparfaite, altérée ou volontairement nécromantique.
 
-## Pactes
+Il ne faut pas confondre Revenant et Fantôme.
 
-Un pacte peut contourner l'orientation normale.
+## Résurrection véritable
 
-C'est ce que Melekhar exploitera dans la Foi nahrite.
+La mort n'est pas irréversible par loi absolue.
 
-## Poids de la mort
+Une **résurrection véritable** peut être accomplie par certaines puissances capables de retrouver une âme, de la rappeler, de restaurer un corps viable et de rétablir la continuité de la personne.
 
-Le fait qu'une âme puisse persister ne rend pas la mort réversible.
+Parmi les êtres ou moyens connus capables de telles interventions selon les conditions :
+- Theon ;
+- Eliam ;
+- La Mort ;
+- certains Célestes ;
+- certains Infernaux ;
+- certaines divinités ;
+- certaines magies spécialisées.
 
-Reconstituer corps, mémoire, âme et continuité de personne reste exceptionnel.
+La Mort ne possède pas les âmes et ne peut pas interdire automatiquement une résurrection accomplie par une autre puissance.
 
-La résurrection d'Eliam demeure un événement cosmique unique.
+La résurrection reste rare parce qu'elle exige des capacités exceptionnelles, un accès réel à l'âme et un réancrage correct. Une erreur ou une volonté de produire un retour imparfait peut créer un Revenant.
+
+## Consentement
+
+Une résurrection propre est plus stable lorsque l'âme accepte le retour. Certaines puissances ou nécromancies peuvent forcer le réancrage, mais cette pratique augmente les risques de traumatisme, d'instabilité, de Revenance ou d'asservissement.
+
+La règle exacte du consentement selon chaque méthode reste à détailler, mais la volonté du défunt est un enjeu moral réel.
+
+## Après-vie céleste et infernale
+
+Voir [[02 — MONDE/Cosmologie/Architecture de l’après-vie|Architecture de l'après-vie]].
+
+Un pacte peut détourner l'orientation normale ; le pacte de Melekhar constitue l'exemple majeur.
+
+## Eliam
+
+La résurrection d'Eliam n'est pas la première résurrection véritable de l'histoire du monde.
+
+Elle reste exceptionnellement importante par :
+- la mort humaine complète d'un Théandrin ;
+- la continuité du même corps et de la même identité ;
+- la levée du verrou de Theon ;
+- la transformation d'Eliam en plus puissant être non primordial connu.

@@ -2,8 +2,10 @@
 type: ideas
 status: draft
 tags:
-  - hollow-roads
-  - hub
+- hollow-roads
+- hub
+title: 💡 IDÉES EN VRAC
+section: HUB
 ---
 
 # 💡 IDÉES EN VRAC

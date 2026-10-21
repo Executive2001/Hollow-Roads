@@ -2,10 +2,13 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - projet-principal
-  - lieux
+- hollow-roads
+- projet-principal
+- lieux
+title: Lieux
+section: HOLLOW ROADS
 ---
+
 # Lieux
 
 ## Principe
@@ -39,3 +42,7 @@ Le voyage fait partie de l’enquête : billets, frontières, armes, douanes, fa
 ## Géographie
 
 Voir [[Continents]], [[Nations]], [[Villes]], [[Villages]] et [[Sites surnaturels]].
+
+## Navigation
+
+- Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]

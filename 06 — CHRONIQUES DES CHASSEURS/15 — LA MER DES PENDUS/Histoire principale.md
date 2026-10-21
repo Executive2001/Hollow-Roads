@@ -5,6 +5,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mer-des-pendus
+title: Histoire principale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MER DES PENDUS
 ---
 
 # Histoire principale
@@ -36,4 +39,3 @@ Elle détruit le réseau infernal mais laisse derrière elle des alliances marit
 ## Épilogue
 
 Ouvre des routes et contacts maritimes utilisés par les Vesper jusqu’au XIXe siècle.
-

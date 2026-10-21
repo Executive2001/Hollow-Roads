@@ -5,6 +5,8 @@ tags:
 - hollow-roads
 - histoire
 - precurseurs
+title: Précurseurs — LE FAUX DIEU
+section: HISTOIRE DU MONDE
 ---
 
 # Précurseurs — LE FAUX DIEU

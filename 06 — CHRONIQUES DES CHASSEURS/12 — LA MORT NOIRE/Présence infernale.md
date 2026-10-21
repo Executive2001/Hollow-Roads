@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - la-mort-noire
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LA MORT NOIRE
 ---
 
 # Présence infernale

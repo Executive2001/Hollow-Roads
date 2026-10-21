@@ -3,11 +3,14 @@ type: era_detail
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - aurelian
-  - enfers
+- hollow-roads
+- histoire
+- aurelian
+- enfers
+title: Aurelian après le scellement de Melekhar
+section: HISTOIRE DU MONDE
 ---
+
 # Aurelian après le scellement de Melekhar
 
 ## Vide d'autorité
@@ -34,3 +37,8 @@ avec une véritable loyauté.
 ## Apocalypse
 
 La libération de Melekhar prouvera brutalement que l'armée infernale reconnaissait toujours une autorité plus ancienne.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]

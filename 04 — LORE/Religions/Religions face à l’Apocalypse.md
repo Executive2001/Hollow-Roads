@@ -2,11 +2,14 @@
 type: lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - apocalypse
+- hollow-roads
+- lore
+- religion
+- apocalypse
+title: Religions face à l’Apocalypse
+section: LORE
 ---
+
 # Religions face à l’Apocalypse
 
 ## Première phase : interprétation

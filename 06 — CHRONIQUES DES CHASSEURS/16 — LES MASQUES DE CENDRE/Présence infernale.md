@@ -6,6 +6,9 @@ tags:
 - hollow-roads
 - chroniques
 - les-masques-de-cendre
+title: Présence infernale
+section: CHRONIQUES DES CHASSEURS
+chronicle: LES MASQUES DE CENDRE
 ---
 
 # Présence infernale

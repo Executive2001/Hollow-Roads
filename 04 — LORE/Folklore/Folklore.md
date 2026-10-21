@@ -2,11 +2,14 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - folklore
-  - index
+- hollow-roads
+- lore
+- folklore
+- index
+title: Folklore
+section: LORE
 ---
+
 # Folklore
 
 ## Fonction

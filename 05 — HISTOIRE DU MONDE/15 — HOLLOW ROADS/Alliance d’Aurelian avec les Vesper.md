@@ -3,12 +3,15 @@ type: event
 status: canon
 canon_core: true
 tags:
-  - hollow-roads
-  - histoire
-  - aurelian
-  - vesper
-  - apocalypse
+- hollow-roads
+- histoire
+- aurelian
+- vesper
+- apocalypse
+title: Alliance d’Aurelian avec les Vesper
+section: HISTOIRE DU MONDE
 ---
+
 # Alliance d’Aurelian avec les Vesper
 
 ## Avant

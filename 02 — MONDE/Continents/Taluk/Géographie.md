@@ -2,11 +2,14 @@
 type: geography
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - taluk
+- hollow-roads
+- monde
+- geographie
+- taluk
+title: Géographie de Taluk
+section: MONDE
 ---
+
 # Géographie de Taluk
 
 ## Principes physiques

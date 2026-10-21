@@ -2,10 +2,13 @@
 type: resource
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ressources
+- hollow-roads
+- monde
+- ressources
+title: Sel et matières de conservation
+section: MONDE
 ---
+
 # Sel et matières de conservation
 
 ## Sel

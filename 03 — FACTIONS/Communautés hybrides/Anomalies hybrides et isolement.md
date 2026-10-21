@@ -3,10 +3,13 @@ type: faction_society
 status: draft
 updated: 2026-09-23
 tags:
-  - hollow-roads
-  - factions
-  - hybrides
+- hollow-roads
+- factions
+- hybrides
+title: Anomalies hybrides et isolement
+section: FACTIONS
 ---
+
 # Anomalies hybrides et isolement
 
 ## Sans Alpha

@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Bibliothèque d’Asteron
+section: MONDE
 ---
+
 # Bibliothèque d’Asteron
 
 - **Localisation :** Asteron, Aelyrion

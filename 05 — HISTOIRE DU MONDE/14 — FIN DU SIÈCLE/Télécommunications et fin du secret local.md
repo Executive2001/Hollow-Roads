@@ -2,8 +2,15 @@
 type: event
 status: draft
 updated: 2026-09-23
-tags: [hollow-roads, histoire, communication, secret]
+tags:
+- hollow-roads
+- histoire
+- communication
+- secret
+title: Télécommunications et fin du secret local
+section: HISTOIRE DU MONDE
 ---
+
 # Télécommunications et fin du secret local
 
 ## Avant la révolution numérique
@@ -23,3 +30,8 @@ Des universités, armées et administrations expérimentent des réseaux et gran
 ## Conséquence historique
 
 Daniel comprend que la génération suivante vivra dans un monde où cacher un phénomène deviendra progressivement plus difficile. Il privilégie donc la conservation distribuée des preuves plutôt que leur concentration dans une seule archive.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/14 — FIN DU SIÈCLE/FIN DU SIÈCLE|FIN DU SIÈCLE]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/14 — FIN DU SIÈCLE/Événements majeurs — FIN DU SIÈCLE|Événements majeurs]]

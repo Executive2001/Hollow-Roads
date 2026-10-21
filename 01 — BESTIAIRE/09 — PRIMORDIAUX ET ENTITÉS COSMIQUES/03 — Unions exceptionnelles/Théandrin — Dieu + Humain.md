@@ -6,8 +6,10 @@ couche_realiste: true
 developpement: draft
 revision_bestiaire: 2026-09-22
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: Théandrin — Dieu + Humain
+section: BESTIAIRE
 ---
 
 # Théandrin — Dieu + Humain
@@ -69,3 +71,11 @@ Les avantages de deux natures n'annulent pas leurs incompatibilités. Les meille
 ### Canon
 
 Ne pas rétroactivement placer ces unions dans des époques où leur existence a été déclarée impossible ou inconnue.
+
+## Puissance du cas Eliam
+
+Le seul cas connu ne permet pas d'établir une règle générale pour d'hypothétiques Théandrins futurs.
+
+Chez Eliam, Theon bride volontairement l'accès à l'héritage de Création durant la vie humaine. La résurrection lève ce verrou et place Eliam au sommet des êtres non primordiaux connus, immédiatement sous l'ordre primordial.
+
+Aucune de ces capacités ne confère l'omniscience.

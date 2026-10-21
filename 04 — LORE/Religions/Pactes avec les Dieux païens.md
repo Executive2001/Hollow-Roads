@@ -5,7 +5,9 @@ tags:
 - hollow-roads
 - lore
 - religions
-- dieux-païens
+- dieux-paiens
+title: Pactes avec les Dieux païens
+section: LORE
 ---
 
 # Pactes avec les Dieux païens
@@ -47,3 +49,24 @@ Ces connaissances développent et accélèrent des inventions humaines déjà en
 Un Dieu peut protéger sincèrement une cité tout en exigeant une condition que les générations futures jugeront injuste.
 
 L'existence réelle des dieux ne transforme pas leurs exigences en vérité morale.
+
+<!-- MAGIE-PANTHEONIQUE-2026-09-26:START -->
+## Accès magique
+
+Une divinité peut utiliser un pacte pour :
+- transmettre des connaissances magiques à un mage naturel ;
+- ouvrir l'accès à une source panthéonique ;
+- donner un canal magique à un humain qui n'en possède pas naturellement.
+
+Le pacte n'est donc pas seulement religieux ou politique : il peut avoir une fonction technique dans l'accès à la magie.
+
+## Accord arqashi de Narek
+
+À la fin de l'Acte IV de L’ÂGE DES MONSTRES, Narek demande au Panthéon Arqashi des connaissances assez avancées pour affronter Vezrakh et les Cambions qui choisissent de le défendre.
+
+Ashkar exige en contrepartie que le peuple de Narek commence à établir une cité permanente sur le Haut-Lieu d'Arqash.
+
+Narek refuse de parler au nom de tous sans leur consentement et soumet l'accord aux Kalem.
+
+L'acceptation collective ouvre la voie à [[02 — MONDE/Villes/Ashkarim|Ashkarim]], première cité explicitement liée à Ashkar dans cette transition historique.
+<!-- MAGIE-PANTHEONIQUE-2026-09-26:END -->

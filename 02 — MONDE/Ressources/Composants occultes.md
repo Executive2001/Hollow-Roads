@@ -2,11 +2,14 @@
 type: resource
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - ressources
-  - occulte
+- hollow-roads
+- monde
+- ressources
+- occulte
+title: Composants occultes
+section: MONDE
 ---
+
 # Composants occultes
 
 ## Catégories

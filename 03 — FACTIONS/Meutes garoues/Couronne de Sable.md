@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - meute_garoue
+- hollow-roads
+- factions
+- meute_garoue
+title: Couronne de Sable
+section: FACTIONS
 ---
+
 # Couronne de Sable
 
 ## Fiche rapide

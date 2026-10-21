@@ -2,10 +2,13 @@
 type: faction
 status: draft
 tags:
-  - hollow-roads
-  - factions
-  - ordre_de_chasseurs
+- hollow-roads
+- factions
+- ordre_de_chasseurs
+title: Fraternité du Fer Gris
+section: FACTIONS
 ---
+
 # Fraternité du Fer Gris
 
 ## Fiche rapide

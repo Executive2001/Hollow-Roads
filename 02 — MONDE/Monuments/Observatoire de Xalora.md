@@ -2,10 +2,13 @@
 type: monument
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - monument
+- hollow-roads
+- monde
+- monument
+title: Observatoire de Xalora
+section: MONDE
 ---
+
 # Observatoire de Xalora
 
 - **Localisation :** Xalora, Tzalara

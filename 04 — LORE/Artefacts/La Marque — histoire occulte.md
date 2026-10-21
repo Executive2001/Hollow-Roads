@@ -2,11 +2,14 @@
 type: artefact_lore
 status: draft
 tags:
-  - hollow-roads
-  - lore
-  - artefact
-  - histoire
+- hollow-roads
+- lore
+- artefact
+- histoire
+title: La Marque — histoire occulte
+section: LORE
 ---
+
 # La Marque — histoire occulte
 
 

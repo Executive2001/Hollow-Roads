@@ -2,11 +2,14 @@
 type: continent
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - continent
-  - veyra
+- hollow-roads
+- monde
+- continent
+- veyra
+title: Veyra
+section: MONDE
 ---
+
 # Veyra
 
 ## Présentation
@@ -47,3 +50,8 @@ Voir [[02 — MONDE/Continents/Veyra/Surnaturel|Surnaturel en Veyra]]. Le contin
 ## Géographie
 
 Voir [[02 — MONDE/Continents/Veyra/Géographie|Géographie de Veyra]].
+
+## Navigation géographique
+
+- [[02 — MONDE/Continents/Veyra/Régions|Régions]]
+- [[02 — MONDE/Continents/Veyra/Géographie|Géographie]]

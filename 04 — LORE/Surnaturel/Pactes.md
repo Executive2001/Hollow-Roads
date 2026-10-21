@@ -2,11 +2,14 @@
 type: rule
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - surnaturel
-  - pactes
+- hollow-roads
+- lore
+- surnaturel
+- pactes
+title: Pactes
+section: LORE
 ---
+
 # Pactes
 
 ## Définition

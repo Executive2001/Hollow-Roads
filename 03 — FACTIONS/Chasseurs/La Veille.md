@@ -6,6 +6,8 @@ tags:
 - factions
 - chasseurs
 - historique
+title: La Veille
+section: FACTIONS
 ---
 
 # La Veille
@@ -65,3 +67,7 @@ La Maison Vesper hérite d'une part majeure de sa doctrine et de ses archives.
 ## Chronique
 
 [[06 — CHRONIQUES DES CHASSEURS/11 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]]
+
+## Origines plus anciennes sans confusion des institutions
+
+La lignée historique des protecteurs commence avec le **premier ordre fondé par [[Cassian Varel]] en 34 EC** sur mandat d'Eliam. Cet ordre humain de formation et de secours devient au fil des siècles une organisation religieuse puis un ordre **saint de chevalerie** ; sa purge entre **1307 et 1315** conduit certains survivants à fonder **La Veille**, premier **ordre indépendant de Chasseurs au sens strict**. Les trois périodes ne désignent pas une seule institution inchangée. Voir [[Mandat de Cassian — premier ordre protecteur]].

@@ -2,11 +2,14 @@
 type: geography_index
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - geographie
-  - avarra
+- hollow-roads
+- monde
+- geographie
+- avarra
+title: Régions de Avarra
+section: MONDE
 ---
+
 # Régions de Avarra
 
 ## Découpage de travail
@@ -33,3 +36,8 @@ Une région n’est pas une simple « biome de monstre ». Chaque zone doit poss
 ## Échelle
 
 Les régions correspondent à de grands ensembles géographiques et peuvent contenir plusieurs nations, provinces ou cultures.
+
+## Navigation
+
+- Continent : [[02 — MONDE/Continents/Avarra/Avarra|Avarra]]
+- Géographie : [[02 — MONDE/Continents/Avarra/Géographie|Géographie de Avarra]]

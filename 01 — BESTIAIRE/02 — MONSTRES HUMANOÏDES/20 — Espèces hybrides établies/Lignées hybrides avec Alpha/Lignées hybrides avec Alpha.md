@@ -6,6 +6,8 @@ tags:
 - bestiaire
 - hybrides
 - avec-alpha
+title: Lignées hybrides avec Alpha
+section: BESTIAIRE
 ---
 
 # Lignées hybrides avec Alpha

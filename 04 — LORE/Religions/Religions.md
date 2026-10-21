@@ -2,11 +2,14 @@
 type: index
 status: canon
 tags:
-  - hollow-roads
-  - lore
-  - religion
-  - index
+- hollow-roads
+- lore
+- religion
+- index
+title: Religions
+section: LORE
 ---
+
 # Religions
 
 ## Principe général
@@ -29,7 +32,7 @@ Une erreur sur un événement fondateur ne rend pas automatiquement fausse toute
 ## Traditions majeures
 
 - [[Alliance aveshite]]
-- [[Voie d’Eliam]]
+- [[04 — LORE/Religions/Voie d’Eliam|Éliamisme]]
 - [[Foi nahrite]]
 - [[Cultes des panthéons]]
 

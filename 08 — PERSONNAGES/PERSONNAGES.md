@@ -2,8 +2,10 @@
 type: index
 status: draft
 tags:
-  - hollow-roads
-  - personnages
+- hollow-roads
+- personnages
+title: PERSONNAGES
+section: PERSONNAGES
 ---
 
 # PERSONNAGES
@@ -12,4 +14,8 @@ tags:
 
 Index transversal des personnages de Hollow Roads.
 
-Voir [[00 — Index des personnages]].
+Voir [[Index des personnages]].
+
+## Navigation
+
+- [[08 — PERSONNAGES/Index des personnages|Index des personnages]]

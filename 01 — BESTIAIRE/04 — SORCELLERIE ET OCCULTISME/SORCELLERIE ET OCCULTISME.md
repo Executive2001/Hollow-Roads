@@ -5,10 +5,12 @@ developpement: draft
 revision_bestiaire: 2026-09-22
 direction_horrifique: true
 couche_realiste: true
-alpha: "[[Alpha — Le Premier Éveillé]]"
+alpha: '[[Alpha — Le Premier Éveillé]]'
 tags:
-  - hollow-roads
-  - bestiaire
+- hollow-roads
+- bestiaire
+title: SORCELLERIE ET OCCULTISME
+section: BESTIAIRE
 ---
 
 # SORCELLERIE ET OCCULTISME
@@ -27,17 +29,21 @@ Le Premier Éveillé est le premier utilisateur connu à avoir pratiqué la magi
 
 ## Principe fondamental
 
-À l'exception des [[01 — BESTIAIRE/00 — INDEX ET RÈGLES/Dons héréditaires|Dons héréditaires]], tous les utilisateurs de magie peuvent théoriquement apprendre toutes les [[01 — BESTIAIRE/00 — INDEX ET RÈGLES/Sources magiques|Sources magiques]].
+La pratique exige d'abord un **accès magique**.
+
+Chez l'humain, environ 10 % de la population le possède naturellement. Les autres doivent disposer d'un canal accordé par pacte, bénédiction, ascendance divine ou autre mécanisme explicite.
+
+Une fois cet accès établi, un Mage peut apprendre plusieurs [[01 — BESTIAIRE/00 — INDEX ET RÈGLES/Sources magiques|Sources magiques]] si leurs conditions sont compatibles avec lui. Certaines sources restent liées à un Panthéon, un Royaume, une entité ou un pacte et ne sont donc pas ouvertes par la seule étude.
 
 La spécialisation vient surtout :
-- de l'alignement personnel ;
 - de l'éducation ;
 - des traditions ;
 - des ressources disponibles ;
 - du tempérament ;
+- de la source accessible ;
 - du prix que le mage accepte de payer.
 
-Un mage moralement bienveillant peut employer une source infernale. Un mage cruel peut utiliser une source céleste. La source n'impose pas la morale.
+La source n'impose pas la morale.
 
 ## Organisation
 
@@ -71,3 +77,9 @@ Toute nouvelle fiche de cette catégorie doit préciser :
 - ses besoins matériels ;
 - ce qu'un témoin ordinaire pourrait réellement observer ;
 - ce qu'un Chasseur doit confirmer avant d'agir.
+
+## Navigation détaillée
+
+- [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/01 — Sources magiques/Sources magiques|Sources magiques]]
+- [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/02 — Disciplines/Disciplines|Disciplines]]
+- [[01 — BESTIAIRE/04 — SORCELLERIE ET OCCULTISME/03 — Dons héréditaires/Dons héréditaires|Dons héréditaires]]

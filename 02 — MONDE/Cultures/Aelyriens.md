@@ -2,10 +2,13 @@
 type: culture
 status: draft
 tags:
-  - hollow-roads
-  - monde
-  - culture
+- hollow-roads
+- monde
+- culture
+title: Aelyriens
+section: MONDE
 ---
+
 # Aelyriens
 
 ## Aire principale
@@ -51,3 +54,82 @@ Identités nationales modernes multiples ; l’héritage aelyrien reste surtout 
 ## Règle de représentation
 
 Cette culture ne doit pas être réduite à son panthéon, à ses monstres ou à une époque ancienne. La majorité de ses membres vivent une vie ordinaire et ne possèdent aucune connaissance surnaturelle spécialisée.
+
+
+## Âge des Dieux — contrastes sociaux
+
+À l'époque de [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]], la culture aelyrienne ne se limite pas aux grandes cités.
+
+Elle possède notamment deux expériences complémentaires :
+
+### Monde rural
+
+Villages comme [[Thaléa]] :
+- petits sanctuaires ;
+- forte connaissance communautaire ;
+- polyvalence des métiers ;
+- influence urbaine indirecte ;
+- accès rare aux grandes manifestations institutionnelles du Panthéon.
+
+### Monde urbain
+
+Grandes cités comme [[Oryssia]] :
+- armée structurée ;
+- temples monumentaux ;
+- commerce ;
+- métiers spécialisés ;
+- grandes lignées ;
+- Valkaes ;
+- demi-dieux ;
+- institutions civiques et sacerdotales.
+
+Les deux appartiennent à la même culture. Une origine rurale ne signifie pas une absence d'éducation ou de compétences, mais une expérience sociale différente.
+
+## Service civique ancien
+
+Dans la sphère d'Oryssia, le service militaire peut commencer autour de quinze ans par une phase de formation et de responsabilités progressives.
+
+L'entrée dans le service ne signifie pas l'envoi immédiat d'adolescents dans les batailles les plus dangereuses.
+
+<!-- ARMEE-AGE-DIEUX-2026-09-26:START -->
+## Armée à l'époque de Kaelor
+
+Dans la sphère d'[[Oryssia]], l'armée régulière de LE SANG DES DIEUX est une institution **humaine masculine**.
+
+Les Valkaes servent directement leurs dieux et ne sont pas intégrées aux unités humaines, même lorsqu'elles coopèrent sur un même champ de bataille.
+
+L'équipement dominant repose sur : lance, bouclier, dague et arc ; les épées de bronze sont plus coûteuses et associées aux vétérans, officiers ou soldats distingués.
+
+Voir [[Armée d’Oryssia]].
+<!-- ARMEE-AGE-DIEUX-2026-09-26:END -->
+
+<!-- AELYRION-AGE-DIEUX-COULEURS-2026-09-26:START -->
+## Aelyrion à l’Âge des Dieux
+
+À l’époque de Kaelor, les Aelyriens vivent dans le pays nommé [[Aelyrion]]. [[Oryssia]] en est la capitale.
+
+Aelyrion est organisé autour de **territoires civiques de cité**. Chaque grande cité possède un dieu tutélaire particulièrement associé à son territoire, sans exclure le culte du reste du [[Panthéon Aelyrien]].
+
+### Couleurs tutélaires
+
+Chaque territoire porte publiquement les **couleurs de son dieu de cité**.
+
+Elles apparaissent notamment sur :
+- étendards ;
+- boucliers et signes militaires ;
+- bâtiments civiques ;
+- portes et bornes territoriales ;
+- vêtements cérémoniels ;
+- décors de sanctuaires ;
+- signes administratifs et diplomatiques.
+
+Cela ne signifie pas que chaque habitant porte en permanence un uniforme de couleur. Il s’agit d’une identité civique et territoriale immédiatement reconnaissable.
+
+Le territoire d’[[Oryssia]] porte les couleurs d’[[Oryon]]. Les palettes des grandes cités tutélaires sont documentées dans [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/Carte de l’odyssée|Carte de l’odyssée]].
+
+### Fonction narrative
+
+[[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]] reste presque entièrement dans le territoire d’Oryssia : le joueur connaît donc surtout les couleurs et institutions d’Oryon.
+
+Dans [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/L’ODYSSÉE DU TONNERRE|L’ODYSSÉE DU TONNERRE]], le passage d’un territoire divin à l’autre est rendu visible par les couleurs, symboles, architecture locale, rites et institutions propres à chaque cité.
+<!-- AELYRION-AGE-DIEUX-COULEURS-2026-09-26:END -->

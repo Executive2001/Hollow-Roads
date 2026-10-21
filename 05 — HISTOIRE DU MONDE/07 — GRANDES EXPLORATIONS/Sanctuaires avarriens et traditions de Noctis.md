@@ -2,11 +2,14 @@
 type: event
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - noctis
-  - avarra
+- hollow-roads
+- histoire
+- noctis
+- avarra
+title: Sanctuaires avarriens et traditions de Noctis
+section: HISTOIRE DU MONDE
 ---
+
 # Sanctuaires avarriens et traditions de Noctis
 
 ## Découverte de Mateo
@@ -61,3 +64,8 @@ Cette perte explique pourquoi Hollow Roads peut disposer de fragments convergent
 ## Mateo
 
 Mateo comprend que préserver une tradition exige parfois de **ne pas emporter** l'objet qui la prouve.
+
+## Navigation
+
+- Période : [[05 — HISTOIRE DU MONDE/07 — GRANDES EXPLORATIONS/GRANDES EXPLORATIONS|GRANDES EXPLORATIONS]]
+- Synthèse : [[05 — HISTOIRE DU MONDE/07 — GRANDES EXPLORATIONS/Événements majeurs — GRANDES EXPLORATIONS|Événements majeurs]]

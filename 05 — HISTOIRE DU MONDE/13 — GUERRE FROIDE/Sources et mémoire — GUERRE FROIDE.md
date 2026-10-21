@@ -2,11 +2,14 @@
 type: source_dossier
 status: draft
 tags:
-  - hollow-roads
-  - histoire
-  - sources
-  - memoire
+- hollow-roads
+- histoire
+- sources
+- memoire
+title: Sources et mémoire — GUERRE FROIDE
+section: HISTOIRE DU MONDE
 ---
+
 # Sources et mémoire — GUERRE FROIDE
 
 ## Corpus

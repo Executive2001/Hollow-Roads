@@ -1,36 +1,109 @@
 ---
 type: chronicle_endings
-status: draft
+status: canon
 tags:
+- canon-finalise
 - hollow-roads
 - chroniques
 - le-sang-des-dieux
+title: Fins
+section: CHRONIQUES DES CHASSEURS
+chronicle: LE SANG DES DIEUX
 ---
 
 # Fins
 
-## Éléments fixes
+## Cadre fixe
 
-- Kaelor devient une figure légendaire
-- il a une descendance mortelle
-- son sang divin se dilue chez les générations humaines
-- les démons restent une menace derrière certains récits héroïques
+La Chronique se termine à vingt-deux ans après la guerre contre les Khemaris et la victoire de Kaelor sur [[Setari]].
 
-## Éléments variables
+Kaelor reste vivant afin de poursuivre son histoire dans la Chronique suivante.
 
-- relation avec Varkéon
-- identité du partenaire mortel
-- sort de plusieurs monstres conscients
+Il termine :
+- demi-dieu reconnu ;
+- fils d'Oryon publiquement ou institutionnellement identifié ;
+- soldat aguerri ;
+- personnalité dont le nom commence à circuler au-delà d'Oryssia.
 
-## Structure recommandée
+## Dernière fonction narrative
 
-La fin comporte :
-1. résolution de la crise immédiate ;
-2. conséquence personnelle ;
-3. état des alliés ;
-4. objet ou archive transmis ;
-5. scène montrant une conséquence que le protagoniste ne peut pas encore comprendre.
+La fin ne doit pas annoncer :
 
-## Canon
+« Kaelor est désormais le plus grand héros du monde. »
 
-Aucune fin ne doit contredire les faits historiques nécessaires à Hollow Roads.
+Elle doit annoncer :
+
+# le monde divin sait désormais qui est Kaelor.
+
+## Ligne de fin possible
+
+Une future scène peut conserver l'idée :
+
+> « Pourquoi moi ? »
+
+> « Parce qu'ils connaissent maintenant ton nom. »
+
+La scène finale et cette ligne de transition sont désormais verrouillées.
+
+
+## Destin de Setari
+
+La victoire de Kaelor est fixe. Le destin de Setari reste variable :
+- mort ;
+- épargné ;
+- duel arrêté après reconnaissance de sa défaite ou disparition de l'objectif militaire.
+
+La paix n'est pas une extermination : l'épuisement des deux camps et l'issue de la bataille rendent possible un traité.
+
+## Dernière image politique
+
+Au retour à Oryssia, Kaelor entend déjà des versions exagérées de son duel. Il comprend que sa légende commence à se séparer de ce qu'il a réellement vécu.
+
+<!-- FIN-18-22-2026-09-26:START -->
+## Fin retenue à l'échelle de conception
+
+Après le traité, Kaelor retourne d'abord auprès de [[Myréa]].
+
+Myréa l'accueille comme son fils plutôt que comme le vainqueur de Setari. La scène doit restaurer une normalité humaine après la guerre.
+
+À [[Oryssia]], Kaelor entend ensuite une version déjà exagérée de son duel :
+- tempête agrandie ;
+- puissance déformée ;
+- exploits multipliés ;
+- Setari transformé par le récit.
+
+Kaelor sait que sa légende commence déjà à s'éloigner de sa vie réelle.
+
+Quelques semaines ou mois plus tard, une nouvelle mission l'appelle hors du territoire d'Oryssia.
+
+La transition retenue conserve :
+
+> « Pourquoi moi ? »
+
+> « Parce qu'ils connaissent maintenant ton nom. »
+
+Cette fin ouvre directement l'odyssée de L’ODYSSÉE DU TONNERRE sans proclamer que Kaelor est déjà devenu le Héros des Dieux.
+<!-- FIN-18-22-2026-09-26:END -->
+
+<!-- SANG-DES-DIEUX-FINS-FINALES-2026-09-26:START -->
+## Épilogues variables conservés
+
+- romance : Nélia / Doria / aucune ;
+- Setari : mort / épargné / vivant après arrêt du duel ;
+- relation avec Oryon : reconstruite / distante / blessure ouverte ;
+- relation avec Naresh : respect / hostilité ;
+- statut local des Girtablilus et Sirènes ;
+- rapport de Kaelor à sa propre légende.
+
+## Invariants supplémentaires
+
+Myréa et le noyau principal de compagnons survivent.
+
+La guerre se termine par le [[Stèle du Traité de Thérakos|Traité de Thérakos]].
+
+La dernière transition reste l’appel vers une mission hors du territoire d’Oryssia :
+
+> « Pourquoi moi ? »
+
+> « Parce qu’ils connaissent maintenant ton nom. »
+<!-- SANG-DES-DIEUX-FINS-FINALES-2026-09-26:END -->
