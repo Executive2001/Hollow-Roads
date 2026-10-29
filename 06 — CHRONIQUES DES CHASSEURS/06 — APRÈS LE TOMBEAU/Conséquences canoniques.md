@@ -8,10 +8,7 @@ tags:
 title: Conséquences canoniques
 section: CHRONIQUES DES CHASSEURS
 chronicle: APRÈS LE TOMBEAU
-<<<<<<< HEAD
 historical_status: closed
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 ---
 
 # Conséquences canoniques — APRÈS LE TOMBEAU

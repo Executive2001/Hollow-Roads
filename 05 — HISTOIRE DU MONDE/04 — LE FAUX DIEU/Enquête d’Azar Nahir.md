@@ -50,3 +50,9 @@ Il abandonne l'objectif impossible d'arrêter toute expansion et se concentre su
 
 - Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
 - Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Dénouement décidé :** Azar découvre la possession du prophète par un Démon majeur puis l’usurpation de Melekhar ; il ignore sa propre marque de Kaelor. Il échoue à arrêter la diffusion de la Foi et du Pacte des âmes. En 632, il force Melekhar à le posséder puis l’enferme dans son corps vivant à l’intérieur d’un cube indestructible. Sa conscience et son âme sont ensuite détruites progressivement. L’ouverture dépend de **tous les centaines de [[Sceaux de l’Apocalypse]]**, jamais de sept sceaux locaux.

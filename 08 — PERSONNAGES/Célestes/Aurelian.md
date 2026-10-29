@@ -54,7 +54,7 @@ Son corps et sa puissance sont amoindris par :
 - les blessures métaphysiques de la Chute ;
 - l'environnement infernal.
 
-Dans cet état, sa puissance globale est comparable à [[Melekhar]].
+Pendant cette **phase historique d’affaiblissement**, sa puissance globale est comparable à [[Melekhar]]. Il **retrouve ensuite, avec le temps, la pleine puissance de Prince Archonte**.
 
 ## Erreur morale centrale
 
@@ -90,3 +90,13 @@ Aurelian possède une signature unique de Prince Archonte.
 La structure reste celle d’un œil : aucun symbole ou motif géométrique.
 
 Il peut manifester une forme supérieure céleste mais n’est pas obligé de l’utiliser lorsqu’il dispose d’un hôte.
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Canon actuel — puissance, apparence et souveraineté (29 octobre 2026)
+
+La puissance décrite au paragraphe « Après la Chute » désigne une **phase d’affaiblissement historique**, non son état définitif. **Aurelian a retrouvé la pleine puissance de Prince Archonte** ; il devient le plus puissant être actif du Royaume infernal durant l’emprisonnement de Melekhar. Sa **lumière est rouge et ses ailes restent BLANCHES**.
+
+Il administre **ses cités célestes infernales**, pas les cités démoniaques des Princes Archidémons. Celles-ci reconnaissent sa suprématie politique et sa force sans perdre leur autonomie. Il **ne contrôle pas les âmes nahrites**. Les âmes humaines protégées dans ses cités peuvent **choisir** de devenir des Célestes infernaux grâce à lui, renonçant à la paix éternelle, mémoire entière, grâce rouge et ailes noires.
+
+Voir [[CANON — Aurelian, souveraineté et puissance restaurée]] et [[CANON — Célestes infernaux et grâce d’Aurelian]].

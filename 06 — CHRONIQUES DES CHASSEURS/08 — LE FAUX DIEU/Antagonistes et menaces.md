@@ -29,3 +29,9 @@ chronicle: LE FAUX DIEU
 Tous les obstacles ne doivent pas dépendre du même antagoniste.
 
 Une catastrophe naturelle, une institution humaine et un démon peuvent simultanément menacer le protagoniste sans coordination.
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+Le noyau adverse comprend le prophète possédé par un **Démon majeur directement soumis à Melekhar**, des agents infernaux, et des responsables humains qui justifient massacres et violences au nom de la révélation. Le cube indestructible ne constitue pas un affrontement frontal gagnable. Les noms des Démons sont proposés. [[CANON — Le Faux Dieu, 624–632 EC — consolidation]].

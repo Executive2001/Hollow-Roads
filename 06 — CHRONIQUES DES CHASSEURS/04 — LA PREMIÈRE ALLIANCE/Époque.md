@@ -1,15 +1,7 @@
 ---
 type: chronicle_era
-<<<<<<< HEAD
 status: canon
 tags: [hollow-roads, chroniques, la-premiere-alliance]
-=======
-status: draft
-tags:
-- hollow-roads
-- chroniques
-- la-premiere-alliance
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Époque
 section: CHRONIQUES DES CHASSEURS
 chronicle: LA PREMIÈRE ALLIANCE

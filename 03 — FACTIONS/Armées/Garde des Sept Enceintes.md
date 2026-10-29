@@ -89,3 +89,9 @@ Les éléments de cette fiche restent `draft` tant qu'ils ne sont pas repris dan
 Ces chiffres ne sont pas un comptage canonique. Ils empêchent surtout la faction de devenir arbitrairement immense ou minuscule selon les besoins d'une scène.
 
 Voir [[03 — FACTIONS/Échelle organisationnelle et ressources|Échelle organisationnelle et ressources]] et [[03 — FACTIONS/Registre des directions contemporaines|Registre des directions contemporaines]].
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+Le nom de cette garde renvoie aux **enceintes architecturales du sanctuaire**, et non aux centaines de [[Sceaux de l’Apocalypse]]. Elle ne contrôle donc pas à elle seule la condition apocalyptique mondiale.

@@ -6,7 +6,6 @@ tags:
 - lore
 - religion
 - eliam
-<<<<<<< HEAD
 title: Éliamisme
 aliases:
 - Voie d’Eliam
@@ -28,13 +27,6 @@ section: LORE
 « Voie d’Eliam » demeure un synonyme historiographique et le nom de fichier historique du vault, mais **Éliamisme** est désormais le nom principal de la religion.
 
 Le terme « Éliamite » apparaît vraisemblablement d'abord comme désignation extérieure — administrative, polémique ou descriptive — avant d'être adopté par les communautés elles-mêmes.
-=======
-title: Voie d’Eliam
-section: LORE
----
-
-# Voie d’Eliam
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Origine
 
@@ -141,3 +133,9 @@ Après la résurrection d'Eliam, les **Apôtres** reçoivent la transmission rel
 <!-- MAJ-ORYSSIA-ELIAMISME-2026-10-21:START -->
 Après la destruction puis la reconstruction d’[[Oryssia]], l’[[Voie d’Eliam|Éliamisme]] protège certains sanctuaires historiques et y établit au cours des siècles son **centre institutionnel principal**, doté de grandes églises, basiliques et cathédrales. [[Orath]] demeure centre de la mémoire du tombeau. L’Éliamisme reconnaît l’existence des autres dieux, sans les placer au rang du Créateur. Voir [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
 <!-- MAJ-ORYSSIA-ELIAMISME-2026-10-21:END -->
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Contradiction fondatrice retenue :** les principes d’Eliam et de la protection des innocents sont incompatibles avec les justifications nahrites d’abus et de persécutions. Les formulations précises des textes sur les femmes, le consentement et la liberté religieuse demandent encore une rédaction historique : ne pas présenter des phrases non écrites comme des citations d’Eliam. Voir [[Livre de l’Accomplissement — corpus et abus fondateurs]] et [[CANON — Le Faux Dieu, 624–632 EC — consolidation]].

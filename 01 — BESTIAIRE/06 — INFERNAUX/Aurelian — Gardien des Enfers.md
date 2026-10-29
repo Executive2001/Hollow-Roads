@@ -72,7 +72,7 @@ La ville conserve un style fondamentalement céleste adapté au Royaume démonia
 
 Aurelian intact est plus puissant que [[Melekhar]].
 
-Aurelian déchu et affaibli devient globalement comparable à lui.
+Durant sa **phase d’affaiblissement** après la Chute, Aurelian devient globalement comparable à Melekhar ; **au fil du temps, il retrouve toute sa puissance de Prince Archonte**.
 
 ## Après Sairn
 
@@ -108,3 +108,13 @@ Aurelian possède une signature unique de Prince Archonte.
 La structure reste celle d’un œil : aucun symbole ou motif géométrique.
 
 Il peut manifester une forme supérieure céleste mais n’est pas obligé de l’utiliser lorsqu’il dispose d’un hôte.
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Canon actuel — précision de puissance et de nature (29 octobre 2026)
+
+La comparaison d’Aurelian « déchu et affaibli » avec Melekhar est **historique** : Aurelian a **retrouvé sa puissance complète de Prince Archonte**. Les Princes Archontes sont toujours au-dessus des Princes Archidémons. Il est le plus puissant être actif des Enfers tant que Melekhar est enfermé.
+
+Sa **lumière rouge s’accompagne d’ailes BLANCHES**. Les Célestes infernaux créés par sa grâce ont grâce rouge et ailes noires. Aurelian dirige **ses cités**, non celles des Princes Archidémons ; celles-ci se soumettent politiquement sans perdre leur autonomie. Les âmes nahrites ne sont pas sous son contrôle.
+
+[[CANON — Aurelian, souveraineté et puissance restaurée]] · [[CANON — Célestes infernaux et grâce d’Aurelian]].

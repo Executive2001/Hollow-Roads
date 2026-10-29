@@ -57,3 +57,17 @@ Cela explique pourquoi même Aurelian craint l'ampleur de son retour.
 ## À développer
 
 Les conditions exactes permettant de rompre ce lien — si elles existent avant Hollow Roads — doivent être validées séparément.
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+La Fraude du pacte se maintient **malgré** l’emprisonnement de Melekhar dans le corps vivant d’Azar à l’intérieur du cube, et jusqu’à la rupture totale des **centaines de [[Sceaux de l’Apocalypse]]**. Les croyants ordinaires ne savent pas qu’ils s’adressent à Melekhar et restent moralement distincts des criminels historiques.
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Application définitive du Pacte — 29 octobre 2026
+
+Les âmes des croyants nahrites **réellement liés** au Pacte qui meurent arrivent aux Enfers et **toutes finissent transformées en Démons** par torture et perversion. Cette transformation n’est pas nécessairement instantanée, mais leur captivité humaine permanente n’est plus la règle. Elles **conservent intégralement leurs souvenirs**. Aurelian **n’exerce aucun contrôle** sur elles.
+
+À l'Apocalypse, Melekhar impose la **transformation automatique des croyants nahrites encore vivants** : leurs corps deviennent les hôtes de leurs propres âmes transformées, ensuite soumises directement à Melekhar, totalement perverties. Voir [[CANON — Apocalypse et destin des Nahrites]].

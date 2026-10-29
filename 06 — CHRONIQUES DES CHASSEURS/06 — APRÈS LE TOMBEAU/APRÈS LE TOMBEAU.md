@@ -10,10 +10,7 @@ protagoniste: Cassian Varel
 title: APRÈS LE TOMBEAU
 section: CHRONIQUES DES CHASSEURS
 chronicle: APRÈS LE TOMBEAU
-<<<<<<< HEAD
 historical_status: closed
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 ---
 
 # APRÈS LE TOMBEAU

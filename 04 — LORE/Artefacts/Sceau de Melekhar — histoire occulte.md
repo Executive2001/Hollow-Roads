@@ -12,34 +12,14 @@ section: LORE
 
 # Sceau de Melekhar — histoire occulte
 
+Le nom de « Sceau de Melekhar » désigne dans les inventaires un **système de protection traditionnel**, associé à l’architecture sacrée de Nahir. En réalité, la prison est le [[Cube vivant d’Azar]] : cube **indestructible** créé lors du sacrifice d'Azar en 632 EC ; le corps de ce dernier reste vivant sous possession de Melekhar, puis sans âme ni esprit après annihilation progressive.
 
-## Objet lié
-[[Sceau de Melekhar]]
+## Condition d'ouverture
 
-## Nature
-Le « Sceau » n'est probablement pas un seul objet mais un système combinant :
-- architecture ;
-- inscriptions ;
-- conditions ;
-- rites ;
-- continuité du lieu.
+**Toutes les centaines de [[Sceaux de l’Apocalypse]] doivent être rompues**, ce qui libère simultanément les autres entités concernées (hors Primordiaux). Les usages et réparations du Sanctuaire peuvent maintenir des protections locales mais ne sont pas les seuls sceaux apocalyptiques.
 
-## Histoire
-[[Azar Nahir]] met en place le scellement entre 624 et 632.
+## Critique des sources
 
-Les siècles suivants transforment le lieu en [[Sanctuaire de la Première Parole]].
+Un document qui parle de « sept enceintes » peut décrire une disposition du bâtiment, non la structure cosmologique de l'Apocalypse. Les relevés d'entretien n'expliquent pas à eux seuls le réseau mondial.
 
-## Paradoxe
-Des pratiques religieuses humaines développées indépendamment de Melekhar finissent par contribuer à maintenir sa prison.
-
-## Identification de terrain
-
-L'objet doit être examiné avant activation : matériau, usure, réparations, marques de propriété, résidus et contexte de découverte peuvent être plus informatifs que son apparence.
-
-## Conservation et traçabilité
-
-Un artefact conservé longtemps produit une histoire matérielle : inventaires, photographies, assurances, propriétaires, transports et restaurations. Ces traces permettent une enquête même lorsque sa fonction surnaturelle reste inconnue.
-
-## Erreur fréquente
-
-Attribuer à l'objet tous les phénomènes observés dans la même pièce. Un artefact peut être seulement un relais, une clé ou une victime d'un autre effet.
+[[Sanctuaire de la Première Parole]] • [[Scellement de Melekhar à Nahir]]

@@ -43,3 +43,9 @@ Cette dimension reste totalement inconnue des institutions ordinaires.
 
 - Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
 - Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+Les **conquêtes nahrites** et l’usage du livre pour justifier des violences continuent après 632. Certaines zones subissent coercition, persécution, captifs et massacres ; ailleurs la diffusion peut résulter du commerce, de migrations ou de conversions non forcées. Cette expansion constitue l’un des facteurs des futures **croisades éliamites** ; elle ne doit pas être réduite à une guerre universelle de tous les croyants.

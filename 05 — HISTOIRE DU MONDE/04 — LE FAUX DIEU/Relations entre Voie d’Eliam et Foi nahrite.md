@@ -47,3 +47,9 @@ Les conflits religieux sont des conflits humains réels, même lorsqu'ils repose
 
 - Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
 - Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Mise au point :** la Foi nahrite se déclare révélation ultime du même Créateur, tout en contredisant l’Éliamisme sur l’autorité morale, les actes du prophète et la protection des femmes. Il faudra conserver la différence entre les écrits fondateurs, leurs usages politiques et les adaptations historiques des communautés. [[Livre de l’Accomplissement — corpus et abus fondateurs]].

@@ -46,29 +46,17 @@ Une intrusion céleste forcée peut exister brièvement, mais elle est :
 
 Elle ne constitue pas un ancrage durable normal.
 
-## Possession infernale forcée
+## Possession infernale forcée — règle canonique actualisée
 
-L’absence de consentement requis ne signifie pas que n’importe quel Infernal peut posséder instantanément n’importe quel humain.
+**Un Infernal peut posséder n’importe quel humain sans tatouage anti-possession infernale actif, quel que soit son rang.** Le consentement n'est pas nécessaire et la résistance morale ou le port de la marque de Kaelor n’est pas un bouclier absolu. Les facteurs de faiblesse ou de circonstances décrits autrefois peuvent influencer la mise en scène d'une attaque, mais **ne définissent pas une condition biologique préalable à la possession**.
 
-La possession est facilitée par :
-- épuisement ;
-- traumatisme ;
-- peur ;
-- rage ;
-- blessure ;
-- maladie ;
-- exposition surnaturelle ;
-- proximité d’un seuil ;
-- rituel ;
-- objet infernal ;
-- invocation ;
-- pacte.
+Les **tatouages protecteurs** actifs constituent la barrière explicitement fixée ; leur conception, entretien et limites exactes sont à développer. **Seuls les Archontes** ont été signalés comme pouvant présenter des difficultés particulières avec les hôtes humains : cela ne s'étend pas aux Infernaux.
 
-Un hôte résistant peut rendre la possession plus coûteuse.
+Voir [[CANON — Possessions infernales et tatouages de protection]].
 
 ## Possession infernale consentie
 
-Une possession acceptée est généralement :
+Une possession acceptée peut être :
 - plus stable ;
 - plus profonde ;
 - plus durable ;
@@ -200,3 +188,16 @@ Si un humain possédé conçoit un enfant avec un autre humain, la signature de 
 
 Le sexe de l’hôte n’a pas d’importance : la puissance peut occuper la mère ou le père. L’hôte reste le parent biologique et l’enfant naît avec son propre corps, sa propre âme et son propre libre arbitre.
 <!-- REPRODUCTION-HYBRIDES-2026-09-25:END -->
+
+
+## Cas Azar — 632 EC
+
+La possession d’Azar par Melekhar est possible sans dispositif de compatibilité biologique. Le rituel sert à **contraindre l’acte de possession et le confinement**, et son corps reste vivant grâce au scellement ; voir [[Cube vivant d’Azar]].
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Ne pas confondre possession et transformation (29 octobre 2026)
+
+Une possession infernale ordinaire est possible pour tout humain non protégé par des tatouages anti-possession. Seuls les **Archontes** ont des difficultés particulières d’hôtes humains. Une possession ne fait pas de l’âme de l’hôte un Démon.
+
+La transformation d'une âme humaine en Démon passe ordinairement par la **torture et la perversion** de l’âme, avec souvenirs conservés. À l’Apocalypse, un croyant nahrite vivant devient **automatiquement** un Infernal **dont son propre corps est l’hôte** : ce n’est pas la possession par une autre conscience. [[CANON — Transformation des âmes, mémoire et réversibilité]] · [[CANON — Apocalypse et destin des Nahrites]].

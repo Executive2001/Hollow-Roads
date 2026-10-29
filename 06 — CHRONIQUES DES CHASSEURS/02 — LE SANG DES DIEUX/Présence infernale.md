@@ -31,10 +31,7 @@ La guerre doit posséder ses propres causes :
 Une future présence infernale ne pourra être ajoutée que si elle enrichit cette histoire sans devenir la cause secrète de toutes les décisions humaines et divines.
 
 À ce stade, elle n'est pas nécessaire au squelette de la Chronique.
-<<<<<<< HEAD
 
 ## Navigation
 
 - Chronique : [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]]
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

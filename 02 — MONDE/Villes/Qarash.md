@@ -5,12 +5,9 @@ tags:
 - hollow-roads
 - monde
 - ville
-<<<<<<< HEAD
 - arqashi
 - qarash
 - canon
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Qarash
 section: MONDE
 ---

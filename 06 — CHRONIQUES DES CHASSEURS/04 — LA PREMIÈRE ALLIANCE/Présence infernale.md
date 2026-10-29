@@ -2,14 +2,7 @@
 type: chronicle_infernal
 status: canon
 contrainte_canon: presence_infernale_obligatoire
-<<<<<<< HEAD
 tags: [hollow-roads, chroniques, la-premiere-alliance]
-=======
-tags:
-- hollow-roads
-- chroniques
-- la-premiere-alliance
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Présence infernale
 section: CHRONIQUES DES CHASSEURS
 chronicle: LA PREMIÈRE ALLIANCE

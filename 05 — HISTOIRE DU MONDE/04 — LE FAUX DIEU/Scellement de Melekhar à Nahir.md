@@ -14,39 +14,22 @@ section: HISTOIRE DU MONDE
 
 # Scellement de Melekhar à Nahir
 
-## Lieu
+## Fait canonique — 632 EC
 
-Le futur [[Sanctuaire de la Première Parole]] repose sur un site plus ancien capable de supporter plusieurs couches de sceaux.
+[[Azar Nahir]] contraint [[Melekhar — Premier Infernal]] à **prendre possession de son corps vivant**, puis ferme un [[Cube vivant d’Azar|cube absolument indestructible]] autour d'eux, sous Nahir. Le corps reste en vie ; Melekhar prend le contrôle et annihile progressivement l’esprit et l’âme d’Azar. La libération ne dépend **pas de sept sceaux locaux**, mais de la rupture de **tous les centaines de [[Sceaux de l’Apocalypse]]**.
 
-## Méthode
+## Historique du site
 
-Azar n'affronte pas Melekhar en duel frontal.
+Un sanctuaire plus ancien précède le [[Sanctuaire de la Première Parole]]. Son architecture peut supporter des protections locales et l'entretien rituel ultérieur. Le cube, en revanche, ne peut être détruit ni depuis l’intérieur ni depuis l’extérieur.
 
-Il utilise :
-- architecture ;
-- géométrie rituelle ;
-- anciennes traditions de Sahrem ;
-- éléments du nouveau culte ;
-- sacrifice personnel ou coût majeur à préciser.
+## Méthode (en partie ouverte)
 
-## Paradoxe
+Azar utilise un rituel d'incarnation contrainte et rattache la cellule à la condition globale des Sceaux de l’Apocalypse. La clause métaphysique des révélations détournée contre Melekhar est une **proposition de mécanisme**, non une règle cosmique verrouillée. Aucun pouvoir de sa marque inconnue n’est invoqué.
 
-Le sanctuaire devient simultanément :
-- centre religieux ;
-- lieu de pèlerinage ;
-- prison du Premier Infernal.
+## Résultat incomplet
 
-## Entretien involontaire
+La Foi nahrite, ses institutions et le [[Le Pacte des âmes nahrites|Pacte des âmes]] continuent indépendamment de la présence libre de Melekhar.
 
-Certains rites développés plus tard par les communautés nahrites renforcent le sceau parce qu'ils reproduisent des gestes intégrés par Azar.
+## Liens
 
-Les fidèles n'ont pas besoin de connaître la vérité pour contribuer à la stabilité du dispositif.
-
-## Échec d'Azar
-
-Il ne réussit pas à :
-- détruire le Pacte des âmes ;
-- effacer la révélation ;
-- empêcher l'expansion future de la Foi.
-
-Son succès est immense mais incomplet.
+[[CANON — Le Faux Dieu, 624–632 EC — consolidation]] ; [[CANON — Sceaux de l’Apocalypse et libération générale]].

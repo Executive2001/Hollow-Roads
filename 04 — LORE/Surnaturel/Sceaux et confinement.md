@@ -78,3 +78,9 @@ Un sceau peut céder par :
 Sceller une entité dans un bâtiment oblige à préserver le bâtiment.
 
 Les travaux publics, séismes, incendies, réseaux d'eau et modernisations peuvent devenir des risques réels.
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+Un sceau **ordinaire** (local, matériel ou conceptuel) ne doit pas être confondu avec les **centaines de [[Sceaux de l’Apocalypse]]**. L’ultime rupture du réseau global libère les entités emprisonnées concernées hors Primordiaux. Le cube de Melekhar est indestructible et conditionné par ce réseau. Les traditions architecturales des « Sept Enceintes » ne sont pas les sept sceaux de l’Apocalypse.

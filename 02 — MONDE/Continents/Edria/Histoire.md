@@ -45,3 +45,9 @@ Cette chronologie continentale reste subordonnée à [[CANON — Chronologie]]. 
 
 En **412 EC**, le centre politique d'[[Oryssia]], situé dans l'aire aelyrienne d'**Edria**, est détruit. La fragmentation aurélienne et les déplacements de population se poursuivent durant [[LES ROIS SANS CIEL]] (412–439 EC). [[Kaelor]] et sa fille Valkae quittent l'ancien centre et traversent le continent vers **la façade varennienne**, future [[Varennie]]. Ils y arrivent après plusieurs années, se présentant comme **deux humains de l'Empire réfugiés des guerres**, et doivent apprendre les usages locaux. Ils ne changent pas de continent ; ils changent de région. Voir [[Intégration en Edria occidentale — identité de réfugiés]].
 <!-- EDRIA-EXIL-412-2026-10-21:END -->
+
+<!-- ACTUALISATION-EDRIA-2026-10-22:START -->
+## Ve–VIIe siècles — histoire occidentale et héritage aurélien
+
+En **412 EC**, le centre politique terrestre d'[[Oryssia]] est détruit et le pouvoir impérial se fragmente. Les cités et réseaux économiques survivent de façon inégale. Après 439, les autorités locales se consolident en principautés, royaumes et communautés plus autonomes ; la future [[Varennie]] n'est **pas** un État moderne. La famille de [[Livia Varel]] et [[Aren Varel]] s'y enracine après son secours par l'ordre de Cassian. Oryssia devient progressivement un centre **institutionnel éliamite**, distinct d'[[Orath]], site historique de la mort et de la résurrection d'Eliam. Voir [[Héritages d’Edria et des Varel — 439–632 EC]].
+<!-- ACTUALISATION-EDRIA-2026-10-22:END -->

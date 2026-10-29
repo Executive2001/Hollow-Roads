@@ -1,45 +1,38 @@
 ---
 type: etat_celeste
 status: canon
-tags:
-- hollow-roads
-- bestiaire
-- celeste
-- infernalise
-title: Célestes infernaux
-section: BESTIAIRE
+title: "Célestes infernaux"
+section: "BESTIAIRE"
+tags: [hollow-roads, consolidation-2026-10-29]
 ---
 
 # Célestes infernaux
 
-## Définition
+## Nature
 
-Célestes bannis ayant suivi Aurelian pendant sa révolte puis survécu durablement dans le Royaume démoniaque. Ils ne sont **pas des Infernaux naturels**.
+Les Célestes infernaux sont des **Célestes vivant dans le Royaume infernal**, pas des Démons ni des êtres d’espèce infernale. Distinguer deux histoires :
 
-## Origine
+1. **Les Célestes originels exilés** qui ont suivi [[Aurelian]] lors de la Chute. Ils demeurent des Célestes de naissance ; leurs rangs et souvenirs d’origine ne sont pas réécrits.
+2. **Les âmes humaines transformées par la grâce d’Aurelian** dans ses propres cités. La transformation est un **choix volontaire** ; elle implique de renoncer à la paix éternelle du Paradis. L’individu conserve **tous ses souvenirs humains** et sa personnalité ne se corrompt pas.
 
-Les premiers apparaissent dans [[LA CHUTE DU PROTECTEUR]]. Aurelian leur enseigne le concept de libre arbitre ; ceux qui choisissent de le suivre sont bannis avec lui.
+## Apparence des Célestes infernaux nés de la grâce d’Aurelian
 
-## Apparence
+- **Grâce rouge et ailes noires** : signe visuel distinctif de leur origine.
+- Les Célestes ordinaires ont des **grâces jaunes, blanches ou bleues** et des **ailes blanches**.
+- **Aurelian est l’exception visuelle : lumière rouge, ailes BLANCHES**. Ne pas lui donner les ailes noires des transformés.
 
-Ils conservent une géométrie céleste mais développent lumière rouge ou sombre, halo fracturé, asymétries, matière infernale incorporée et traces d'exposition au Royaume démoniaque.
+## Rang et progression
 
-Dans le Royaume démoniaque ou le Royaume céleste, aucun hôte humain n'est nécessaire à leur forme véritable. **Après la Loi de l'Ancrage**, un Céleste infernal doit en revanche utiliser un hôte ou un ancrage compatible pour demeurer durablement sur Terre, comme les autres êtres d'origine céleste ou infernale.
+Une âme transformée commence **au rang céleste le plus bas**. Le rang augmente par promotions accordées par un Archonte, un Prince Archonte ou Aurelian, avec un apport d’**énergie céleste**. **Archonte** est le plus haut rang accessible par promotion, sous un Prince Archonte ou Aurelian. Jamais Prince Archonte par promotion.
 
-## Capacités
+## Cités et politique
 
-- pouvoirs correspondant au rang céleste d'origine ;
-- résistance accrue au Royaume démoniaque ;
-- manipulation limitée d'énergie infernale ;
-- utilisation possible de certains objets célestes et infernaux.
+Aurelian gouverne ses **cités célestes infernales** et ne laisse pas les âmes humaines qui y vivent être changées en Démons. Il **ne gouverne pas directement** les cités démoniaques des Princes Archidémons. Les âmes nahrites ne relèvent pas de lui.
 
-## Limites
+## Ancrage terrestre
 
-- certaines portes célestes les rejettent ;
-- des rites de purification peuvent les blesser ;
-- ils ne possèdent pas l'autorité naturelle de Melekhar ;
-- leur état n'est pas une promotion automatique de puissance.
+Dans le Royaume infernal ou céleste, aucun hôte humain n’est nécessaire à la forme véritable d’un Céleste. Après la Loi de l’Ancrage, un hôte ou ancrage compatible est requis pour une présence durable sur Terre. Les difficultés propres aux Archontes avec des hôtes humains demeurent distinctes de la facilité de possession des Infernaux.
 
-## Alpha
+## Voir aussi
 
-Aucun Alpha : il s'agit d'un état de transformation d'êtres célestes, pas d'une espèce biologique.
+[[CANON — Célestes infernaux et grâce d’Aurelian]] · [[CANON — Promotions célestes et infernales]] · [[Aurelian]]

@@ -1,42 +1,27 @@
 ---
 type: secret
 status: canon
-spoiler: true
-tags:
-- hollow-roads
-- lore
-- secrets
-title: Aurelian est un gardien, pas le roi des Enfers
-section: LORE
+title: "Aurelian est un gardien, pas le roi des Enfers"
+section: "LORE"
+tags: [hollow-roads, consolidation-2026-10-29]
 ---
 
 # Aurelian est un gardien, pas le roi des Enfers
 
-## Vérité
-[[Aurelian — Gardien des Enfers]] exerce une autorité fonctionnelle pendant l'emprisonnement de Melekhar.
+## Vérité et nuance
 
-Il n'a pas créé les Infernaux et n'est pas leur souverain originel.
+Aurelian n'a pas créé les Infernaux et n'est pas leur souverain originel : ce rôle appartient à Melekhar. Mais il n'est plus un simple gardien fonctionnel : depuis la disparition de Melekhar il a retrouvé **la pleine puissance de Prince Archonte** et il est devenu **l'être le plus puissant actif du Royaume infernal**.
 
-## Illusion
-Des siècles d'obéissance pratique donnent l'impression qu'il règne réellement.
+## Administrations distinctes
 
-## Rupture
-Au retour de Melekhar, une grande partie des Infernaux cesse de reconnaître Aurelian.
+Les cités infernales conservent les gouvernements des Princes Archidémons tout en **reconnaissant l'autorité supérieure d'Aurelian**. Il ne les administre pas directement. Il dirige **ses cités célestes infernales** et protège les âmes humaines qui y résident. Ces âmes peuvent choisir de devenir Célestes infernaux, avec mémoire intacte, grâce rouge et ailes noires. **Aurelian a lumière rouge et ailes blanches.**
 
-## Conséquence
-Aurelian comprend qu'il a participé au déclenchement d'une Apocalypse qu'il ne contrôle pas.
+Il **ne contrôle pas les âmes nahrites** : elles relèvent du Pacte de Melekhar et deviennent des Démons par torture et perversion.
 
-## Enjeu
-Cette perte d'autorité rend crédible son passage d'ennemi à allié de nécessité.
+## Apocalypse
 
-## Indices accessibles
+Le retour de Melekhar dépend de la rupture totale des centaines de Sceaux. Les Démons placés sous ses ordres subissent une **soumission à sa volonté et une perversion totale**, non un simple choix politique. Aurelian retrouve l'accès à la Terre au même événement.
 
-Le secret ne doit pas dépendre d'une seule révélation. Il doit pouvoir être approché par plusieurs voies : archive, témoignage, comportement d'une faction, trace physique ou contradiction historique.
+Les Vesper doivent découvrir cette distinction progressivement, sans connaître par avance Azar et Melekhar.
 
-## Résistance à la révélation
-
-Une faction peut nier un fait non parce qu'elle est stupide, mais parce que l'accepter détruit sa légitimité, expose des crimes, menace une population ou rend un ennemi plus puissant.
-
-## Conséquence narrative
-
-Découvrir la vérité doit modifier au moins une relation, un objectif, une alliance ou une interprétation d'événements antérieurs.
+[[CANON — Aurelian, souveraineté et puissance restaurée]] · [[CANON — Apocalypse et destin des Nahrites]] · [[CANON — Effacement d’Azar et Melekhar]]

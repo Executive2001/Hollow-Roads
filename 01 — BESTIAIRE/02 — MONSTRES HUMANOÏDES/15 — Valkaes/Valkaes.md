@@ -164,10 +164,7 @@ Une union Valkae/Kairnide ne produit donc normalement aucune descendance naturel
 Origine monstrueuse ne signifie pas apparence monstrueuse ni malveillance.
 
 Les Valkaes illustrent explicitement cette règle du Bestiaire.
-<<<<<<< HEAD
 
 <!-- MAJ-FILLE-KAELOR-2026-10-21:START -->
 La fille de [[Kaelor]] née d’une mère Valkae hérite de la **Maison de Sang maternelle** et de la marque du père demi-dieu, ce qui lui confère une **puissance de niveau Alpha**. Sa maturité biologique en quatre jours ne lui donne pas les connaissances d’une adulte expérimentée. Voir [[Fille valkae de Kaelor]] et [[CANON — Marques divines et filiations composites]].
 <!-- MAJ-FILLE-KAELOR-2026-10-21:END -->
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

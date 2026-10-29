@@ -43,3 +43,9 @@ La fille de **[[Kaelor]]** et d'une mère [[Valkaes|Valkae]] reçoit la Maison d
 ## Questions non fixées
 
 Noms et nombre exact des marques connues, conditions individuelles d'activation, cas où les signatures se perturbent, et arbre complet des unions successives conduisant aux Vesper ne sont pas établis. Ne pas inventer de liste de marques pour remplir une lacune.
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Règle supplémentaire fixée par l’auteur :** la marque de Kaelor n’a **aucun effet sur les morts** (Fantômes, Revenants, etc.). La survivance biologique du corps d’Azar après l’annihilation de sa personne ne donne pas de pouvoir posthume ni à Azar ni à Melekhar. Voir [[CANON — Marque de Kaelor et personnes mortes]].

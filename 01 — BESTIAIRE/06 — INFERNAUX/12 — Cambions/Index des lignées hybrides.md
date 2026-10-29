@@ -86,10 +86,7 @@ Individus connus :
 - [[Azrak]] ;
 - [[Sarya]] ;
 - [[Orvek]].
-<<<<<<< HEAD
 
 ## Règles associées
 
 - [[01 — BESTIAIRE/06 — INFERNAUX/12 — Cambions/Règles des hybrides infernaux|Règles des hybrides infernaux]]
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

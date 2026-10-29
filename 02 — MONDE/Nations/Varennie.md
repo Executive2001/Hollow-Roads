@@ -63,3 +63,9 @@ Voir aussi [[Gouvernements]] et [[Armées]].
 
 Les régions de la future Varennie reçoivent des déplacés issus des guerres auréliennes. Le duo de [[Kaelor]] et sa fille Valkae y trouve un refuge **après des années d'exil commencées en 412 EC**, sous la couverture de **réfugiés humains de l'Empire**, apparemment âgés de **22 ans et 18 ans**. Leur foyer précis est encore à définir ; l'installation **vers 420 EC** est un jalon proposé. Aucun État moderne de Varennie n'est rétro-projeté au Ve siècle. Voir [[Intégration en Edria occidentale — identité de réfugiés]].
 <!-- VARENNIE-ORIGINES-2026-10-21:END -->
+
+<!-- ACTUALISATION-PRE-VARENNIE-2026-10-22:START -->
+## Avant la formation du pays moderne
+
+La **future Varennie** correspond à la façade occidentale du **continent [[Edria]]**. Vers 412–632 EC, il s'agit d'un ensemble de communautés et puissances régionales, non nécessairement du futur royaume ou État déjà unifié. [[Kaelor]] et [[Thaelys]] y arrivent au terme de leur exil sous l'identité sociale de **réfugiés humains auréliens**. [[Livia Varel]] et son fils [[Aren Varel]] y reconstruisent leur vie après le secours par l'ordre fondé par Cassian ; Aren y fonde une famille. Voir [[Héritages d’Edria et des Varel — 439–632 EC]].
+<!-- ACTUALISATION-PRE-VARENNIE-2026-10-22:END -->

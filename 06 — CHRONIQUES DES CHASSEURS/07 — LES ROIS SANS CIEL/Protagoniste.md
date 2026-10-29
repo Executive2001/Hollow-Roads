@@ -14,28 +14,14 @@ chronicle: LES ROIS SANS CIEL
 
 ## [[Livia Varel]]
 
-- **Âge :** 32 ans
-- **Nature :** Humaine
-- **Fonction :** médecin, administratrice municipale et héritière d’archives familiales
-- **Lien familial :** Descendante de Cassian et de Kaelor ; branche directe vers les futurs Vesper.
+**26 ans en 412 EC**, née vers 386, humaine, soigneuse et administratrice adjointe, descendante de [[Cassian Varel]] et porteuse d'une **marque de Kaelor latente**. Elle ne commence ni guerrière ni magicienne entraînée. Son expérience porte sur la médecine, la logistique, les registres, l'enquête et la diplomatie.
 
-## Compétence initiale
+## L'autre personnage central : [[Aren Varel]]
 
-Le protagoniste commence avec les compétences correspondant réellement à son milieu et à sa formation. Il ne reçoit pas automatiquement le savoir des Chroniques précédentes.
+**3 ans en 412 EC**. Aren accompagne sa mère pendant l'exil, apprend progressivement la vigilance, l'évitement, le bâton, la fronde et les soins. Il peut finalement **l'aider à se défendre et la sauver**, mais reste humain et vulnérable. Il survit, construit une famille avec des enfants et **meurt naturellement de vieillesse**.
 
-## Vulnérabilité
+## Arc historique
 
-Même lorsque le protagoniste est surnaturel ou demi-divin, la Chronique doit lui conserver :
-- blessures crédibles ;
-- proches vulnérables ;
-- limites matérielles ;
-- coûts d'utilisation de pouvoirs ;
-- erreurs d'interprétation possibles.
+Livia apprend que la force des institutions se juge à leur capacité réelle de protéger ; son voyage n'efface ni ses convictions ni son aptitude à reconstruire. Le sauvetage final par **l'ordre fondé par Cassian** lui permet d'atteindre la future [[Varennie]]. Elle connaît une vie familiale heureuse, et une possible réunion bienveillante avec [[Nyrelle]].
 
-## Arc
-
-Le protagoniste commence face à la question suivante :
-
-> les institutions meurent plus lentement que les gens qu’elles prétendent protéger
-
-Son évolution doit modifier sa manière d'utiliser le savoir familial plutôt que produire seulement une augmentation de puissance.
+Pour les maternités conditionnelles et leur statut : [[Pactes de maternité — vampire et cambion]]. Cette note définit un passé historique, **pas** un personnage-joueur ou une progression à coder.

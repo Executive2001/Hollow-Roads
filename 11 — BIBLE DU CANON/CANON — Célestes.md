@@ -116,7 +116,6 @@ Ils peuvent rester dans l’apparence humaine de l’hôte, même lors d’une i
 Aucune signature oculaire céleste canonique n’utilise de rune ou motif géométrique.
 
 Voir [[04 — LORE/Surnaturel/Manifestations oculaires|Manifestations oculaires]] et [[04 — LORE/Surnaturel/Formes supérieures|Formes supérieures]].
-<<<<<<< HEAD
 
 ## Nom du Créateur
 
@@ -127,5 +126,13 @@ Dans la hiérarchie céleste, seuls les **huit Princes Archontes originels** con
 Les Célestes de rang inférieur, y compris les Messagers, parlent du **Père** ou du **Créateur** et ne connaissent pas ce nom sauf exception future explicitement canonisée.
 
 Cette règle s’applique notamment à [[Sairiel]] pendant LA PREMIÈRE ALLIANCE.
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Rectification canonique — 29 octobre 2026
+
+Une âme humaine peut **choisir** de devenir Céleste, renonçant à la paix éternelle du Paradis. Elle conserve **tous ses souvenirs** et sa personnalité. Toute âme transformée commence au **rang le plus bas** ; promotions accordées par **Archonte / Prince Archonte** (ou Aurelian dans ses cités) avec transfert d’**énergie céleste**, jusqu’au rang maximal **Archonte** (jamais Prince Archonte par promotion).
+
+Les Célestes infernaux **nés de la grâce d’Aurelian** ont **grâce rouge et ailes noires** ; cette coloration n’altère pas leur personnalité. **Aurelian lui-même a la lumière rouge MAIS les ailes blanches**. Ne pas confondre ces transformés avec les compagnons célestes originels exilés.
+
+Voir [[CANON — Célestes infernaux et grâce d’Aurelian]], [[CANON — Promotions célestes et infernales]], [[CANON — Aurelian, souveraineté et puissance restaurée]].

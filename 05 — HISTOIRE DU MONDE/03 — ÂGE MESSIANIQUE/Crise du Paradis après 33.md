@@ -10,11 +10,6 @@ tags:
 title: Crise du Paradis après 33
 section: HISTOIRE DU MONDE
 ---
-<<<<<<< HEAD
-=======
-
-# Crise du Paradis après 33
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 # Crise du Paradis après 33 — datation rectifiée
 

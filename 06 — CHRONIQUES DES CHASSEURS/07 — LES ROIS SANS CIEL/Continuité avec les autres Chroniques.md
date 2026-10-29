@@ -12,26 +12,18 @@ chronicle: LES ROIS SANS CIEL
 
 # Continuité avec les autres Chroniques
 
-## Précédent
+## [[LE CRÉPUSCULE DU TONNERRE]] (début 412 EC)
 
-[[06 — CHRONIQUES DES CHASSEURS/06 — APRÈS LE TOMBEAU/APRÈS LE TOMBEAU|APRÈS LE TOMBEAU]]
+[[Kaelor]] et [[Thaelys]] fuient les chasseurs de pouvoirs divins après la destruction du centre terrestre d'[[Oryssia]]. Ils s'intègrent dans la future [[Varennie]] sous identité sociale de **réfugiés humains**. Aucun croisement nécessaire avec Livia et Aren ; l'Empire s'effondre principalement pour des raisons humaines.
 
-## Suivant
+## [[APRÈS LE TOMBEAU]] et Cassian
 
-[[06 — CHRONIQUES DES CHASSEURS/08 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
+L'**ordre protecteur fondé par [[Cassian Varel]] en 34 EC** survit aux générations et sauve Livia/Aren du péril final vers 422. Ce n'est pas [[La Veille]], ordre institué après 1307–1315.
 
-## Transmission
+## [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]] (624–632 EC, date de scellement de travail)
 
-Montre pourquoi les Vesper apprennent très tôt que les catastrophes humaines ne doivent pas être attribuées mécaniquement aux monstres.
+[[Melekhar]] agit comme faux Créateur ; [[Azar Nahir]] le scelle, sans faire disparaître la Foi nahrite ni son pacte sur les âmes. Si [[Khaeren]] est né en 421, il aurait **environ 211 ans en 632** ; son rapport aux hiérarchies après scellement reste à arbitrer.
 
-## Élément infernal récurrent
+## Hollow Roads et les Vesper
 
-Un démon de Korvath transforme la pénurie en instrument de domination : il ne crée pas la crise alimentaire, mais détourne les stocks et pactes de distribution.
-
-L'objectif n'est pas que le même démon soit responsable de toute l'histoire, mais que la présence infernale forme un fil rouge reconnaissable.
-
-## Héritage aelyrien
-
-L’Empire en fragmentation est l’[[Auréliens impériaux|Empire Aurélien]], héritier impérial de l’ancien [[Aelyrion]].
-
-Une future Chronique centrée sur la fille de [[Kaelor]] se déroule en parallèle de cette période et montrera un autre angle de la crise impériale. Les deux récits ne doivent pas être fusionnés : Livia Varel conserve sa propre intrigue et sa propre région.
+La **fratrie Vesper** découvre des **traces, archives et récits**, qui pourront donner lieu à des ellipses lors de **l'écriture de Hollow Roads**. [[Nyrelle]] peut être une alliée indépendante. [[Khaeren]] peut devenir un adversaire. **Nyrelle et Khaeren n'ont aucune intrigue entre eux.** Voir [[CANON — Chroniques historiques, traces et ellipses Vesper]].

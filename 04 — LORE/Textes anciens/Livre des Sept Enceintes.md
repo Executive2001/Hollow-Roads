@@ -43,3 +43,9 @@ Une traduction de travail doit conserver les termes incertains au lieu de choisi
 ## Potentiel horrifique
 
 Une source devient inquiétante lorsqu'un détail apparemment absurde dans un texte ancien correspond exactement à une anomalie contemporaine observable.
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+« Sept Enceintes » est ici une **tradition textuelle et architecturale locale**. Ce titre ne signifie **pas** qu’il existe sept Sceaux de l’Apocalypse : ces derniers se comptent par centaines et conditionnent la libération cosmologique globale. [[Sceaux de l’Apocalypse]].

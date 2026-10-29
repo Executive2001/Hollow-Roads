@@ -1,15 +1,7 @@
 ---
 type: texte_ancien
-<<<<<<< HEAD
 status: canon
 tags: [hollow-roads, lore, textes]
-=======
-status: draft
-tags:
-- hollow-roads
-- lore
-- textes
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Stèles d’Avesh — corpus
 section: LORE
 ---

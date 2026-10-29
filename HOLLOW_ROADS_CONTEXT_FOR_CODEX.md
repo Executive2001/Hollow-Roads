@@ -2343,3 +2343,52 @@ Au Ve siècle, parallèlement à LES ROIS SANS CIEL (Livia), une Chronique au ti
 
 **Draft maintenu** : le titre de chronique « LE CRÉPUSCULE DU TONNERRE », les prénoms **Thaelys** et **Ilysera**, la Maison **Ilyrides**, **Varnek Tharos**, **Maeron Vask**, les appellations **Preneurs de Couronnes** et **Harnois d'Usurpation**, les dates d'étapes 413–420, les morts proposées en 418/419 et « Val des Aulnes ». L'arc de [[Livia Varel]] dans [[LES ROIS SANS CIEL]] reste **412–439 EC** et indépendant.
 <!-- CODEX-EXIL-EDRIA-2026-10-21:END -->
+
+<!-- MAJ-CODEX-LIVIA-EDRIA-2026-10-22:START -->
+# MISE À JOUR PRIORITAIRE — Livia, Aren, Nyrelle, Khaeren et Edria (22 octobre 2026)
+
+> **En cas de contradiction avec des paragraphes plus anciens de ce fichier, la section présente et les deux nouveaux fichiers CANON ci-dessous prévalent.** Les anciennes descriptions de Livia à 32 ans en 412 ne sont plus valides.
+
+## Nouvelle méthode
+
+Les Chroniques historiques **ne sont pas à concevoir comme jeux autonomes ou livres séparés maintenant**. Elles constituent des fragments/ellipses du passé que la fratrie Vesper découvrira pendant **Hollow Roads**. Développer d'abord l'histoire réelle, les âges, filiations, pouvoirs, contextes, institutions et **traces documentaires**. Report de la prose détaillée, scènes, dialogues, quêtes et gameplay à l'écriture principale.
+
+## Livia et Aren
+
+[[Livia Varel]] a **26 ans en 412 EC**, naissance vers 386, soigneuse humaine, marquée par [[Kaelor]] sans magie maîtrisée. Son fils **[[Aren Varel]] a trois ans en 412** (naissance vers 409) et l'accompagne. Il acquiert, selon les années, des capacités de vigilance, défense, fronde, bâton et premiers soins. Il **sauve et défend parfois sa mère** sans être un demi-dieu. L'ordre protecteur fondé en **34 EC** par [[Cassian Varel]] les sauve du dernier danger **vers 422 (date de travail)**, puis ils vivent dans l'ouest d'[[Edria]], la future [[Varennie]]. Cet ordre n'est **pas La Veille**, dont la fondation est bien plus tardive. La lignée humaine passe par Aren ; il a une partenaire et des enfants, ce qui **rend Livia heureuse**. Sa mort est **naturelle, de vieillesse**, date non arrêtée.
+
+## Maternités surnaturelles conditionnelles
+
+**Pacte Saevran** (chef Vampire noble/supérieur, nom provisoire) : facultatif ; mère et Aren protégés, Livia libre de partir après la naissance ; fille [[Nyrelle]] née vers 414 si pacte en 413. Nyrelle est Vampire née (éveil normal à **25 ans en 439**), porte la marque de Kaelor (puissance Alpha non fondatrice ; magie à apprendre). Saevran est lié par **honneur** à empêcher **seulement une attaque mortelle imminente d'Ishraek contre Livia**, sans intervenir contre les périls non mortels. **Il gagne le duel**. La délivrance générale reste l'œuvre de l'ordre de Cassian. Nyrelle revient **très chaleureusement** rencontrer Livia et Aren à 25 ans et rend visite à la famille jusqu'à la mort naturelle d'Aren ; future alliée des Vesper **possible**.
+
+**Pacte Ishraek** (nom provisoire d'un Démon majeur lié à [[Korvath]] et [[Melekhar]]) : facultatif, cumulable ; conception cambion selon les règles du bestiaire (hôte humain), naissance proposée en 421 de **[[Khaeren]]**, fils à signature de Démon majeur + marque de Kaelor. Il possède son **libre arbitre**, choisit de servir Melekhar, se moque de sa mère et commet des massacres ; ses **éclairs rouges** détruisent notamment un village selon des témoins. Possibilité de contrôle du vieillissement selon le rang de l'Infernal. Nyrelle et Khaeren **n'ont aucune rencontre, alliance, rivalité, quête ni lien personnel**, même s'ils sont issus de la même mère. Une histoire future opposant ces deux-là **serait un contresens**.
+
+Les naissances sont **indépendantes et compatibles dans la même chronologie** mais le choix d'une **unique histoire historique obligatoire** n'a pas encore été définitivement fait ; ne pas faire des quatre anciennes « fins de jeu » quatre histoires simultanément réelles. L'existence des enfants d'Aren ne dépend d'aucun pacte.
+
+## Histoire post-439
+
+Entre **439 et 632 EC**, les royaumes successeurs d'Edria se consolident ; la future Varennie ne préexiste pas comme État moderne ; l'[[04 — LORE/Religions/Voie d’Eliam|Éliamisme]] gagne un rôle institutionnel à [[Oryssia]] reconstruite, [[Orath]] restant le lieu de l'exécution et de la résurrection d'Eliam. L'ordre de Cassian conserve son indépendance relative et archives. [[Kaelor]] et [[Thaelys]] poursuivent discrètement leur intégration dans l'ouest d'Edria. Si Khaeren est né en 421, il a environ **211 ans en 632** (datation de travail du scellement de Melekhar). Son éventuelle fidélité post-scellement à Melekhar, plutôt qu'à Aurelian, est une **hypothèse à confirmer**. Ne pas commencer une nouvelle Chronique **LE FAUX DIEU** sans avertir le créateur.
+
+## Notes de référence obligatoires
+
+- [[CANON — Livia, Aren et descendances 412–439 EC]]
+- [[CANON — Chroniques historiques, traces et ellipses Vesper]]
+- [[Chronologie 412–439 EC — Livia, Aren et les pactes]]
+- [[Pactes de maternité — vampire et cambion]]
+- [[Épilogue familial — Aren, Nyrelle et les rumeurs de Khaeren]]
+- [[Chronologie 439–632 EC — jalons et propositions]]
+- [[Khaeren — carrière infernale et scellement de Melekhar]]
+<!-- MAJ-CODEX-LIVIA-EDRIA-2026-10-22:END -->
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+### Consolidation canonique du 23 octobre 2026 — lire avant toute modification
+
+- Source de vérité : [[CANON — Le Faux Dieu, 624–632 EC — consolidation]], [[CANON — Sceaux de l’Apocalypse et libération générale]], [[CANON — Possessions infernales et tatouages de protection]], [[CANON — Marque de Kaelor et personnes mortes]].
+- **Centaines de Sceaux de l’Apocalypse**, pas sept ; rupture de tous = libération des emprisonnés concernés sauf Primordiaux ; Aurelian revient sur Terre, Melekhar sort d’un **cube indestructible** contenant le corps vivant possédé d’Azar.
+- Tous les humains non protégés par tatouage anti-possession infernale peuvent être possédés par les Infernaux, sans consentement. Seuls les Archontes peuvent avoir des difficultés particulières avec leurs hôtes humains.
+- **Marque de Kaelor sans effet sur les morts**.
+- [[PLAN — 16 Chroniques postérieures au Faux Dieu]] : 16 nouveaux emplacements acceptés, titres et dates provisoires, 41 Chroniques au total avec les existantes.
+- **Ne pas confondre** l’architecture locale des Sept Enceintes de Nahir et les centaines de sceaux apocalyptiques.

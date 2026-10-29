@@ -40,3 +40,9 @@ Un affrontement réussi peut consister à :
 ## Savoir
 
 L'identification correcte d'une menace doit souvent offrir un avantage plus important qu'une simple amélioration statistique.
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Orientations actualisées :** infiltration, dissimulation, collecte de manuscrits, espionnage, fuite, enquête, protection de victimes et combats dangereux contre Infernaux. Azar ignore sa marque et n’obtient aucun pouvoir de foudre comme résolution finale. Son sacrifice et son échec religieux sont fixes.

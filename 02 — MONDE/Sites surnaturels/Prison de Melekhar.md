@@ -12,33 +12,26 @@ section: MONDE
 
 # Prison de Melekhar
 
-- **Localisation :** Nahir, Nahrim
-- **Type :** scellement infernal majeur
-- **Statut :** à préciser selon la période
+**Localisation :** sous le complexe sacré de Nahir, Nahrim. **État :** prison fermée de 632 EC jusqu’à la condition apocalyptique générale.
 
-## Description matérielle
+Le centre du site est le [[Cube vivant d’Azar]], **absolument indestructible**. Melekhar occupe le corps biologiquement vivant d’Azar. L'âme et l'esprit d'Azar sont progressivement annihilés.
 
-Sous le complexe sacré de Nahir, plusieurs couches de structures, rites et interdictions forment une prison dont l’histoire publique ne révèle pas la fonction réelle.
+### Ouverture
 
-## Phénomène
+La cellule reste fermée tant que l'ensemble des **centaines de [[Sceaux de l’Apocalypse]]** n'a pas été brisé. Leur rupture générale libère également toutes les autres entités emprisonnées concernées, hors Primordiaux. **Sept** ne désigne ni leur nombre ni sept points faibles du cube.
 
-La libération de Melekhar pendant Hollow Roads fait de ce site l’un des points de rupture les plus importants du monde.
+### Environnement
 
-## Protocole d’approche
+Le [[Sanctuaire de la Première Parole]] et ses usages peuvent soutenir des protections locales ; interventions et fouilles risquent de perturber ces usages, mais ne brisent pas les parois indestructibles du cube.
 
-Avant intervention :
-1. confirmer la localisation ;
-2. vérifier risques physiques et propriété ;
-3. établir une ligne de communication ;
-4. documenter l’état initial ;
-5. identifier le phénomène avant de choisir un rituel ou une arme.
+### Sources
 
-## Niveau de secret
+[[Scellement de Melekhar à Nahir]] ; [[Libération de Melekhar]] ; [[CANON — Sceaux de l’Apocalypse et libération générale]].
 
-Variable selon la période et les autorités locales. Un site connu des habitants peut être ignoré du gouvernement, et inversement.
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
 
-## Lore associé
+## Mémoire (canon du 29 octobre 2026)
 
-- [[Sceau de Melekhar — histoire occulte]]
-- [[Chant du Dernier Sceau]]
-- [[Melekhar est le Faux Créateur]]
+Azar et Melekhar sont **oubliés de la mémoire collective**. Le nom « Prison de Melekhar » est un **titre de référence pour la bible de l’auteur**, pas un nom réellement connu des habitants contemporains. Le cube demeure indestructible, indépendamment des pèlerinages et des salles qui l’entourent.
+
+[[CANON — Effacement d’Azar et Melekhar]].

@@ -24,11 +24,7 @@ chronicle: LE SANG DES DIEUX
 - Son premier cercle militaire comprend Maron, Deryon, Lykas, Melyon et Oren sous l'autorité élargie de Syréon.
 - Rhynea Oryonide sert directement Oryon et n'est pas militaire humaine.
 - Les romances possibles de cette Chronique sont humaines : Nélia, Doria ou aucune.
-<<<<<<< HEAD
 - Il n'y a pas de romance Valkae dans LE SANG DES DIEUX ni dans L’ODYSSÉE DU TONNERRE.
-=======
-- Il n'y a pas de romance Valkae dans LE SANG DES DIEUX ni dans LE DERNIER HÉROS.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 - Kaelor manifeste progressivement les pouvoirs hérités d'Oryon puis découvre sa paternité.
 - La guerre majeure oppose les Aelyriens aux Khemaris après une crise centrée sur les routes de la Mer d'Aster et Thérakos.
 - La guerre possède des causes humaines avant l'escalade des Panthéons.
@@ -91,11 +87,7 @@ La Maison de la future mère Valkae et le titre de cette Chronique ultérieure r
 - Le conflit se conclut par un traité sur les routes, taxes, ports, prisonniers et sécurité des échanges.
 - Kaelor retourne auprès de Myréa après la guerre.
 - Oryssia commence immédiatement à transformer le duel en légende exagérée.
-<<<<<<< HEAD
 - La dernière transition conduit vers une mission hors du territoire d'Oryssia et prépare l'odyssée de L’ODYSSÉE DU TONNERRE.
-=======
-- La dernière transition conduit vers une mission hors du territoire d'Oryssia et prépare l'odyssée de LE DERNIER HÉROS.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 <!-- FIXES-18-22-2026-09-26:END -->
 
 <!-- SANG-DES-DIEUX-CANON-FINAL-2026-09-26:START -->

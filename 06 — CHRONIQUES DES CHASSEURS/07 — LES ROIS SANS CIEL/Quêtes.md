@@ -35,3 +35,7 @@ Les récompenses privilégiées sont :
 - accès ;
 - matériel spécifique ;
 - nouvelle entrée d'archive.
+
+<!-- NOTE-PRIORITE-HISTORIQUE-2026-10-22 -->
+> [!caution] Archive de conception — adaptation éventuelle
+> Ces propositions de **gameplay, quêtes, fins interactives, statistiques ou rythme jouable** ne définissent plus la direction active : les Chroniques seront des **ellipses historiques intégrées à l’écriture de Hollow Roads**. Priorité au canon : [[CANON — Chroniques historiques, traces et ellipses Vesper]] et [[CANON — Livia, Aren et descendances 412–439 EC]]. Les détails ci-dessous sont **anciens / non verrouillés**, conservés pour mémoire.

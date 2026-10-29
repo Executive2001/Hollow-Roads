@@ -13,20 +13,16 @@ chronicle: LES ROIS SANS CIEL
 
 # Présence infernale
 
-## Présence obligatoire
+## Faits structurants
 
-Un démon de Korvath transforme la pénurie en instrument de domination : il ne crée pas la crise alimentaire, mais détourne les stocks et pactes de distribution.
+Un Démon relevant de **[[Korvath]]**, Prince Archidémon de la Famine, profite des institutions du **Roi des Greniers** pour utiliser le ravitaillement, les contrats et le manque comme mécanismes de domination. Il **n'est pas à l'origine de la fragmentation humaine de l'Empire**.
 
-## Fonction
+## Ishraek — nom proposé
 
-L'Infernal de cette Chronique doit laisser :
-- un motif comportemental ;
-- une trace rituelle ou matérielle ;
-- une conséquence humaine ;
-- au moins un élément reconnaissable plus tard par les Vesper.
+[[Ishraek]] est le nom provisoire retenu pour un **Démon majeur**, subordonné à Korvath et à [[Melekhar]]. Ce rang, si confirmé, permet à son Cambion [[Khaeren]] de développer une puissance remarquable et le potentiel de maîtrise de son vieillissement. Le Démon peut proposer à [[Livia Varel]] un pacte de maternité facultatif, sans empêcher son refus.
 
-## Limite
+## Menace finale
 
-Les démons ne remplacent pas les responsabilités humaines propres à l'époque.
+Livia rassemble des savoirs et des traces permettant aux protecteurs de l'**ordre de Cassian** de neutraliser l'ancrage terrestre du Démon. Si [[Nyrelle]] existe, [[Saevran]] intervient au **moment de l'attaque mortelle imminente**, **gagne**, puis laisse l'ordre sauver les réfugiés. Sans pacte vampirique, l'ordre peut assurer le secours par l'enquête sur les ancrages.
 
-Ils peuvent profiter d'une guerre, d'un crime, d'une épidémie ou d'une persécution sans l'avoir créée.
+Voir [[Pactes de maternité — vampire et cambion]] · [[Dernier secours — ordre de Cassian et duel de Saevran]].

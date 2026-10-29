@@ -61,3 +61,9 @@ Les protagonistes plus anciens sont des survivants, soldats, voyageurs, érudits
 <!-- MAJ-DEUX-CHRONIQUES-2026-10-21:START -->
 Deux Chroniques **parallèles** couvrent la crise du Ve siècle : [[LES ROIS SANS CIEL]] (Livia Varel, 412–439 EC) et [[LE CRÉPUSCULE DU TONNERRE]] (titre de travail ; Kaelor et sa fille Valkae). Ne pas imposer de rencontre entre les protagonistes. La dilution de puissance spontanée dans les branches humaines ne supprime pas les marques divines héritées, **cumulables** et activables par apprentissage. Voir [[CANON — Marques divines et filiations composites]].
 <!-- MAJ-DEUX-CHRONIQUES-2026-10-21:END -->
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Plan chronologique actualisé :** 25 Chroniques initiales (07 bis compris) + **16 nouveaux emplacements de Chroniques acceptés**, tous après 632 EC = **41**. [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/PLAN — 16 Chroniques postérieures au Faux Dieu|Voir la liste par dates et espèces]]. Les 16 créations sont encore des **plans**, pas des récits finalisés.

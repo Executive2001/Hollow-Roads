@@ -6,10 +6,7 @@ tags:
 - hollow-roads
 - histoire
 - eliam
-<<<<<<< HEAD
 - arrestation
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 - execution
 title: Arrestation et exécution d’Eliam
 section: HISTOIRE DU MONDE

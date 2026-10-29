@@ -10,24 +10,14 @@ section: CHRONIQUES DES CHASSEURS
 chronicle: LES ROIS SANS CIEL
 ---
 
-# Compagnons et relations
+# Compagnons et relations — mémoire historique
 
-## Compagnons
+**[[Livia Varel]] et [[Aren Varel]]** forment le noyau affectif. Ils traversent l'exil ensemble ; Aren grandit et apprend à protéger sa mère. Leur lien ne doit pas faire d'un garçon de trois ans un combattant adulte.
 
-- chirurgien vétéran
-- Vampire archiviste
-- soldate chargée de l’évacuation
+**L'ordre fondé par [[Cassian Varel]]** assure le secours du dernier danger en protégeant les innocents indépendamment de leur nom. [[La Veille]] ne porte pas encore ce nom en 422 EC.
 
-## Dynamiques relationnelles
+**[[Saevran]]**, chef vampire (nom provisoire), peut proposer un pacte de maternité donnant naissance à [[Nyrelle]]. Leur fille grandit dans le clan, revient chaleureusement rencontrer sa mère et son frère à 25 ans, puis maintient les visites jusqu'à la mort naturelle d'Aren. Le serment de Saevran est limité à l'attaque mortelle d'[[Ishraek]].
 
-Chaque compagnon est écrit comme un personnage autonome. Il doit pouvoir :
-- contredire le protagoniste ;
-- partir ;
-- être sauvé ou perdu lorsque le canon le permet ;
-- conserver un intérêt personnel.
+**[[Khaeren]]**, fils Cambion conditionnel, ignore Livia et sa famille humaine. Il n'a **aucun lien avec Nyrelle**.
 
-## Famille
-
-La lignée Vesper est une continuité, pas une obligation d'accord.
-
-Les conflits familiaux doivent compter autant que les liens de sang.
+Les noms Néria, Tiber, Rhéna, Dara, Éléane et autres compagnons demeurent des pistes : [[Personnages secondaires et lieux — propositions non verrouillées]].

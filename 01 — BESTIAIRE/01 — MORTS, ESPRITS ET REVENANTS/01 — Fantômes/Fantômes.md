@@ -4,11 +4,7 @@ status: canon
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-<<<<<<< HEAD
 revision_bestiaire: 2026-10-16
-=======
-revision_bestiaire: 2026-09-22
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 categorie: Morts, esprits et revenants
 alpha: '[[Alpha — Le Premier Mort Lié]]'
 tags:

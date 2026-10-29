@@ -45,10 +45,10 @@ Sa bestialité est une **maîtrise du corps**, pas une perte de raison.
 
 ## Rapport à Aurelian
 
-Melekhar possède une puissance globale comparable à [[Aurelian]] après sa Chute.
+Historique : **pendant la phase d’affaiblissement suivant sa Chute**, [[Aurelian]] est globalement comparable à Melekhar. **Plus tard, il recouvre sa pleine puissance de Prince Archonte** et devient l’être le plus puissant actif des Enfers pendant la captivité de Melekhar. Un Prince Archidémon demeure inférieur à un Prince Archonte.
 
-- Aurelian intact : supérieur.
-- Aurelian déchu : équivalent global.
+- Aurelian restauré : Prince Archonte pleinement puissant.
+- Aurelian temporairement affaibli après la Chute : équivalence historique.
 - À Kharoth : avantage environnemental à Melekhar.
 - À Nelyrion ou dans une zone préparée : Aurelian peut compenser par technique, seuils et architecture.
 
@@ -131,3 +131,17 @@ Une conception viable peut se produire par l’intermédiaire d’un humain poss
 Le projet de Narakh durant L’ÂGE DES MONSTRES est le premier programme historiquement détaillé dans le canon où Melekhar encourage explicitement la formation de Cambions comme force potentielle du monde matériel.
 
 Melekhar ne possède cependant ni leur âme ni leur volonté. Leur loyauté dépend de l’éducation, de la culture et des choix individuels.
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Rectification canonique — 29 octobre 2026
+
+Les Démons provenant d’âmes humaines sont **créés par torture et perversion de l’âme**, **conservent tous leurs souvenirs**, et ont une personnalité corrompue sans devenir obligatoirement cruels : les instincts destructeurs sont renforcés et plus faciles à déclencher. **Une seule méthode peut inverser cette transformation**, réservée aux épreuves spéciales de Hollow Roads.
+
+Les âmes transformées commencent au **rang le plus bas**. Promotions par un **Archidémon ou Prince Archidémon**, avec apport d’**énergie infernale** ; **Archidémon** est le rang le plus élevé accessible par promotion, jamais Prince Archidémon.
+
+Les Démons **sous les ordres directs de Melekhar** constituent une exception : perversion totale (100 %), soumission à sa volonté, bas instincts déclenchés automatiquement. À l’Apocalypse, tous les croyants nahrites vivants liés au Pacte sont automatiquement transformés, leur corps servant de propre hôte.
+
+L’ancienne comparaison de puissance « Aurelian déchu ≈ Melekhar » reste une **description d’une phase historique**, et non de la puissance restaurée d’Aurelian. **Un Prince Archonte est toujours supérieur à un Prince Archidémon**.
+
+Voir [[CANON — Transformation des âmes, mémoire et réversibilité]], [[CANON — Promotions célestes et infernales]], [[CANON — Apocalypse et destin des Nahrites]], [[CANON — Aurelian, souveraineté et puissance restaurée]].

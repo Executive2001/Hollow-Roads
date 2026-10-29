@@ -184,3 +184,16 @@ La ligne ancienne « après 33 : Theon et Eliam quittent » est **supersédée**
 
 **412 EC** : assassinat de la mère Valkae de la fille de [[Kaelor]] par des chasseurs de pouvoirs divins ; fermeture des portails du [[Panthéon Aelyrien]] ; destruction du centre de pouvoir d'[[Oryssia]] dans les révoltes contre l'Empire. Kaelor choisit de rester sur Terre et fuit avec sa fille vers la façade varennienne d'[[Edria]]. Leur présentation sur place : **père et fille humains réfugiés de l'Empire**, d'apparence **22/18 ans**. Installation sur plusieurs années, date finale **vers 420 proposée**. La crise sociale/impériale continue en [[LES ROIS SANS CIEL]] (412–439 EC). Voir [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
 <!-- HIST-412-EXIL-2026-10-21:END -->
+
+<!-- ACTUALISATION-LIVIA-EDRIA-2026-10-22:START -->
+## 412–632 EC — mise à jour de continuité
+
+- **412 EC** : cœur terrestre politique et religieux d'[[Oryssia]] détruit ; guerre et fragmentation humaine de l'Empire aurélien. [[Livia Varel]] **26 ans**, son fils [[Aren Varel]] **3 ans**, début de leur exil ; même période que [[LE CRÉPUSCULE DU TONNERRE]], mais histoires distinctes.
+- **413–421 EC — chronologie proposée** : maternités surnaturelles facultatives et cumulables de Livia : [[Nyrelle]] Vampire née vers **414**, [[Khaeren]] Cambion né vers **421**. Leur inscription dans l'unique historique canonique reste à déterminer ; **aucune relation personnelle Nyrelle–Khaeren**.
+- **Vers 422 EC** : [[Aren Varel]] (environ 13 ans) contribue à protéger sa mère ; l'**ordre fondé par [[Cassian Varel]] en 34 EC** les délivre du dernier péril. [[Saevran]] gagne le combat contre [[Ishraek]] uniquement dans la branche du serment vampirique et au coup mortel imminent.
+- **439 EC** : épilogue familial, Aren adulte et père de famille, Livia heureuse grand-mère ; si née en 414, Nyrelle atteint **25 ans**, s'éveille comme Vampire et retrouve chaleureusement Livia/Aren. Rumeurs d'un Cambion à **foudre rouge** si Khaeren est né.
+- **439–632 EC** : consolidation des royaumes successeurs sur [[Edria]], essor progressif des institutions éliamites à [[Oryssia]] tandis qu'[[Orath]] demeure lieu historique d'Eliam ; familles Varel, traditions et archives de l'ordre protecteur persistent.
+- **624–632 EC** : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]] : imposture de Melekhar et scellement par [[Azar Nahir]] ; **632 EC est une datation de travail**, non une nouvelle confirmation de date. Si né en 421, Khaeren a environ **211 ans en 632**.
+
+Pour le développement historique de référence : [[CANON — Livia, Aren et descendances 412–439 EC]] · [[Chronologie 439–632 EC — jalons et propositions]]. Les Chroniques sont des **ellipses du passé** à révéler lors de l'écriture de Hollow Roads, pas des scénarios autonomes à programmer.
+<!-- ACTUALISATION-LIVIA-EDRIA-2026-10-22:END -->

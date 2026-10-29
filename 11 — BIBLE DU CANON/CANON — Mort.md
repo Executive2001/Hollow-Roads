@@ -114,3 +114,15 @@ La Mort n'est pas omnisciente. Elle peut comprendre extraordinairement bien son 
 - Personnage : [[08 — PERSONNAGES/Primordiaux/Mort|Mort]]
 - Règles : [[04 — LORE/Surnaturel/Mort, résurrection et retour|Mort, résurrection et retour]]
 - Serviteurs : [[Faucheuses]]
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Rectification — Âmes transformées et mémoire (29 octobre 2026)
+
+- **Âme humaine → Démon :** torture et perversion ; **tous les souvenirs sont conservés** malgré la corruption de la personnalité et le renforcement des mauvais instincts. Cruauté non obligatoire. **Une voie unique de réversibilité** existe mais reste secrète jusqu’aux épreuves de Hollow Roads.
+- **Âme humaine → Céleste :** décision libre en renonçant à la paix éternelle, souvenirs et personnalité conservés, y compris par la grâce d’Aurelian dans ses cités.
+- Les âmes transformées commencent au **rang inférieur**, puis peuvent être promues selon les systèmes de leurs royaumes.
+- La **marque de Kaelor n’a aucun effet sur un mort**. L’annihilation de l’âme d’Azar est distincte d’une transformation infernale réversible.
+- **Toutes** les âmes nahrites décédées liées au Pacte sont transformées en Démons par torture et perversion ; leur arrivée n’implique pas forcément transformation instantanée, mais le canon ne prévoit pas d’exception durable à la transformation.
+
+Voir [[CANON — Transformation des âmes, mémoire et réversibilité]] et [[CANON — Apocalypse et destin des Nahrites]].

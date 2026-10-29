@@ -33,3 +33,18 @@ Voir [[CANON — Règles immuables]].
 - [[11 — BIBLE DU CANON/CANON — Surnaturel|CANON — Surnaturel]]
 - [[11 — BIBLE DU CANON/CANON — Vesper|CANON — Vesper]]
 - [[11 — BIBLE DU CANON/RETCONS|RETCONS]]
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Consolidation du 29 octobre 2026 — Le Faux Dieu et les âmes
+
+Notes de référence prioritaires en cas de désaccord avec de vieux brouillons :
+- [[CANON — Transformation des âmes, mémoire et réversibilité]]
+- [[CANON — Célestes infernaux et grâce d’Aurelian]]
+- [[CANON — Promotions célestes et infernales]]
+- [[CANON — Aurelian, souveraineté et puissance restaurée]]
+- [[CANON — Apocalypse et destin des Nahrites]]
+- [[CANON — Effacement d’Azar et Melekhar]]
+- [[JOURNAL — Reprise de l’archive du 23 octobre et corrections du 29 octobre 2026]]
+
+Les **16 Chroniques nouvelles** figurent déjà dans l'archive du 23 octobre sous [[PLAN — 16 Chroniques postérieures au Faux Dieu]].

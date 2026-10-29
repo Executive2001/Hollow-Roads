@@ -21,11 +21,7 @@ Un Cambion possède une nature à la fois humaine et infernale. Il n'est ni un h
 
 ## Naissance
 
-<<<<<<< HEAD
 Une voie canonique d’un Cambion est une **conception entre deux humains**, dont l’un est possédé par l’Infernal qui transmet sa signature au moment de la conception. L’hôte peut être le père biologique ou la mère biologique. Dans tous les cas, l’enfant possède un corps propre, une âme propre et un libre arbitre complet.
-=======
-La voie canonique d’un Cambion est une **conception entre deux humains**, dont l’un est possédé par l’Infernal qui transmet sa signature au moment de la conception. L’hôte peut être le père biologique ou la mère biologique. Dans tous les cas, l’enfant possède un corps propre, une âme propre et un libre arbitre complet.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Ascendance
 
@@ -91,7 +87,6 @@ Il ne dépend pas de la Loi de l’Ancrage pour demeurer sur Terre.
 La croissance et le vieillissement sont humains par défaut tant que la puissance individuelle ne permet pas de les contrôler. À partir d’un certain niveau, un Cambion peut **laisser son corps vieillir normalement ou bloquer consciemment son âge**. Les individus approchant la puissance d’un Archidémon peuvent, pour certains, **rajeunir ou vieillir volontairement** en restructurant réellement leur corps. Cette capacité ne modifie ni les souvenirs ni le temps vécu.
 
 Les descendants de Vezrakh à Narakh ne reçoivent pas automatiquement cette maîtrise : leur niveau de contrôle individuel doit être établi séparément. Les Valkaes et Kairnides ne sont pas concernés par ces règles hybrides.
-<<<<<<< HEAD
 
 ## Navigation
 
@@ -101,5 +96,3 @@ Les descendants de Vezrakh à Narakh ne reçoivent pas automatiquement cette ma�
 <!-- MAJ-COMPOSITES-2026-10-21:START -->
 Le cas hôte humain précédemment décrit n’est **plus exhaustif**. Voir [[CANON — Marques divines et filiations composites]] : ascendances compatibles de monstres humanoïdes intelligents, rareté extrême, transmission filtrée dès la seconde génération. Les Valkaes et Kairnides conservent leurs règles propres lorsqu’une signature de leur espèce participe à la généalogie ; ne pas inventer de nouvelles unions Valkae/Kairnide incompatibles.
 <!-- MAJ-COMPOSITES-2026-10-21:END -->
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

@@ -155,7 +155,6 @@ Les Valkaes du Panthéon servent directement les dieux et ne font pas partie de 
 
 Pendant la guerre contre les Khemaris, l'implication divine augmente progressivement à partir d'un conflit initialement humain. [[Oryon]] et [[Akar-Re]] ne commencent pas comme ennemis personnels.
 <!-- SANG-DES-DIEUX-MILITAIRE-2026-09-26:END -->
-<<<<<<< HEAD
 
 ## Navigation interne
 
@@ -173,5 +172,3 @@ L'intégration est réciproque : l'Empire adopte profondément la culture aelyri
 L'Empire finit par couvrir un espace trop vaste pour que les dieux aelyriens puissent le protéger partout de manière directe. Ils ne sont ni omniprésents ni omniscients. Des sanctuaires provinciaux et des cultes locaux servent de relais religieux et politiques, sans abolir les limites propres à chaque dieu.
 
 Le résultat est un empire politiquement plus unifié que son paysage surnaturel : son administration peut être centrale alors que sa protection divine reste distribuée.
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

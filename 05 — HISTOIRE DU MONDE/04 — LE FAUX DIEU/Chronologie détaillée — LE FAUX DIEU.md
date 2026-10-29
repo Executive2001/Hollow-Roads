@@ -50,3 +50,9 @@ Les dates intermédiaires précises restent `draft` tant qu'elles ne sont pas n�
 
 ## Lien
 Voir [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]].
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Progression complémentaire (événements intermédiaires proposés) :** 624–625 révélation et premières communautés ; 626 pouvoir de Sahrel et tribunaux ; 627 campagnes et massacre de Vareth ; 628 privilèges du prophète, violences, procès d’apostasie ; 629 enquête sur Vezhar ; 630 identification de Melekhar ; 631 préparation à Nahir ; **632 cube vivant d’Azar**. Les noms Sahrel, Vezhar, Nayra, Tarem, Madareth, Harun Varash et Vareth sont des propositions. Les **centaines de [[Sceaux de l’Apocalypse]]** remplacent définitivement toute supposition de sept verrous cosmiques.

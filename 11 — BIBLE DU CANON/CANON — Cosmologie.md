@@ -95,11 +95,7 @@ La [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] examine notamme
 
 Une âme peut évoluer après la mort.
 
-<<<<<<< HEAD
 [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|La Mort]] ne décide jamais de la destination morale. Elle et ses [[Faucheuses]] administrent le passage, mais la séparation corps/âme n’est pas irréversible par loi absolue : certaines puissances, dont La Mort elle-même, peuvent accomplir de véritables résurrections.
-=======
-[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] ne décide jamais de la destination morale : elle rend la séparation corps/âme irréversible.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Eshmara et Urveth
 
@@ -144,7 +140,6 @@ Après Sairn :
 Le sceau combine le refus des anciens seuils célestes et une incompatibilité spécifique entre la signature d'Aurelian et la Terre.
 
 Voir aussi [[CANON — Chute d’Aurelian et héritages]].
-<<<<<<< HEAD
 
 ## Secret du nom de Theon
 
@@ -161,5 +156,13 @@ Les quatre Primordiaux connus — [[Theon]], [[Noctis]], [[01 — BESTIAIRE/09 �
 Après sa résurrection, [[Eliam — Théandrin|Eliam]] demeure non primordial mais atteint le sommet connu des êtres non primordiaux. Il se situe immédiatement sous l'ordre de puissance des Primordiaux et au-dessus des Célestes, Infernaux, Dieux païens, demi-dieux et autres entités non primordiales connues.
 
 Cette hiérarchie de puissance n'accorde à personne l'omniscience. Voir [[CANON — Avenir, prédiction et causalité]].
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Rectification cosmologique — 29 octobre 2026
+
+Après les Primordiaux et [[Eliam — Théandrin|Eliam]], **Aurelian, Solvaris et Melekhar** sont les trois puissances majeures indiquées par l’auteur. **Aurelian a retrouvé la pleine puissance de Prince Archonte** au fil du temps ; **un Prince Archidémon reste toujours moins puissant qu’un Prince Archonte**. Cette hiérarchie n’établit pas de classement définitif entre les trois.
+
+Le Royaume infernal comprend des **cités célestes dirigées par Aurelian** et des **cités infernales autonomes des Princes Archidémons**, qui reconnaissent son autorité supérieure sans relever de son administration. Les âmes nahrites ne sont **pas sous son contrôle**.
+
+Les **centaines de Sceaux de l’Apocalypse** ne sont pas les « Sept Enceintes » d’une architecture : **tous** doivent être rompus pour libérer les prisonniers concernés, hors Primordiaux. Voir [[CANON — Aurelian, souveraineté et puissance restaurée]], [[CANON — Apocalypse et destin des Nahrites]].

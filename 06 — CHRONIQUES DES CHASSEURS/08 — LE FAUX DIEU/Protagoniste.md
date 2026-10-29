@@ -39,3 +39,9 @@ Le protagoniste commence face à la question suivante :
 > une religion peut être sincère même lorsque son événement fondateur a été manipulé
 
 Son évolution doit modifier sa manière d'utiliser le savoir familial plutôt que produire seulement une augmentation de puissance.
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Canon renforcé :** Azar porte la marque de Kaelor **sans en avoir connaissance** ; jamais activée volontairement. Il force Melekhar à le posséder en 632, meurt spirituellement par annihilation progressive, tandis que son corps reste vivant et emprisonné. Voir [[Azar Nahir]].

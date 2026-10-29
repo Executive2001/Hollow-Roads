@@ -6,10 +6,7 @@ tags:
 - histoire
 - avesh
 - antiquite
-<<<<<<< HEAD
 - juges
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Confédération des Juges aveshiques
 section: HISTOIRE DU MONDE
 ---

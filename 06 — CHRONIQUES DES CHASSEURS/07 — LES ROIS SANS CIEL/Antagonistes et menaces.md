@@ -12,20 +12,21 @@ chronicle: LES ROIS SANS CIEL
 
 # Antagonistes et menaces
 
-## Antagonistes principaux
+## Responsabilités humaines
 
-- roi pactisant
-- démon de famine
-- bandes humaines
+- Fragmentation impériale, répressions, désertions et massacres : causes et crimes humains.
+- Captivité, travail forcé, trafic de personnes, chantage à la faim et au refuge.
+- Violences sexuelles contre des adultes, meurtre, cannibalisme criminel ; **des risques, pas des événements imposés à Livia**.
+- Le **Roi des Greniers** exerce une domination matérielle réelle ; « Aderic Vorn » reste son **nom de travail**.
 
-## Menaces environnementales
+## Prédation surnaturelle
 
-- hôpital sans médicaments
-- faim exploitée volontairement
-- quartiers où les morts sont trop nombreux pour être enterrés
+- Clans de [[Vampires]] : coexistence possible, mais exploitation de personnes comme sources de sang dans certains domaines.
+- Monstres anthropophages et chasseurs de voyageurs ; espèces sans moralité uniforme.
+- Influence d'[[Ishraek]], démon de la hiérarchie de [[Korvath]], sur les contrats et réserves, sans être l'auteur occulte de toutes les guerres.
 
-## Hiérarchie
+## Destin familial
 
-Tous les obstacles ne doivent pas dépendre du même antagoniste.
+Si [[Saevran]] a une fille avec Livia, il **gagne** leur duel final seulement au moment où le Démon menace de **tuer** Livia. [[Khaeren]] éventuel devient lui-même un atroce serviteur de Melekhar. Sa sœur maternelle [[Nyrelle]] n'a **aucune intrigue ni relation** avec lui.
 
-Une catastrophe naturelle, une institution humaine et un démon peuvent simultanément menacer le protagoniste sans coordination.
+Voir [[Menaces historiques — exploitation humaine et prédation monstrueuse]].

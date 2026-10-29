@@ -71,7 +71,7 @@ Les grands courants nahrites insistent généralement sur :
 
 Le Sanctuaire de la Première Parole devient un centre majeur.
 
-Des gestes de pèlerinage, développés pour des raisons spirituelles humaines, contribuent involontairement à maintenir certaines couches du [[Sceau de Melekhar]].
+Des gestes de pèlerinage, développés pour des raisons spirituelles humaines, peuvent aider à préserver des usages et protections **locales** du Sanctuaire. Ils **ne maintiennent pas** les centaines de Sceaux de l’Apocalypse, qui forment un réseau cosmologique distinct.
 
 Cela ne signifie pas que les fidèles « nourrissent » volontairement un démon.
 
@@ -167,3 +167,19 @@ des sociétés nahrites.
 Ces éléments restent humains.
 
 Voir [[04 — LORE/Religions/Institutions et pratiques quotidiennes|Institutions et pratiques quotidiennes]] et [[04 — LORE/Religions/Schismes et courants institutionnels|Schismes et courants institutionnels]].
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+La tradition possède un **livre sacré** présenté comme la suite de l’Alliance aveshite et de l’Éliamisme ; il sert, dans certains usages historiques, à justifier les abus attribués au prophète, les persécutions et les conquêtes, y compris jusqu’à la période de Hollow Roads. Le **Livre de l’Accomplissement** est un **titre de travail**, non encore canonisé. Le prophète est possédé par un Démon majeur aux ordres de Melekhar. Les justifications instituées ne rendent pas tous les croyants criminels ou complices. [[Livre de l’Accomplissement — corpus et abus fondateurs]] ; [[CANON — Le Faux Dieu, 624–632 EC — consolidation]].
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Canon correctif — âmes et Apocalypse (29 octobre 2026)
+
+La Foi nahrite comporte un **Pacte caché** dont le destinataire réel est Melekhar, indépendamment des convictions morales individuelles. Les **âmes des fidèles effectivement liés au Pacte** qui meurent sont attirées vers les Enfers et **toutes deviennent des Démons**, par torture et perversion de leur âme ; elles conservent leurs souvenirs. **Aurelian ne les gouverne pas**.
+
+À l’Apocalypse, Melekhar transforme **automatiquement les croyants nahrites encore vivants**, avec leurs propres corps comme hôtes de leur âme devenue démoniaque ; ces Démons sont directement soumis à sa volonté et totalement pervertis. La fraude n’autorise ni à attribuer une culpabilité morale collective aux croyants ordinaires ni à confondre une appartenance culturelle avec l’engagement volontaire au Pacte.
+
+Les rites du Sanctuaire maintiennent éventuellement des traditions ou protections **locales**, **jamais** l’ensemble des Sceaux cosmiques de l’Apocalypse. Voir [[CANON — Apocalypse et destin des Nahrites]] et [[CANON — Effacement d’Azar et Melekhar]].

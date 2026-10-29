@@ -14,88 +14,44 @@ chronicle: LES ROIS SANS CIEL
 
 # LES ROIS SANS CIEL
 
-## Identité
+## Statut de cette Chronique dans Hollow Roads
 
-- **Période :** 412–439 EC
-- **Protagoniste :** [[Livia Varel]]
-- **Nature :** Humaine
-- **Rôle :** médecin, administratrice municipale et héritière d’archives familiales
-- **Région :** Edria occidentale pendant la fragmentation de l’Empire Aurélien
-- **Genre :** chute impériale, horreur urbaine, survie politique
-- **Thème central :** les institutions meurent plus lentement que les gens qu’elles prétendent protéger
+**Chronique historique** couvrant **412–439 EC**, destinée à être révélée **par fragments** au fil des découvertes de la **fratrie Vesper**. Ce n'est **pas** un projet autonome dont le gameplay, les quêtes ou la prose définitive seraient à construire maintenant. La priorité est le **canon du passé, sa chronologie, les filiations et les traces survivantes**. [[CANON — Chroniques historiques, traces et ellipses Vesper]].
 
-## Place dans la lignée
+## Personnages
 
-Descendante de Cassian et de Kaelor ; branche directe vers les futurs Vesper.
+- **[[Livia Varel]] :** **26 ans en 412**, née vers 386 ; soigneuse humaine, marque divine de Kaelor latente.
+- **[[Aren Varel]] :** **3 ans en 412**, fils accompagnant Livia pendant la catastrophe ; il grandit, apprend la défense et l'attaque limitées, participe à la protection de sa mère et **fonde une famille avec des enfants**.
+- **[[Nyrelle]] (filiation conditionnelle) :** fille Vampire de [[Saevran]] ; naissance proposée **414**, éveil normal à 25 ans en **439** ; rencontre **chaleureuse** avec Livia et Aren, visites jusqu'à la **mort naturelle d'Aren** ; alliée possible des Vesper.
+- **[[Khaeren]] (filiation conditionnelle) :** fils Cambion de Démon majeur lié à [[Ishraek]], naissance proposée **421** ; sert [[Melekhar]], ignore sa mère, massacres signalés par ses **éclairs rouges** ; **aucune relation avec Nyrelle**.
 
-## Ouverture
+## Synthèse historique
 
-Livia doit évacuer un hôpital alors que les soldats désertent et qu’un quartier entier est bouclé pour une « maladie » qui n’en est pas une.
+1. **412** : cité provinciale troublée, hospice désorganisé, fuite de Livia avec Aren ; [[Oryssia]] perd son centre terrestre en 412 sans entraîner la ruine instantanée de toute l'[[Edria]].
+2. **413–417** : exil et faim, protections conditionnelles, abus humains et monstres prédateurs. Les expériences de violences les plus extrêmes sont possibles, non imposées.
+3. **418–420** : fragmentation du pouvoir impérial et formation de royaumes locaux. Aren apprend la vigilance et les bases du combat pour protéger sa mère.
+4. **420–422** : le **Roi des Greniers** emploie une administration réelle, mais oppressive ; un Démon de [[Korvath]] exploite ses accords de famine ; Livia comprend certains mécanismes grâce à ses archives familiales.
+5. **Vers 422** : **sauvetage par l'ordre fondé par [[Cassian Varel]] en 34 EC**, distinct de [[La Veille]] (apparue en 1307–1315). Saevran **gagne le duel** contre l'Infernal si sa promesse a été engagée, mais ne remplace pas ce secours collectif.
+6. **439 et au-delà** : famille d'Aren, joie de Livia, visite affectueuse de Nyrelle si elle existe, nouvelles indirectes de la violence de Khaeren si né ; lien affectif Nyrelle–Aren maintenu jusqu'à la mort de vieillesse d'Aren.
 
-## Histoire en cinq mouvements
+## Ce qui demeure ouvert
 
-1. Livia organise une évacuation civile et découvre une série de possessions chez des responsables de ravitaillement.
-2. Elle négocie avec une communauté vampirique qui contrôle encore des entrepôts.
-3. Un roi local promet sécurité en échange d’un pacte qu’il ne comprend pas.
-4. Livia utilise les archives de Cassian pour identifier le démon et briser le pacte sans renverser à elle seule la situation politique.
-5. Elle sauve une partie de la bibliothèque familiale et la transmet à ses descendants.
+Les noms des lieux **Sarévane**, **Trois Meules**, **Passe des Cendres**, du roi **Aderic Vorn**, du démon **Ishraek** et du vampire **Saevran** sont des **propositions de travail**. Dates intermédiaires (414, 421, 422, 439 comme visite), morts naturelles et branche exacte des deux maternités dans un canon historique unique sont à confirmer.
 
-## Présence infernale
+**Règles non négociables :** l'effondrement de l'Empire est d'abord **humain** ; les marques s'héritent sans offrir une maîtrise immédiate ; les Cambions ont leur libre arbitre ; [[Nyrelle]] et [[Khaeren]] n'ont aucune intrigue commune ; [[Aren Varel]] suffit à la descendance vers les Vesper.
 
-Un démon de Korvath transforme la pénurie en instrument de domination : il ne crée pas la crise alimentaire, mais détourne les stocks et pactes de distribution.
+## Dossiers de référence
 
-Cette présence ne doit pas automatiquement remplacer les causes politiques, biologiques ou sociales propres à l'époque.
+- [[CANON — Livia, Aren et descendances 412–439 EC]]
+- [[Chronologie 412–439 EC — Livia, Aren et les pactes]]
+- [[Histoire historique — cinq périodes et épilogue]]
+- [[Pactes de maternité — vampire et cambion]]
+- [[Dernier secours — ordre de Cassian et duel de Saevran]]
+- [[Épilogue familial — Aren, Nyrelle et les rumeurs de Khaeren]]
+- [[Sources historiques de Livia — archives et traces pour les Vesper]]
+- [[Héritages d’Edria et des Varel — 439–632 EC]]
+- [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]]
 
-## Canon obligatoire
+## Archives antérieures à consulter avec prudence
 
-- l’empire tombe indépendamment du surnaturel
-- les archives familiales survivent en partie
-- la lignée continue
-
-## Variables autorisées
-
-- ville sauvée ou abandonnée
-- alliance avec Vampires
-- sort du roi pactisant
-
-## Héritage
-
-Montre pourquoi les Vesper apprennent très tôt que les catastrophes humaines ne doivent pas être attribuées mécaniquement aux monstres.
-
-## Navigation
-
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Pitch|Pitch]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Époque|Époque]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Protagoniste|Protagoniste]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Histoire principale|Histoire principale]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Gameplay|Gameplay]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Personnages|Personnages]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Factions|Factions]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Créatures|Créatures]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Présence infernale|Présence infernale]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Quêtes|Quêtes]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Fins|Fins]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Conséquences canoniques|Conséquences canoniques]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Direction horrifique|Direction horrifique]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Lieux principaux|Lieux principaux]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Antagonistes et menaces|Antagonistes et menaces]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Compagnons et relations|Compagnons et relations]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Enquêtes et indices|Enquêtes et indices]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Choix et conséquences|Choix et conséquences]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Documents et collectables|Documents et collectables]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Objets et héritages|Objets et héritages]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Mise en scène|Mise en scène]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Rythme et progression|Rythme et progression]]
-- [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Continuité avec les autres Chroniques|Continuité avec les autres Chroniques]]
-
-<!-- MAJ-ROIS-SANS-CIEL-2026-10-21:START -->
-**Parallèle historique :** [[LE CRÉPUSCULE DU TONNERRE]] suit Kaelor et sa fille Valkae sur la période de chute d'Oryssia, fermeture des portails aelyriens et chasse aux êtres divins. Les intrigues sont distinctes.
-
-**Mise à jour :** Livia demeure une humaine non guerrière, porteuse de la marque de [[Kaelor]] activable par apprentissage seulement ; elle n'est pas magicienne maîtrisée au début. Elle traverse massacres, raids humains, monstres et dangers de captivité, puis atteint **toujours** le Nord (équivalent futur de la France). Les issues relationnelles sont variables et une descendance surnaturelle marquée peut posséder le niveau Alpha. Le traitement des violences sexuelles possibles est non graphique et centré sur leurs conséquences. [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
-<!-- MAJ-ROIS-SANS-CIEL-2026-10-21:END -->
-
-<!-- ROIS-EXIL-KAELOR-2026-10-21:START -->
-## Synchronisation historique nouvelle
-
-[[Oryssia]] est dévastée **en 412 EC**. La fuite de Kaelor et de sa fille commence cette année-là, sur plusieurs années, et se termine dans la future [[Varennie]], où ils se présentent comme des **réfugiés humains de l'Empire** (apparences 22 ans / 18 ans). Cette insertion sociale forme l'épilogue propre à [[LE CRÉPUSCULE DU TONNERRE]], non un arc imposé à Livia. [[Livia Varel]], humaine non guerrière, vit une catastrophe plus longue, **412–439 EC**, et parvient toujours aux terres du Nord selon ses propres choix.
-<!-- ROIS-EXIL-KAELOR-2026-10-21:END -->
+Les anciennes notes [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Gameplay|Gameplay]], [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Quêtes|Quêtes]], [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Fins|Fins]], [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Choix et conséquences|Choix et conséquences]] et [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/Rythme et progression|Rythme et progression]] restent conservées pour d'éventuelles adaptations. **Ne pas les prendre comme instructions actuelles de développement.** Les Chroniques sont des **ellipses et découvertes** dans Hollow Roads.

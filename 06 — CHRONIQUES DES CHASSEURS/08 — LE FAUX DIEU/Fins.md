@@ -12,28 +12,12 @@ chronicle: LE FAUX DIEU
 
 # Fins
 
-## Éléments fixes
+## Fin historique immuable
 
-- Melekhar se fait passer pour Theon
-- Azar le scelle en 632
-- la Foi nahrite continue
-- les croyants ne sont pas des complices automatiques
+En 632 EC, [[Azar Nahir]] échoue à empêcher la propagation de la Foi nahrite mais parvient à **contraindre Melekhar à posséder son corps vivant**, puis à enfermer ce corps dans un **cube indestructible** sous Nahir. Le système est lié aux **centaines de [[Sceaux de l’Apocalypse]]** : leur rupture intégrale seule libère Melekhar en même temps que toutes les autres entités emprisonnées concernées hors Primordiaux. L'âme et l'esprit d'Azar sont progressivement annihilés, tandis que son corps reste vivant et possédé. La marque de Kaelor n'intervient pas.
 
-## Éléments variables
+## Variantes possibles
 
-- qui connaît la vérité
-- alliés survivants
-- forme exacte de certaines caches d’Azar
+Parcours des témoins, alliés sauvés et archives conservées peuvent varier sans changer cet événement. Il ne doit **pas** exister de fin dans laquelle Azar tue définitivement Melekhar ou arrête la religion.
 
-## Structure recommandée
-
-La fin comporte :
-1. résolution de la crise immédiate ;
-2. conséquence personnelle ;
-3. état des alliés ;
-4. objet ou archive transmis ;
-5. scène montrant une conséquence que le protagoniste ne peut pas encore comprendre.
-
-## Canon
-
-Aucune fin ne doit contredire les faits historiques nécessaires à Hollow Roads.
+[[CANON — Le Faux Dieu, 624–632 EC — consolidation]]

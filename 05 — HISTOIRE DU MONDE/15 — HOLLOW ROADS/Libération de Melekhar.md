@@ -13,30 +13,16 @@ section: HISTOIRE DU MONDE
 
 # Libération de Melekhar
 
-## Rupture
+## Déclencheur mondial
 
-Le [[Sceau de Melekhar]] finit par céder ou être ouvert.
+Melekhar n’est pas libéré par la destruction d’un sceau individuel au sanctuaire. **La rupture des centaines de [[Sceaux de l’Apocalypse]] dans leur totalité** ouvre toutes les cellules concernées **hors Primordiaux**. [[Melekhar — Premier Infernal]] peut alors sortir du [[Cube vivant d’Azar]]. [[Aurelian]] peut également revenir sur Terre.
 
-Le Premier Infernal retrouve une présence directe.
+## Effets attendus
 
-## Effet immédiat
+Le Premier Infernal retrouve sa liberté ; les Princes Archidémons et des serviteurs fidèles peuvent reconnaître son autorité historique, tandis que la position d’Aurelian change. Le [[Le Pacte des âmes de Melekhar|Pacte nahrite]] reste actif durant le confinement et peut constituer une réserve d’âmes lorsque Melekhar redevient libre.
 
-Avant même son apparition complète :
-- des Infernaux changent de comportement ;
-- certains pactes s'activent ;
-- les Princes Archidémons cessent de répondre à Aurelian ;
-- les âmes liées au Pacte nahrite deviennent perceptibles comme force collective.
+La liste des autres prisonniers et la séquence exacte des libérations restent à établir. Aucun Primordial n'est libéré par ce mécanisme.
 
-## Aurelian
+## Sources
 
-Aurelian comprend que son autorité sur les Enfers dépendait largement de l'absence de Melekhar.
-
-## Enjeu
-
-Melekhar n'est pas seulement un boss puissant.
-
-Il revient avec :
-- légitimité infernale ;
-- armée ;
-- dette d'âmes ;
-- connaissance de l'imposture qui a structuré deux millénaires d'histoire.
+[[CANON — Sceaux de l’Apocalypse et libération générale]] ; [[Prison de Melekhar]].

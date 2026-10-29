@@ -63,11 +63,7 @@ Après la résurrection d'[[Eliam — Théandrin|Eliam]], Theon et Eliam quitten
 
 ## Néphilim
 
-<<<<<<< HEAD
 Un [[Néphilim]] peut naître par la voie de deux humains dont l’un accueille un Céleste au moment de la conception ; exceptionnellement, une ascendance de monstre humanoïde intelligent compatible peut aussi participer à sa conception. L’hôte reste le parent biologique ; le Céleste transmet l’ascendance métaphysique. Le Néphilim dépasse toujours ce parent surnaturel en puissance, sur une échelle déterminée par son rang.
-=======
-Un [[Néphilim]] naît de deux humains lorsque l’un d’eux est possédé par un Céleste au moment de la conception. L’hôte reste le parent biologique ; le Céleste transmet l’ascendance métaphysique. Le Néphilim dépasse toujours ce parent surnaturel en puissance, sur une échelle déterminée par son rang.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Libre arbitre
 

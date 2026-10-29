@@ -166,7 +166,6 @@ Le **blanc ivoire** est fréquent dans l’architecture et les cérémonies mais
 
 Le symbole canonique reste l’**éclair brisé** et l’animal sacré fréquent reste l’**aigle**.
 <!-- ORYON-COULEURS-2026-09-26:END -->
-<<<<<<< HEAD
 
 ## L’ODYSSÉE DU TONNERRE
 
@@ -219,5 +218,3 @@ Pour Cassian, cette rencontre distingue définitivement **réalité divine**, **
 En 32 EC, Cassian cesse progressivement de vouer à Oryon l’adoration qu’il lui accordait auparavant. Il conserve toutefois son symbole comme marque de gratitude pour une protection réellement reçue.
 
 La résurrection d’Eliam en 33 EC manifeste une puissance très supérieure à celle d’Oryon sans invalider l’histoire, les actes ou la dignité du dieu. Oryon n’est ni humilié ni rétroactivement présenté comme faux.
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

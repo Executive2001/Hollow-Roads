@@ -101,19 +101,11 @@ Variable importable :
 - épargné ;
 - vivant après reconnaissance de la défaite / interruption du duel.
 
-<<<<<<< HEAD
 Cette variable peut modifier L’ODYSSÉE DU TONNERRE si Setari a survécu.
 <!-- CHOIX-18-22-2026-09-26:END -->
 
 <!-- SANG-DES-DIEUX-VARIABLES-FINALES-2026-09-26:START -->
 ## Variables importables vers L’ODYSSÉE DU TONNERRE
-=======
-Cette variable peut modifier LE DERNIER HÉROS si Setari a survécu.
-<!-- CHOIX-18-22-2026-09-26:END -->
-
-<!-- SANG-DES-DIEUX-VARIABLES-FINALES-2026-09-26:START -->
-## Variables importables vers LE DERNIER HÉROS
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ### Romance
 - [[Nélia]] ;

@@ -40,16 +40,11 @@ Theon intervient plus tard en stabilisant pour la première fois une âme persis
 
 ## Après-vie
 
-<<<<<<< HEAD
 Theon structure la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]]. [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|La Mort]] et ses [[Faucheuses]] administrent le passage des défunts, sans posséder les âmes ni rendre toute résurrection impossible.
-=======
-Theon structure la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] mais [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] reste responsable de la séparation irréversible du corps et de l'âme.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Limite morale
 
 Theon n'est pas omniscient. Plusieurs catastrophes proviennent précisément de sa conviction qu'il peut calculer des risques qu'il comprend imparfaitement.
-<<<<<<< HEAD
 
 ## Nom véritable
 
@@ -99,5 +94,3 @@ Cette loyauté affective empêche Eliam de reconnaître pleinement le goût de T
 ## Présence au Paradis et départ différé — 33–41 EC
 
 Theon **ne disparaît pas immédiatement après la résurrection d'Eliam en 33 EC**. Son fils le rejoint au Paradis vers 34 EC, poursuit son lien personnel avec Cassian jusqu'aux adieux de 41, puis Theon délègue la gouvernance céleste aux **sept Princes Archontes**, Solvaris étant coordonnateur principal. **Vers 41 EC**, Theon et Eliam partent **volontairement** vivre incognito parmi les humains jusqu'à l'époque de Hollow Roads. Eliam croit aux intentions bienveillantes de son Père et ignore son intérêt égoïste pour les récits vécus par de vraies personnes ; les Vesper découvriront cette vérité plus tard. Cela n'ajoute aucune omniscience à Theon. Voir [[Départ secret de Theon et Eliam]].
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

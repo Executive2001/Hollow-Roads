@@ -12,22 +12,17 @@ chronicle: LES ROIS SANS CIEL
 
 # Objets et héritages
 
-## Objets
+## Héritage matériel
 
-- coffre de Cassian
-- registre médical de Livia
-- sceau de ravitaillement
+- Une partie des **écrits de [[Cassian Varel]]** préservée à travers l'exil.
+- Les dossiers de soins et d'administration de [[Livia Varel]], potentiellement copiés ou dispersés.
+- Des papiers ou objets familiaux associés à [[Aren Varel]], à sa compagne et à ses descendants.
+- Des archives du secours par l'**ordre de Cassian**, dont le rôle ne dépend pas de la découverte préalable de leur parenté.
 
-## Héritage
+## Héritage biologique
 
-Montre pourquoi les Vesper apprennent très tôt que les catastrophes humaines ne doivent pas être attribuées mécaniquement aux monstres.
+- Branche humaine d'Aren et transmission possible de la marque de [[Kaelor]] ; **marque ≠ maîtrise**.
+- Branche [[Nyrelle]] si accord vampirique retenu, Vampire noble proche de l'humain, puissance surnaturelle de niveau Alpha et éveil vers 25 ans.
+- Branche [[Khaeren]] si pacte infernal retenu, Cambion de Démon majeur avec foudre rouge et service choisi auprès de Melekhar.
 
-## Conservation
-
-Pour qu'un objet arrive jusqu'à Hollow Roads, préciser :
-- qui le conserve ;
-- où ;
-- pourquoi il n'est pas détruit ;
-- comment son identité est vérifiée.
-
-Un objet perdu peut être plus intéressant qu'un objet transmis parfaitement.
+**Aucune réunion Nyrelle–Khaeren.** Ne pas réduire l'histoire de Livia à ses grossesses : sa survie et son bonheur auprès des petits-enfants sont des héritages majeurs.

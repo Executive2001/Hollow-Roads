@@ -82,11 +82,7 @@ La transition retenue conserve :
 
 > « Parce qu'ils connaissent maintenant ton nom. »
 
-<<<<<<< HEAD
 Cette fin ouvre directement l'odyssée de L’ODYSSÉE DU TONNERRE sans proclamer que Kaelor est déjà devenu le Héros des Dieux.
-=======
-Cette fin ouvre directement l'odyssée de LE DERNIER HÉROS sans proclamer que Kaelor est déjà devenu le Héros des Dieux.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 <!-- FIN-18-22-2026-09-26:END -->
 
 <!-- SANG-DES-DIEUX-FINS-FINALES-2026-09-26:START -->

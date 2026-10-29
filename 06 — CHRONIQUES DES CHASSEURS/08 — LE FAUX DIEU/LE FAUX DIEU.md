@@ -88,3 +88,9 @@ La lignée Vesper conserve des preuves fragmentaires que la fraude de Melekhar e
 - [[06 — CHRONIQUES DES CHASSEURS/08 — LE FAUX DIEU/Mise en scène|Mise en scène]]
 - [[06 — CHRONIQUES DES CHASSEURS/08 — LE FAUX DIEU/Rythme et progression|Rythme et progression]]
 - [[06 — CHRONIQUES DES CHASSEURS/08 — LE FAUX DIEU/Continuité avec les autres Chroniques|Continuité avec les autres Chroniques]]
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Version canonique actuelle :** Azar porte sans le savoir la marque de Kaelor, échoue à stopper la religion puis contraint Melekhar à prendre possession de son corps vivant en 632 EC ; le [[Cube vivant d’Azar]] est indestructible et dépend de la rupture **de tous les centaines de [[Sceaux de l’Apocalypse]]**. Les violences du prophète possédé et leur justification textuelle continuent d’avoir des conséquences jusqu’à Hollow Roads. [[CANON — Le Faux Dieu, 624–632 EC — consolidation]].

@@ -48,7 +48,6 @@ Si elle est la romance choisie, la relation continue à la fin de LE SANG DES DI
 - mensonge ;
 - mémoire historique.
 <!-- SANG-DES-DIEUX-DESTIN-FINAL-2026-09-26:END -->
-<<<<<<< HEAD
 
 ## L’ODYSSÉE DU TONNERRE
 
@@ -61,5 +60,3 @@ Après [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/Cœur d
 Après la mort de Rhaevor, Kaelor peut garder pour lui les dernières paroles échangées avec son adversaire. Doria peut accepter qu'un personnage historique reste aussi une personne qui ne doit pas tout au futur.
 
 La relation peut se terminer si Kaelor lui demande de falsifier une vérité uniquement pour protéger sa propre légende.
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

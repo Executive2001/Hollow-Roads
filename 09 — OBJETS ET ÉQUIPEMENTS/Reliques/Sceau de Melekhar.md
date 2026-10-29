@@ -10,55 +10,18 @@ section: OBJETS ET ÉQUIPEMENTS
 
 # Sceau de Melekhar
 
-## Nature
+## Désignation traditionnelle
 
-Le « Sceau de Melekhar » n'est pas un unique objet transportable.
+« Sceau de Melekhar » est un **nom ancien et administratif** pour un ensemble de traditions, rites et protections entourant le [[Cube vivant d’Azar]] sous le [[Sanctuaire de la Première Parole]]. **Ce n'est ni un objet transportable ni la liste de sept verrous de l'Apocalypse.**
 
-Il s'agit d'un **système de confinement** combinant :
-- architecture ;
-- ancrages ;
-- symboles ;
-- conditions ;
-- rites ;
-- continuité d'usage du lieu.
+## Véritable prison
 
-## Création
+Le cube renferme le corps vivant d'Azar possédé par Melekhar depuis 632 EC. Il est absolument indestructible. Son ouverture dépend de la **rupture de tous les centaines de [[Sceaux de l’Apocalypse]]** appartenant au système cosmologique global.
 
-[[Azar Nahir]] met en place le dispositif entre **624 et 632** après avoir identifié [[Melekhar — Premier Infernal]] comme imposteur.
+## Entretien local
 
-## Lieu
+Architecture, rites, infrastructures et pratiques publiques peuvent préserver des protections secondaires, la mémoire du lieu et certains ancrages. Ils n'établissent pas à eux seuls la totalité de la condition apocalyptique ; le risque de leur dégradation n'est pas celui d'une fracture physique du cube.
 
-Le système est aujourd'hui intégré au [[Sanctuaire de la Première Parole]].
+## Références
 
-## Paradoxe historique
-
-Des pratiques religieuses développées ensuite pour des raisons humaines et spirituelles contribuent involontairement à maintenir certaines couches du dispositif.
-
-Les fidèles ne sont pas des geôliers conscients d'un Infernal.
-
-## Risques contemporains
-
-- rénovation ;
-- excavation ;
-- sabotage ;
-- crise de foule ;
-- conflit religieux ;
-- interruption de maintenance ;
-- tentative de destruction par une faction croyant « purifier » le lieu.
-
-## Rupture
-
-Le sceau ne doit pas fonctionner comme une barre de vie.
-
-Il peut se dégrader par composants :
-- ancrages affaiblis ;
-- zones désynchronisées ;
-- rites interrompus ;
-- influence croissante de Melekhar.
-
-## Lore associé
-
-- [[Sceau de Melekhar — histoire occulte]]
-- [[Chant du Dernier Sceau]]
-- [[Livre des Sept Enceintes]]
-- [[Melekhar est le Faux Créateur]]
+[[CANON — Sceaux de l’Apocalypse et libération générale]] ; [[Scellement de Melekhar à Nahir]] ; [[Livre des Sept Enceintes]] (tradition architecturale distincte).

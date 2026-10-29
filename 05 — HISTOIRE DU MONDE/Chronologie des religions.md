@@ -31,17 +31,10 @@ La [[Alliance aveshite]] se structure autour d'une révélation céleste réelle
 
 Elle devient la première grande tradition monothéiste durable du monde.
 
-<<<<<<< HEAD
 ## Éliamisme
 Entre 29 et 33 EC, Eliam reformule la relation entre humanité et Créateur.
 
 Après sa résurrection, ses disciples forment les premières communautés de l’[[04 — LORE/Religions/Voie d’Eliam|Éliamisme]], d’abord connues aussi comme la Voie ou la Voie du Vivant.
-=======
-## Voie d'Eliam
-Entre 29 et 33 EC, Eliam reformule la relation entre humanité et Créateur.
-
-Après sa résurrection, ses disciples créent des communautés qui deviendront la [[Voie d’Eliam]].
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Foi nahrite
 Entre 624 et 632, Melekhar exploite l'absence de Theon.
@@ -73,7 +66,6 @@ Elle provoque au contraire :
 - refus ;
 - radicalisations ;
 - nouvelles alliances.
-<<<<<<< HEAD
 
 <!-- REBUILD-ROYAUMES-EXIL-2026-10-08:START -->
 ## Alliance aveshite — royaumes et Exil
@@ -123,5 +115,3 @@ En **33 EC**, l'Éliamisme émerge après la résurrection ; Eliam confie la pr�
 
 Le [[Panthéon Aelyrien]] ferme **ses propres portails vers la Terre** face aux chasseurs humains qui convoitent la puissance des dieux. Les dieux et leurs signatures héréditaires subsistent. À [[Oryssia]], les sanctuaires subissent des destructions ; certaines protections paradoxales sont assurées par les chasseurs pour **préserver des ancrages exploitables**. Après la dissolution de leur organisation, l'[[Voie d’Eliam|Éliamisme]] participe à la conservation des sites, puis fait d'Oryssia son centre institutionnel avec de grandes cathédrales et basiliques **des siècles plus tard**. [[Orath]] demeure la ville du tombeau d'Eliam. Voir [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
 <!-- RELIGIONS-412-2026-10-21:END -->
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

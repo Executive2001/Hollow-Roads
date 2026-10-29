@@ -54,3 +54,11 @@ Les extrémistes **préservent des sanctuaires** pour conserver des ancrages qui
 ## Limites du canon
 
 Ne pas retarder la destruction d'Oryssia à 421–424 EC ; **412 EC est désormais fixé**. Ne pas transformer le duo en souverains du Nord, ni prétendre que l'ensemble des insurgés appartiennent aux chasseurs divins. Ne pas faire de la présence à l'Ouest un déplacement « hors d'Edria » : les personnages se trouvent dans **une autre région du même continent**. Ne pas confondre capture de puissance divine et transfert de l'âme d'une victime. Ne pas fermer toute la Chronique avant validation des épisodes proposés.
+
+<!-- ACTUALISATION-LIVIA-2026-10-22:START -->
+## Mise à jour canonique du 22 octobre 2026 — Livia, Aren, filiations
+
+**Priorité à [[CANON — Livia, Aren et descendances 412–439 EC]]** sur les anciens résumés de Livia. Livia a **26 ans en 412 EC**, [[Aren Varel]] **3 ans**, et ils traversent ensemble les décennies de fracture. Aren devient défenseur de sa mère, reçoit le secours de l'ordre de Cassian, a des enfants et meurt plus tard naturellement de vieillesse. Livia s'enracine en future [[Varennie]] et est heureuse auprès de ses petits-enfants. Les deux maternités surnaturelles **conditionnelles et cumulables**, l'éveil de [[Nyrelle]] à 25 ans et les crimes de [[Khaeren]] à éclairs rouges sont traités dans [[Pactes de maternité — vampire et cambion]]. **Aucune relation Nyrelle–Khaeren**. L'intervention du chef Vampire [[Saevran]] est limitée à l'attaque **mortelle imminente** de l'Infernal [[Ishraek]] ; il **gagne**, sans priver l'ordre de Cassian de son rôle de sauveteur final.
+
+La période **439–632 EC** est couverte par [[Chronologie 439–632 EC — jalons et propositions]]. **Ne pas ouvrir LE FAUX DIEU comme nouvelle Chronique avant décision du créateur** ; sa datation 632 reste de travail.
+<!-- ACTUALISATION-LIVIA-2026-10-22:END -->

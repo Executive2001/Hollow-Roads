@@ -49,3 +49,9 @@ aliases:
 Les deux personnages jouables naissent dans les années 1980 avec exactement quatre ans d'écart.
 
 Leurs noms, sexes et années précises restent à verrouiller.
+
+<!-- ACTUALISATION-VAREL-2026-10-22:START -->
+## Famille Varel — mise à jour 412–439 EC
+
+[[Livia Varel]] (26 ans en 412), fille de la lignée de [[Cassian Varel]], fuit avec son fils humain [[Aren Varel]] (3 ans). La **descendance d'Aren et ses enfants** assure la continuité humaine des Varel, sans avoir à imposer les maternités surnaturelles. Le secours par l'ordre fondé par Cassian précède leur installation en future [[Varennie]]. Les branches conditionnelles [[Nyrelle]] (fille Vampire, éveil vers 25 ans, lien familial bienveillant) et [[Khaeren]] (Cambion majeur, foudre rouge et service auprès de Melekhar) ne se rencontrent **jamais**. Détails et statuts : [[CANON — Livia, Aren et descendances 412–439 EC]].
+<!-- ACTUALISATION-VAREL-2026-10-22:END -->

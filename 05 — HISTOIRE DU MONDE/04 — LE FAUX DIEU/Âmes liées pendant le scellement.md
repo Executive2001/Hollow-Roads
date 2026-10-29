@@ -1,93 +1,29 @@
 ---
-type: history_theme
+type: era_detail
 status: canon
-canon_core: true
-updated: 2026-09-23
-tags:
-- hollow-roads
-- histoire
-- ames
-- melekhar
-title: Âmes liées pendant le scellement
-section: HISTOIRE DU MONDE
+title: "Âmes liées pendant le scellement"
+section: "HISTOIRE DU MONDE"
+tags: [hollow-roads, consolidation-2026-10-29]
 ---
 
 # Âmes liées pendant le scellement
 
-## Règle canonique
+## Pacte maintenu après 632 EC
 
-Une personne liée au Pacte caché de la Foi nahrite voit, après sa mort, son âme attirée vers le Royaume démoniaque.
+L'âme d’une personne réellement liée au Pacte nahrite est attirée, à sa mort, vers le Royaume infernal **sans considération de sa moralité**. La fraude surnaturelle demeure active durant l’emprisonnement de Melekhar.
 
-Cette destination ne dépend pas de sa valeur morale.
+## Transformation infernale obligatoire des âmes liées
 
-La personne peut avoir vécu de manière :
-- charitable ;
-- pacifique ;
-- courageuse ;
-- ordinaire.
+**Toutes les âmes nahrites liées à Melekhar deviennent des Démons** par **torture et perversion de leur âme**. Le processus peut nécessiter du temps après leur arrivée, mais leur maintien définitif en tant qu’âmes simplement humaines n’est **plus** le canon. Elles **gardent tous leurs souvenirs** ; leur personnalité est corrompue, leurs plus mauvais instincts s’intensifient et se déclenchent plus facilement, mais elles ne sont pas forcément cruelles.
 
-La tragédie repose sur une fraude cosmique, pas sur une culpabilité collective.
-
-## Pourquoi le scellement ne rompt pas le Pacte
-
-Le scellement de 632 EC limite **Melekhar comme acteur**, mais n'efface pas automatiquement les contrats déjà inscrits dans la structure métaphysique du Pacte.
-
-Le mécanisme continue donc à attirer les âmes.
-
-## Ce que Melekhar peut faire pendant son emprisonnement
-
-Le modèle de travail distingue deux niveaux :
-
-### Autorité métaphysique — canon
-Les âmes restent juridiquement ou métaphysiquement sous son autorité.
-
-### Commandement direct — limité
-Melekhar ne peut pas librement mobiliser chaque âme depuis sa prison comme s'il était pleinement présent dans le Royaume démoniaque.
-
-Cette limitation évite que son scellement soit narrativement inutile.
-
-## État des âmes
-
-Les âmes s'accumulent dans des zones du Royaume démoniaque liées au Pacte.
-
-Elles peuvent connaître :
-- désorientation ;
-- captivité ;
-- perte partielle de repères ;
-- regroupement ;
-- résistance.
-
-Le détail sensoriel exact de leur expérience reste `draft` et pourra être défini si Hollow Roads permet d'entrer dans ces zones.
-
-## Pas d'assimilation automatique
-
-Les âmes ne deviennent pas instantanément des Infernaux.
-
-Elles conservent une identité.
-
-Cette distinction rend possible :
-- libération ;
-- témoignage ;
-- révolte ;
-- récupération de personnes mortes depuis des siècles.
+**Aurelian n’administre pas ces âmes**, ni les cités infernales des Princes Archidémons. Les cités célestes qu’il dirige accueillent leurs propres âmes humaines, qui peuvent choisir de devenir des Célestes infernaux ; ce n’est pas la situation des âmes nahrites.
 
 ## Apocalypse
 
-Lorsque Melekhar est libéré, il retrouve l'accès direct à cette accumulation.
+Lors de la rupture **totale** des centaines de Sceaux de l’Apocalypse, Melekhar est libéré. Il transforme **automatiquement toutes les âmes de ses croyants nahrites encore vivants** en Infernaux ; leurs corps deviennent les hôtes de leur propre âme démoniaque. Les Démons sous son commandement, sur Terre et aux Enfers, sont totalement pervertis et soumis à sa volonté ; leurs plus bas instincts se déclenchent automatiquement.
 
-Il peut tenter de l'utiliser comme :
-- armée forcée ;
-- réserve de puissance ;
-- monnaie politique ;
-- moyen de chantage.
+## Réversibilité et prudence
 
-## Enjeu moral
+Une unique méthode permet d’inverser la transformation d’une âme devenue démoniaque. Elle sera révélée dans les **épreuves spéciales de Hollow Roads** ; aucun détail ne doit être inventé. Les tatouages de protection contre la possession étrangère n’ont pas encore d’effet défini sur la transformation apocalyptique de l’âme.
 
-Vaincre Melekhar physiquement ne suffit pas si le Pacte continue à retenir les morts.
-
-Briser ou réécrire cette clause peut devenir un objectif séparé de la bataille finale.
-
-## Navigation
-
-- Période : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
-- Synthèse : [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/Événements majeurs — LE FAUX DIEU|Événements majeurs]]
+[[CANON — Apocalypse et destin des Nahrites]] · [[CANON — Transformation des âmes, mémoire et réversibilité]] · [[Le Pacte des âmes nahrites]]

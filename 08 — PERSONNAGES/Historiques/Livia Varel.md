@@ -11,48 +11,28 @@ section: PERSONNAGES
 
 # Livia Varel
 
-## Identité
+## Identité et situation initiale
 
-- **Nature :** Humaine
-- **Période principale :** 412–439 EC
-- **Âge :** 32 ans
-- **Origine :** Edria occidentale
+- **Nature :** humaine ; **naissance vers 386 EC** ; **26 ans en 412 EC**.
+- **Période suivie :** **412–439 EC**, l'exil et sa reconstruction, non vingt-sept ans de fuite ininterrompue.
+- **Profession :** soigneuse formée en hospice et administratrice adjointe / gestion des registres.
+- **Fils :** [[Aren Varel]], **3 ans en 412 EC** ; il l'accompagne dès les premières catastrophes.
+- **Ascendance :** descendante de [[Cassian Varel]], porteuse d'une **marque héréditaire de [[Kaelor]] latente**, sans pouvoir combatif maîtrisé.
 
-## Rôle
+## Trajectoire historique
 
-Médecin et administratrice municipale pendant la fragmentation impériale.
+Elle fuit la fragmentation aurélienne avec Aren. Sa famille affronte guerres civiles, défaillance administrative, famines et prédateurs humains ou monstrueux. La servitude, les violences sexuelles contre Livia adulte, les réseaux de sang vampirique et la prédation anthropophage constituent des **dangers et des trajectoires possibles**, pas une liste de violences obligatoires. Aucune agression sexuelle sur Aren mineur n'est mise en scène.
 
-## Lignée
+Aren apprend durant leur exil à se défendre et parfois à aider sa mère. Dans la datation proposée, vers **422 EC**, ils sont **sauvés par l'ordre protecteur fondé par Cassian en 34 EC**, alors distinct de [[La Veille]], et gagnent la façade occidentale de l'[[Edria]], future [[Varennie]]. Ils s'intègrent, Livia poursuit sa pratique médicale.
 
-Descendante de Cassian Varel, elle appartient à la branche directe qui mènera plus tard aux Vesper.
+## Bonheur familial
 
-## Arc
+**Aren devient adulte, possède une famille avec des enfants** ; Livia éprouve la joie de les connaître. Dans la trajectoire où naît [[Nyrelle]], sa fille Vampire la retrouve à 25 ans, chaleureusement, et revient visiter la famille jusqu'à la mort naturelle d'Aren. Dans la trajectoire où naît [[Khaeren]], ce dernier ne recherche pas sa mère ; ses atrocités lui parviennent comme rumeurs d'un Cambion aux **éclairs rouges**. **Nyrelle et Khaeren n'ont aucune relation.**
 
-Elle comprend que conserver une institution n’a aucun sens lorsque l’institution cesse de protéger ceux qu’elle administre.
+## Les maternités conditionnelles
 
-## Compétences
+Deux pactes indépendants peuvent être acceptés ou refusés et sont compatibles chronologiquement : [[Saevran]] (fille Vampire [[Nyrelle]], naissance proposée en 414 EC) ; [[Ishraek]] (fils [[Khaeren]], Cambion de Démon majeur, naissance proposée en 421 EC). **La filiation d'Aren suffit à assurer la branche vers les Vesper.** Le choix d'un parcours historique principal unique parmi les variantes reste ouvert.
 
-- médecine de son époque
-- logistique
-- lecture d’archives
-- négociation
-- gestion de crise
+## Fonction des Chroniques
 
-## Limites
-
-- marque divine de Kaelor latente, sans pouvoir activé ou maîtrisé au départ
-- responsabilité envers des civils
-- faible capacité de combat
-- dépendance aux réseaux de ravitaillement
-
-## Chronique jouable
-
-[[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/LES ROIS SANS CIEL|LES ROIS SANS CIEL]]
-
-## Canon
-
-Les détails intimes non nécessaires à la continuité restent `draft`. La place dans la lignée et la période générale suivent les nouvelles règles des Chroniques.
-
-<!-- MAJ-LIVIA-2026-10-21:START -->
-Son voyage pendant la catastrophe impériale la mène **toujours aux territoires septentrionaux**. Elle demeure non guerrière. Ses relations et conditions de survie varient ; le risque de captivité existe sans imposer une seule fin. Une descendance surnaturelle héritant effectivement de la marque possède une puissance de niveau Alpha. Voir [[CANON — Marques divines et filiations composites]].
-<!-- MAJ-LIVIA-2026-10-21:END -->
+Les Chroniques sont des **fragments du passé** que les Vesper pourraient découvrir au fil de Hollow Roads ; leur mise en récit ne se fait pas maintenant. Voir [[CANON — Chroniques historiques, traces et ellipses Vesper]] · [[CANON — Livia, Aren et descendances 412–439 EC]] · [[LES ROIS SANS CIEL]].

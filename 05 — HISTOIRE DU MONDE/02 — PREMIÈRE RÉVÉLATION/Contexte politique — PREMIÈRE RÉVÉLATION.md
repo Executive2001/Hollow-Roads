@@ -1,15 +1,7 @@
 ---
 type: history_detail
 status: draft
-<<<<<<< HEAD
 tags: [hollow-roads, histoire, politique, geopolitique]
-=======
-tags:
-- hollow-roads
-- histoire
-- politique
-- geopolitique
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Contexte politique — PREMIÈRE RÉVÉLATION
 section: HISTOIRE DU MONDE
 ---

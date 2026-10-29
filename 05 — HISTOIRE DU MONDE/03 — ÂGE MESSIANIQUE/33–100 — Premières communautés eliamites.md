@@ -6,17 +6,9 @@ tags:
 - histoire
 - eliam
 - religion
-<<<<<<< HEAD
 title: 33–100 — Premières communautés éliamites
 section: HISTOIRE DU MONDE
 ---
-=======
-title: 33–100 — Premières communautés eliamites
-section: HISTOIRE DU MONDE
----
-
-# 33–100 — Premières communautés eliamites
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 # 33–100 — Premières communautés éliamites
 

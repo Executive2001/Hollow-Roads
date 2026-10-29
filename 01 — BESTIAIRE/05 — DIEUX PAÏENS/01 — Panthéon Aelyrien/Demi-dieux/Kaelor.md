@@ -99,11 +99,7 @@ Kaelor est donc un parent direct d'une lignée que la société d'Oryssia consid
 
 Kaelor devient plus tard le demi-dieu fondateur de la trace divine présente dans la branche qui mènera aux Vesper.
 
-<<<<<<< HEAD
 La branche Vesper se poursuit principalement avec des descendants humains ; la puissance spontanément exprimée peut s’atténuer, **sans supprimer les marques divines effectivement héritées**, cumulables et activables par apprentissage. Voir [[CANON — Marques divines et filiations composites]].
-=======
-La branche Vesper se poursuit principalement avec des descendants humains, ce qui dilue rapidement la puissance divine sans effacer nécessairement tout lien magique.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Chroniques
 
@@ -122,11 +118,7 @@ Il peut être :
 - tué par des traumatismes suffisants ;
 - affecté par des armes ou phénomènes surnaturels adaptés.
 
-<<<<<<< HEAD
 Kaelor survit au moins jusqu’à l’époque de [[07 — HOLLOW ROADS/HOLLOW ROADS|Hollow Roads]]. Son destin ultime au-delà de cette période reste à définir.
-=======
-Son destin final après ses Chroniques reste à définir.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ## Fonction historique
 
@@ -155,11 +147,7 @@ La seconde moitié de LE SANG DES DIEUX l'oppose aux [[Khemaris]].
 
 LE SANG DES DIEUX ne contient aucune romance Valkae. Les routes prévues sont [[Nélia]], [[Doria]] ou aucune.
 
-<<<<<<< HEAD
 L’ODYSSÉE DU TONNERRE ne contient pas non plus de romance Valkae pour Kaelor.
-=======
-LE DERNIER HÉROS ne contient pas non plus de romance Valkae pour Kaelor.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 La relation avec la future mère Valkae de sa fille appartient à une Chronique ultérieure située après LE MARCHEUR ; leur fille naît au tout début de cette histoire. La Maison de cette Valkae reste à définir.
 <!-- SERVICE-GUERRE-2026-09-26:END -->
@@ -211,7 +199,6 @@ La campagne est historiquement connue sous plusieurs noms, dont [[Guerre aelyrio
 
 À vingt-deux ans, la victoire sur Setari fait de Kaelor une figure connue au-delà d’Oryssia, mais la Chronique se termine avant qu’il devienne le « Héros des Dieux » des légendes ultérieures.
 <!-- SANG-DES-DIEUX-FINAL-LEGACY-2026-09-26:END -->
-<<<<<<< HEAD
 
 ## L’Odyssée du Tonnerre
 
@@ -329,5 +316,3 @@ Plus de deux millénaires après ses premières aventures, [[Kaelor]] conserve *
 
 À l'arrivée en Edria occidentale, Kaelor et sa fille (apparence d'environ **18 ans**) se présentent comme **des humains de l'Empire fuyant les guerres**. Leur lien père-fille est authentique, même si leur écart apparent de quatre ans peut surprendre. Ils doivent **s'intégrer**, gagner une place et ne pas révéler leur nature aux voisins. Voir [[Intégration en Edria occidentale — identité de réfugiés]]. Le nom « Thaelys » et la mère « Ilysera » restent proposés.
 <!-- KAELOR-EXIL-412-2026-10-21:END -->
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

@@ -48,3 +48,9 @@ La question n'est pas « la religion disparaît-elle ? ».
 
 La question est :
 > que devient une foi lorsque certaines de ses affirmations surnaturelles sont soudain vérifiables, et d'autres contredites ?
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Invariants actualisés :** l’Apocalypse dépend de la rupture de l’ensemble des **centaines de [[Sceaux de l’Apocalypse]]** et libère toutes les entités prisonnières concernées hors Primordiaux. Le [[Cube vivant d’Azar]] demeure indestructible. Le livre nahrite, son Pacte et ses institutions perdurent après le sacrifice d’Azar. Référence : [[CANON — Sceaux de l’Apocalypse et libération générale]].

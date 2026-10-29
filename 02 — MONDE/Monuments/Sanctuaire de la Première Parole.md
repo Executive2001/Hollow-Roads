@@ -36,3 +36,9 @@ L’accès doit dépendre de sa fonction réelle. Un lieu public possède person
 - [[Livre des Sept Enceintes]]
 - [[La Cloche de Nahir]]
 - [[Sceau de Melekhar — histoire occulte]]
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Précision :** la cellule centrale est le [[Cube vivant d’Azar]], indestructible. La tradition architecturale dite des « Sept Enceintes » reste possible comme description du sanctuaire, mais **n’équivaut pas** aux centaines de [[Sceaux de l’Apocalypse]]. Les rites du lieu peuvent entretenir des protections secondaires sans être les seules conditions d’ouverture du cube.

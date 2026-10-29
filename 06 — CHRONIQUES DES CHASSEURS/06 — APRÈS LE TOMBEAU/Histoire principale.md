@@ -8,10 +8,7 @@ tags:
 title: Histoire principale
 section: CHRONIQUES DES CHASSEURS
 chronicle: APRÈS LE TOMBEAU
-<<<<<<< HEAD
 historical_status: closed
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 ---
 
 # Histoire principale — résumé historique
@@ -43,10 +40,6 @@ Faute d'un protecteur prestigieux, enquête et destitution d'un commandant. Inst
 
 L'ordre peut durer sans Cassian : Eliam reconnaît la mission accomplie. Dernière rencontre, fin des messages télépathiques et des apparitions ; Theon confie le gouvernement du Paradis aux sept Princes Archontes, coordonnés par Solvaris. Theon et Eliam vivent ensuite **incognito parmi les humains jusqu'à Hollow Roads**. Cassian continue à servir son ordre mortellement.
 
-<<<<<<< HEAD
 ## Dossiers historiques
 
 [[33 EC — Transmission et premiers éliamites]] · [[34–36 EC — La première maison et les patrouilles]] · [[37–38 EC — Relais et crise des deux bannières]] · [[39–40 EC — Conseil succession et Trois Routes]] · [[41 EC — Mission accomplie et adieux]].
-=======
-Fournit une partie de la preuve que l’absence de Theon n’est pas récente.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

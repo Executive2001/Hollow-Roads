@@ -97,3 +97,9 @@ Les noms de cette section restent **des noms de travail** :
 - [[08 — PERSONNAGES/Historiques/Oram|Oram]] — premier roi de travail du Royaume d’Avesh unifié.
 
 Voir [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Période des Juges — grands cycles|Période des Juges — grands cycles]].
+
+<!-- HISTORIQUES-VAREL-2026-10-22:START -->
+## Héritages de Livia, 412–439 EC
+
+[[Livia Varel]] (26 ans en 412) et [[Aren Varel]] (3 ans) ; branche humaine d'Aren et enfants futurs. Filiations surnaturelles **conditionnelles** : [[Nyrelle]] et [[Khaeren]]. Chef Vampire [[Saevran]] et Démon de Korvath [[Ishraek]] : noms de travail. Voir [[CANON — Livia, Aren et descendances 412–439 EC]].
+<!-- HISTORIQUES-VAREL-2026-10-22:END -->

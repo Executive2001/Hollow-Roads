@@ -10,29 +10,16 @@ section: CHRONIQUES DES CHASSEURS
 chronicle: LES ROIS SANS CIEL
 ---
 
-# Documents et collectables
+# Documents, archives et traces historiques
 
-## Familles de documents
+> [!note] Direction actuelle
+> Les sources sont des **traces historiques susceptibles d'être découvertes plus tard** par la fratrie Vesper, **pas** des objets de collecte ou quêtes à élaborer maintenant.
 
-- archives familiales ;
-- documents ordinaires de l'époque ;
-- témoignages contradictoires ;
-- preuves surnaturelles ;
-- traces infernales ;
-- objets personnels.
+- Copies des archives de [[Cassian Varel]] préservées par [[Livia Varel]].
+- Registres d'hospices, de ravitaillement et de transferts de réfugiés.
+- Rapports de l'ordre fondé par Cassian sur le secours de Livia et [[Aren Varel]].
+- Archives généalogiques de la branche humaine d'Aren, père de famille.
+- Si la branche existe : correspondances sur la [[Nyrelle]] Vampire ayant visité les Varel pendant des décennies.
+- Si la branche existe : témoignages relatifs à [[Khaeren]] et aux **éclairs rouges**, indépendamment de Nyrelle.
 
-## Pièces spécifiques
-
-- coffre de Cassian
-- registre médical de Livia
-- sceau de ravitaillement
-
-## Règle
-
-Un collectable doit apporter :
-- information ;
-- caractérisation ;
-- contexte historique ;
-- ou conséquence de gameplay.
-
-Éviter les textes qui répètent seulement le résumé de la quête.
+Voir [[Sources historiques de Livia — archives et traces pour les Vesper]].

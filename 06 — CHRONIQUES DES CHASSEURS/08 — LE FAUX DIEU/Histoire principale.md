@@ -12,30 +12,16 @@ chronicle: LE FAUX DIEU
 
 # Histoire principale
 
-## Ouverture
+## Récit historique en cinq périodes
 
-Azar enquête sur des guérisons et révélations dont les témoins donnent exactement la même description d’une présence lumineuse, malgré des lieux très éloignés.
-
-## Acte 1
-
-Azar suit des signes qui semblent divins mais produisent des résidus infernaux.
-
-## Acte 2
-
-Il découvre que des fidèles ordinaires n’ont aucune connaissance du mensonge et que les attaquer renforcerait seulement Melekhar.
-
-## Acte 3
-
-Azar identifie le pacte métaphysique caché dans la fondation.
-
-## Acte 4
-
-Il affronte les agents infernaux tout en protégeant des communautés de violences politiques.
-
-## Acte 5
-
-En 632, Azar scelle Melekhar dans le grand sanctuaire. Il échoue à détruire la religion et le lien des âmes demeure.
+1. **624–625** — Les miracles et prédications attribués à Sahrel ; Azar enquête, sans connaître sa marque.
+2. **626–628** — Installation d'institutions théocratiques ; persécutions, violences commises contre les femmes, criminalisation de l'apostasie et premières campagnes. Azar documente la responsabilité des chefs humains autant que les traces démoniaques.
+3. **629** — Infiltrations, copies de manuscrits et identification de la possession du prophète par Vezhar, Démon majeur aux ordres de Melekhar.
+4. **630–631** — Découverte de la véritable identité du faux dieu, du Pacte des âmes et de la survie de la religion sans son souverain ; préparation à Nahir d'une contrainte de possession et d'une prison impossible à détruire.
+5. **632** — Possession forcée d'Azar par Melekhar et fermeture du cube ; échec d'Azar à empêcher les futurs conquérants et la transmission du livre.
 
 ## Épilogue
 
-La lignée Vesper conserve des preuves fragmentaires que la fraude de Melekhar est historique sans réduire la religion humaine à cette fraude.
+Le corps biologique d'Azar demeure vivant, possédé ; Melekhar annihile progressivement son âme et son esprit. Le cube est relié aux **centaines de Sceaux de l’Apocalypse** (pas sept). Les fidèles continuent leur histoire sans savoir la vérité.
+
+[[CANON — Le Faux Dieu, 624–632 EC — consolidation]] • [[626–632 EC — Institutions, victimes, démons et enquête]]

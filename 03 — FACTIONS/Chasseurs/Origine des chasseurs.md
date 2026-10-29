@@ -68,3 +68,9 @@ Les générations antérieures restent essentielles parce que leurs archives son
 - XIVe–XVIIIe siècles : réseaux familiaux de Chasseurs.
 - XIXe siècle : classification et professionnalisation.
 - XXe siècle : coopération, criminalité organisée, espionnage et instrumentalisation par les États.
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Distinction chronologique :** l’ordre fondé par Cassian vers 34 EC devient progressivement un **ordre de chevalerie au service de l’Église éliamite**. Il participe aux futures croisades, avant sa purge en 1307–1315. **La Veille** est fondée dans cette dernière crise ; elle **n’existe pas en 34 EC**. [[Histoire de l’ordre de Cassian — croisades et La Veille]].

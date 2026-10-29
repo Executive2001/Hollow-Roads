@@ -10,42 +10,12 @@ section: CHRONIQUES DES CHASSEURS
 chronicle: LES ROIS SANS CIEL
 ---
 
-# Époque
+# Époque — 412 à 439 EC
 
-## Datation
+L'[[Edria]] demeure un continent dont l'ouest correspond à la future [[Varennie]]. L'effondrement du centre d'[[Oryssia]] en **412 EC** n'est pas l'annihilation de toutes les villes du continent. Guerres humaines, détournements et pouvoirs locaux perdurent pendant des décennies ; certains prédateurs profitent du vide, mais ne causent pas toutes les catastrophes.
 
-**412–439 EC**
+[[Livia Varel]] fuit avec son fils [[Aren Varel]] dès 412. L'exil s'achève **vers 422 EC dans la chronologie de travail** ; le reste de la période jusqu'en **439** concerne la reconstruction et la famille. Les noms de ville et de royaumes secondaires demeurent à fixer.
 
-## Région
+Les conditions matérielles doivent rester crédibles : agriculture, archives, médecine ancienne, défense des convois, langues, administration et intégration progressive des réfugiés. L'ordre fondé par [[Cassian Varel]] demeure actif, mais il n'est **pas encore [[La Veille]]**.
 
-Edria occidentale pendant la fragmentation de l’Empire Aurélien
-
-## Contexte historique
-
-- L’empire se fragmente pour des causes humaines : économie, guerres, successions et pressions extérieures.
-- Les routes deviennent moins sûres et les communautés surnaturelles reprennent des territoires abandonnés.
-- Les Infernaux n’ont pas causé l’effondrement mais tirent profit de la rupture des administrations et de la faim.
-
-## Vie quotidienne
-
-L'écriture doit toujours vérifier :
-- moyens de transport ;
-- alimentation ;
-- médecine ;
-- administration ;
-- armes ;
-- communication ;
-- statut social du protagoniste ;
-- vitesse à laquelle une information peut circuler.
-
-Les solutions modernes ne doivent jamais être transposées artificiellement.
-
-## Surnaturel visible ou caché
-
-Le niveau de secret dépend de l'époque. Les sociétés anciennes peuvent admettre l'existence de monstres sans disposer d'une classification correcte ; les sociétés modernes disposent de meilleures preuves mais de mécanismes plus puissants de déni, secret et désinformation.
-
-<!-- ROIS-CHUTE-412-2026-10-21:START -->
-## Repère synchronisé avec LE CRÉPUSCULE DU TONNERRE
-
-La catastrophe du centre de pouvoir d'[[Oryssia]] et la fermeture des **portails aelyriens** surviennent **en 412 EC**, non vers 421–424. Cela n'implique pas une chute de toutes les institutions auréliennes en une semaine : la crise, les guerres et les migrations durent jusqu'au terme de la Chronique en **439 EC**. Le duo de [[Kaelor]] et sa fille atteint la façade varennienne plusieurs années après son départ ; [[Livia Varel]] accomplit son propre exode, sans rencontre imposée. Voir [[CANON — Crise aelyrienne et deux Chroniques au Ve siècle]].
-<!-- ROIS-CHUTE-412-2026-10-21:END -->
+Voir [[Chronologie 412–439 EC — Livia, Aren et les pactes]] · [[Héritages d’Edria et des Varel — 439–632 EC]].

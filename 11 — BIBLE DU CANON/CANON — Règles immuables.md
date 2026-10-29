@@ -77,13 +77,8 @@ section: BIBLE DU CANON
 
 49. Humain + Monstre donne directement un enfant membre de l'espèce monstrueuse.
 50. Monstre + Monstre peut créer une nouvelle espèce.
-<<<<<<< HEAD
 51. Un Néphilim peut naître par la voie déjà établie de deux parents humains avec signature d’un Céleste via un hôte, ou par une union exceptionnellement compatible incluant une ascendance biologique de monstre humanoïde intelligent. La signature céleste reste réelle ; l’enfant possède son identité et son âme.
 52. Un Cambion peut naître par la voie déjà établie de deux parents humains avec signature d’un Infernal via un hôte, ou par une union exceptionnellement compatible incluant une ascendance biologique de monstre humanoïde intelligent. La signature infernale reste réelle ; l’enfant possède son identité et son âme.
-=======
-51. Un Néphilim naît de deux humains lorsque l’un d’eux est possédé par un Céleste au moment de la conception ; l’hôte reste le parent biologique et le Céleste fournit l’ascendance métaphysique.
-52. Un Cambion naît de deux humains lorsque l’un d’eux est possédé par un Infernal au moment de la conception ; l’hôte reste le parent biologique et l’Infernal fournit l’ascendance métaphysique.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 53. Céleste + Infernal peut donner un Éclipsar uniquement à partir de Hollow Roads.
 54. Noctis + Humain peut donner un Noxéen uniquement selon certaines branches.
 55. Environ 10 % des humains possèdent naturellement l’accès à la magie ; un humain sans ce potentiel ne peut pas obtenir cet accès par la seule étude, mais peut recevoir un canal extérieur par pacte, bénédiction ou autre lien surnaturel.
@@ -227,7 +222,6 @@ section: BIBLE DU CANON
 - Les Célestes et les Infernaux peuvent utiliser de la magie, mais cette information n'est pas révélée aux humains dans L’ÂGE DES MONSTRES.
 - Un humain extrêmement avancé peut utiliser la magie pour bloquer son vieillissement sans devenir invulnérable.
 <!-- MAGIE-2026-09-26:END -->
-<<<<<<< HEAD
 
 ## Ajouts — Première Alliance et Vesper contemporains
 
@@ -269,5 +263,3 @@ section: BIBLE DU CANON
 - Sa fille est sa **camarade de combat**, agile là où il privilégie force brute et magie ; **entièrement loyale à lui**, y compris en cas de désaccord. Elle possède une personnalité et une initiative propres.
 - Des siècles plus tard, Oryssia renaît en centre religieux institutionnel majeur de l'Éliamisme, tandis qu'Orath conserve sa valeur de lieu du tombeau. Les dénominations des extrémistes et de leur équipement, le nom de la fille et l'année exacte de la chute demeurent en draft.
 <!-- MAJ-CANON-MARQUES-ORYSSIA-2026-10-21:END -->
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

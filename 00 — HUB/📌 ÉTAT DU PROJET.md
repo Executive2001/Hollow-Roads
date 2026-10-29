@@ -1,11 +1,7 @@
 ---
 type: status
 status: canon
-<<<<<<< HEAD
 updated: 2026-10-07
-=======
-updated: 2026-09-24
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 tags:
 - hollow-roads
 - hub
@@ -69,7 +65,6 @@ Références prioritaires :
 - [[Panthéon Varkhane]]
 
 Les anciennes formulations sur le libre arbitre inné d'Aurelian et les anciennes versions des Valkaes/Kairnides sont obsolètes.
-<<<<<<< HEAD
 
 
 ## Travail actif — 7 octobre 2026
@@ -85,5 +80,3 @@ Le développement actif porte sur l’héritage de [[LA PREMIÈRE ALLIANCE]] :
 Les noms **Meyra, Damar, Varek, Selka, Torel et Oram** ainsi que leurs dates restent `draft`.
 
 La règle de production reste : ne pas transformer automatiquement un développement détaillé en canon sans validation explicite.
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

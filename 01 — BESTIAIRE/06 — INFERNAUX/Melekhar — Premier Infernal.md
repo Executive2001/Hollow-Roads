@@ -52,9 +52,9 @@ Sa bestialité est une autre manière d'utiliser son corps.
 
 ## Puissance
 
-**Melekhar ≈ Aurelian déchu.**
+**Melekhar et Aurelian temporairement affaibli après sa Chute sont comparables — donnée historique.**
 
-[[Aurelian]] intact lui est supérieur.
+[[Aurelian]] a ensuite **retrouvé sa pleine puissance de Prince Archonte**. Aurelian, Solvaris et Melekhar figurent parmi les trois grandes puissances sous les Primordiaux et Eliam. Un Prince Archidémon reste toujours moins puissant qu’un Prince Archonte.
 
 À [[Kharoth]], Melekhar bénéficie d'un avantage environnemental.
 
@@ -107,3 +107,13 @@ Il autorise la poursuite du projet parce qu’il démontre trois intérêts stra
 Melekhar exige que les Cambions soient « correctement éduqués » : conscients de leur nature, capables de maîtriser leurs pouvoirs, formés au combat et à Kharoth, et idéalement loyaux envers l’ordre infernal.
 
 Il comprend toutefois qu’ils possèdent un libre arbitre complet : leur loyauté doit être produite par l’éducation et la culture, non imposée métaphysiquement.
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Canon actuel — puissance, Pacte et Apocalypse (29 octobre 2026)
+
+La comparaison « Melekhar ≈ Aurelian déchu » décrit **l’ancienne phase d’affaiblissement d’Aurelian**. La hiérarchie actuelle situe **Aurelian, Solvaris et Melekhar** parmi les trois grandes puissances sous les Primordiaux et Eliam, sans classement interne ici. Melekhar demeure plus puissant qu’un Prince Archidémon.
+
+Pendant son emprisonnement dans le [[Cube vivant d’Azar]], la Foi nahrite continue de lui lier des âmes : **toutes les âmes nahrites mortes liées deviennent des Démons**. À la rupture de **tous les Sceaux de l’Apocalypse**, Melekhar sort du cube et provoque la transformation automatique des fidèles nahrites encore vivants. Les Démons sous ses ordres sont **soumis à sa volonté**, **pervertis à 100 %** et leurs instincts destructeurs se déclenchent automatiquement ; leur mémoire demeure.
+
+[[CANON — Apocalypse et destin des Nahrites]] · [[CANON — Effacement d’Azar et Melekhar]].

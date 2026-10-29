@@ -96,3 +96,13 @@ Les principes qui préfigurent le futur ordre protecteur de Cassian sont synthé
 ## Mise à jour canonique — LE MARCHEUR
 
 La Chronique [[LE MARCHEUR]] est historiquement fermée pour **29–33 EC**. La suite post-résurrection relève de [[APRÈS LE TOMBEAU]].
+
+<!-- ACCUEIL-ACTUALISATION-2026-10-22:START -->
+## Mise à jour — Histoire de Livia et Edria, 22 octobre 2026
+
+- [[CANON — Livia, Aren et descendances 412–439 EC]] — faits retenus, maternités conditionnelles et précautions chronologiques.
+- [[CANON — Chroniques historiques, traces et ellipses Vesper]] — méthode de développement historique.
+- [[LES ROIS SANS CIEL]] — historique de Livia et [[Aren Varel]].
+- [[Héritages d’Edria et des Varel — 439–632 EC]] — évolution de l'Occident edrien et de ses lignées.
+- [[JOURNAL — Canon Livia et Edria 2026-10-22]] — liste des modifications et questions ouvertes.
+<!-- ACCUEIL-ACTUALISATION-2026-10-22:END -->

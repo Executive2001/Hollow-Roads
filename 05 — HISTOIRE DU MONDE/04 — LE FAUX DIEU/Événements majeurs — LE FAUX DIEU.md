@@ -41,3 +41,9 @@ Ce que les générations suivantes en retiennent ou transforment.
 [[05 — HISTOIRE DU MONDE/04 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]]
 
 La Chronique peut faire varier le destin du protagoniste et de personnages secondaires, mais les conséquences historiques majeures doivent rester compatibles avec la frise générale.
+
+<!-- CONSOLIDATION-CANON-2026-10-23 -->
+
+## Mise au point canonique — 23 octobre 2026
+
+**Invariants actualisés :** l’Apocalypse dépend de la rupture de l’ensemble des **centaines de [[Sceaux de l’Apocalypse]]** et libère toutes les entités prisonnières concernées hors Primordiaux. Le [[Cube vivant d’Azar]] demeure indestructible. Le livre nahrite, son Pacte et ses institutions perdurent après le sacrifice d’Azar. Référence : [[CANON — Sceaux de l’Apocalypse et libération générale]].

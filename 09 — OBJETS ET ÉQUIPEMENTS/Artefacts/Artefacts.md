@@ -28,7 +28,6 @@ Objets magiques conçus intentionnellement pour produire un effet reproductible.
 
 - [[Lame des Premiers Signes]]
 - [[Tablette des Premiers Foyers]]
-<<<<<<< HEAD
 
 ## Fiches du dossier
 
@@ -39,5 +38,3 @@ Objets magiques conçus intentionnellement pour produire un effet reproductible.
 ## Navigation
 
 - Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

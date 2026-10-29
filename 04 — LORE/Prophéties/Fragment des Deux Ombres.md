@@ -1,16 +1,7 @@
 ---
 type: prophetie
 status: draft
-<<<<<<< HEAD
 tags: [hollow-roads, lore, prophetie, avesh, noctis]
-=======
-tags:
-- hollow-roads
-- lore
-- prophetie
-- avesh
-- noctis
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 title: Fragment des Deux Ombres
 section: LORE
 ---

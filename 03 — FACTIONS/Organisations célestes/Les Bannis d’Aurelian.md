@@ -33,3 +33,11 @@ Ils ne forment pas nécessairement une organisation unifiée pendant toute l'his
 ## Hollow Roads
 
 Certains survivants peuvent devenir témoins directs de la chute et contredire à la fois les récits célestes et infernaux.
+
+<!-- CONSOLIDATION-CANON-2026-10-29 -->
+
+## Rectification — deux populations célestes infernales
+
+Les Bannis originels sont **des Célestes exilés** ayant rejoint Aurelian. Ils ne doivent pas être assimilés aux **nouvelles âmes humaines transformées volontairement en Célestes infernaux** par la grâce d'Aurelian. Les âmes transformées gardent tous leurs souvenirs et ne sont pas corrompues. Leur **grâce est rouge et leurs ailes noires** ; **Aurelian a la lumière rouge et les ailes blanches**.
+
+[[CANON — Célestes infernaux et grâce d’Aurelian]].

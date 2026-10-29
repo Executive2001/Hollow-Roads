@@ -131,11 +131,7 @@ Les titres restent modifiables au moment de la passe de mise en scène, mais les
 7. **La table** — négociations du traité.
 8. **Retour à Myréa** — clôture familiale.
 9. **Ce qu'ils racontent** — Kaelor entend la première version déformée de sa propre légende.
-<<<<<<< HEAD
 10. **Parce qu'ils connaissent ton nom** — appel vers une mission hors du territoire d'Oryssia et transition vers L’ODYSSÉE DU TONNERRE.
-=======
-10. **Parce qu'ils connaissent ton nom** — appel vers une mission hors du territoire d'Oryssia et transition vers LE DERNIER HÉROS.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 Les intitulés peuvent encore être ajustés pendant une passe de mise en scène, mais leurs fonctions narratives sont retenues.
 <!-- MISSIONS-18-22-2026-09-26:END -->

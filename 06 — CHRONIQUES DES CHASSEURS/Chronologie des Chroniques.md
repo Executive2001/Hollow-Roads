@@ -13,13 +13,8 @@ section: CHRONIQUES DES CHASSEURS
 
 - **ère primordiale — avant l’univers matériel** — [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]] — [[Aurelian]]
 - **vers 7200–6800 AEC — datation de travail** — [[06 — CHRONIQUES DES CHASSEURS/01 — L’ÂGE DES MONSTRES/L’ÂGE DES MONSTRES|L’ÂGE DES MONSTRES]] — [[Narek Kalem]]
-<<<<<<< HEAD
 - **vers 1750–1743 AEC** — [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]] — [[Kaelor]] (15 à 22 ans)
 - **vers 1743–1719/1718 AEC ; épilogue jusqu’à ~1710 AEC** — [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/L’ODYSSÉE DU TONNERRE|L’ODYSSÉE DU TONNERRE]] — [[Kaelor]] (22 à 45–46 ans ; ~55 ans dans l’épilogue)
-=======
-- **vers 1750–1743 AEC — datation de travail à verrouiller** — [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]] — [[Kaelor]] (15 à 22 ans)
-- **vers 1600–1540 AEC — datation de travail** — [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/LE DERNIER HÉROS|LE DERNIER HÉROS]] — [[Kaelor]]
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 - **1258–1243 AEC** — [[06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/LA PREMIÈRE ALLIANCE|LA PREMIÈRE ALLIANCE]] — [[Narel Avesh]]
 - **29–33 EC** — [[06 — CHRONIQUES DES CHASSEURS/05 — LE MARCHEUR/LE MARCHEUR|LE MARCHEUR]] — [[Cassian Varel]]
 - **33–41 EC** — [[06 — CHRONIQUES DES CHASSEURS/06 — APRÈS LE TOMBEAU/APRÈS LE TOMBEAU|APRÈS LE TOMBEAU]] — [[Cassian Varel]]
@@ -57,3 +52,29 @@ Aucun récit de ce dossier ne doit empiéter sur la naissance de la future fratr
 
 [[LE CRÉPUSCULE DU TONNERRE]] débute par une **catastrophe en quelques semaines en 412 EC** : naissance de la fille, meurtre de sa mère Valkae par des chasseurs de pouvoirs divins, fermeture des portails aelyriens et destruction d'[[Oryssia]]. Kaelor et sa fille fuient vers la future [[Varennie]] pendant **plusieurs années** (parcours 412–420 **proposé**). Au terme de leur exil ils passent pour un **père et sa fille humains, réfugiés de l'Empire** : Kaelor **22 ans apparents**, fille **18 ans apparents**. [[LES ROIS SANS CIEL]] reste fixée à **412–439 EC**. Voir [[Chronologie 412–420 EC — exil de Kaelor et Thaelys]].
 <!-- CHRONIQUES-412-2026-10-21:END -->
+
+<!-- CHRONIQUES-POST-632-2026-10-23:START -->
+## Seize Chroniques supplémentaires — ajout accepté le 23 octobre 2026
+
+Les 16 emplacements suivants ont été ajoutés **après LE FAUX DIEU**. Dates et noms non historiques sont **provisoires** ; l’index complet est dans [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/PLAN — 16 Chroniques postérieures au Faux Dieu|PLAN — 16 Chroniques postérieures au Faux Dieu]].
+
+- **635–654 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/L’Orage rouge/L’Orage rouge|L’Orage rouge]] — Khaeren (**Cambion**) — Kharoth et territoires terrestres.
+- **665–682 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Routes de l’Orage/Les Routes de l’Orage|Les Routes de l’Orage]] — Thaelys (**Valkae**) — Edria et régions orientales.
+- **701–719 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Gardiens du Seuil/Les Gardiens du Seuil|Les Gardiens du Seuil]] — personnage à nommer (**Girtablilu**) — Sahrem.
+- **742–758 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Le Pacte du Renard/Le Pacte du Renard|Le Pacte du Renard]] — Akemi (proposé) (**Kitsune**) — Hoshari.
+- **804–822 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Os du Serment/Les Os du Serment|Les Os du Serment]] — Darek (proposé) (**Kairnide**) — Territoires varkhanes.
+- **846–863 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Ceux qui vivent des morts/Ceux qui vivent des morts|Ceux qui vivent des morts]] — personnage à nommer (**Goule noble**) — Edria orientale.
+- **936–951 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Visages sans nom/Les Visages sans nom|Les Visages sans nom]] — Séren (proposé) (**Métamorphe**) — Cités d’Edria.
+- **978–995 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Le Sang des Cieux/Le Sang des Cieux|Le Sang des Cieux]] — personnage à nommer (**Néphilim**) — Edria occidentale.
+- **1052–1069 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Le Sang de la Meute/Le Sang de la Meute|Le Sang de la Meute]] — Edran (proposé) (**Loup-garou**) — Nord d’Edria.
+- **1090–1099 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Étendards du Vivant/Les Étendards du Vivant|Les Étendards du Vivant]] — Corvin de Varenne (proposé) (**Humain**) — Fronts de la première croisade éliamite.
+- **1160–1179 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Clans du Rire/Les Clans du Rire|Les Clans du Rire]] — personnage à nommer (**Hyène-garou**) — Sahrem.
+- **1210–1227 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Couronnes de Sable/Les Couronnes de Sable|Les Couronnes de Sable]] — Néhira (proposé) (**Lamie**) — Sahrem.
+- **1542–1559 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Voix des Profondeurs/Les Voix des Profondeurs|Les Voix des Profondeurs]] — Maëra (proposé) (**Sirène**) — Archipels de Talukai.
+- **1630–1648 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/La Nuit des Jaguars/La Nuit des Jaguars|La Nuit des Jaguars]] — personnage à nommer (**Jaguar-garou**) — Terres tzalaries.
+- **1740–1755 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Le Corps qui refusait la mort/Le Corps qui refusait la mort|Le Corps qui refusait la mort]] — personnage à nommer (**Revenant conscient**) — Edria.
+- **1811–1824 EC** — [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Le Garçon qui resta/Le Garçon qui resta|Le Garçon qui resta]] — Élias (proposé) (**Fantôme**) — Edria occidentale.
+
+Les 25 Chroniques historiques préexistantes (incluant 07 bis) demeurent **inchangées**. Les nouveaux dossiers portent le statut `draft` parce que leurs titres, datations et filiations restent à fixer. Total en planification : **41**. Les nouveaux protagonistes appartiennent tous à la lignée Vesper et possèdent une marque de Kaelor ; celle-ci n’a **aucun effet sur les morts**.
+
+<!-- CHRONIQUES-POST-632-2026-10-23:END -->

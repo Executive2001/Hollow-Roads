@@ -38,10 +38,7 @@ Objets physiques canoniquement capables d’avoir traversé les millénaires :
 
 [[08 — PERSONNAGES/Infernaux/Vezrakh — Le Brûlé-des-Foyers|Vezrakh]] est toujours vivant après son expulsion et peut reconnaître le nom Kalem ou la méthode qui a détruit son projet à Narakh.
 <!-- HERITAGE-AGE-DES-MONSTRES-2026-09-26:END -->
-<<<<<<< HEAD
 
 ## Navigation
 
 - Projet principal : [[07 — HOLLOW ROADS/HOLLOW ROADS|HOLLOW ROADS]]
-=======
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a

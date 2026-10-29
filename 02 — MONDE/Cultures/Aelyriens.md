@@ -125,19 +125,11 @@ Elles apparaissent notamment sur :
 
 Cela ne signifie pas que chaque habitant porte en permanence un uniforme de couleur. Il s’agit d’une identité civique et territoriale immédiatement reconnaissable.
 
-<<<<<<< HEAD
 Le territoire d’[[Oryssia]] porte les couleurs d’[[Oryon]]. Les palettes des grandes cités tutélaires sont documentées dans [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/Carte de l’odyssée|Carte de l’odyssée]].
-=======
-Le territoire d’[[Oryssia]] porte les couleurs d’[[Oryon]]. La palette exacte de chaque autre cité sera définie avec son dieu et sa cité dans [[06 — CHRONIQUES DES CHASSEURS/03 — LE DERNIER HÉROS/LE DERNIER HÉROS|LE DERNIER HÉROS]].
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 
 ### Fonction narrative
 
 [[06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX|LE SANG DES DIEUX]] reste presque entièrement dans le territoire d’Oryssia : le joueur connaît donc surtout les couleurs et institutions d’Oryon.
 
-<<<<<<< HEAD
 Dans [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/L’ODYSSÉE DU TONNERRE|L’ODYSSÉE DU TONNERRE]], le passage d’un territoire divin à l’autre est rendu visible par les couleurs, symboles, architecture locale, rites et institutions propres à chaque cité.
-=======
-La Chronique suivante devient une odyssée à travers Aelyrion et ses alentours. Le passage d’un territoire divin à l’autre devra être visible immédiatement par les couleurs, symboles, architecture locale, rites et institutions propres à chaque cité.
->>>>>>> 3b0bd8caac424e0927d60d025dadc071b131169a
 <!-- AELYRION-AGE-DIEUX-COULEURS-2026-09-26:END -->
