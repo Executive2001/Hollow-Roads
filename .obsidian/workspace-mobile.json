@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "d669bc80357c61cc",
+        "id": "897a05c86377bfbf",
         "type": "tabs",
         "children": [
           {
-            "id": "a69ff420ca82f755",
+            "id": "4f463ee482990f22",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Alpha — Oryon.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Alpha — Oryon"
+              "title": "Nouvel onglet"
             }
           }
         ]
@@ -164,18 +160,52 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "canvas:Créer un nouveau canvas": false,
       "switcher:Ouvrir le sélecteur rapide": false,
       "graph:Ouvrir la vue graphique": false,
-      "canvas:Créer une nouvelle toile": false,
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "a69ff420ca82f755",
+  "active": "38f6d6f882f0f504",
   "lastOpenFiles": [
-    "01 — BESTIAIRE/BESTIAIRE.md",
-    "HOLLOW_ROADS_CONTEXT_FOR_CODEX.md"
+    "12 — MISE AU PROPRE/JOURNAL — Reprise de l’archive du 23 octobre et corrections du 29 octobre 2026.md",
+    "12 — MISE AU PROPRE/JOURNAL — Consolidation Le Faux Dieu et Apocalypse 2026-10-23.md",
+    "12 — MISE AU PROPRE/JOURNAL — Canon Livia et Edria 2026-10-22.md",
+    "11 — BIBLE DU CANON/RENVOI — 16 Chroniques postérieures au Faux Dieu.md",
+    "11 — BIBLE DU CANON/CANON — Transformation des âmes, mémoire et réversibilité.md",
+    "11 — BIBLE DU CANON/CANON — Sceaux de l’Apocalypse et libération générale.md",
+    "11 — BIBLE DU CANON/CANON — Promotions célestes et infernales.md",
+    "11 — BIBLE DU CANON/CANON — Possessions infernales et tatouages de protection.md",
+    "11 — BIBLE DU CANON/CANON — Marque de Kaelor et personnes mortes.md",
+    "11 — BIBLE DU CANON/CANON — Livia, Aren et descendances 412–439 EC.md",
+    "11 — BIBLE DU CANON/CANON — Le Faux Dieu, 624–632 EC — consolidation.md",
+    "11 — BIBLE DU CANON/CANON — Effacement d’Azar et Melekhar.md",
+    "11 — BIBLE DU CANON/CANON — Célestes infernaux et grâce d’Aurelian.md",
+    "11 — BIBLE DU CANON/CANON — Chroniques historiques, traces et ellipses Vesper.md",
+    "11 — BIBLE DU CANON/CANON — Aurelian, souveraineté et puissance restaurée.md",
+    "11 — BIBLE DU CANON/CANON — Apocalypse et destin des Nahrites.md",
+    "08 — PERSONNAGES/Infernaux/Vezhar.md",
+    "08 — PERSONNAGES/Infernaux/Khaeren.md",
+    "08 — PERSONNAGES/Infernaux/Ishraek.md",
+    "08 — PERSONNAGES/Historiques/Tarem.md",
+    "08 — PERSONNAGES/Historiques/Sahrel ibn Varim.md",
+    "08 — PERSONNAGES/Historiques/Saevran.md",
+    "08 — PERSONNAGES/Historiques/Nyrelle.md",
+    "08 — PERSONNAGES/Historiques/Nayra.md",
+    "08 — PERSONNAGES/Historiques/Harun Varash.md",
+    "08 — PERSONNAGES/Historiques/Aren Varel.md",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/L’Orage rouge",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Étendards du Vivant",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Voix des Profondeurs",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Visages sans nom",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Routes de l’Orage",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Os du Serment",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Gardiens du Seuil",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Couronnes de Sable",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Les Clans du Rire",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/Le Sang des Cieux"
   ]
 }
