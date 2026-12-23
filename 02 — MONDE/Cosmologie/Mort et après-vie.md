@@ -14,7 +14,7 @@ section: MONDE
 
 ## Entités et mécanismes distincts
 
-- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|La Mort]] — Primordiale de la Fin et du passage.
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|La Mort]] — Primordiale de la Fin et du passage.
 - [[Faucheuses]] — psychopompes au service de La Mort.
 - [[Alpha — L’Outre-Mort|L’Outre-Mort]] — Alpha des morts persistants.
 - [[Cavalier de Mort]] — Cavalier apocalyptique.
@@ -43,6 +43,10 @@ Cette séparation peut être perturbée par :
 6. la Faucheuse l'accompagne vers le Royaume céleste ou infernal.
 
 La Mort et les Faucheuses ne décident pas moralement de la destination.
+
+## Mort des monstres
+
+Les âmes des monstres rejoignent le [[02 — MONDE/Cosmologie/Purgatoire|Purgatoire]]. Cette destination est distincte du passage humain vers le Royaume céleste ou infernal. Les critères précis et les exceptions, notamment pour les hybrides et les monstres d’origine humaine, restent à définir.
 
 ## Fantômes
 

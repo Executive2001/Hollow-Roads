@@ -61,3 +61,8 @@ Un service peut :
 - connaître le nom de Melekhar sans savoir qu'il est le Premier Infernal.
 
 L'information est un avantage stratégique, pas un acquis universel.
+
+<!-- CHRONIQUE17-2026-12-14 -->
+## Faction historique proposée
+
+[[03 — FACTIONS/Sociétés secrètes/Porteurs de Noms — Maison des Cinq Portes|Porteurs de Noms — Maison des Cinq Portes]] — réseau d'archives, de courtiers, de témoins et de Métamorphes impliqué dans des falsifications au Xe siècle.

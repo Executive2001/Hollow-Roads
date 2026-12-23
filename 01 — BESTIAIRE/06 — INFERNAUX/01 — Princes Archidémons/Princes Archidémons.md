@@ -14,6 +14,18 @@ section: BESTIAIRE
 
 # Princes Archidémons
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Infernaux = esprits corrompus, pas espèce biologique ; âmes humaines perverties deviennent Larves infernales puis évoluent. Pas de reproduction entre esprits ; exception originelle Melekhar et sept Princes conservée. Rangs : Melekhar > Princes Archidémons > Archidémons (promotion maximale) > Démons majeurs > Démons > Démons mineurs > Larves infernales. Tentateurs, Possesseurs, Dévoreurs d’âmes, Bouchers, Incubes/Succubes, Guerriers = spécialisations, conservables après promotion. Princes : Varkhaz (Domination), Draevor (Guerre), Nerezha (Peste), Azrakh (Famine), Selythra (Désir), Malrhen (Mensonge), Othmara (Désespoir). Korvath reste Démon majeur, jamais Prince. Melekhar peut contrôler absolument tout Infernal, Princes compris ; raison majeure de la crainte d’Aurelian. Contrôle sur Cambions non confirmé. Aurelian reste Céleste gardien des Enfers. Souvenirs humains intégralement conservés, personnalité corrompue pas nécessairement cruelle ; réversibilité unique réservée au jeu ; possession sans consentement, tatouage protecteur, ancrage prolongé. Mort de l’hôte expulse ; exorcisme renvoie aux Enfers ; essence détruite = Mort emporte l’âme dans le Royaume du Vide ; emprisonnement possible. Argent sans effet, armes ordinaires blessent hôte, armes célestes vulnérabilité majeure, infernales vulnérabilité, eau bénite et symboles consacrés magiquement efficaces, symboles ordinaires sans effet ; sceaux, exorcisme, magies primordiales efficaces ; immortalité. Cambions : âme propre, libre arbitre, apparence généralement humaine, puissance potentiellement supérieure parent infernal, pas d’ancrage, magie infernale, vieillissement humain par défaut, maîtrise de l’âge non universelle. Reproduction naturelle, deux Cambions engendrent Cambion, héritage se dilue. Deux Infernaux incarnés peuvent engendrer Cambion surboosté. Monstres humanoïdes intelligents compatibles possibles, filiations composites conservées ; Néphilim + Cambion possible, hybride distinct de l’Éclipsar. Voir étape 15.
+
+Voir [[01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Azrakh — Famine]].
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Définition
 
 Les sept Princes Archidémons sont les plus puissants Infernaux après [[Melekhar — Premier Infernal]].
@@ -25,7 +37,7 @@ Ils sont **bien plus puissants que les Archidémons ordinaires**. Leur titre n'e
 1. [[Varkhaz — Domination]] — le plus puissant
 2. [[Draevor — Guerre]]
 3. [[Nerezha — Peste]]
-4. [[Korvath — Famine]]
+4. [[01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Azrakh — Famine|Azrakh — Famine]]
 5. [[Selythra — Désir]]
 6. [[Malrhen — Mensonge]]
 7. [[Othmara — Désespoir]]
@@ -80,3 +92,12 @@ Règle commune :
 Un Prince peut déployer une forme supérieure extrêmement puissante ou rester dans l’apparence humaine de son hôte et ne révéler que ses yeux.
 
 Voir [[04 — LORE/Surnaturel/Manifestations oculaires|Manifestations oculaires]].
+
+<!-- KHR10-CLASSEMENT-KORVATH-2026-12-22 -->
+## Révision de continuité — classement de Korvath
+
+**Décision explicite de l'auteur (chronique 10) :** [[Korvath]] est un **Démon majeur particulièrement puissant**. La liste des **sept Princes Archidémons** conserve sept places, mais le Prince associé à la **Famine** doit recevoir une identité distincte **non encore définie**. Aucune création de remplacement n'est canonisée. L'ancienne classification de Korvath comme Prince est archivée sous [[Korvath — Famine]] ; sa fiche actuelle est [[Korvath — Démon majeur]]. Les passages anciens qui supposent son rang princier doivent être interprétés comme antérieurs à cette décision.
+
+## Renvois — révision générale du 23 décembre 2026
+
+- [[01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Azrakh — Famine]]

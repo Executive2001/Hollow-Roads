@@ -12,6 +12,16 @@ section: HISTOIRE DU MONDE
 
 # Purge de l’ordre et naissance de la Veille
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#11 — Monstres non humanoïdes|11 — Monstres non humanoïdes]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles révisées s’appliquent aux descriptions générales ; les faits historiques, routes et choix du joueur déjà établis sont conservés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Datation
 
 **1307–1315 EC** — datation de travail verrouillée comme période générale.
@@ -55,7 +65,7 @@ C'est le premier vrai ordre indépendant de Chasseurs.
 
 ## Chronique
 
-[[06 — CHRONIQUES DES CHASSEURS/11 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]]
+[[06 — CHRONIQUES DES CHASSEURS/24 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]]
 
 ## Préhistoire de l'ordre médiéval
 

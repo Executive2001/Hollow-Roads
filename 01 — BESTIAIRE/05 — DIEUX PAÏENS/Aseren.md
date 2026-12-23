@@ -8,6 +8,10 @@ section: BESTIAIRE
 
 # Aseren
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#13 — Dieux païens et Demi-dieux|13 — Dieux païens et Demi-dieux]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 Aseren est le dieu territorial réel de [[Mareth]]. Il n'est ni Céleste ni Infernal et n'est pas un masque du Créateur.
 
 ## Principe

@@ -43,6 +43,10 @@ Zones de punition, pactes, prédation et hiérarchie infernale.
 ### Niveau V — Kharoth
 Cité de Melekhar.
 
+## Purgatoire
+
+Royaume distinct destiné aux âmes des monstres. Son organisation interne reste à définir. Voir [[02 — MONDE/Cosmologie/Purgatoire|Purgatoire]].
+
 ## Mobilité
 
 La destination initiale n'est pas forcément éternelle.

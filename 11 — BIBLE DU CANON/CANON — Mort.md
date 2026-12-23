@@ -11,9 +11,19 @@ section: BIBLE DU CANON
 
 # CANON — Mort
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#03 — Morts, esprits et revenants|03 — Morts, esprits et revenants]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#15 — Célestes et Néphilim|15 — Célestes et Néphilim]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#16 — Quatre Cavaliers|16 — Quatre Cavaliers]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les arbitrages listés dans les références ci-dessus s’appliquent en priorité. Les autres règles historiques de cette note sont conservées.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Nature
 
-[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|La Mort]] est l'une des quatre Primordiales connues.
+[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|La Mort]] est l'une des quatre Primordiales connues.
 
 Elle émerge après les cycles prolongés de création et destruction entre [[Theon]] et [[Noctis]], lorsque la **Fin** et l'irréversibilité deviennent un principe autonome.
 

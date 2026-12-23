@@ -16,6 +16,16 @@ section: BESTIAIRE
 
 # Métamorphes
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#07 — Métamorphes et Kitsunes|07 — Métamorphes et Kitsunes]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Apparence originelle humanoïde sans visage. Copie d’apparences humaines indépendamment de l’âge et du sexe, empreintes, voix, ADN ; imitation des autres espèces sans leurs pouvoirs. Aucune apparence inventée ; seuls les sous-types les plus puissants accèdent aux souvenirs. Reproduction naturelle héréditaire, enfant d’une union avec humain Métamorphe ; pas de transformation humaine ; vieillissement normal, alimentation humaine, régénération surnaturelle ; dernière apparence conservée à la mort. Décapitation, destruction cœur/cerveau : mort ; argent et feu : vulnérabilités ; faim mortelle ; blessures graves perturbent transformation, transformations répétées épuisent. Premier Visage : tous les pouvoirs, seul à copier aussi les pouvoirs des créatures imitées, jamais contraint de revenir à sa forme originelle ; reste inférieur à Eshmara.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Définition
 
 Métamorphes est une espèce de Monstres humanoïdes. Espèce capable de remodeler biologiquement sa chair afin d'imiter ou d'adopter d'autres apparences humanoïdes.
@@ -57,7 +67,7 @@ Les individus peuvent être hostiles, neutres ou intégrés à la société huma
 
 ## Notes pour les Chasseurs
 
-Ne pas confondre avec un Kitsune : le Métamorphe modifie physiquement sa chair ; le Kitsune héberge un esprit.
+Ne pas confondre avec un Kitsune : le Métamorphe modifie physiquement sa chair ; le Kitsune possède une seule âme à deux personnalités, sans esprit hébergé.
 
 ## Statut du canon
 
@@ -124,7 +134,7 @@ Chercher incohérences entre corps et biographie, changements trop rapides de ma
 
 ### Erreurs d'identification à éviter
 
-Ne pas confondre avec un Kitsune : le Kitsune est un réceptacle d'esprit, pas un métamorphe biologique. La Crocotte, elle, imite seulement les voix.
+Ne pas confondre avec un Kitsune : le Kitsune possède une seule âme à deux personnalités ; ses projections ne font pas de lui un métamorphe biologique. La Crocotte, elle, imite seulement les voix.
 
 ### Principes de mise en scène horrifique
 
@@ -148,3 +158,8 @@ Ne pas confondre avec un Kitsune : le Kitsune est un réceptacle d'esprit, pas u
 Cette espèce remplit le critère général d'intelligence/conscience permettant une hybridation **si** le partenaire est lui aussi un monstre humanoïde conscient et si la compatibilité biologique du couple est établie.
 
 La possibilité d'un descendant ne garantit ni fertilité ni apparition d'une lignée avec Alpha. Voir [[Matrice de compatibilité hybride]].
+
+<!-- CHRONIQUE17-2026-12-14 -->
+## Traces historiques proposées — 936–951 EC
+
+La [[06 — CHRONIQUES DES CHASSEURS/17 — Les Visages sans nom/Les Visages sans nom|Chronique n° 17 — Les Visages sans nom]] explore l'usurpation d'identité par certains Métamorphes. Elle ne transforme pas le vol d'identité en comportement général de l'espèce. Les événements et personnages restent proposés ; les règles biologiques de cette fiche priment.

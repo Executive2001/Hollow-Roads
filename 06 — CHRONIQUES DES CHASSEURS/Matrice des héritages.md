@@ -11,6 +11,16 @@ section: CHRONIQUES DES CHASSEURS
 
 # Matrice des héritages
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#12 — Sorcellerie et occultisme|12 — Sorcellerie et occultisme]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles révisées s’appliquent aux descriptions générales ; les faits historiques, routes et choix du joueur déjà établis sont conservés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 | Chronique | Protagoniste | Lien familial | Héritage matériel principal | Héritage durable |
 |---|---|---|---|---|
 | LA CHUTE DU PROTECTEUR | Aurelian | Seule Chronique dont le protagoniste n’appartient pas à la lignée des futurs Vesper | la Marque | Établit le mensonge originel autour de Noctis et la future faiblesse de l’ordre céleste : il repose sur l’obéissance à une décision de Theon que presque personne n’a pu contester. |

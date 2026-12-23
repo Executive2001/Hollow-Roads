@@ -40,7 +40,7 @@ La trace persiste dans la famille sans maintenir le statut de demi-dieu.
 
 ## Naissance du métier
 
-Après la purge de l'ordre religieux racontée dans [[06 — CHRONIQUES DES CHASSEURS/11 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]], des survivants fondent [[La Veille]].
+Après la purge de l'ordre religieux racontée dans [[06 — CHRONIQUES DES CHASSEURS/24 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]], des survivants fondent [[La Veille]].
 
 C'est le premier vrai ordre indépendant de Chasseurs.
 

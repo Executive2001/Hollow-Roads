@@ -22,3 +22,7 @@ Voir [[Checklist World Anvil]].
 - [[JOURNAL — ROYAUMES AVESHIQUES ET EXIL ARQASHITE 2026-10-08]]
 - [[AUDIT — Royaumes aveshiques et Exil arqashite 2026-10-08]]
 <!-- REBUILD-ROYAUMES-EXIL-2026-10-08:END -->
+
+## Audit technique — 2026-12-22
+
+- [[12 — MISE AU PROPRE/AUDIT — Technique du vault 2026-12-22|Audit technique du vault]] — corrections de navigation, Canvas et contrôles d’intégrité ; aucun changement canonique.

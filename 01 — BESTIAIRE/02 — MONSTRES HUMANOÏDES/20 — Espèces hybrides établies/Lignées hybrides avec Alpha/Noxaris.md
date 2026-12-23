@@ -15,6 +15,10 @@ section: BESTIAIRE
 
 # Noxaris
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#10 — Hybrides monstrueux|10 — Hybrides monstrueux]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Origines
 
 **Vampire × Kitsune**
@@ -31,7 +35,7 @@ Par règle canonique, cet Alpha est plus puissant que l'Alpha de Vampire et l'Al
 
 ## Nature
 
-Faim vampirique combinée à la capacité biologique d'accueillir un esprit-renard. Le conflit entre l'esprit et la faim peut produire des crises dissociatives.
+Faim vampirique combinée à la nature Kitsune héréditaire : une âme unique à personnalités humaine et renarde. La faim peut perturber la maîtrise de cette dualité ; aucun esprit étranger n'habite le sujet.
 
 ## Apparence
 

@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 — BESTIAIRE/07 — CÉLESTES/01 — Messagers/Messagers.md",
+                "file": "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Paradoxe — Primordial secondaire.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Messagers"
+              "title": "Paradoxe — Primordial secondaire"
             }
           }
         ]
@@ -118,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "01 — BESTIAIRE/07 — CÉLESTES/01 — Messagers/Messagers.md",
+                "file": "04 — LORE/Lore par époque.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -176,8 +179,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "icon": "lucide-ghost",
+              "title": "git-view"
             }
           }
         ],
@@ -195,60 +198,62 @@
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
-      "bases:Créer une nouvelle base": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-git:Open Git source control": false,
-      "omnisearch:Omnisearch": false,
-      "templater-obsidian:Templater": false
+      "bases:Créer une nouvelle base": false
     }
   },
-  "active": "6948d7e3d750f581",
+  "active": "a04d81d16beefa0f",
   "lastOpenFiles": [
-    "01 — BESTIAIRE/07 — CÉLESTES/Célestes infernaux.md",
-    "02 — MONDE/Dimensions/Elyrion.md",
-    "02 — MONDE/Cosmologie/Royaume céleste.md",
-    "02 — MONDE/Cosmologie/Royaume démoniaque.md",
-    "02 — MONDE/Cosmologie/Sceau d’Aurelian.md",
-    "08 — PERSONNAGES/Historiques/Aveshar.md",
-    "08 — PERSONNAGES/Historiques/Arsam.md",
-    "08 — PERSONNAGES/Historiques/Aren Varel.md",
-    "08 — PERSONNAGES/Historiques/Aren — Premier Éveillé.md",
-    "08 — PERSONNAGES/Historiques/Ader — administrateur du Retour.md",
-    "08 — PERSONNAGES/Historiques/Nyrelle.md",
-    "08 — PERSONNAGES/Historiques/Livia Varel.md",
-    "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/11 — Goules/Goules.md",
-    "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/19 — Girtablilus/Girtablilus.md",
-    "01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/17 — Lamies/Lamies.md",
-    "Hollow Roads.zip",
-    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Thérian.md",
-    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Melios.md",
-    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Lysara.md",
-    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Kaelor.md",
-    "01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Demi-dieux/Demi-dieux.md",
-    "01 — BESTIAIRE/05 — DIEUX PAÏENS/Alpha — Aionor, le Premier Dieu.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Transcendance — Primordial secondaire.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Zaeron/Zaeron_04_Forme_Cosmique.png",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Zaeron/Zaeron_03_Forme_Primordiale.png",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Zaeron/Zaeron_02_Royaume_Impossible.png",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Zaeron/Zaeron_01_Forme_Humaine_Terrestre.png",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Zaeron",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Zaeron_Fiche_et_Illustrations.zip",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Non confirmé 753501.crdownload",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Vaelith/Non confirmé 931461.crdownload",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Oneiros/Non confirmé 236422.crdownload",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Myrathea/Non confirmé 936265.crdownload",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Lysareth/Non confirmé 688240.crdownload",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Chaos — Primordial secondaire.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Aetheryon/Aetheryon_01_Forme_Humaine_Terrestre.png",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Vaelith/Vaelith_01_Forme_Humaine_Terrestre.png",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Kaorys/Non confirmé 223166.crdownload",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Eryndor/Non confirmé 108500.crdownload",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Aetheryon/Non confirmé 719329.crdownload",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Oneiros/Oneiros_01_Forme_Humaine_Terrestre.png",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Myrathea/Myrathea_01_Forme_Humaine_Terrestre.png",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Lysareth/Lysareth_01_Forme_Humaine_Terrestre.png",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Images/Kaorys/Kaorys_01_Forme_Humaine_Terrestre.png",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Primordiaux secondaires/Cauchemar — Primordial secondaire.md",
+    "13 — IMAGES/IMAGES.md",
+    "13 — IMAGES/Direction artistique.md",
+    "Hollow Roads.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/PRIMORDIAUX ET ENTITÉS COSMIQUES.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Primordiaux.md",
     "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Noctis — Ténèbre.md",
-    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Alliance aveshite — événement fondateur.md",
-    "05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Confédération des Juges aveshiques.md",
-    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Traité final et institutions.md",
-    "06 — CHRONIQUES DES CHASSEURS/04 — LA PREMIÈRE ALLIANCE/Vocabulaire divin — le nom du Créateur.md",
-    "00 — HUB/Dashboards/Dashboard — Bestiaire.base",
+    "02 — MONDE/Cosmologie/Purgatoire.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide.md",
+    "01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Theon — Le Créateur.md",
+    "06 — CHRONIQUES DES CHASSEURS/11 — Les Routes de l’Orage/Les Routes de l’Orage.md",
+    "04 — LORE/Lore par époque.md",
+    "01 — BESTIAIRE/06 — INFERNAUX/08 — Incubes et Succubes/Incubes et Succubes.md",
+    "04 — LORE/Religions/Foi nahrite.md",
+    "04 — LORE/Religions/Voie d’Eliam.md",
+    "04 — LORE/Religions/Alliance aveshite.md",
+    "06 — CHRONIQUES DES CHASSEURS/02 — LE SANG DES DIEUX/LE SANG DES DIEUX.md",
+    "06 — CHRONIQUES DES CHASSEURS/15 — Ceux qui vivent des morts/Ceux qui vivent des morts.md",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/PLAN — 16 Chroniques postérieures au Faux Dieu.md",
+    "06 — CHRONIQUES DES CHASSEURS/CHRONIQUES DES CHASSEURS.md",
+    "06 — CHRONIQUES DES CHASSEURS/16 — LA NUIT DES ROIS/LA NUIT DES ROIS.md",
+    "06 — CHRONIQUES DES CHASSEURS/16 — LA NUIT DES ROIS/Choix et conséquences.md",
+    "01 — BESTIAIRE/07 — CÉLESTES/16 — Princes Archontes/Solvaris — Loi.md",
     "00 — HUB/Canvas/Univers complet.canvas",
     "00 — HUB/Canvas/Arbre des Vesper.canvas",
     "00 — HUB/Canvas/Relations des factions.canvas",
     "00 — HUB/Canvas/Religions et surnaturel.canvas",
-    "00 — HUB/Dashboards/Dashboard — Événements.base",
-    "00 — HUB/Dashboards/Dashboard — Époques.base",
-    "00 — HUB/Dashboards/Dashboard — Personnages.base",
-    "00 — HUB/Dashboards/Dashboard — Objets.base",
-    "00 — HUB/Dashboards/Dashboard — Notes à revoir.base",
-    "00 — HUB/Dashboards/Dashboard — Lore.base",
-    "00 — HUB/Dashboards/Dashboard — Lieux.base",
-    "00 — HUB/Dashboards/Dashboard — Factions.base",
     "00 — HUB/Canvas/Cosmologie.canvas",
-    "00 — HUB/Canvas/Chronologie globale.canvas",
-    "Hollow208020Bestiaire%20complet/Hollow Roads/00 — HUB/Canvas/Univers complet.canvas",
-    "Hollow208020Bestiaire%20complet/Hollow Roads/00 — HUB/Canvas/Religions et surnaturel.canvas",
-    "Hollow208020Bestiaire%20complet/Hollow Roads/00 — HUB/Canvas/Relations des factions.canvas",
-    "Hollow208020Bestiaire%20complet/Hollow Roads/00 — HUB/Canvas/Cosmologie.canvas"
+    "00 — HUB/Canvas/Chronologie globale.canvas"
   ]
 }

@@ -1,4 +1,26 @@
 ---
+type: archived_bestiary_entry
+status: superseded
+categorie: Infernaux
+title: "Korvath — Famine (ancien classement)"
+section: BESTIAIRE
+tags: [hollow-roads, bestiaire, archive, non-canon]
+revision: "2026-12-22"
+---
+
+# Korvath — Famine (ancien classement)
+
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+> [!danger] Classement dépassé — ne plus employer comme règle canonique
+> Dans le dialogue consacré à la chronique 10, l'auteur a choisi l'option **Korvath = Démon majeur particulièrement puissant**. La présente fiche, conservée pour l'historique et les anciens liens Obsidian, est **supplantée** par [[Korvath]] et [[Korvath — Démon majeur]]. Le véritable Prince de la Famine est [[01 — BESTIAIRE/06 — INFERNAUX/01 — Princes Archidémons/Azrakh — Famine|Azrakh]].
+
+## Ancienne rédaction conservée intégralement
+
+```markdown
+---
 type: prince_archidemon
 status: canon
 direction_horrifique: true
@@ -87,3 +109,4 @@ Même un Prince n'est pas omnipotent. Son domaine, ses serments, son rang, la pr
 ### Présence dans le monde réaliste
 
 Une venue directe doit laisser des conséquences : témoins affectés, systèmes institutionnels perturbés, traces magiques, lieux interdits, phénomènes physiques ou décisions collectives anormales. Plus la manifestation est complète, moins elle peut être traitée comme un incident isolé sans couverture.
+```

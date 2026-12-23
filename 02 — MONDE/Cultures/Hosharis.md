@@ -37,7 +37,7 @@ Crémation fréquente dans les périodes modernes, autels familiaux et rites mé
 
 ## Magie et pratiques surnaturelles
 
-Sceaux, calligraphie, purification, invocation spirituelle et lignées de réceptacles. Les Kitsunes sont compris comme hôtes d’esprits, pas comme renards métamorphes.
+Sceaux, calligraphie, purification, invocation spirituelle et lignées de réceptacles. Les Kitsunes sont, en vérité canonique, des êtres possédant une âme unique à deux personnalités, pas des renards métamorphes ni des hôtes d’une seconde âme.
 
 ## Rapport aux monstres
 

@@ -17,13 +17,21 @@ Les fichiers `.base` servent à **interroger le vault** sans dupliquer le conten
 
 ## Tableaux disponibles
 
-- `Dashboard — Bestiaire.base` — espèces, catégories, Alphas et statut ;
-- `Dashboard — Canon à valider.base` — éléments encore en `draft` ou à revoir ;
-- `Dashboard — Factions.base` — organisations et implantation ;
-- `Dashboard — Lieux.base` — villes, nations, sites et ruines ;
-- `Dashboard — Personnages.base` — protagonistes et personnages ;
-- `Dashboard — Époques.base` — périodes historiques ;
-- `Dashboard — Événements.base` — événements et ruptures de continuité.
+- [[00 — HUB/Dashboards/Dashboard — Bestiaire.base|Dashboard — Bestiaire]] — espèces, catégories, Alphas et statut ;
+- [[00 — HUB/Dashboards/Dashboard — Canon à valider.base|Dashboard — Canon à valider]] — éléments encore en `draft` ou à revoir ;
+- [[00 — HUB/Dashboards/Dashboard — Factions.base|Dashboard — Factions]] — organisations et implantation ;
+- [[00 — HUB/Dashboards/Dashboard — Lieux.base|Dashboard — Lieux]] — villes, nations, sites et ruines ;
+- [[00 — HUB/Dashboards/Dashboard — Personnages.base|Dashboard — Personnages]] — protagonistes et personnages ;
+- [[00 — HUB/Dashboards/Dashboard — Époques.base|Dashboard — Époques]] — périodes historiques ;
+- [[00 — HUB/Dashboards/Dashboard — Événements.base|Dashboard — Événements]] — événements et ruptures de continuité.
+
+- [[00 — HUB/Dashboards/Dashboard — Chroniques.base|Dashboard — Chroniques]] — Chroniques, types de fiches et statuts.
+
+- [[00 — HUB/Dashboards/Dashboard — Lore.base|Dashboard — Lore]] — règles, concepts et documentation du lore.
+
+- [[00 — HUB/Dashboards/Dashboard — Notes à revoir.base|Dashboard — Notes à revoir]] — brouillons à relire.
+
+- [[00 — HUB/Dashboards/Dashboard — Objets.base|Dashboard — Objets]] — objets, équipements et statuts.
 
 ## Bon usage
 

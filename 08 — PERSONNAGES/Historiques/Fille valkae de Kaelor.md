@@ -37,3 +37,13 @@ Agilité, changements d'angle, esquives, accélérations et attaques de précisi
 ## Points ouverts
 
 Nom définitif, identité/Maison de Sang maternelle, détails du tempérament, noms des armes, style magique exact et destinée au-delà de l'exil restent à confirmer. L'apparence de 18 ans et sa loyauté envers Kaelor sont fixées.
+
+<!-- CANON-ROUTES-2026-11-02 -->
+
+## Développement biographique validé — 2 novembre 2026
+
+La Maison de Sang maternelle est désormais **Ilyride**, héritière des dons d'[[Ilyssara]]. La mère (nom utilisé : **Ilysera**, appellation à verrouiller formellement) était une **voyageuse indépendante**. Thaelys combine les pouvoirs maternels de vitesse, orientation et déplacement avec la **foudre héritée de Kaelor**, sans perdre l'apprentissage progressif établi en 412 EC.
+
+Elle **voyage plusieurs fois** sur les continents connus ; la plupart de ses déplacements ne sont pas documentés. Ses aventures ne doivent **pas modifier le cours de la grande Histoire**. Elle rencontre des Valkaes nahrites, est poursuivie, neutralise **Neressa** d'un éclair qui la projette sur plusieurs mètres et l'assomme, puis poursuit ses explorations et **rentre auprès de son père**. Elle ne veut pas et ne peut pas lever la corruption génétique de Melekhar des marques nahrites. Son lien affectif et sa loyauté envers Kaelor demeurent entiers, sans suppression de sa propre liberté. [[CANON — Thaelys, Ilysera et les chroniques incomplètes]].
+
+**Précaution éditoriale :** les dates 665–688 EC et suivantes sont des jalons de **draft**, non des bornes verrouillées ; les scènes de dialogue et les clans rencontrés demeurent des propositions.

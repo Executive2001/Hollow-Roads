@@ -13,6 +13,16 @@ chronicle: LA CHUTE DU PROTECTEUR
 
 # Conséquences canoniques
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#08 — Valkaes et Kairnides|08 — Valkaes et Kairnides]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles révisées s’appliquent aux descriptions générales ; les faits historiques, routes et choix du joueur déjà établis sont conservés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Célestes
 
 - [[Aurelian]] devient le premier Céleste à formaliser explicitement le libre arbitre.
@@ -64,7 +74,7 @@ chronicle: LA CHUTE DU PROTECTEUR
 
 - la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] prend en compte intention, connaissance, liberté, conséquences, répétition et reconnaissance ;
 - les âmes peuvent évoluer après la mort ;
-- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] garantit le passage sans juger moralement ;
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] garantit le passage sans juger moralement ;
 - les domaines païens peuvent accueillir des âmes consentantes et compatibles.
 
 ## Sairn

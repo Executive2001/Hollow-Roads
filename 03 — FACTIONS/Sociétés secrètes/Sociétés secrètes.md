@@ -43,3 +43,8 @@ Plus une société secrète grandit, plus elle crée :
 - risques d'infiltration.
 
 Le secret absolu est donc réservé aux très petites cellules.
+
+<!-- CHRONIQUE17-2026-12-14 -->
+## Réseau historique proposé
+
+- [[03 — FACTIONS/Sociétés secrètes/Porteurs de Noms — Maison des Cinq Portes|Porteurs de Noms — Maison des Cinq Portes]] — réseau de falsification documentaire et d'usurpation d'identité, démantelé régionalement en 950 EC. Aucun lien avec le Cercle Palimpseste moderne n'est établi.

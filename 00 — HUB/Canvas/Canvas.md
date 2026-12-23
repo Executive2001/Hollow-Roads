@@ -17,12 +17,12 @@ Les Canvas donnent une **lecture relationnelle** de l'univers. Ils servent à re
 
 ## Canvas disponibles
 
-- `Arbre des Vesper.canvas` — filiations, transmissions et zones encore inconnues de la Maison Vesper ;
-- `Chronologie globale.canvas` — grandes ères et ruptures historiques ;
-- `Cosmologie.canvas` — Vide, Theon, Noctis, Mort, Royaumes et plans ;
-- `Relations des factions.canvas` — alliances, trêves, rivalités et dépendances ;
-- `Religions et surnaturel.canvas` — religions humaines, vérités cosmologiques et institutions ;
-- `Univers complet.canvas` — vue générale.
+- [[00 — HUB/Canvas/Arbre des Vesper.canvas|Arbre des Vesper]] — filiations, transmissions et zones encore inconnues de la Maison Vesper ;
+- [[00 — HUB/Canvas/Chronologie globale.canvas|Chronologie globale]] — grandes ères et ruptures historiques ;
+- [[00 — HUB/Canvas/Cosmologie.canvas|Cosmologie]] — Vide, Theon, Noctis, Mort, Royaumes et plans ;
+- [[00 — HUB/Canvas/Relations des factions.canvas|Relations des factions]] — alliances, trêves, rivalités et dépendances ;
+- [[00 — HUB/Canvas/Religions et surnaturel.canvas|Religions et surnaturel]] — religions humaines, vérités cosmologiques et institutions ;
+- [[00 — HUB/Canvas/Univers complet.canvas|Univers complet]] — vue générale.
 
 ## Usage recommandé
 

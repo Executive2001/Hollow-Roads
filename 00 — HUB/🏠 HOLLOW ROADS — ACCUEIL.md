@@ -63,3 +63,12 @@ Une information n’existe qu’à **un seul endroit de référence**. Les proje
 - [[00 — HUB/Dashboards/Dashboard — Lore.base|Dashboard — Lore]]
 - [[00 — HUB/Dashboards/Dashboard — Objets.base|Dashboard — Objets]]
 - [[00 — HUB/Dashboards/Dashboard — Notes à revoir.base|Dashboard — Notes à revoir]]
+
+<!-- CANON-ROUTES-2026-11-02 -->
+
+## Consolidation récente — Valkaes et routes (2 novembre 2026)
+
+- [[CANON — Valkaes, Maisons et intégration humaine]]
+- [[CANON — Valkaes nahrites, servitude et corruption de Melekhar]]
+- [[CANON — Thaelys, Ilysera et les chroniques incomplètes]]
+- [[10 — PROJETS/LES ROUTES DE L’ORAGE/LES ROUTES DE L’ORAGE — INDEX|LES ROUTES DE L’ORAGE — INDEX]] — dossier de travail, **non canonique pour les lieux et dates proposés**

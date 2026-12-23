@@ -15,6 +15,10 @@ section: BESTIAIRE
 
 # Keshyrs
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#10 — Hybrides monstrueux|10 — Hybrides monstrueux]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Origines
 
 **Kitsune × Métamorphe**
@@ -31,7 +35,7 @@ Par règle canonique, cet Alpha est plus puissant que l'Alpha de Kitsune et l'Al
 
 ## Nature
 
-Réceptacle d'esprit-renard associé au remodelage corporel. L'esprit doit composer avec un hôte dont l'apparence peut changer radicalement.
+Nature Kitsune d'une âme à deux personnalités combinée au remodelage corporel. La personnalité renarde demeure une partie de la même personne, même lorsque sa forme physique change.
 
 ## Apparence
 

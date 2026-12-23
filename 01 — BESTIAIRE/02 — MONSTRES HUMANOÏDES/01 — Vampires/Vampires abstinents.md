@@ -16,6 +16,15 @@ section: BESTIAIRE
 
 # Vampires abstinents
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#04 — Vampires|04 — Vampires]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Rectification de taxonomie — novembre 2026
+
+> [!important] Lecture conforme au canon
+> Cette fiche antérieure décrit une **variante fonctionnelle, alimentaire, sociale ou un état vampirique**. Elle ne prouve **ni une lignée morphologique autonome, ni un clan nouveau**. Seule l'appartenance à une **lignée** fixe l'apparence naturelle unique : Sublime, Altérée ou Bestiale. Les anciennes mentions d'« apparence humaine au repos » ne concernent que les **Sublimes**. Voir [[CANON — Vampires, catégories, lignées, clans et Alphas]] et [[Organisation des Vampires — trois catégories et hiérarchie]]. Les correspondances exactes restent à harmoniser.
+
 ## Classification
 
 Sous-type de [[Vampires]].
@@ -51,7 +60,7 @@ Identifier le sous-type permet d'adapter l'approche, mais ne remplace jamais l'�
 
 ## Formes et singularité visuelle
 
-L'apparence humaine est entretenue par une discipline visible dans les gestes retenus. Une rupture d'approvisionnement peut faire ressortir les canines et tendre le cou malgré un discours encore calme.
+Chez les Sublimes abstinents, la présentation humaine est entretenue par une discipline visible dans les gestes retenus ; les Altérés et Bestiaux abstinents conservent leur morphologie naturelle. Une rupture d'approvisionnement peut faire ressortir les canines et tendre le cou malgré un discours encore calme.
 
 Les possibilités de repos, de dissimulation et de déploiement restent celles de [[Vampires]]. Les caractères décrits ici précisent cette variante ; ils ne lui accordent pas toutes les adaptations des autres sous-types.
 

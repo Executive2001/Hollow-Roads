@@ -16,6 +16,16 @@ section: BESTIAIRE
 
 # Wendigos
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#06 — Goules et Wendigos|06 — Goules et Wendigos]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Espèce entièrement et définitivement monstrueuse. Naissance naturelle, cannibalisme en circonstances extrêmes dans un lieu imprégné de forces surnaturelles, ou malédiction ; pas de transmission par morsure. Perte de la conscience et de la personnalité humaines ; intelligence prédatrice pouvant se développer avec l’âge. Faim insatiable, aucune mort de faim mais affaiblissement en cas de privation ; immortels face au vieillissement. Dévorent toute proie vivante, seuls les humains procurent du plaisir ; puissance augmente avec la consommation, dans le plafond de l’espèce. Décapitation, destruction du cœur ou du cerveau : neutralisation temporaire ; feu : vulnérabilité majeure ; destruction complète du corps par le feu : mort définitive ; argent : vulnérabilité ; froid : forte résistance ; régénération exceptionnelle. Le Premier Affamé possède tous les pouvoirs mais reste soumis à sa faim. Le Long-Affamé est un individu historique.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Définition
 
 Wendigos est une espèce de Monstres humanoïdes. Espèce née d'une faim surnaturelle insatiable, souvent associée à un acte extrême de consommation humaine ou à une malédiction de famine.

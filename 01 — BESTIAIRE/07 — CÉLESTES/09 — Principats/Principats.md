@@ -1,5 +1,5 @@
 ---
-type: rang_celeste
+type: specialisation_celeste
 status: draft
 direction_horrifique: true
 couche_realiste: true
@@ -14,6 +14,16 @@ section: BESTIAIRE
 ---
 
 # Principats
+
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#15 — Célestes et Néphilim|15 — Célestes et Néphilim]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Cette désignation est une spécialisation de Céleste, pas un rang de puissance. Elle peut être conservée lors d’une promotion ; distinguer la spécialisation du rang (Céleste mineur, Céleste, Céleste supérieur, Archonte, Prince Archonte).
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
 
 ## Fonction
 

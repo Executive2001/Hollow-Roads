@@ -55,7 +55,7 @@ Cassian utilise les procédures, ses anciens rapports et ses contacts. L’exil 
 
 Eliam est exécuté publiquement. Sa mort est confirmée indépendamment par Cassian, un médecin compétent et l’autorité aurélienne. Son corps est placé dans un tombeau fermé. Il reste mort pendant deux nuits complètes.
 
-Au troisième matin, Theon lève totalement le verrou imposé pendant sa vie humaine. Le même Eliam revient dans le même corps restauré et transformé, sans devenir Revenant ni Primordial. Il devient l’être non primordial connu le plus puissant, immédiatement sous les quatre Primordiaux.
+Au troisième matin, Theon lève totalement le verrou imposé pendant sa vie humaine. Le même Eliam revient dans le même corps restauré et transformé, sans devenir Revenant ni Primordial. Il devient l’être non primordial connu le plus puissant, hors du classement des 33 Primordiaux.
 
 Cassian ne conclut pas immédiatement : il vérifie qu’il ne s’agit ni d’une possession, ni d’une imitation, ni d’une substitution. Dorian apporte une confirmation corporelle distincte. Cassian reconnaît finalement l’homme qu’il a vu mourir.
 

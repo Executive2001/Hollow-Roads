@@ -17,6 +17,10 @@ section: BESTIAIRE
 
 # Alpha — Le Premier Serpent
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#11 — Monstres non humanoïdes|11 — Monstres non humanoïdes]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Classification
 
 **Alpha de l'espèce [[Serpents géants]].**

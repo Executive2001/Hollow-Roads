@@ -36,7 +36,7 @@ Exemple : un service gouvernemental peut savoir qu'un site est surnaturel sans c
 
 Un témoin peut décrire fidèlement ce qu'il a perçu sans comprendre la nature du phénomène.
 
-Un humain qui voit un [[Kitsunes]] manifester l'esprit qu'il abrite peut honnêtement parler de métamorphose alors qu'il ne s'agit pas d'un Métamorphe.
+Un humain qui voit un [[Kitsunes]] manifester la personnalité renarde de son âme unique peut honnêtement parler de métamorphose alors qu'il ne s'agit pas d'un Métamorphe.
 
 ## Vérité culturelle
 

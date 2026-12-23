@@ -16,6 +16,16 @@ section: BESTIAIRE
 
 # Girtablilus
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#09 — Lamies, Sirènes et Girtablilus|09 — Lamies, Sirènes et Girtablilus]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Forme scorpionide monstrueuse permanente, deux sexes, ovipares, pas de transformation humaine, vieillissement normal, carnivores. Résistance surnaturelle plutôt que régénération, mues, carapace, venin, perception vibrations, force, résistance à la chaleur. Décapitation, destruction cœur/cerveau : mort ; argent et feu vulnérabilités, froid affaiblissant, articulations et mue vulnérables, faim mortelle. Après les Purges : espèce en voie d’extinction ou considérée disparue des humains ; survivants non fixés. Les trois Alphas : immortalité et tous les pouvoirs de leur espèce ; apparence et particularités réservées à la révision individuelle.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Définition
 
 Girtablilus est une espèce de Monstres humanoïdes. Espèce humanoïde scorpionide ancienne, historiquement associée à la garde de portes, de sanctuaires et de frontières.
@@ -148,3 +158,10 @@ Un Girtablilu peut être gardien ou allié. Comprendre ce qu'il protège est sou
 Cette espèce remplit le critère général d'intelligence/conscience permettant une hybridation **si** le partenaire est lui aussi un monstre humanoïde conscient et si la compatibilité biologique du couple est établie.
 
 La possibilité d'un descendant ne garantit ni fertilité ni apparition d'une lignée avec Alpha. Voir [[Matrice de compatibilité hybride]].
+
+<!-- MAJ-EXPRESSION-MARQUE-2026-11-08 -->
+## Cas singulier de descendant divin marqué — cadre de chronique
+
+Dans la **chronique en projet** [[Les Gardiens du Seuil]], le protagoniste Girtablilu porte et **utilise réellement** la marque héréditaire de [[Kaelor]]. Son style adapte Foudre, Ciel et Souveraineté à ses **appuis scorpionides, pinces, carapace et dard**. Les capacités ne sont **pas** communes à l'espèce, ne retirent pas ses faiblesses et ne font pas de l'individu le Premier Girtablilu. Voir [[CANON — Expression des marques divines selon l'espèce]]. Les noms de techniques et événements de Karash demeurent proposés : [[INDEX — Les Gardiens du Seuil]].
+
+À la Renaissance, la [[CANON — Purge du surnaturel]] doit affecter les populations surnaturelles, dont les Girtablilus ; pertes exactes et destin de leurs établissements restent à définir.

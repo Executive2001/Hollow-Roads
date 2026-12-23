@@ -15,6 +15,16 @@ section: BESTIAIRE
 
 # Peste
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#16 — Quatre Cavaliers|16 — Quatre Cavaliers]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Quatre créations directes de Theon, individus uniques sans Alpha ni descendance, propres corps sans hôte. Ordre décroissant : Cavalier de Mort, Guerre, Peste, Famine. Chacun inférieur à Aurelian, Solvaris et Melekhar, supérieur aux autres Princes Archontes ; maîtrise absolue de son domaine dans les limites de sa nature (Mort distincte de la Primordiale). Libre arbitre et désobéissance possible mais profondément contraire à leur nature. Principalement Royaume infernal sauf Cavalier de Mort ; libre voyage entre Royaumes, interactions humaines avant Apocalypse sans pleine puissance. Montures évoluent avec l’époque : automobiles dans Hollow Roads, modèles et apparences individuels ouverts. Immortalité ; armes ordinaires inefficaces, résistance exceptionnelle armes divines, vulnérabilité limitée armes célestes/infernales, magies primordiales vulnérabilité ; emprisonnement possible, mort extrêmement difficile et âme envoyée au Vide. Theon pourrait recréer un Cavalier détruit mais ne le fera pas. Rupture du dernier Sceau : activation automatique simultanée mais séparée, missions déjà connues. Neutraliser les Cavaliers ralentit seulement l’Apocalypse : Melekhar en est la menace centrale. Aides ponctuelles possibles aux Vesper, jamais alliés au sens durable. Les Sceaux ne libèrent pas les Primordiaux.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Titre
 
 **Cavalier de la Peste**

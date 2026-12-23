@@ -8,6 +8,16 @@ tags: [hollow-roads, marques-divines, heredite, vesper, nephilim, cambions]
 
 # CANON — Marques divines et filiations composites
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#01 — Règles générales et Alphas|01 — Règles générales et Alphas]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#10 — Hybrides monstrueux|10 — Hybrides monstrueux]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#15 — Célestes et Néphilim|15 — Célestes et Néphilim]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les arbitrages listés dans les références ci-dessus s’appliquent en priorité. Les autres règles historiques de cette note sont conservées.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Principe supérieur — toutes les marques divines
 
 La marque héréditaire de Kaelor obéit à une règle universelle : **toutes les marques de dieux et de demi-dieux** transmettent des accès potentiels aux pouvoirs de leur source. Plusieurs marques peuvent se cumuler, sans plafond numérique canonique fixé. Des êtres exceptionnels peuvent demeurer **biologiquement humains**.

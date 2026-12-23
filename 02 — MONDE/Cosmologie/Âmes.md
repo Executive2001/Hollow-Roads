@@ -39,6 +39,7 @@ Lorsque les premiers humains meurent, Theon formalise la [[02 — MONDE/Cosmolog
 Une âme peut :
 - atteindre le Royaume céleste ;
 - atteindre le Royaume démoniaque ;
+- rejoindre le [[02 — MONDE/Cosmologie/Purgatoire|Purgatoire]] pour les âmes des monstres ;
 - rester retenue ;
 - être capturée ;
 - être détournée par pacte ;

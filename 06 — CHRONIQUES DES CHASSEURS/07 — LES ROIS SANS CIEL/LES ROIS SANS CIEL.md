@@ -10,9 +10,10 @@ protagoniste: Livia Varel
 title: LES ROIS SANS CIEL
 section: CHRONIQUES DES CHASSEURS
 chronicle: LES ROIS SANS CIEL
+chronicle_number: "07"
 ---
 
-# LES ROIS SANS CIEL
+# 07 — LES ROIS SANS CIEL
 
 ## Statut de cette Chronique dans Hollow Roads
 

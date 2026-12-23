@@ -8,6 +8,16 @@ tags: [hollow-roads, consolidation-2026-10-29]
 
 # CANON — Aurelian, souveraineté et puissance restaurée
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#02 — Hiérarchie des puissances|02 — Hiérarchie des puissances]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#15 — Célestes et Néphilim|15 — Célestes et Néphilim]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les arbitrages listés dans les références ci-dessus s’appliquent en priorité. Les autres règles historiques de cette note sont conservées.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Évolution de la puissance
 
 La Chute et ses suites ont temporairement affaibli [[Aurelian]]. **Le temps lui a permis de retrouver toute sa puissance de Prince Archonte**. Il devient **l’être le plus puissant actif dans le Royaume infernal** durant l’emprisonnement de Melekhar.

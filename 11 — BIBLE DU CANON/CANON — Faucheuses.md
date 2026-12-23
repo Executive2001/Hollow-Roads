@@ -12,6 +12,16 @@ section: BIBLE DU CANON
 
 # CANON — Faucheuses
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Quatre originaux : Theon > Noctis > Le Vide > Mort ; Le Vide est le plus ancien. Les 29 Primordiaux secondaires existants sont recensés dans [[Primordiaux secondaires]] : création commune ou entrechoquement, jamais sexuelle, nouveau principe inédit, puissance inférieure aux quatre originaux et liée à l’ascendance ; Transcendance est le secondaire le plus puissant. Les originaux savent utiliser leurs principes secondaires liés. La mort définitive est théorique ; elle supprime le principe sauf succession. Eliam, unique Théandrin connu, n’est pas un Primordial, ne vieillit plus après sa résurrection, peut égaler Theon sans le dépasser et lui succède s’il meurt. Il peut avoir des enfants, aucune descendance établie. Les quatre lignées et la succession héréditaire sont décrites dans [[Unions exceptionnelles]]. Aucun Noxéen, Vacuen, Thanéen ou Éclipsar connu avant Hollow Roads. Faucheuses : catégorie autonome, créées par Mort, jamais anciennes âmes humaines, contrôle absolu, non combattantes ; un Thanéen peut créer les siennes sans contrôler celles de Mort avant succession. Les âmes des Célestes, Infernaux, Cavaliers et Faucheuses détruits rejoignent le Royaume du Vide ; retour exceptionnel réveillant le Vide. Purgatoire pour les âmes des monstres. Le Renard du Vide est un Kitsune sans lien avec le Vide cosmique. Les règles relatives aux corps propres, trois formes fondamentales (quatre présentations visuelles de référence), emprisonnement et vol de pouvoirs restent inchangées ; avatars autonomes non définis.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Nature
 
 Les **Faucheuses** sont des êtres surnaturels individualisés placés sous l'autorité directe de [[08 — PERSONNAGES/Primordiaux/Mort|La Mort]].
@@ -78,4 +88,9 @@ Attaquer, capturer ou détourner systématiquement des Faucheuses peut attirer l
 
 - [[11 — BIBLE DU CANON/CANON — Mort|CANON — Mort]]
 - [[02 — MONDE/Cosmologie/Mort et après-vie|Mort et après-vie]]
-- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Entités cosmiques/Faucheuses|Faucheuses — bestiaire]]
+- [[01 — BESTIAIRE/10 — FAUCHEUSES/Faucheuses|Faucheuses — bestiaire]]
+
+
+## Classification actualisée
+
+[[FAUCHEUSES]] est une grande catégorie autonome. Les Faucheuses de Mort sont ses créations, sous son autorité absolue ; un Thanéen pourrait créer des Faucheuses distinctes, sans autorité sur celles de Mort avant de lui succéder.

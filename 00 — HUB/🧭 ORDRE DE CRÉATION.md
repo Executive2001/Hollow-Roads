@@ -30,7 +30,7 @@ Base détaillée. Les Chroniques doivent produire légendes, archives, erreurs e
 Base détaillée, mais doit être réalignée progressivement sur la seconde génération des Chroniques.
 
 ### 6 — Chroniques des Chasseurs — **SECONDE GÉNÉRATION TERMINÉE**
-24 Chroniques structurées, de l'ère primordiale à 1979.
+41 Chroniques numérotées 00–40, de l’ère primordiale à 1979.
 
 ### 7 — Validation transversale
 Vérifier :
@@ -61,3 +61,8 @@ Développer selon besoins concrets.
 Une passe précédente n'est jamais fermée.
 
 Toute correction doit être appliquée dans sa source canonique puis propagée aux dossiers dépendants.
+
+
+## Actualisation du 14 décembre 2026
+
+Les Chroniques 18–40 disposent maintenant de quatre dossiers historiques de travail chacune. Les numéros, titres et périodes déjà inscrits sont conservés ; les nouveaux noms et détails restent à valider.

@@ -85,4 +85,4 @@ Eliam demeure émotionnellement aveugle aux intentions les plus problématiques 
 
 - [[11 — BIBLE DU CANON/CANON — Mort|CANON — Mort]]
 - [[11 — BIBLE DU CANON/CANON — Faucheuses|CANON — Faucheuses]]
-- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort — bestiaire]]
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort — bestiaire]]

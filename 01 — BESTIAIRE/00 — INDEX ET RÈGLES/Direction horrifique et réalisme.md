@@ -14,6 +14,10 @@ section: BESTIAIRE
 
 # Direction horrifique et réalisme
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#01 — Règles générales et Alphas|01 — Règles générales et Alphas]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#02 — Hiérarchie des puissances|02 — Hiérarchie des puissances]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#10 — Hybrides monstrueux|10 — Hybrides monstrueux]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#12 — Sorcellerie et occultisme|12 — Sorcellerie et occultisme]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Intention du créateur
 
 **Hollow Roads est un univers d’horreur avec une couche de monde réaliste.** Le bestiaire doit fournir des descriptions précises, détaillées et substantielles. Selon leur nature, les êtres peuvent présenter un état discret ou humain, une forme monstrueuse, plusieurs formes, ou une manifestation sans corps.
@@ -65,7 +69,7 @@ Une issue peut être un retrait, un dialogue, une rupture de lien, un accompliss
 
 ## Cas à conserver sans généralisation
 
-- Les Kitsunes sont des réceptacles en symbiose ; leurs projections ne sont pas une métamorphose biologique automatique.
+- Les Kitsunes possèdent une seule âme à deux personnalités, humaine et renarde ; leurs projections ne sont pas une métamorphose biologique automatique.
 - Les Crocottes imitent les voix entendues et restent quadrupèdes.
 - Les Goules privilégient les cadavres ; les Wendigos chassent les vivants sous l’effet de leur faim.
 - Les Striges consomment de l’énergie vitale, contrairement aux lignées vampiriques hématophages.

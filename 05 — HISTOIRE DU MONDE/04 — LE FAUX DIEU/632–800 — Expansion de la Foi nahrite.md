@@ -49,3 +49,9 @@ Cette dimension reste totalement inconnue des institutions ordinaires.
 ## Mise au point canonique — 23 octobre 2026
 
 Les **conquêtes nahrites** et l’usage du livre pour justifier des violences continuent après 632. Certaines zones subissent coercition, persécution, captifs et massacres ; ailleurs la diffusion peut résulter du commerce, de migrations ou de conversions non forcées. Cette expansion constitue l’un des facteurs des futures **croisades éliamites** ; elle ne doit pas être réduite à une guerre universelle de tous les croyants.
+
+<!-- CANON-ROUTES-2026-11-02 -->
+
+## Conséquences de l'expansion pour les Valkaes — précision d'auteur (2 novembre 2026)
+
+Dans les territoires passés sous domination nahrite, **les anciennes Valkaes ont toutes été massacrées** et leurs refuges indépendants supprimés ; les nouvelles générations asservies sont formées dans l'ordre nahrite. L'éradication concerne les **territoires conquis**, non toutes les anciennes Valkaes de Sahrem. Celles qui ont fui **hors de ces territoires** peuvent survivre dans d'autres clans. Les dates et modalités exactes des massacres par région **ne sont pas fixées** par cette note, et ne doivent pas être automatiquement déduites de la fondation ou du scellement de 632 EC. [[CANON — Valkaes nahrites, servitude et corruption de Melekhar]].

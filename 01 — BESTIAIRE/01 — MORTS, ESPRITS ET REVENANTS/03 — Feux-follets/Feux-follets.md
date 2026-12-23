@@ -16,6 +16,16 @@ section: BESTIAIRE
 
 # Feux-follets
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#03 — Morts, esprits et revenants|03 — Morts, esprits et revenants]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+L’Outre-Mort possède tous les pouvoirs des Fantômes, Revenants et Feux-follets, peut commander les morts-vivants et créer de nouvelles formes (capacité retenue selon l’interprétation de la réponse interrogative, à confirmer si nécessaire). Originellement neutre, son âme s’est corrompue hors du Paradis et de l’Enfer : il est désormais pure malveillance. Il est intuable, uniquement emprisonnable. Les Fantômes subissent une dégénérescence progressive inévitable ; leur condition n’est jamais une immortalité bénéfique. Les Revenants se décomposent, se conservent, se réparent ou se régénèrent selon leur sous-type et origine. Les Feux-follets sont des manifestations d’énergie spirituelle, parfois de fragments d’âme, sans personnalité propre de Fantôme. Une âme libérée rejoint normalement le Paradis ou l’Enfer ; certaines armes, magies ou entités peuvent réellement l’annihiler. Ne pas confondre libération, destruction de manifestation et annihilation de l’âme. Faucheuses : entités cosmiques, non morts-vivants.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Définition
 
 Les Feux-follets sont des manifestations spirituelles compactes, généralement lumineuses, n'ayant pas la complexité psychique d'un Fantôme complet.

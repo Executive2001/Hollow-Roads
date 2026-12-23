@@ -15,7 +15,7 @@ section: CHRONIQUES DES CHASSEURS
 
 Les Chroniques racontent la vie des **ancêtres et branches de la famille qui donnera les Vesper de Hollow Roads**.
 
-Le titre est rétrospectif : avant la destruction de l'ordre religieux médiéval racontée dans [[06 — CHRONIQUES DES CHASSEURS/11 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]], il n'existe **pas encore de métier ou d'ordre indépendant de Chasseurs**.
+Le titre est rétrospectif : avant la destruction de l'ordre religieux médiéval racontée dans [[06 — CHRONIQUES DES CHASSEURS/24 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]], il n'existe **pas encore de métier ou d'ordre indépendant de Chasseurs**.
 
 Les protagonistes plus anciens sont des survivants, soldats, voyageurs, érudits, mages, gardiens, héros ou protecteurs dont les expériences seront conservées par la lignée.
 
@@ -67,3 +67,15 @@ Deux Chroniques **parallèles** couvrent la crise du Ve siècle : [[LES ROIS SAN
 ## Mise au point canonique — 23 octobre 2026
 
 **Plan chronologique actualisé :** 25 Chroniques initiales (07 bis compris) + **16 nouveaux emplacements de Chroniques acceptés**, tous après 632 EC = **41**. [[06 — CHRONIQUES DES CHASSEURS/CHRONIQUES AJOUTÉES — POST 632 EC/PLAN — 16 Chroniques postérieures au Faux Dieu|Voir la liste par dates et espèces]]. Les 16 créations sont encore des **plans**, pas des récits finalisés.
+
+
+<!-- NUMEROTATION-2026-11-15 -->
+**Référence de numérotation** : [[NUMÉROTATION — 41 Chroniques en ordre chronologique]]. 41 dossiers chronologiques sont rangés directement dans `06 — CHRONIQUES DES CHASSEURS/`, numérotés sans doublon **00 à 40**. Les « 07 bis » et numérotations de travail antérieures ne sont plus actives.
+
+<!-- MAJ-CHRONIQUE-15-INDEX-2026-11-15 -->
+**Chronique 15 — 846–863 EC :** [[06 — CHRONIQUES DES CHASSEURS/15 — Ceux qui vivent des morts/INDEX — Ceux qui vivent des morts|Ceux qui vivent des morts, quatre dossiers proposés]]. Correction canonique de l’apparence des Goules appliquée au [[Goules|bestiaire]].
+
+<!-- MAJ-CHRONIQUE17-2026-12-14 -->
+## Chronique 17 — Les Visages sans nom
+
+[[06 — CHRONIQUES DES CHASSEURS/17 — Les Visages sans nom/Les Visages sans nom|Les Visages sans nom]] (936–951 EC) : quatre dossiers historiques de travail, consacrés à l'usurpation d'identité, aux archives falsifiées et à la transmission des filiations. Le réseau humain des Porteurs de Noms est démantelé régionalement ; une présence infernale distincte est conservée conformément à la règle des Chroniques.

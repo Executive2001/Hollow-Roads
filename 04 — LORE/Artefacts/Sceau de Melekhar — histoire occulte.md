@@ -12,6 +12,16 @@ section: LORE
 
 # Sceau de Melekhar — histoire occulte
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles révisées s’appliquent aux descriptions générales ; les faits historiques, routes et choix du joueur déjà établis sont conservés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 Le nom de « Sceau de Melekhar » désigne dans les inventaires un **système de protection traditionnel**, associé à l’architecture sacrée de Nahir. En réalité, la prison est le [[Cube vivant d’Azar]] : cube **indestructible** créé lors du sacrifice d'Azar en 632 EC ; le corps de ce dernier reste vivant sous possession de Melekhar, puis sans âme ni esprit après annihilation progressive.
 
 ## Condition d'ouverture

@@ -16,6 +16,10 @@ section: BESTIAIRE
 
 # Sayara
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#13 — Dieux païens et Demi-dieux|13 — Dieux païens et Demi-dieux]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Nature
 
 Sayara est un **demi-dieu** du Panthéon Hoshari.
@@ -57,7 +61,7 @@ Le visage demeure humain alors qu’une attention spirituelle semble se placer l
 
 ## Expression concrète et limites individuelles
 
-La lignée d’Inarya soutient la médiation, pas une symbiose Kitsune automatique. Identifier chaque esprit et son accord reste nécessaire.
+La lignée d’Inarya soutient la médiation, pas un lien Kitsune automatique. Un Kitsune possède une âme unique à deux personnalités ; ses relations avec les esprits extérieurs éventuels constituent un phénomène distinct.
 
 La manifestation ne fixe pas la morale de la personne. Sa maîtrise, son histoire et ses besoins de récupération doivent être établis pour la rencontre ; l’apparence au repos peut rester entièrement humaine. Les détails proposés ne fixent pas une nouvelle date, un parent supplémentaire ou un statut contemporain.
 

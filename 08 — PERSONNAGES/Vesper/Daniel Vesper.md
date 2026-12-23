@@ -33,7 +33,7 @@ Sa victoire consiste à retarder une catastrophe et à laisser assez de preuves 
 
 ## Chronique
 
-[[06 — CHRONIQUES DES CHASSEURS/23 — LE DERNIER SCEAU/LE DERNIER SCEAU|LE DERNIER SCEAU]]
+[[06 — CHRONIQUES DES CHASSEURS/40 — LE DERNIER SCEAU/LE DERNIER SCEAU|LE DERNIER SCEAU]]
 
 ## Limite temporelle
 
@@ -50,3 +50,9 @@ Les deux protagonistes de Hollow Roads naîtront dans les années 1980 avec **qu
 - contacts avec les Gardiens de la Première Parole ;
 - avertissements sur l'usure des sceaux ;
 - suspicion croissante envers les ordres célestes.
+
+## Dossier historique — Chronique 40
+
+Daniel est Chasseur humain, âgé de 38 ans en 1977. Il enquête sur l’usure de protections surnaturelles et sur le Culte du Premier Trône, distinct de la Foi nahrite. Il préserve le Dossier du Dernier Sceau. Le Cube vivant d’Azar demeure indestructible ; la libération de Melekhar exige la rupture totale des centaines de Sceaux de l’Apocalypse. Les effets d’une rupture partielle restent inconnus.
+
+- [[06 — CHRONIQUES DES CHASSEURS/40 — LE DERNIER SCEAU/LE DERNIER SCEAU|40 — LE DERNIER SCEAU]]

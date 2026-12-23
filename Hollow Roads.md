@@ -10,6 +10,14 @@ section: Hollow Roads.md
 
 # Hollow Roads
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Accès à la révision du bestiaire : [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23]]. Les détails individuels restent à reprendre.
+
 ## Vault maître
 
 Ce vault contient la bible de travail complète de l’univers *Hollow Roads*.
@@ -106,3 +114,17 @@ La Chronique [[LE MARCHEUR]] est historiquement fermée pour **29–33 EC**. La 
 - [[Héritages d’Edria et des Varel — 439–632 EC]] — évolution de l'Occident edrien et de ses lignées.
 - [[JOURNAL — Canon Livia et Edria 2026-10-22]] — liste des modifications et questions ouvertes.
 <!-- ACCUEIL-ACTUALISATION-2026-10-22:END -->
+
+
+## Développement des Chroniques 18–40 — 14 décembre 2026
+
+Les Chroniques **18 à 40** disposent désormais de quatre dossiers historiques de travail chacune. Les numéros 00–40, les périodes et les titres déjà inscrits sont conservés. Les noms nouvellement proposés et les filiations non établies restent `draft` et doivent être validés avant canonisation.
+
+Voir [[06 — CHRONIQUES DES CHASSEURS/Chronologie des Chroniques]], [[06 — CHRONIQUES DES CHASSEURS/NUMÉROTATION — 41 Chroniques en ordre chronologique]] et [[12 — MISE AU PROPRE/À valider/Chroniques — éléments à valider]].
+
+Journal de cette passe : [[12 — MISE AU PROPRE/JOURNAL — Chroniques 18–40 développement historique 2026-12-14]].
+
+
+## Consolidation des 33 Primordiaux — 23 décembre 2026
+
+Les quatre originaux et les vingt-neuf secondaires existent. Les identités, principes et rangs sont recensés dans [[11 — BIBLE DU CANON/CANON — Les 33 Primordiaux|Canon — Les 33 Primordiaux]]. Eliam reste hors de ce classement. Les dates de naissance et rôles narratifs ne sont pas imposés.

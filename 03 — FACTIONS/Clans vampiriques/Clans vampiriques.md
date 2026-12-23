@@ -59,3 +59,10 @@ Les principaux clivages concernent :
 ## Horreur
 
 L'horreur vampirique moderne doit aussi être administrative : un immortel doit expliquer des biens, des identités, des héritages et des traces numériques qui couvrent plusieurs générations.
+
+<!-- MAJ-VAMPIRES-NOV-2026 -->
+## Distinction canonique — clans de discipline et organisations politiques
+
+Les **clans de discipline** sont désormais des composantes de la classification vampirique, chacun avec son propre Alpha, rattachées à une lignée morphologique unique, à l'une des trois catégories et à son Alpha supérieur. Voir [[Organisation des Vampires — trois catégories et hiérarchie]] et [[CANON — Vampires, catégories, lignées, clans et Alphas]].
+
+Les six organisations contemporaines listées ici (Cour de Lysenne, Ruche de Karsen, etc.) demeurent des **factions locales, coalitions, maisons ou structures politiques** ; leurs anciens intitulés « clan vampirique » ne leur attribuent **pas automatiquement un Alpha fondateur supplémentaire**, ni une morphologie. Leur éventuelle composition en clans de discipline n'est pas encore fixée. Le passage d'une organisation politique à un clan fondateur requiert une validation explicite.

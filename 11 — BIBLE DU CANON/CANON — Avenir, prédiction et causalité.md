@@ -19,8 +19,8 @@ section: BIBLE DU CANON
 Cette règle s'applique sans exception connue à :
 - [[Theon]] ;
 - [[Noctis]] ;
-- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] ;
-- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|le Vide]] ;
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] ;
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Le Vide|le Vide]] ;
 - [[Eliam — Théandrin|Eliam]] après sa résurrection ;
 - Célestes, Infernaux, Dieux païens, mages et autres entités.
 
@@ -81,3 +81,8 @@ La [[11 — BIBLE DU CANON/CANON — Vesper|Fratrie Vesper]] est la première à
 3. une partie de ses « plans » relève de préférences narratives personnelles.
 
 Cette révélation appartient à Hollow Roads et ne doit pas être donnée aux protagonistes des Chroniques anciennes.
+
+
+## Bibliothèque de Mort
+
+Les livres enregistrent les vies passées et présentes ainsi que leur évolution future, qui reste révisable. Theon possède un plan, mais les décisions libres et les événements peuvent en modifier la trajectoire : les livres se réécrivent en conséquence. Certains deviennent exceptionnellement volumineux, notamment celui de Narek Kalem et celui du demi-dieu évoqué par l'auteur (identité à préciser). La bibliothèque ne rend pas Mort omnisciente et ne fixe pas un avenir immuable.

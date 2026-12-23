@@ -11,6 +11,16 @@ section: BIBLE DU CANON
 
 # RETCONS
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#01 — Règles générales et Alphas|01 — Règles générales et Alphas]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#02 — Hiérarchie des puissances|02 — Hiérarchie des puissances]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les arbitrages listés dans les références ci-dessus s’appliquent en priorité. Les autres règles historiques de cette note sont conservées.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Registre
 
 ### Format
@@ -195,3 +205,31 @@ Voir [[CANON — Chute d’Aurelian et héritages]].
 - **Oryssia :** capitale terrestre dévastée puis reconstruite en centre institutionnel éliamite ; pas de destruction du domaine divin Aelyra.
 - **Nomenclature :** « Preneurs de Couronnes », « Harnois d'Usurpation », « Le Crépuscule du Tonnerre », « Siège du Vivant » = noms **de travail**, pas canon définitivement nommé.
 <!-- RETCON-VE-SIECLE-2026-10-21:END -->
+
+<!-- CANON-ROUTES-2026-11-02 -->
+
+## 2026-11-02 — Maisons valkaes, religions et Thaelys
+
+- **Ancienne version / lacune :** les archives antérieures ne fixaient pas le clan et la religion des Valkaes de chaque région, ni le statut Ilyride de la mère de Thaelys ; certaines notes décrivaient « Ilysera » et « Thaelys » comme des noms proposés. **Nouveau canon :** Maison Ilyride maternelle retenue ; Ilysera est une voyageuse **indépendante** ; Thaelys traverse plusieurs fois les continents connus et **ne change pas le cours de la grande Histoire**. La validation formelle des noms propres reste ouverte.
+- **Ancienne version / lacune :** le fonctionnement des Valkaes nahrites n'était pas documenté en détail. **Nouveau canon :** extermination des anciennes des territoires nahrites, nouvelles générations rares et esclaves, apparence sahremie, yeux rouges, voile renforcé d'armure, énergie rouge, ceinture de chasteté imposée, reproduction sur décision humaine, prière donnant un pouvoir démoniaque moyen, marques **génétiquement corrompues** par Melekhar et obéissance surnaturelle aux hommes nahrites et à ses Infernaux.
+- **Ancienne proposition à écarter :** Neressa pourrait devenir libre et alliée de Thaelys. **Décision d'auteur :** jamais ; elle est **loyale et soumise à 100 % à Harzem**, qui lui promet une descendance, considérée comme salut féminin par la doctrine nahrite.
+- **Scène fixée :** Thaelys surprend Neressa avec un éclair, la projette sur plusieurs mètres et l'assomme immédiatement ; Neressa comprend au réveil qu'elle n'affronte pas une Valkae ordinaire.
+- **Ancienne orientation à écarter :** Thaelys devient sauveuse des Valkaes nahrites ou négociatrice indispensable des clans. **Décision d'auteur :** elle ne veut pas et ne peut pas lever leur corruption, quitte la région, reprend ses explorations, revient auprès de Kaelor et reste un **personnage sans influence déterminante sur l'Histoire mondiale**.
+- **Religions :** adoption des traditions aveshites et de l'Éliamisme **sans nouveaux pouvoirs**. Le développement humain de la Foi nahrite après 632, le Pacte caché et le destin des âmes restent canoniques ; la nouvelle règle oppressive sur les femmes et sur les Valkaes s'y ajoute.
+- **Fichiers prioritaires :** [[CANON — Valkaes, Maisons et intégration humaine]] ; [[CANON — Valkaes nahrites, servitude et corruption de Melekhar]] ; [[CANON — Thaelys, Ilysera et les chroniques incomplètes]].
+- **Propositions non promues en canon :** bornes chronologiques 665–1000, clans et cheffes nommés dans les brouillons, Orvance, Velisar, Caldris, Merath, Qasrem, Narethis, Mirazem et leurs conflits locaux. Voir [[10 — PROJETS/LES ROUTES DE L’ORAGE/LES ROUTES DE L’ORAGE — INDEX|LES ROUTES DE L’ORAGE — INDEX]].
+
+<!-- RETCON-KITSUNE-2026-11-02 -->
+## Kitsunes — 2 novembre 2026 (correction d'auteur)
+
+**Avant :** Kitsune défini comme hôte ou réceptacle d'un esprit-renard indépendant, symbiose de deux entités séparables, transmission de la capacité d'accueil.
+
+**Maintenant :** **un seul corps et une seule âme**, avec **deux personnalités humaine et renarde**. La personnalité renarde peut prendre le dessus, mais c'est **la même personne**. **Séparer ou exorciser le renard est impossible**. Nature Kitsune héréditaire, sans transmission de seconde âme. Les anciens titres « Réceptacles d’esprits… » et « Premier Renard » restent des noms de fichiers/titres historiques pour les liens, sans signification littérale de possession. Voir [[CANON — Kitsunes, une âme et deux personnalités]].
+
+## Les Routes de l'Orage — périmètre
+
+Les dossiers de travail avancés jusqu'à 1100 EC ont **débordé la période souhaitée**. La Chronique reste au **début du Moyen Âge** (665–682 EC proposé ; jusqu'à ~780 EC comme borne indicative d'épilogue au maximum). Les épisodes 781–1100 EC sont des **propositions hors périmètre**, sans effet rétroactif sur les autres Chroniques. Voir [[10 — PROJETS/LES ROUTES DE L’ORAGE/LES ROUTES DE L’ORAGE — PÉRIMÈTRE CANONIQUE|LES ROUTES DE L’ORAGE — PÉRIMÈTRE CANONIQUE]].
+
+## Renvois — révision générale du 23 décembre 2026
+
+- [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23]]

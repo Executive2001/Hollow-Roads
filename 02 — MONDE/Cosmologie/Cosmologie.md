@@ -12,6 +12,16 @@ section: MONDE
 
 # Cosmologie
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles révisées s’appliquent aux descriptions générales ; les faits historiques, routes et choix du joueur déjà établis sont conservés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Fonction
 
 Cette section décrit la structure de l’existence **du point de vue utilisable par le worldbuilding**. Les certitudes absolues sont rares : les Célestes eux-mêmes ne disposent pas nécessairement de toute la vérité.
@@ -20,7 +30,7 @@ Cette section décrit la structure de l’existence **du point de vue utilisable
 
 ### Canon verrouillé
 - [[Theon — Le Créateur|Theon]] est le Créateur.
-- [[Noctis — Ténèbre|Noctis]], [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] et [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]] sont des Primordiaux distincts.
+- [[Noctis — Ténèbre|Noctis]], [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] et [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Le Vide|Le Vide]] sont des Primordiaux distincts.
 - Noctis est emprisonnée par Theon et les plus hauts Célestes.
 - le Monde matériel, le Royaume céleste, les Enfers et l’Outre-Mort existent sous des formes distinctes ;
 - Theon disparaît du Royaume céleste après la résurrection d’Eliam.

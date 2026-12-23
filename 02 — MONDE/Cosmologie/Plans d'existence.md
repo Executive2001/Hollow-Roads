@@ -31,6 +31,12 @@ Zones ou états où l’influence de Noctis devient perceptible. Elles ne sont p
 ### Vide
 Le Vide ne doit pas être traité comme une « dimension vide » que l’on pourrait visiter facilement. Il représente l’Absence et peut rendre les catégories d’espace ou de durée inapplicables.
 
+### Purgatoire
+Royaume destiné aux âmes des monstres. Voir [[02 — MONDE/Cosmologie/Purgatoire|Purgatoire]].
+
+### Royaume de Mort
+Domaine personnel de Mort, contenant son trône et la bibliothèque des existences. Voir [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]].
+
 ## Passage
 
 Les passages fiables exigent généralement :

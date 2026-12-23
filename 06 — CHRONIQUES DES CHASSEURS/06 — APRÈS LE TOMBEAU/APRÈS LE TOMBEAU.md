@@ -11,9 +11,10 @@ title: APRÈS LE TOMBEAU
 section: CHRONIQUES DES CHASSEURS
 chronicle: APRÈS LE TOMBEAU
 historical_status: closed
+chronicle_number: "06"
 ---
 
-# APRÈS LE TOMBEAU
+# 06 — APRÈS LE TOMBEAU
 
 ## Identité
 

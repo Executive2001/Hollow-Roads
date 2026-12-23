@@ -47,8 +47,14 @@ Il apprend que la magie et la preuve juridique suivent deux logiques différente
 
 ## Chronique jouable
 
-[[06 — CHRONIQUES DES CHASSEURS/16 — LES MASQUES DE CENDRE/LES MASQUES DE CENDRE|LES MASQUES DE CENDRE]]
+[[06 — CHRONIQUES DES CHASSEURS/32 — LES MASQUES DE CENDRE/LES MASQUES DE CENDRE|LES MASQUES DE CENDRE]]
 
 ## Canon
 
 Les détails intimes non nécessaires à la continuité restent `draft`. La place dans la lignée et la période générale suivent les nouvelles règles des Chroniques.
+
+## Dossier historique — Chronique 32
+
+Adrien est avocat, Mage humain et Chasseur, âgé de 35 ans en 1787. Il protège témoins et archives pendant une révolution aux causes humaines. Il découvre une société vampirique divisée et des serviteurs de Malrhen qui diffusent des listes contradictoires. Il formalise des protocoles Vesper contre la désinformation. La magie humaine d’Adrien reste distincte de la marque de Kaelor.
+
+- [[06 — CHRONIQUES DES CHASSEURS/32 — LES MASQUES DE CENDRE/LES MASQUES DE CENDRE|32 — LES MASQUES DE CENDRE]]

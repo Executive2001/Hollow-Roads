@@ -14,6 +14,16 @@ section: BESTIAIRE
 
 # BESTIAIRE
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#01 — Règles générales et Alphas|01 — Règles générales et Alphas]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#11 — Monstres non humanoïdes|11 — Monstres non humanoïdes]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+La classification générale reste inchangée. Kraken et Léviathan sont désormais des Alphas d’espèce ; le Renard du Vide reste un Kitsune unique. Disparition de surface et extinction ne sont pas synonymes.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 > [!summary]
 > Le bestiaire de **Hollow Roads** est la bible de référence des espèces surnaturelles, des entités métaphysiques, des divinités, de la magie et des règles de filiation. Cette version constitue un **premier canon de travail** : elle est volontairement détaillée pour fournir une base cohérente, mais chaque fiche pourra être affinée lorsque le monde, les époques et les projets seront développés.
 
@@ -81,3 +91,12 @@ En cas de contradiction : **Bible du canon → règles verrouillées du bestiair
 <!-- MAJ-HYBRIDES-2026-10-21:START -->
 La conception via deux humains et un hôte céleste/infernal est une **voie non exclusive** : un Néphilim ou Cambion peut exceptionnellement posséder une ascendance monstrueuse humanoïde intelligente compatible. Voir [[CANON — Marques divines et filiations composites]].
 <!-- MAJ-HYBRIDES-2026-10-21:END -->
+
+## Renvois — révision générale du 23 décembre 2026
+
+- [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23]]
+
+
+## Consolidation des 33 Primordiaux — 23 décembre 2026
+
+Les quatre originaux et les vingt-neuf secondaires existent. Les identités, principes et rangs sont recensés dans [[11 — BIBLE DU CANON/CANON — Les 33 Primordiaux|Canon — Les 33 Primordiaux]]. Eliam reste hors de ce classement. Les dates de naissance et rôles narratifs ne sont pas imposés.

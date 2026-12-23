@@ -74,3 +74,10 @@ Ils ne deviennent pas pour autant :
 Cette canalisation se distingue d’une possession ou d’un simple usage d’artefact.
 
 La rupture s’appuie sur leur **convergence unique de toutes les marques divines**, avec résonance céleste pour l’aîné (Solvaris) et infernale pour le cadet (Aurelian). Le mécanisme exact d’activation, de canalisation et d’accueil demeure à développer dans HOLLOW ROADS. Voir [[CANON — Marques divines et filiations composites]].
+
+
+## Descendant surnaturel porteur
+
+Conformément à [[CANON — Marques divines et filiations composites]], un descendant surnaturel qui porte effectivement une marque divine reçoit automatiquement une puissance **équivalente au niveau Alpha** et le potentiel des pouvoirs de la marque. Cela ne lui donne pas le statut d’Alpha fondateur de son espèce et ne lui confère pas une maîtrise immédiate : l’apprentissage reste nécessaire.
+
+La marque est sans effet après la mort : elle ne retient pas une âme, ne réanime pas un corps et ne confère aucun pouvoir posthume à un Fantôme ou à un Revenant.

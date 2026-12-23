@@ -51,3 +51,9 @@ La fiche personnage décrit l'individu ; la fiche d'époque décrit les contrain
 ## Chronique jouable
 
 - [[LA GUERRE DES ARCHIVES]] — 1962–1968
+
+## Dossier historique — Chronique 39
+
+Mara est analyste et Chasseuse humaine, âgée de 29 ans en 1962. Elle compare deux microfilms incompatibles sur un contact supposé de Theon en 1938. Aucun contact officiel authentifié avec le Paradis n’est établi depuis le départ volontaire de Theon et Eliam vers 41 EC. Le microfilm de 1938 est non authentifié et probablement manipulé ; Mara ne conclut ni à la mort ni à l’emprisonnement de Theon.
+
+- [[06 — CHRONIQUES DES CHASSEURS/39 — LA GUERRE DES ARCHIVES/LA GUERRE DES ARCHIVES|39 — LA GUERRE DES ARCHIVES]]

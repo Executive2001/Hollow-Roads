@@ -1,7 +1,7 @@
 {
 	"nodes":[
 		{"id":"n0","type":"file","file":"04 — LORE/Religions/Religions.md","x":0,"y":0,"width":420,"height":260},
-		{"id":"n1","type":"file","file":"08 — PERSONNAGES/Célestes/Eliam.md","x":500,"y":-250,"width":420,"height":260},
+		{"id":"n1","type":"file","file":"08 — PERSONNAGES/Primordiaux/Eliam.md","x":500,"y":-250,"width":420,"height":260},
 		{"id":"n2","type":"file","file":"08 — PERSONNAGES/Infernaux/Melekhar.md","x":500,"y":250,"width":420,"height":260},
 		{"id":"n3","type":"file","file":"01 — BESTIAIRE/05 — DIEUX PAÏENS/DIEUX PAÏENS.md","x":1000,"y":0,"width":420,"height":260}
 	],

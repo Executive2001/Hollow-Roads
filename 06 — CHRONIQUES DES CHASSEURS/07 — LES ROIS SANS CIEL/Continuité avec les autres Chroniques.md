@@ -12,6 +12,16 @@ chronicle: LES ROIS SANS CIEL
 
 # Continuité avec les autres Chroniques
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles révisées s’appliquent aux descriptions générales ; les faits historiques, routes et choix du joueur déjà établis sont conservés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## [[LE CRÉPUSCULE DU TONNERRE]] (début 412 EC)
 
 [[Kaelor]] et [[Thaelys]] fuient les chasseurs de pouvoirs divins après la destruction du centre terrestre d'[[Oryssia]]. Ils s'intègrent dans la future [[Varennie]] sous identité sociale de **réfugiés humains**. Aucun croisement nécessaire avec Livia et Aren ; l'Empire s'effondre principalement pour des raisons humaines.

@@ -14,6 +14,16 @@ section: HISTOIRE DU MONDE
 
 # Scellement de Melekhar à Nahir
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles révisées s’appliquent aux descriptions générales ; les faits historiques, routes et choix du joueur déjà établis sont conservés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Fait canonique — 632 EC
 
 [[Azar Nahir]] contraint [[Melekhar — Premier Infernal]] à **prendre possession de son corps vivant**, puis ferme un [[Cube vivant d’Azar|cube absolument indestructible]] autour d'eux, sous Nahir. Le corps reste en vie ; Melekhar prend le contrôle et annihile progressivement l’esprit et l’âme d’Azar. La libération ne dépend **pas de sept sceaux locaux**, mais de la rupture de **tous les centaines de [[Sceaux de l’Apocalypse]]**.

@@ -23,7 +23,7 @@ Cette différence s'accumule jusqu'à devenir un principe autonome.
 
 ## Mort
 
-[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] prend conscience comme incarnation de la Fin.
+[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] prend conscience comme incarnation de la Fin.
 
 Elle n'est pas :
 - une invention punitive ;

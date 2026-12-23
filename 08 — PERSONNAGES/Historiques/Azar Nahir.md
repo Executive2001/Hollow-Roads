@@ -12,7 +12,7 @@ section: PERSONNAGES
 # Azar Nahir
 
 - **Espèce :** humain.
-- **Chronique :** [[LE FAUX DIEU]], 624–632 EC.
+- **Chronique :** [[06 — CHRONIQUES DES CHASSEURS/09 — LE FAUX DIEU/LE FAUX DIEU|LE FAUX DIEU]], 624–632 EC.
 - **Filiation :** descendant de la lignée de Kaelor par une branche menant aux Vesper ; les maillons généalogiques restent à établir.
 - **Marque :** porte une marque héréditaire de Kaelor **sans savoir qu’elle existe** ; ne l’utilise pas.
 - **Âge :** 31 ans au début est le chiffre ancien du dossier, **à confirmer**.

@@ -15,6 +15,16 @@ section: BESTIAIRE
 
 # MONSTRES HUMANOÏDES
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#04 — Vampires|04 — Vampires]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#05 — Garous|05 — Garous]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#06 — Goules et Wendigos|06 — Goules et Wendigos]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#07 — Métamorphes et Kitsunes|07 — Métamorphes et Kitsunes]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#08 — Valkaes et Kairnides|08 — Valkaes et Kairnides]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#09 — Lamies, Sirènes et Girtablilus|09 — Lamies, Sirènes et Girtablilus]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#10 — Hybrides monstrueux|10 — Hybrides monstrueux]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles de chaque espèce sont accessibles dans les sections de référence ; les sous-types restent à réviser individuellement. Voir aussi [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/20 — Espèces hybrides établies/Lignées hybrides avec Alpha/Hybride Valkae — Kairnide]].
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Définition
 
 Les Monstres humanoïdes sont des espèces surnaturelles dont la forme principale conserve une organisation corporelle humaine ou semi-humaine : station verticale, membres articulés comparables, communication complexe et capacité fréquente à vivre au contact des sociétés humaines.

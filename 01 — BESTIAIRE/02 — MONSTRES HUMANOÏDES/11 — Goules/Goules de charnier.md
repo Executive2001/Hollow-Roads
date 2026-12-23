@@ -16,6 +16,14 @@ section: BESTIAIRE
 
 # Goules de charnier
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#06 — Goules et Wendigos|06 — Goules et Wendigos]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Apparence corrigée — espèce Goule
+
+**Morphologie monstrueuse permanente** : cette Goule ne ressemble pas à un humain, même rassasiée, au repos ou consciente et pacifique. Référence visuelle autorisée : créatures plus puissantes et plus monstrueuses que les Goules de *The Witcher*. La beauté ou l'horreur ne détermine pas sa conscience ni sa moralité. Voir [[Goules]] et [[Goules nobles]].
+
 ## Classification
 
 Sous-type de [[Goules]].
@@ -53,7 +61,7 @@ Identifier le sous-type permet d'adapter l'approche, mais ne remplace jamais l'�
 
 Les plis du visage et les mains portent les traces du milieu consommé. La sélection précise d'un fragment contraste avec l'état du lieu.
 
-Les possibilités de repos, de dissimulation et de déploiement restent celles de [[Goules]]. Les caractères décrits ici précisent cette variante ; ils ne lui accordent pas toutes les adaptations des autres sous-types.
+Le repos et la faim ne changent pas la morphologie **monstrueuse permanente** de cette variante. Elle ne possède pas l'apparence humaine naturelle de [[Goules nobles]], ni automatiquement les adaptations des autres sous-types.
 
 ## Fonctionnement, coût et indices propres
 
@@ -81,7 +89,7 @@ Toute spécialisation importante doit déplacer un coût : besoin énergétique,
 
 ### Traces dans un monde réaliste
 
-Ces espèces peuvent interagir directement avec la société humaine, parfois sous une apparence entièrement humaine, parfois par dissimulation partielle seulement. Administration, logement, travail, famille, argent, transport et soins restent des contraintes réelles dès lors qu'un individu vit parmi les humains.
+Cette variante **n'a jamais une apparence humaine naturelle** : elle garde sa morphologie monstrueuse, même nourrie, calmée ou en repos. Elle peut être dissimulée aux regards, mais sa biologie ne devient pas humaine. Les interactions avec la société humaine demandent donc des lieux, trajets et conditions adaptés à son anatomie.
 
 Pour cette variante, l'enquête doit rechercher ce qui se répète **uniquement quand ce sous-type est présent** : type de blessure, résidu, choix du terrain, horaire, schéma d'approche, alimentation ou réaction à une protection.
 
