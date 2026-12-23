@@ -11,9 +11,10 @@ section: CHRONIQUES DES CHASSEURS
 chronicle: LE SANG DES DIEUX
 periode: vers 1750–1743 AEC
 protagoniste: Kaelor
+chronicle_number: "02"
 ---
 
-# LE SANG DES DIEUX
+# 02 — LE SANG DES DIEUX
 
 ## Identité
 

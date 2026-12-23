@@ -4,87 +4,61 @@ status: draft
 direction_horrifique: true
 couche_realiste: true
 developpement: draft
-revision_bestiaire: 2026-09-22
+revision_bestiaire: 2026-11-02
 categorie: Monstres humanoïdes
 espece: Kitsunes
 tags:
 - hollow-roads
 - bestiaire
-title: Réceptacles d’esprits animaux
+title: Expression Kitsune — animale
 section: BESTIAIRE
 ---
 
-# Réceptacles d’esprits animaux
+# Expression Kitsune — animale
+
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#07 — Métamorphes et Kitsunes|07 — Métamorphes et Kitsunes]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+> [!important] Nomenclature héritée — correction canonique du 2026-11-02
+> Cette note conserve son **ancien nom de fichier « Réceptacles d’esprits animaux »** pour préserver les liens Obsidian. Il ne désigne **aucun esprit étranger**. Un Kitsune possède **une seule âme, deux personnalités (humaine et renarde), un seul corps**. Le renard peut prendre le dessus, mais c'est toujours **la même personne**. On ne peut pas séparer la part renarde de l'âme.
 
 ## Classification
 
-Sous-type de [[Kitsunes]].
+Expression/variante de [[Kitsunes]] ; **pas une espèce distincte**, pas de nouvel Alpha. Son mécanisme détaillé et sa fréquence restent `draft`.
 
-## Identité
+## Domaine de manifestation à conserver comme piste
 
-Pouvoirs dépendant de l'espèce spirituelle : sens, réflexes, instincts ou manifestations partielles.
+**Sens, réflexes et instincts à coloration animale.**
 
-## Traits conservés de l'espèce
+Les réactions de la personnalité renarde et certaines manifestations d’aura peuvent accroître la lecture sensorielle ou l’expression animale. Elles ne prouvent pas la présence d’un autre animal dans l’âme.
 
-Les individus conservent les capacités fondamentales des Kitsunes, notamment :
-- pouvoirs dépendant de l'esprit hébergé.
-- communication spirituelle.
-- résistance à certaines possessions.
+## Manifestations et indices
 
-## Particularités biologiques ou surnaturelles
+Les changements de regard, d'attitude et les éventuelles projections renardes sont des manifestations de la **nature propre du Kitsune**, pas les gestes d'un deuxième être. Les indices matériels doivent correspondre aux effets réellement employés. La personnalité renarde peut être dominante sans que chaque manifestation produise une violence ou une possession.
 
-Le sous-type modifie la manière dont les traits de base s'expriment sans créer une espèce indépendante. Les unions avec d'autres sous-types de Kitsunes restent fertiles et produisent des descendants de la même espèce.
+## Limites et coûts
 
-## Limites
+Une aura renarde ne donne pas automatiquement une anatomie de quadrupède ni des organes sensoriels biologiques nouveaux.
 
-Les faiblesses fondamentales demeurent :
-- conflit entre hôte et esprit.
-- séparation forcée extrêmement dangereuse.
+En toutes circonstances, la fatigue, le corps matériel, la récupération et les limites de maîtrise continuent de s'appliquer. Cette expression n'octroie pas automatiquement les avantages des autres variantes. **L'exorcisme ou l'extraction du renard ne sont pas des options possibles.**
 
-## Société et fréquence
+## Hérédité et société
 
-La fréquence varie selon les régions et les lignées. Le sous-type peut former des familles, clans ou traditions propres sans posséder son propre Alpha.
+La **nature Kitsune** est héréditaire. Les expressions détaillées, leurs modalités de transmission et leur développement individuel restent à préciser ; on ne transmet pas une âme renarde extérieure d'un parent à son enfant. Les Kitsunes peuvent vivre en familles et suivre des traditions locales sans être membres d'une caste de « réceptacles ».
 
-## Notes pour les Chasseurs
+## Note pour les Chasseurs
 
-Identifier le sous-type permet d'adapter l'approche, mais ne remplace jamais l'étude de l'individu.
+Éviter de confondre bascule de personnalité et possession. La personne demeure la même ; une intervention fondée sur la prétendue séparation de deux êtres serait métaphysiquement impossible. Observer d'abord le comportement réel, les traces, les vulnérabilités et l'état du sujet.
 
-## Formes et singularité visuelle
+## Statut
 
-Une silhouette animale se superpose au corps, avec des appuis qui ne coïncident pas toujours avec les mains humaines. Les yeux semblent suivre un stimulus que l'hôte apprend à interpréter.
+- **Canon supérieur :** âme unique, corps unique, deux personnalités inséparables ; renard susceptible de dominer.
+- **Proposition du bestiaire :** domaine de manifestation, effets particuliers, fréquence et coûts précis à valider individuellement.
+- **Lien de référence :** [[EXPRESSIONS — Variantes des Kitsunes]].
 
-Les possibilités de repos, de dissimulation et de déploiement restent celles de [[Kitsunes]]. Les caractères décrits ici précisent cette variante ; ils ne lui accordent pas toutes les adaptations des autres sous-types.
+<!-- MAJ-PACTE-RENARD-2026-11-10:START -->
+## Apparence — règle supérieure confirmée en novembre 2026
 
-## Fonctionnement, coût et indices propres
-
-Sens et réflexes dépendent de l'esprit accueilli. L'aura n'accorde pas automatiquement une anatomie matérielle animale ; préciser ce qui est projection, instinct ou effet physique réel.
-
-
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Dossier de terrain du sous-type
-
-### Ce qui doit rester commun à l'espèce
-
-Le sous-type reste biologiquement ou surnaturellement rattaché à **[[Kitsunes]]**. Il conserve donc les contraintes fondamentales de l'espèce, sauf exception explicitement décrite dans cette fiche. Il ne reçoit pas automatiquement les avantages des autres sous-types.
-
-### Différence fonctionnelle à rendre visible
-
-Ce sous-type doit modifier au moins une capacité, un coût, un habitat, un comportement ou une signature visuelle de l'espèce de base sans devenir une nouvelle espèce.
-
-### Forme et horreur
-
-La variante doit pouvoir être reconnue par **deux ou trois indices cohérents** plutôt que par une surcharge de détails. Une différence de couleur seule ne suffit pas : posture, rythme de déplacement, réaction à l'environnement, alimentation ou méthode de chasse doivent soutenir visuellement la spécialisation.
-
-### Coût et contrepartie
-
-Toute spécialisation importante doit déplacer un coût : besoin énergétique, récupération, dépendance à un milieu, perte de polyvalence, vulnérabilité accrue ou comportement plus prévisible. Un sous-type ne doit pas être seulement « la version meilleure » de l'espèce de base.
-
-### Traces dans un monde réaliste
-
-Ces espèces peuvent interagir directement avec la société humaine, parfois sous une apparence entièrement humaine, parfois par dissimulation partielle seulement. Administration, logement, travail, famille, argent, transport et soins restent des contraintes réelles dès lors qu'un individu vit parmi les humains.
-
-Pour cette variante, l'enquête doit rechercher ce qui se répète **uniquement quand ce sous-type est présent** : type de blessure, résidu, choix du terrain, horaire, schéma d'approche, alimentation ou réaction à une protection.
-
-### Utilisation narrative
-
-Le sous-type est utile lorsqu'il change la manière de comprendre la scène, pas uniquement la difficulté du combat. Une première rencontre peut être mal classée comme l'espèce de base, puis un indice propre à la variante oblige le joueur à réviser son diagnostic.
+Quelle que soit l'expression particulière décrite dans cette fiche, les Kitsunes ont une **apparence humaine avec une beauté surnaturelle**. Lors de la manifestation, **une aura renarde se superpose au corps** et les **iris s'illuminent dans la couleur du type de renard**, qui demeure à définir. L'expression magique décrite ici ne fixe **ni la couleur de l'iris ni un type de renard distinct**. La personnalité renarde fait partie de **l'unique âme** du Kitsune.
+<!-- MAJ-PACTE-RENARD-2026-11-10:END -->

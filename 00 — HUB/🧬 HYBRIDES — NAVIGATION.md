@@ -51,6 +51,6 @@ section: HUB
 - seules les espèces surnaturelles humanoïdes, reproductrices, intelligentes et conscientes peuvent être parents ;
 - Wendigos exclus ;
 - Goule seulement si l'individu reste conscient ;
-- capacité Kitsune à accueillir un esprit-renard transmissible biologiquement ;
+- nature Kitsune héréditaire : une seule âme, deux personnalités (humaine et renarde), inséparables ;
 - Alpha hybride toujours plus puissant que chacun des Alphas parentaux ;
 - nom d'hybride = nom d'espèce ou désignation Vesper, pas forcément autonyme culturel.

@@ -33,3 +33,11 @@ Journaux, grimoires, bestiaires, textes sacrés, archives et codes utilisés dan
 ## Navigation
 
 - Objets et équipements : [[09 — OBJETS ET ÉQUIPEMENTS/OBJETS ET ÉQUIPEMENTS|OBJETS ET ÉQUIPEMENTS]]
+
+<!-- CHRONIQUE17-2026-12-14 -->
+## Chronique n° 17 — archives documentaires
+
+- [[09 — OBJETS ET ÉQUIPEMENTS/Livres/Registre des Absents|Registre des Absents]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Livres/Livre de Concordance|Livre de Concordance]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Livres/Registre des Variantes|Registre des Variantes]]
+- [[09 — OBJETS ET ÉQUIPEMENTS/Livres/Liste Cendrée|Liste Cendrée]] — document associé à un pacte infernal individuel.

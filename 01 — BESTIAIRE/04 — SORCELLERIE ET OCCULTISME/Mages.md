@@ -14,6 +14,10 @@ section: BESTIAIRE
 
 # Mages
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#12 — Sorcellerie et occultisme|12 — Sorcellerie et occultisme]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Définition
 
 Un Mage est un utilisateur de magie capable d'apprendre et de structurer des pratiques surnaturelles.

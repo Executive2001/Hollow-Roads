@@ -16,6 +16,10 @@ section: BESTIAIRE
 
 # Index des dons héréditaires
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#12 — Sorcellerie et occultisme|12 — Sorcellerie et occultisme]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Fonction
 
 Cette page ne suppose pas qu'un don familial existe déjà dans le canon. Elle définit **comment enregistrer proprement un don héréditaire lorsqu'une lignée en reçoit un**.
@@ -33,7 +37,7 @@ Il doit être transmissible biologiquement ou par une règle de lignée explicit
 
 | Don | Lignée | Transmission | Expression | Statut |
 |---|---|---|---|---|
-| capacité Kitsune à accueillir un esprit-renard | [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Kitsunes|Kitsunes]] | biologique | dépend ensuite de la liaison avec un esprit-renard | canon pour l'espèce |
+| dualité héréditaire Kitsune : une âme, deux personnalités | [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Kitsunes|Kitsunes]] | biologique | nature Kitsune et manifestations propres ; sans seconde âme | canon pour l'espèce |
 | autres dons familiaux humains | aucune lignée verrouillée | — | — | non défini |
 
 La capacité Kitsune est enregistrée ici parce qu'elle constitue un **trait héréditaire biologique**, même si elle appartient aussi à une espèce surnaturelle complète.

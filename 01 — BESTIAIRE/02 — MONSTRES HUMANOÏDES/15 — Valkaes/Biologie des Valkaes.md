@@ -8,6 +8,10 @@ section: BESTIAIRE
 
 # Biologie des Valkaes
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#08 — Valkaes et Kairnides|08 — Valkaes et Kairnides]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#10 — Hybrides monstrueux|10 — Hybrides monstrueux]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Base physiologique
 
 La physiologie combine :
@@ -85,3 +89,9 @@ Elles peuvent :
 - subir un vieillissement extrêmement lent.
 
 Eshmara reste biologiquement supérieure en immortalité et plasticité.
+
+<!-- CANON-ROUTES-2026-11-02 -->
+
+## Altération particulière des marques nahrites (2 novembre 2026)
+
+La marque surnaturelle des **Valkaes nahrites** est génétiquement mêlée à la corruption de Melekhar. Cette altération spécifique **n'efface pas la transmission matrilinéaire** de la Maison d'origine, ni la croissance postnatale et le vieillissement établis plus haut. Les manifestations comprennent yeux rouges permanents et énergies rouges lors de l'usage de pouvoirs. Voir [[CANON — Valkaes nahrites, servitude et corruption de Melekhar]]. Aucun mécanisme de guérison, ni nouvelle règle reproductive biologique, n'est ajouté ici.

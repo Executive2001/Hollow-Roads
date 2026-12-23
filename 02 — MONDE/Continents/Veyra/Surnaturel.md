@@ -17,7 +17,7 @@ section: MONDE
 Le surnaturel suit l’histoire, l’écologie et les déplacements de population. Les espèces ne sont pas enfermées dans une région « folklorique » fixe.
 
 ### Kitsunes
-particulièrement documentés dans les traditions hoshari comme réceptacles d’esprits, non comme métamorphes.
+particulièrement documentés dans les traditions hoshari comme êtres à une seule âme et deux personnalités, non comme métamorphes.
 
 ### Esprits locaux
 réseaux de sanctuaires et pratiques de médiation ont parfois permis une coexistence durable avec certaines entités.

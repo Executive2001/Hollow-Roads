@@ -15,6 +15,10 @@ section: BESTIAIRE
 
 # Magie mortuaire
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#12 — Sorcellerie et occultisme|12 — Sorcellerie et occultisme]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Nature
 
 La magie mortuaire travaille sur la transition entre vie et mort, les âmes désancrées, les cadavres, l'énergie résiduelle d'un décès et les mécanismes qui permettent, empêchent ou déforment un retour.
@@ -37,7 +41,7 @@ La source peut être combinée avec plusieurs disciplines. Un même effet peut �
 
 ## Limites
 
-Cette source ne donne aucun contrôle sur la Primordiale [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]]. Ramener une personne complète, avec son âme, sa mémoire, son identité et un corps viable, reste une opération exceptionnelle. Une tentative mal exécutée peut produire un Revenant ; une nécromancie volontairement coercitive peut créer un Revenant soumis. La magie mortuaire ne donne aucun droit de contrôle sur La Mort ou les Faucheuses.
+Cette source ne donne aucun contrôle sur la Primordiale [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]]. Ramener une personne complète, avec son âme, sa mémoire, son identité et un corps viable, reste une opération exceptionnelle. Une tentative mal exécutée peut produire un Revenant ; une nécromancie volontairement coercitive peut créer un Revenant soumis. La magie mortuaire ne donne aucun droit de contrôle sur La Mort ou les Faucheuses.
 
 <!-- REVISION-HORREUR-REALISME-V2 -->
 ## Dossier pratique de la source
@@ -52,7 +56,7 @@ La source fournit une **énergie ou un principe**, pas une liste fermée de sort
 
 ### Coût, saturation et échec
 
-Le risque est de confondre manipulation de la mort avec autorité sur [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] : aucun Mage n'obtient par cette source le pouvoir cosmique de la Primordiale.
+Le risque est de confondre manipulation de la mort avec autorité sur [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] : aucun Mage n'obtient par cette source le pouvoir cosmique de la Primordiale.
 
 Une utilisation prolongée doit montrer une conséquence : fatigue, douleur, perte de précision, matière consommée, temps de préparation, exposition à une entité ou instabilité du lieu.
 

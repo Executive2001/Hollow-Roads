@@ -13,6 +13,16 @@ chronicle: LE SANG DES DIEUX
 
 # Continuité avec les autres Chroniques
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#08 — Valkaes et Kairnides|08 — Valkaes et Kairnides]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#12 — Sorcellerie et occultisme|12 — Sorcellerie et occultisme]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles révisées s’appliquent aux descriptions générales ; les faits historiques, routes et choix du joueur déjà établis sont conservés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## L’ÂGE DES MONSTRES
 
 [[Narek Kalem]] est un ancêtre extrêmement lointain de la branche dont descend [[Myréa]].

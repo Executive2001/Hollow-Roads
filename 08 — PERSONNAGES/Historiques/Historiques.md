@@ -103,3 +103,79 @@ Voir [[05 — HISTOIRE DU MONDE/02 — PREMIÈRE RÉVÉLATION/Période des Juges
 
 [[Livia Varel]] (26 ans en 412) et [[Aren Varel]] (3 ans) ; branche humaine d'Aren et enfants futurs. Filiations surnaturelles **conditionnelles** : [[Nyrelle]] et [[Khaeren]]. Chef Vampire [[Saevran]] et Démon de Korvath [[Ishraek]] : noms de travail. Voir [[CANON — Livia, Aren et descendances 412–439 EC]].
 <!-- HISTORIQUES-VAREL-2026-10-22:END -->
+
+<!-- CHRONIQUE17-2026-12-14 -->
+## Chronique n° 17 — Les Visages sans nom (936–951 EC)
+
+Personnages proposés :
+- [[08 — PERSONNAGES/Historiques/Séren|Séren]] — Métamorphe, protagoniste.
+- [[08 — PERSONNAGES/Historiques/Maëline Derval|Maëline Derval]] — archiviste.
+- [[08 — PERSONNAGES/Historiques/Ilyne|Ilyne]] — Métamorphe, témoin.
+- [[08 — PERSONNAGES/Historiques/Névar|Névar]] — Métamorphe, agent puis témoin détenu.
+- [[08 — PERSONNAGES/Historiques/Caedren Valsor|Caedren Valsor]] — marchand et financeur.
+- [[08 — PERSONNAGES/Historiques/Aldren Serac|Aldren Serac]] — Conservateur des Sources.
+- [[08 — PERSONNAGES/Historiques/Corven Tal|Corven Tal]] — scribe.
+- [[08 — PERSONNAGES/Historiques/Ordan Velcer|Ordan Velcer]] — ancien copiste.
+- [[08 — PERSONNAGES/Historiques/Hervan Vald|Hervan Vald]] — responsable de la Maison des Écritures.
+- [[08 — PERSONNAGES/Historiques/Alren Merovan|Alren Merovan]] — héritier contestant une succession.
+
+Les noms et parcours individuels restent des propositions jusqu'à validation. Ordan Velcer et Hervan Vald sont des rectifications de noms destinées à éviter les collisions avec Odran et Heren déjà présents dans le canon.
+
+## Protagonistes historiques des Chroniques 18–40 (propositions)
+
+- [[Lysandre Varel]] — Néphilim de Scribe, 978–995 EC.
+- [[Edren Veyr]] — Loup-garou mordu, 1052–1069 EC ; nom distinct d’Edran Aveshiques.
+- [[Corvin de Varenne]] — chevalier humain, 1090–1099 EC.
+- [[Nadira]] — Hyène-garou de Sahrem, 1160–1179 EC.
+- [[Néhira]] — Lamie royale de Sahrem, 1210–1227 EC.
+- [[Mareva]] — Sirène abyssale de Taluk, 1542–1559 EC ; ancien nom de travail Maëra écarté pour éviter la collision avec Maera Kalem.
+- [[Tzayen]] — Jaguar-garou des terres tzalariennes, 1630–1648 EC.
+- [[Élian]] — Fantôme, 1811–1824 EC ; distinct d’Elias Vesper (1942–1945).
+
+Les autres protagonistes des Chroniques 18–40 possèdent déjà une fiche dans le dossier Vesper ou dans les historiques. Les noms de travail et filiations non établies restent `draft`.
+
+## Protagonistes historiques des Chroniques 18–40 (propositions)
+
+- [[Lysandre Varel]] — Néphilim de Scribe, 978–995 EC.
+- [[Edren Veyr]] — Loup-garou mordu, 1052–1069 EC ; nom distinct d’Edran Aveshiques.
+- [[Corvin de Varenne]] — chevalier humain, 1090–1099 EC.
+- [[Nadira]] — Hyène-garou de Sahrem, 1160–1179 EC.
+- [[Néhira]] — Lamie royale de Sahrem, 1210–1227 EC.
+- [[Mareva]] — Sirène abyssale de Taluk, 1542–1559 EC ; ancien nom de travail Maëra écarté pour éviter la collision avec Maera Kalem.
+- [[Tzayen]] — Jaguar-garou des terres tzalariennes, 1630–1648 EC.
+- [[Élian]] — Fantôme, 1811–1824 EC ; distinct d’Elias Vesper (1942–1945).
+
+Les autres protagonistes des Chroniques 18–40 possèdent déjà une fiche dans le dossier Vesper ou dans les historiques. Les noms de travail et filiations non établies restent `draft`.
+
+## Protagonistes historiques des Chroniques 18–40 (propositions)
+
+- [[Lysandre Varel]] — Néphilim de Scribe, 978–995 EC.
+- [[Edren Veyr]] — Loup-garou mordu, 1052–1069 EC ; nom distinct d’Edran Aveshiques.
+- [[Corvin de Varenne]] — chevalier humain, 1090–1099 EC.
+- [[Nadira]] — Hyène-garou de Sahrem, 1160–1179 EC.
+- [[Néhira]] — Lamie royale de Sahrem, 1210–1227 EC.
+- [[Mareva]] — Sirène abyssale de Taluk, 1542–1559 EC ; ancien nom de travail Maëra écarté pour éviter la collision avec Maera Kalem.
+- [[Tzayen]] — Jaguar-garou des terres tzalariennes, 1630–1648 EC.
+- [[Élian]] — Fantôme, 1811–1824 EC ; distinct d’Elias Vesper (1942–1945).
+
+Les autres protagonistes des Chroniques 18–40 possèdent déjà une fiche dans le dossier Vesper ou dans les historiques. Les noms de travail et filiations non établies restent `draft`.
+
+## Protagonistes historiques des Chroniques 18–40 (propositions)
+
+- [[Lysandre Varel]] — Néphilim de Scribe, 978–995 EC.
+- [[Edren Veyr]] — Loup-garou mordu, 1052–1069 EC ; nom distinct d’Edran Aveshiques.
+- [[Corvin de Varenne]] — chevalier humain, 1090–1099 EC.
+- [[Nadira]] — Hyène-garou de Sahrem, 1160–1179 EC.
+- [[Néhira]] — Lamie royale de Sahrem, 1210–1227 EC.
+- [[Mareva]] — Sirène abyssale de Taluk, 1542–1559 EC ; ancien nom de travail Maëra écarté pour éviter la collision avec Maera Kalem.
+- [[Tzayen]] — Jaguar-garou des terres tzalariennes, 1630–1648 EC.
+- [[Élian]] — Fantôme, 1811–1824 EC ; distinct d’Elias Vesper (1942–1945).
+
+Les autres protagonistes des Chroniques 18–40 possèdent déjà une fiche dans le dossier Vesper ou dans les historiques. Les noms de travail et filiations non établies restent `draft`.
+## Protagonistes des Chroniques 18–23 (propositions)
+
+- [[Lysandre Varel]] — Néphilim de Scribe, 978–995 EC.
+- [[Edren Veyr]] — Loup-garou mordu, 1052–1069 EC.
+- [[Corvin de Varenne]] — chevalier humain, 1090–1099 EC.
+- [[Nadira]] — Hyène-garou, 1160–1179 EC.
+- [[Néhira]] — Lamie, 1210–1227 EC.

@@ -16,13 +16,21 @@ section: BESTIAIRE
 
 # Goules nobles
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#06 — Goules et Wendigos|06 — Goules et Wendigos]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Classification
 
 Sous-type de [[Goules]].
 
+## Exclusivité canonique de l’apparence humaine
+
+**Règle confirmée par l'auteur : seules les Goules nobles ressemblent naturellement à des humains.** Tous les autres sous-types sont durablement monstrueux, avec une morphologie et une puissance supérieures aux Goules de *The Witcher*. Un noble n'est ni un chef biologique des autres ni un Alpha supplémentaire.
+
 ## Identité
 
-Lignées anciennes ayant développé alimentation contrôlée, apparence humaine et structures sociales complexes.
+**Unique sous-type de Goules à apparence naturellement humaine**, non une illusion, une transformation temporaire ou un simple effet d'une bonne alimentation. Les lignées nobles peuvent développer des réseaux d'approvisionnement et des structures sociales complexes, mais l'apparence humaine n'accorde aucune supériorité morale ni aucune autorité naturelle sur les Goules monstrueuses.
 
 ## Traits conservés de l'espèce
 
@@ -51,9 +59,9 @@ Identifier le sous-type permet d'adapter l'approche, mais ne remplace jamais l'�
 
 ## Formes et singularité visuelle
 
-Le visage humain demeure stable à table, mais les doigts tiennent les couverts comme des outils qu'ils pourraient remplacer. Le contrôle des mâchoires rend chaque pause significative.
+Le visage humain et la morphologie humaine sont naturels et stables, y compris pendant la faim. La Goule noble demeure physiologiquement nécrophage et surnaturelle ; elle n'adopte pas automatiquement le visage ou les griffes d'une Goule monstrueuse quand elle mange.
 
-Les possibilités de repos, de dissimulation et de déploiement restent celles de [[Goules]]. Les caractères décrits ici précisent cette variante ; ils ne lui accordent pas toutes les adaptations des autres sous-types.
+À la différence des autres sous-types de [[Goules]], **une Goule noble peut se présenter naturellement comme humaine**, sans métamorphose. Elle conserve les besoins et faiblesses essentiels de l'espèce, sans acquérir toutes les spécialisations des autres.
 
 ## Fonctionnement, coût et indices propres
 
@@ -81,7 +89,7 @@ Toute spécialisation importante doit déplacer un coût : besoin énergétique,
 
 ### Traces dans un monde réaliste
 
-Ces espèces peuvent interagir directement avec la société humaine, parfois sous une apparence entièrement humaine, parfois par dissimulation partielle seulement. Administration, logement, travail, famille, argent, transport et soins restent des contraintes réelles dès lors qu'un individu vit parmi les humains.
+Cette variante est la **seule** Goule pouvant interagir avec les humains sous une apparence naturellement humaine, sans illusion ni transformation. Administration, logement, travail, famille, argent, transport et soins restent des contraintes concrètes, de même que l'alimentation nécrophage.
 
 Pour cette variante, l'enquête doit rechercher ce qui se répète **uniquement quand ce sous-type est présent** : type de blessure, résidu, choix du terrain, horaire, schéma d'approche, alimentation ou réaction à une protection.
 

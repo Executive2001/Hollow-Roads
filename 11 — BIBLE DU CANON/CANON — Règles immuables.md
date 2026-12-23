@@ -10,6 +10,16 @@ section: BIBLE DU CANON
 
 # CANON — Règles immuables
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#01 — Règles générales et Alphas|01 — Règles générales et Alphas]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#02 — Hiérarchie des puissances|02 — Hiérarchie des puissances]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#12 — Sorcellerie et occultisme|12 — Sorcellerie et occultisme]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#15 — Célestes et Néphilim|15 — Célestes et Néphilim]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#16 — Quatre Cavaliers|16 — Quatre Cavaliers]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les arbitrages listés dans les références ci-dessus s’appliquent en priorité. Les autres règles historiques de cette note sont conservées.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Cosmologie
 
 1. Le Vide est la première entité connue.
@@ -56,7 +66,7 @@ section: BIBLE DU CANON
 33. Eliam est l'unique Théandrin connu, fils de Theon et d'une humaine.
 34. Eliam meurt réellement puis ressuscite.
 35. Sa résurrection révèle sa nature cosmique.
-36. Après sa résurrection, Eliam se tient hors de la hiérarchie céleste ordinaire et devient l'être non primordial connu le plus puissant, immédiatement sous l'ordre fondamental des quatre Primordiaux. Il ne devient pas un Primordial et n'est pas établi comme égal de Theon.
+36. Après sa résurrection, Eliam se tient hors de la hiérarchie céleste ordinaire et devient l'être non primordial connu le plus puissant, hors du classement des 33 Primordiaux. Il ne devient pas un Primordial ; son potentiel maximal peut égaler Theon sans le dépasser.
 37. Après la résurrection de 33 EC, Eliam transmet les mandats aux Apôtres et à Cassian, puis rejoint Theon au Paradis. Le départ secret conjoint de Theon et Eliam vers une vie humaine incognito intervient seulement vers 41 EC, une fois l’ordre protecteur de Cassian assez autonome pour lui survivre ; les sept Princes Archontes actifs gouvernent ensuite le Paradis.
 38. Le Paradis fonctionne ensuite sans contact direct avec Theon.
 39. Melekhar se fait passer pour Theon lors de la fondation de la Foi nahrite.
@@ -89,7 +99,7 @@ section: BIBLE DU CANON
 57. Seuls des monstres surnaturels **humanoïdes**, dotés d'une biologie reproductrice, d'une intelligence comparable à celle d'un humain et d'une conscience individuelle peuvent être à l'origine d'un hybride monstrueux.
 58. Un Wendigo ne peut pas être parent d'un hybride monstrueux : il ne conserve pas la conscience humaine nécessaire et traite les autres êtres comme proies ou menaces.
 59. Une Goule ne peut être parent hybride que si l'individu concerné conserve une conscience et une intelligence humaines.
-60. La capacité Kitsune à accueillir un **esprit-renard** est transmissible biologiquement. L'esprit lui-même et ses pouvoirs particuliers ne sont pas hérités automatiquement.
+60. La nature Kitsune est héréditaire : **une seule âme et deux personnalités (humaine et renarde) dans un même corps** ; le renard peut prendre le dessus, mais reste la même personne. **Aucune extraction ni séparation de la part renarde n’est possible**. Les souvenirs, la maîtrise et les manifestations particulières d’un parent ne sont pas des copies automatiques.
 61. Un croisement occasionnel ne crée pas automatiquement une espèce. Une lignée doit être reproductivement suffisamment stable pour être considérée comme une nouvelle espèce hybride.
 62. Une lignée hybride stable peut posséder un Alpha correspondant au premier individu ayant stabilisé cette nouvelle nature.
 63. Une poignée d'anomalies ou d'individus non stabilisés ne possède pas d'Alpha.
@@ -247,7 +257,7 @@ section: BIBLE DU CANON
 - En 32 EC, Eliam accomplit son premier retour à la vie connu sur une personne morte depuis très peu de temps ; ce cas est limité, coûteux et n’équivaut pas à sa propre résurrection de 33 EC. La mort n’est pas rendue absolument irréversible par La Mort : plusieurs puissances peuvent ressusciter, dont La Mort elle-même.
 - En 33 EC, Eliam meurt réellement, reste mort pendant deux nuits complètes et revient au troisième matin dans le même corps et avec la même identité.
 - La résurrection d’Eliam ne constitue pas une victoire en duel contre Mort.
-- Les quatre Primordiaux connus sont Theon, Noctis, Mort et le Vide. Ils relèvent du même ordre fondamental de puissance, avec des domaines premiers distincts.
+- Les quatre Primordiaux originaux sont Theon, Noctis, Mort et le Vide. Ils relèvent du même ordre fondamental de puissance, avec des domaines premiers distincts.
 - Cassian Varel commence LE MARCHEUR comme soldat aurélien polythéiste, pas comme Chasseur institutionnel.
 - Cassian devient plus tard le premier chef d'un ordre guerrier lié à l’**Éliamisme** — primitivement « la Voie » / « la Voie du Vivant » — et voué à protéger les humains contre les monstres ordinaires ; le nom et la forme institutionnelle définitive de cet ordre restent à développer.
 
@@ -263,3 +273,8 @@ section: BIBLE DU CANON
 - Sa fille est sa **camarade de combat**, agile là où il privilégie force brute et magie ; **entièrement loyale à lui**, y compris en cas de désaccord. Elle possède une personnalité et une initiative propres.
 - Des siècles plus tard, Oryssia renaît en centre religieux institutionnel majeur de l'Éliamisme, tandis qu'Orath conserve sa valeur de lieu du tombeau. Les dénominations des extrémistes et de leur équipement, le nom de la fille et l'année exacte de la chute demeurent en draft.
 <!-- MAJ-CANON-MARQUES-ORYSSIA-2026-10-21:END -->
+
+
+## Consolidation des 33 Primordiaux — 23 décembre 2026
+
+Les quatre originaux et les vingt-neuf secondaires existent. Les identités, principes et rangs sont recensés dans [[11 — BIBLE DU CANON/CANON — Les 33 Primordiaux|Canon — Les 33 Primordiaux]]. Eliam reste hors de ce classement. Les dates de naissance et rôles narratifs ne sont pas imposés.

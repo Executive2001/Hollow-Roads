@@ -16,6 +16,16 @@ section: BESTIAIRE
 
 # Loups-garous
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#05 — Garous|05 — Garous]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les neuf espèces de Garous et leurs spécialisations sont conservées, aucune n’est systématiquement supérieure aux autres. Trois formes : humaine, hybride humanoïde monstrueuse, animale surnaturelle ; transformations partielles et volontaires à tout moment. La pleine lune affecte tous les Garous ; une maîtrise suffisante permet d’empêcher la transformation involontaire. Transmission héréditaire et par morsure pour toutes les espèces. Après transformation, phase incontrôlable puis maîtrise possible par apprentissage ; la maîtrise varie selon l’individu. Vieillissement ralenti mais non interrompu. Alimentation humaine avec davantage de viande. Décapitation, destruction du cœur ou du cerveau : mort définitive ; argent : brûlures et inhibition de la régénération ; feu : vulnérabilité ; aconit : poison puissant ; blessures ordinaires : régénération ; faim : mort possible. Chaque Alpha a tous les pouvoirs de son espèce, sans contrôle psychique sur les descendants ; rassemblement par respect de sa puissance. Rugarus : sous-type de Loup-garou. Durées précises et caractéristiques individuelles à préciser.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Définition
 
 Loups-garous est une espèce de Monstres humanoïdes. Espèce garou canidéenne fondée sur une double nature humaine et lupine, transmissible par hérédité ou par certaines morsures selon le sous-type.

@@ -17,6 +17,16 @@ section: BESTIAIRE
 
 # Alpha — La Première Goule
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#06 — Goules et Wendigos|06 — Goules et Wendigos]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Uniquement chair humaine morte. Seules les Goules nobles sont intelligentes et naturellement humaines ; les autres sont monstrueuses et instinctives. Reproduction uniquement naturelle, aucun humain ne peut devenir Goule ; vieillissement normal, mort de faim possible. Première Goule : Alpha immortelle, tous les pouvoirs, seule à posséder une forme humaine et une forme monstrueuse distincte. Décapitation, destruction du cœur ou du cerveau : mort définitive ; feu et argent : vulnérabilités ; soleil gênant pour certaines lignées mais non mortel ; forte résistance aux maladies et poisons ; régénération ordinaire surnaturelle.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Classification
 
 **Alpha de l'espèce [[Goules]].**

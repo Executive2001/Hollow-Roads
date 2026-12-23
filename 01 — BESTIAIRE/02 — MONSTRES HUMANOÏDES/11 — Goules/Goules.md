@@ -16,6 +16,20 @@ section: BESTIAIRE
 
 # Goules
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#06 — Goules et Wendigos|06 — Goules et Wendigos]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Uniquement chair humaine morte. Seules les Goules nobles sont intelligentes et naturellement humaines ; les autres sont monstrueuses et instinctives. Reproduction uniquement naturelle, aucun humain ne peut devenir Goule ; vieillissement normal, mort de faim possible. Première Goule : Alpha immortelle, tous les pouvoirs, seule à posséder une forme humaine et une forme monstrueuse distincte. Décapitation, destruction du cœur ou du cerveau : mort définitive ; feu et argent : vulnérabilités ; soleil gênant pour certaines lignées mais non mortel ; forte résistance aux maladies et poisons ; régénération ordinaire surnaturelle.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
+> [!important] Canon corrigé — apparence des Goules (15 novembre 2026)
+> **Seules les Goules nobles ressemblent naturellement à des humains.** Tous les autres sous-types restent des créatures monstrueuses et plus redoutables que leurs références de *The Witcher*, même nourries et au repos. Leur intelligence et leur moralité ne découlent pas de leur apparence. Cette correction de l'auteur prime sur les anciennes descriptions.
+
+
 ## Définition
 
 Goules est une espèce de Monstres humanoïdes. Humanoïdes nécrophages adaptés à la consommation de cadavres et à la survie dans les environnements contaminés.
@@ -26,7 +40,7 @@ Goules est une espèce de Monstres humanoïdes. Humanoïdes nécrophages adapté
 
 ## Morphologie
 
-Peau grisâtre, mâchoire renforcée, doigts adaptés au fouissage ; les Goules bien nourries peuvent paraître presque humaines.
+**Deux silhouettes strictement distinctes selon le sous-type** : seules les [[Goules nobles]] possèdent naturellement une apparence **humaine stable**. Toutes les autres Goules, même bien nourries, restent **physiquement monstrueuses** (mâchoires, membres, griffes et proportions inhumaines), plus puissantes et plus monstrueuses que les Goules de *The Witcher*. Aucune alimentation ne les transforme en humains.
 
 ## Capacités fondamentales
 
@@ -66,7 +80,7 @@ Les règles biologiques fondamentales sont une base de travail. Les origines his
 
 ### État de repos et présence discrète
 
-Une Goule nourrie peut présenter un visage presque humain et tenir une place stable dans une communauté. Le contrôle de l'alimentation réduit l'exposition de la dentition et des gestes de fouissage. L'odeur d'un lieu fréquenté n'est pas une propriété morale de ses habitants.
+**Seules les Goules nobles** ont un visage et une anatomie humaine naturels, même au repos. Les autres Goules peuvent être discrètes dans l'obscurité, sous terre ou derrière des protections, mais **ne prennent jamais une apparence humaine**, même rassasiées. Les individus des deux morphologies peuvent avoir une vie sociale et des obligations ordinaires ; l'apparence ne détermine pas la morale.
 
 ### Apparence horrifique
 
@@ -74,7 +88,7 @@ Les articulations des doigts saillent, les ongles épaissis travaillent comme de
 
 ### Passage entre les états
 
-La faim rend la morphologie plus visible sans imposer une seconde forme spectaculaire. Un visage presque humain peut perdre progressivement son volume et sa capacité à dissimuler la mâchoire. Les Goules restent des êtres vivants de leur espèce, distincts des Revenants et des Wendigos.
+La faim peut changer la posture, l'état et le comportement sans autoriser de transformation morphologique entre noble et non-noble. **Une Goule ordinaire ne devient pas humainement ressemblante en mangeant ; une noble ne se change pas automatiquement en Goule monstrueuse en ayant faim.** Toutes restent des êtres vivants, distincts des Revenants et Wendigos.
 
 ## Physiologie et contraintes quotidiennes
 
@@ -88,7 +102,7 @@ Sépultures ouvertes par-dessous, prélèvements réguliers et terre déplacée 
 
 *Situation proposée pour le jeu, sans événement historique ajouté au canon.*
 
-Une voix humaine demande de laisser la lampe à l'entrée. Au fond du caveau, les doigts qui réparent le couvercle brisé sont trop longs. La scène peut révéler un commerce clandestin, une profanation ou une tentative de préserver les morts d'un danger plus grave.
+Une voix articulée demande de laisser la lampe à l'entrée. Au fond du caveau, une Goule non noble au corps monstrueux répare le couvercle brisé de ses griffes. La scène peut révéler un commerce clandestin, une profanation ou une tentative de préserver les morts d'un danger plus grave.
 
 
 <!-- REVISION-HORREUR-REALISME-V2 -->
@@ -99,11 +113,11 @@ Une voix humaine demande de laisser la lampe à l'entrée. Au fond du caveau, le
 
 ### Place dans le monde ordinaire
 
-Ces espèces peuvent interagir directement avec la société humaine, parfois sous une apparence entièrement humaine, parfois par dissimulation partielle seulement. Administration, logement, travail, famille, argent, transport et soins restent des contraintes réelles dès lors qu'un individu vit parmi les humains.
+Dans l'espèce Goule, **l'apparence humaine naturelle est l'apanage exclusif des nobles**. Les sous-types non nobles sont monstrueux et ne peuvent interagir avec la société humaine que dans des conditions compatibles avec cette apparence ; tenue, cachette et alimentation ne changent pas leur anatomie. Administration, logement, travail, famille, argent, transport et soins demeurent des contraintes réelles.
 
 ### Forme passive, discrète ou de repos
 
-Certaines Goules peuvent dissimuler leur nature sous des vêtements et une posture humaine, surtout lorsqu'elles sont nourries. D'autres restent visiblement décharnées. Leur comportement alimentaire est plus déterminant que leur beauté ou leur laideur.
+Les **Goules nobles seules** se fondent naturellement dans la population humaine. Les autres peuvent se cacher aux regards mais leur silhouette, leurs membres, leur visage et leur mâchoire restent monstrueux. Se nourrir ne modifie pas cette répartition des apparences.
 
 ### Forme monstrueuse ou manifestation de chasse
 

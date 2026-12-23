@@ -15,6 +15,10 @@ section: BESTIAIRE
 
 # Veykaris
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#10 — Hybrides monstrueux|10 — Hybrides monstrueux]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Origines
 
 **Loup-garou × Kitsune**
@@ -31,7 +35,7 @@ Par règle canonique, cet Alpha est plus puissant que l'Alpha de Loup-garou et l
 
 ## Nature
 
-Métamorphose lupine et réceptacle d'esprit-renard. L'esprit peut moduler sens, feu spirituel ou ruse sans supprimer l'instinct du Garou.
+Métamorphose lupine combinée à la nature Kitsune d'une seule âme à deux personnalités. Les manifestations propres au Kitsune peuvent modifier les sens ou perceptions sans ajouter d'esprit étranger ni supprimer l'instinct du Garou.
 
 ## Apparence
 

@@ -63,7 +63,7 @@ Le Paradis et l'Enfer sont donc aussi des sociétés et des états d'existence o
 
 # Mort
 
-[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] n'est pas juge moral.
+[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] n'est pas juge moral.
 
 Sa fonction cosmique est de rendre irréversible la séparation entre un corps mort et l'âme persistante.
 

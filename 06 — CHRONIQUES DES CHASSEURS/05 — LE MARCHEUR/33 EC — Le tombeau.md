@@ -209,7 +209,7 @@ Elle assiste à une transition qui s’inverse sous l’effet de la nature uniqu
 
 Eliam devient l’**être non primordial connu le plus puissant**.
 
-Il se situe immédiatement sous l’ordre des quatre Primordiaux :
+Il se situe hors du classement des 33 Primordiaux :
 - [[Theon]] ;
 - [[Noctis]] ;
 - [[08 — PERSONNAGES/Primordiaux/Mort|Mort]] ;

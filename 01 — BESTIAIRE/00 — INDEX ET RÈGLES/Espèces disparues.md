@@ -14,6 +14,16 @@ section: BESTIAIRE
 
 # Espèces disparues
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#01 — Règles générales et Alphas|01 — Règles générales et Alphas]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#11 — Monstres non humanoïdes|11 — Monstres non humanoïdes]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+La classification générale reste inchangée. Kraken et Léviathan sont désormais des Alphas d’espèce ; le Renard du Vide reste un Kitsune unique. Disparition de surface et extinction ne sont pas synonymes.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Statuts possibles
 
 - **Éteinte** : disparition considérée comme certaine.

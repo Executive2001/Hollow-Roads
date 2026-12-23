@@ -1,5 +1,5 @@
 ---
-type: rang_infernal
+type: specialisation_infernale
 status: draft
 direction_horrifique: true
 couche_realiste: true
@@ -14,6 +14,16 @@ section: BESTIAIRE
 ---
 
 # Démons guerriers
+
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Cette désignation est une spécialisation de Démon, pas un rang de puissance. Elle peut être conservée lors d’une promotion. Le rang et le domaine de l’individu doivent être indiqués séparément.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
 
 ## Définition
 

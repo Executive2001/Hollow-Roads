@@ -35,7 +35,7 @@ chronicle: LE MARCHEUR
 - Il meurt réellement en 33 EC.
 - Il reste mort pendant deux nuits complètes puis ressuscite au troisième matin en restant le même individu et dans le même corps restauré.
 - La résurrection lève la limitation de son potentiel de Théandrin.
-- Il devient l’être non primordial connu le plus puissant, immédiatement sous l’ordre des quatre Primordiaux.
+- Il devient l’être non primordial connu le plus puissant, hors du classement des 33 Primordiaux.
 
 ## Avesh et Empire
 

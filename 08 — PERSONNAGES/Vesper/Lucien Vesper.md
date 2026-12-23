@@ -47,8 +47,14 @@ Lucien n’est pas un Chasseur infiltré chez les criminels : il appartient rée
 
 ## Chronique jouable
 
-[[06 — CHRONIQUES DES CHASSEURS/20 — LES FAMILLES DE MINUIT/LES FAMILLES DE MINUIT|LES FAMILLES DE MINUIT]]
+[[06 — CHRONIQUES DES CHASSEURS/37 — LES FAMILLES DE MINUIT/LES FAMILLES DE MINUIT|LES FAMILLES DE MINUIT]]
 
 ## Canon
 
 Les détails intimes non nécessaires à la continuité restent `draft`. La place dans la lignée et la période générale suivent les nouvelles règles des Chroniques.
+
+## Dossier historique — Chronique 37
+
+Lucien est un mafioso humain, âgé de 34 ans en 1927. Il dirige un réseau criminel et conclut des alliances territoriales avec une meute-famille Varkane. Les Varkanes sont une lignée hybride rare Vampire × Loup-garou, non une famille mafieuse par nature. Un Cambion de haute lignée associé à Varkhaz propose des contrats de protection et d’obéissance. Lucien demeure responsable de ses propres crimes.
+
+- [[06 — CHRONIQUES DES CHASSEURS/37 — LES FAMILLES DE MINUIT/LES FAMILLES DE MINUIT|37 — LES FAMILLES DE MINUIT]]

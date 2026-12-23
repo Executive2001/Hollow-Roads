@@ -18,10 +18,10 @@ aliases:
 
 | Période | Événement |
 |---|---|
-| Avant le temps matériel | [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]] existe à l'état dormant |
+| Avant le temps matériel | [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Le Vide|Le Vide]] existe à l'état dormant |
 | Éveil du Vide | naissance de [[Theon — Le Créateur]] et [[Noctis — Ténèbre]] |
 | Âges primordiaux | cycles de création et destruction |
-| Après les premiers cycles irréversibles | émergence de [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] |
+| Après les premiers cycles irréversibles | émergence de [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] |
 | Avant l'univers matériel | création du Royaume céleste et du Royaume démoniaque |
 | v. 13,8 milliards d'années avant le présent — valeur de travail | apparition de l'univers matériel |
 | v. 4,5 milliards d'années avant le présent — valeur de travail | formation de la Terre |
@@ -197,3 +197,43 @@ La ligne ancienne « après 33 : Theon et Eliam quittent » est **supersédée**
 
 Pour le développement historique de référence : [[CANON — Livia, Aren et descendances 412–439 EC]] · [[Chronologie 439–632 EC — jalons et propositions]]. Les Chroniques sont des **ellipses du passé** à révéler lors de l'écriture de Hollow Roads, pas des scénarios autonomes à programmer.
 <!-- ACTUALISATION-LIVIA-EDRIA-2026-10-22:END -->
+
+<!-- MAJ-PURGE-SURNATUREL-2026-11-08 -->
+## Nouveau jalon canonique — Renaissance
+
+- **Renaissance, date exacte non déterminée :** [[CANON — Purge du surnaturel|Purge du surnaturel]]. Elle réduit **drastiquement les populations surnaturelles** et entraîne la **clandestinité généralisée** des survivants qui ne se cachaient pas déjà.
+- L'emplacement **XVe–XVIe siècles** est un cadrage d'époque, **pas une date précise** de l'événement ; ne pas le confondre avec [[AU-DELÀ DE L’OCÉAN]] (1492–1498) ou les [[CHASSES AUX MAGES]] ultérieures.
+- La purge chevaleresque **1307–1315 EC** liée à [[La Veille]] demeure **un événement différent**.
+
+La chronique [[Les Gardiens du Seuil]] (701–719 EC, propositions) est antérieure à ce tournant. Voir [[CANON — Expression des marques divines selon l'espèce]].
+
+
+## Chroniques 18–40 — synthèse historique (développement de travail)
+
+| Période | Chronique | Repère historique |
+|---|---|---|
+| 978–995 EC | [[Le Sang des Cieux]] | Néphilim de Scribe et conflits d’archives célestes. |
+| 1052–1069 EC | [[Le Sang de la Meute]] | Transformation par morsure et accords entre meute et villages. |
+| 1090–1099 EC | [[Les Étendards du Vivant]] | Première croisade éliamite ; protection des civils et responsabilité humaine. |
+| 1160–1179 EC | [[Les Clans du Rire]] | Clans Hyènes-garous et contrôle des routes de Sahrem. |
+| 1187–1193 EC | [[LE SERMENT DE FER]] | Doctrine d’Aldric sur nature, comportement et culpabilité. |
+| 1210–1227 EC | [[Les Couronnes de Sable]] | Succession et droits d’eau dans les cités-oasis. |
+| 1307–1315 EC | [[LES CENDRES DU SERMENT]] | Dissolution de l’ancien ordre et fondation de La Veille. |
+| 1348–1352 EC | [[LA MORT NOIRE]] | Épidémie biologique exploitée par Nerezha ; enquête sanitaire. |
+| 1492–1498 EC | [[AU-DELÀ DE L’OCÉAN]] | Premiers contacts castériens documentés avec des sociétés avarriennes préexistantes. |
+| 1542–1559 EC | [[Les Voix des Profondeurs]] | Sirènes abyssales et conséquences régionales de la Purge de la Renaissance. |
+| 1611–1616 EC | [[LES CENDRES DES INNOCENTES]] | Procès locaux de sorcellerie et aveux forcés. |
+| 1630–1648 EC | [[La Nuit des Jaguars]] | Concessions coloniales et refuges jaguar-garous en Tzalarie. |
+| 1718–1726 EC | [[LA MER DES PENDUS]] | Relique sonore infernale et routes maritimes. |
+| 1740–1755 EC | [[Le Corps qui refusait la mort]] | Revenant conscient ; marque de Kaelor inerte après la mort. |
+| 1787–1794 EC | [[LES MASQUES DE CENDRE]] | Révolution humaine, société vampirique divisée et désinformation. |
+| 1811–1824 EC | [[Le Garçon qui resta]] | Fantôme persistant ; passage d’une Faucheuse. |
+| 1873–1879 EC | [[LA FRONTIÈRE DES DAMNÉS]] | Expansion ferroviaire, exploitation et pacte de Varkhaz. |
+| 1891–1895 EC | [[L’ÂGE DE FER]] | Standardisation du Bestiaire moderne par Miriam. |
+| 1916–1918 EC | [[LA GRANDE GUERRE]] | Réancrages militaires ; guerre d’origine humaine. |
+| 1927–1934 EC | [[LES FAMILLES DE MINUIT]] | Réseaux criminels, meute-famille Varkane et Cambion de Varkhaz. |
+| 1942–1945 EC | [[LA GUERRE OCCULTE]] | Régime humain et expérimentations aidées par des Infernaux. |
+| 1962–1968 EC | [[LA GUERRE DES ARCHIVES]] | Absence de contact officiel de Theon depuis 41 EC ; microfilm 1938 non authentifié. |
+| 1977–1979 EC | [[LE DERNIER SCEAU]] | Culte du Premier Trône ; Melekhar reste emprisonné. |
+
+**Statut :** cette synthèse reflète les dossiers de travail du 14 décembre 2026. Les noms nouvellement proposés et les filiations non établies ne sont pas canonisés automatiquement.

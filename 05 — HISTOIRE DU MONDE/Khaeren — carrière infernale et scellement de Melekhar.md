@@ -8,6 +8,16 @@ tags: [hollow-roads, histoire, khaeren, melekhar]
 
 # Khaeren — carrière infernale et scellement de Melekhar
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles révisées s’appliquent aux descriptions générales ; les faits historiques, routes et choix du joueur déjà établis sont conservés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 > [!note] Branche familiale conditionnelle
 > Cette carrière existe **si [[Khaeren]] naît du pacte de [[Livia Varel]]**. La datation des périodes intermédiaires est **proposée**, non canonisée.
 
@@ -30,3 +40,10 @@ La maturation peut lui permettre de dépasser en puissance [[Ishraek]], sans acq
 ## Continuité familiale stricte
 
 Khaeren **méprise ou ignore Livia** et ne revient pas vers sa mère ou [[Aren Varel]]. Il ne rencontre pas [[Nyrelle]] et n'a **aucune intrigue commune** avec elle. Sa menace future envers les Vesper est possible, pas prédéterminée.
+
+<!-- KHR10-DECISIONS-AUTEUR-2026-12-22 -->
+## Actualisation — chronique 10 achevée sous forme courte
+
+La chronique [[L’Orage rouge]] couvre **635–654 EC** en version brève. **Décisions de l'auteur :** Khaeren a une apparence humaine naturelle ressemblant à sa mère, peut manifester ou masquer ses yeux démoniaques, est cruel au maximum, considère les humains comme des esclaves et des fourmis, demeure plus puissant qu'Ishraek mais **inférieur à Aurelian**, contre lequel il **ne tentera jamais de combattre**. [[Korvath]] est un **Démon majeur particulièrement puissant** qui coordonne les intérêts de Melekhar. La Marche de Darsel, les résistants nommés et l'extension des conquêtes constituent des **propositions de travail**, non des faits verrouillés.
+
+**Ne pas confondre :** le rang de Korvath a été révisé sans qu'un nouveau Prince Archidémon de la Famine ait été nommé. La naissance de Khaeren par le pacte de Livia reste une **branche familiale conditionnelle**.

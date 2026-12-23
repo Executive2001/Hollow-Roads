@@ -72,7 +72,7 @@ Restent NON ÉTABLIS ou de travail :
 - `05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Cassian et Eliam.md`
 - `05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Miracles et enquêtes d’Eliam.md`
 - `08 — PERSONNAGES/Historiques/Cassian Varel.md`
-- `08 — PERSONNAGES/Célestes/Eliam.md`
+- `08 — PERSONNAGES/Primordiaux/Eliam.md`
 - `01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Dieux/Oryon.md`
 - `01 — BESTIAIRE/05 — DIEUX PAÏENS/01 — Panthéon Aelyrien/Alpha — Oryon.md`
 - `04 — LORE/Artefacts/Journal de Cassian — trajectoire.md`

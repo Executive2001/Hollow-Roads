@@ -27,3 +27,8 @@ Les doublons de classement sont acceptés via liens et tags : une même personne
 - [[08 — PERSONNAGES/Infernaux/Selythra|Selythra]]
 - [[08 — PERSONNAGES/Infernaux/Varkhaz|Varkhaz]]
 - [[08 — PERSONNAGES/Infernaux/Vezrakh — Le Brûlé-des-Foyers|Vezrakh — Le Brûlé-des-Foyers]]
+
+<!-- CHRONIQUE17-2026-12-14 -->
+## Chronique n° 17 — proposition
+
+- [[08 — PERSONNAGES/Infernaux/Tempteur de la Concordance — désignation de travail|Tempteur de la Concordance]] — Tempteur associé à Malrhen ; nom véritable et sort inconnus. Il intervient par un pacte individuel et ne dirige pas les Porteurs de Noms.

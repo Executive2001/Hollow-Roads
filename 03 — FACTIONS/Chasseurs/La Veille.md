@@ -66,7 +66,7 @@ La Maison Vesper hérite d'une part majeure de sa doctrine et de ses archives.
 
 ## Chronique
 
-[[06 — CHRONIQUES DES CHASSEURS/11 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]]
+[[06 — CHRONIQUES DES CHASSEURS/24 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]]
 
 ## Origines plus anciennes sans confusion des institutions
 

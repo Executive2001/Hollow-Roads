@@ -8,6 +8,16 @@ section: PERSONNAGES
 
 # Solvaris
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#02 — Hiérarchie des puissances|02 — Hiérarchie des puissances]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les pouvoirs et la nature se lisent selon les nouvelles règles ; les événements et la personnalité déjà validés restent inchangés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Identité
 
 Prince Archonte de la Loi.

@@ -1,5 +1,5 @@
 ---
-type: entite_unique
+type: alpha_espece
 status: draft
 direction_horrifique: true
 couche_realiste: true
@@ -16,13 +16,23 @@ section: BESTIAIRE
 
 # Léviathan
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#11 — Monstres non humanoïdes|11 — Monstres non humanoïdes]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Le [[01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/22 — Léviathan/Léviathan|Léviathan]] est l’Alpha des Serpents marins géants, création directe d’Urveth, immortel face au vieillissement. Le titre Premier Serpent Marin renvoie désormais au Léviathan ; aucune seconde entité Alpha n’est introduite. Les anciennes affirmations d’origine indépendante et d’absence d’Alpha sont caduques.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Classification
 
-**Entité monstrueuse unique — aucune espèce, aucun Alpha.**
+**Alpha d’espèce — individu fondateur unique.**
 
 ## Nature
 
-Le Léviathan est un être océanique unique de dimensions extrêmes. Malgré une silhouette pouvant évoquer un Serpent marin, il ne doit pas être classé parmi cette espèce.
+Le Léviathan est un être océanique unique de dimensions extrêmes. Il est le fondateur des Serpents marins géants.
 
 ## Anatomie
 

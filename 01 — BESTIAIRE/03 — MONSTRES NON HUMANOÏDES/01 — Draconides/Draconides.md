@@ -15,6 +15,10 @@ section: BESTIAIRE
 
 # Draconides
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#11 — Monstres non humanoïdes|11 — Monstres non humanoïdes]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Nature de la famille
 
 Les Draconides ne forment pas une espèce unique. Ce sont trois espèces distinctes partageant une anatomie surnaturelle ancestrale et surtout un **noyau draconique**, organe magique absent des Serpents géants.

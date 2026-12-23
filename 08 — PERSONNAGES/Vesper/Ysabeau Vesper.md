@@ -51,3 +51,9 @@ La fiche personnage décrit l'individu ; la fiche d'époque décrit les contrain
 ## Chronique jouable
 
 - [[LA MORT NOIRE]] — 1348–1352
+
+## Dossier historique — Chronique 25
+
+Ysabeau est une Chasseuse humaine de La Veille, âgée de 30 ans en 1348. Pendant l’épidémie de 1348–1352, elle distingue les causes biologiques, les abus humains et l’exploitation infernale de Nerezha. Elle travaille ponctuellement avec une Goule noble à apparence humaine, sans généraliser cette apparence aux autres goules, qui restent difformes, bestiales et monstrueuses.
+
+- [[06 — CHRONIQUES DES CHASSEURS/25 — LA MORT NOIRE/LA MORT NOIRE|25 — LA MORT NOIRE]]

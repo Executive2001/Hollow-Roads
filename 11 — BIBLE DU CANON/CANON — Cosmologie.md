@@ -8,9 +8,21 @@ section: BIBLE DU CANON
 
 # CANON — Cosmologie
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#02 — Hiérarchie des puissances|02 — Hiérarchie des puissances]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Ordre décroissant : Primordiaux originels (Theon > Noctis > Le Vide > Mort) ; Eliam ; Aurelian, Solvaris et Melekhar (chacun supérieur à chacun des Cavaliers ; leur ordre interne n’est pas fixé ici, Aurelian demeure le plus puissant des Princes Archontes) ; Cavaliers (Mort > Guerre > Peste > Famine) ; autres Princes Archontes ; Princes Archidémons ; Alphas de Grande Catégorie ; Archontes et Archidémons ; Alphas d’espèce et divinités majeures ; créatures ordinaires ; humains ordinaires. Un Prince Archonte est toujours supérieur à un Prince Archidémon ; une divinité majeure ordinaire est inférieure à un Archonte. Le classement compare les puissances intrinsèques, non l’issue certaine d’un combat. Les Alphas de Grande Catégorie, plus grandes menaces terrestres de leur catégorie, sont dans cet ordre : 1. L’Outre-Mort, intuable ; 2. Aionor, tous pouvoirs des dieux, presque impossible à tuer ; 3. Eshmara, pouvoirs des monstres humanoïdes et création de nouvelles espèces (sauf pouvoirs divins directement hérités) ; 4. Urveth, pouvoirs et création de monstres non humanoïdes ; 5. Narek Kalem, Premier Éveillé, toutes les magies dont les primordiales. La maîtrise d’une magie primordiale ne confère pas l’autorité du Primordial. Les 29 secondaires existants sont inférieurs aux quatre originels ; leurs rangs entre Primordiaux sont fixés dans [[Primordiaux secondaires]]. Leur placement précis par rapport aux êtres non primordiaux reste ouvert. Les rangs, spécialisations, maîtrise et autorité politique ne sont pas synonymes.
+
+Quatre originaux : Theon > Noctis > Le Vide > Mort ; Le Vide est le plus ancien. Les 29 Primordiaux secondaires existants sont recensés dans [[Primordiaux secondaires]] : création commune ou entrechoquement, jamais sexuelle, nouveau principe inédit, puissance inférieure aux quatre originaux et liée à l’ascendance ; Transcendance est le secondaire le plus puissant. Les originaux savent utiliser leurs principes secondaires liés. La mort définitive est théorique ; elle supprime le principe sauf succession. Eliam, unique Théandrin connu, n’est pas un Primordial, ne vieillit plus après sa résurrection, peut égaler Theon sans le dépasser et lui succède s’il meurt. Il peut avoir des enfants, aucune descendance établie. Les quatre lignées et la succession héréditaire sont décrites dans [[Unions exceptionnelles]]. Aucun Noxéen, Vacuen, Thanéen ou Éclipsar connu avant Hollow Roads. Faucheuses : catégorie autonome, créées par Mort, jamais anciennes âmes humaines, contrôle absolu, non combattantes ; un Thanéen peut créer les siennes sans contrôler celles de Mort avant succession. Les âmes des Célestes, Infernaux, Cavaliers et Faucheuses détruits rejoignent le Royaume du Vide ; retour exceptionnel réveillant le Vide. Purgatoire pour les âmes des monstres. Le Renard du Vide est un Kitsune sans lien avec le Vide cosmique. Les règles relatives aux corps propres, trois formes fondamentales (quatre présentations visuelles de référence), emprisonnement et vol de pouvoirs restent inchangées ; avatars autonomes non définis.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Primordiaux
 
-Le [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]] est la première entité connue. Son éveil engendre [[Theon]] et [[Noctis]]. Les cycles de création et de destruction font émerger [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]].
+Le [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Le Vide|Le Vide]] est la première entité connue. Son éveil engendre [[Theon]] et [[Noctis]]. Les cycles de création et de destruction font émerger [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]].
 
 ## Royaumes
 
@@ -95,7 +107,7 @@ La [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]] examine notamme
 
 Une âme peut évoluer après la mort.
 
-[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|La Mort]] ne décide jamais de la destination morale. Elle et ses [[Faucheuses]] administrent le passage, mais la séparation corps/âme n’est pas irréversible par loi absolue : certaines puissances, dont La Mort elle-même, peuvent accomplir de véritables résurrections.
+[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|La Mort]] ne décide jamais de la destination morale. Elle et ses [[Faucheuses]] administrent le passage, mais la séparation corps/âme n’est pas irréversible par loi absolue : certaines puissances, dont La Mort elle-même, peuvent accomplir de véritables résurrections.
 
 ## Eshmara et Urveth
 
@@ -151,7 +163,7 @@ Les humains de la Première Révélation connaissent Dieu sous les titres de **C
 
 ## Puissance primordiale et Eliam
 
-Les quatre Primordiaux connus — [[Theon]], [[Noctis]], [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] et [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|le Vide]] — appartiennent au même **ordre fondamental de puissance cosmique**. Leurs domaines premiers et leurs capacités ne sont pas identiques ; une comparaison linéaire simple entre eux est donc trompeuse.
+Les quatre Primordiaux originaux — [[Theon]], [[Noctis]], [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] et [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Le Vide|le Vide]] — appartiennent au même **ordre fondamental de puissance cosmique**. Leurs domaines premiers et leurs capacités ne sont pas identiques ; une comparaison linéaire simple entre eux est donc trompeuse.
 
 Après sa résurrection, [[Eliam — Théandrin|Eliam]] demeure non primordial mais atteint le sommet connu des êtres non primordiaux. Il se situe immédiatement sous l'ordre de puissance des Primordiaux et au-dessus des Célestes, Infernaux, Dieux païens, demi-dieux et autres entités non primordiales connues.
 
@@ -166,3 +178,8 @@ Après les Primordiaux et [[Eliam — Théandrin|Eliam]], **Aurelian, Solvaris e
 Le Royaume infernal comprend des **cités célestes dirigées par Aurelian** et des **cités infernales autonomes des Princes Archidémons**, qui reconnaissent son autorité supérieure sans relever de son administration. Les âmes nahrites ne sont **pas sous son contrôle**.
 
 Les **centaines de Sceaux de l’Apocalypse** ne sont pas les « Sept Enceintes » d’une architecture : **tous** doivent être rompus pour libérer les prisonniers concernés, hors Primordiaux. Voir [[CANON — Aurelian, souveraineté et puissance restaurée]], [[CANON — Apocalypse et destin des Nahrites]].
+
+
+## Consolidation des 33 Primordiaux — 23 décembre 2026
+
+Les quatre originaux et les vingt-neuf secondaires existent. Les identités, principes et rangs sont recensés dans [[11 — BIBLE DU CANON/CANON — Les 33 Primordiaux|Canon — Les 33 Primordiaux]]. Eliam reste hors de ce classement. Les dates de naissance et rôles narratifs ne sont pas imposés.

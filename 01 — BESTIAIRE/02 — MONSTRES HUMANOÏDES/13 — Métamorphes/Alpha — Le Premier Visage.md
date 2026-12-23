@@ -17,6 +17,16 @@ section: BESTIAIRE
 
 # Alpha — Le Premier Visage
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#07 — Métamorphes et Kitsunes|07 — Métamorphes et Kitsunes]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Apparence originelle humanoïde sans visage. Copie d’apparences humaines indépendamment de l’âge et du sexe, empreintes, voix, ADN ; imitation des autres espèces sans leurs pouvoirs. Aucune apparence inventée ; seuls les sous-types les plus puissants accèdent aux souvenirs. Reproduction naturelle héréditaire, enfant d’une union avec humain Métamorphe ; pas de transformation humaine ; vieillissement normal, alimentation humaine, régénération surnaturelle ; dernière apparence conservée à la mort. Décapitation, destruction cœur/cerveau : mort ; argent et feu : vulnérabilités ; faim mortelle ; blessures graves perturbent transformation, transformations répétées épuisent. Premier Visage : tous les pouvoirs, seul à copier aussi les pouvoirs des créatures imitées, jamais contraint de revenir à sa forme originelle ; reste inférieur à Eshmara.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Classification
 
 **Alpha de l'espèce [[Métamorphes]].**

@@ -1,5 +1,5 @@
 ---
-type: entite_unique
+type: alpha_espece
 status: canon
 direction_horrifique: true
 couche_realiste: true
@@ -16,13 +16,23 @@ section: BESTIAIRE
 
 # Kraken
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#11 — Monstres non humanoïdes|11 — Monstres non humanoïdes]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Alpha des [[01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/21 — Kraken/Pieuvres géantes]], création directe d’Urveth, immortel face au vieillissement. Il reste un individu unique en tant qu’Alpha, mais son espèce se reproduit. Les anciens passages « aucune espèce, aucun Alpha » et durée de vie de céphalopode sont caducs.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Classification
 
-**Entité monstrueuse unique — aucune espèce, aucun Alpha.**
+**Alpha d’espèce — individu fondateur unique.**
 
 ## Nature
 
-Le Kraken est un unique organisme marin colossal dont l'anatomie rappelle un céphalopode, mais dont la taille et la physiologie dépassent toute espèce naturelle. Sa durée de vie reste approximativement rattachée à celle d’un grand céphalopode, sauf exception future explicitement canonisée.
+Le Kraken est un unique organisme marin colossal dont l'anatomie rappelle un céphalopode, mais dont la taille et la physiologie dépassent toute espèce naturelle. Il est immortel face au vieillissement et fondateur des Pieuvres géantes.
 
 ## Anatomie
 
@@ -108,3 +118,7 @@ Dans [[L’ODYSSÉE DU TONNERRE]], le Kraken se rapproche des routes de [[Néré
 Kaelor participe à une opération maritime collective qui exploite les faiblesses déjà établies de l'entité.
 
 **Le Kraken unique meurt à Néréthia.** Cette mort est canonique et ne crée ni seconde occurrence ni sous-espèce.
+
+## Renvois — révision générale du 23 décembre 2026
+
+- [[01 — BESTIAIRE/03 — MONSTRES NON HUMANOÏDES/21 — Kraken/Pieuvres géantes]]

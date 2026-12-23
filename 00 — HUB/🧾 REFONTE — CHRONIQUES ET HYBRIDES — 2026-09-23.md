@@ -29,11 +29,11 @@ Principales additions :
 - [[06 — CHRONIQUES DES CHASSEURS/03 — L’ODYSSÉE DU TONNERRE/L’ODYSSÉE DU TONNERRE|L’ODYSSÉE DU TONNERRE]] ;
 - [[06 — CHRONIQUES DES CHASSEURS/06 — APRÈS LE TOMBEAU/APRÈS LE TOMBEAU|APRÈS LE TOMBEAU]] ;
 - [[06 — CHRONIQUES DES CHASSEURS/07 — LES ROIS SANS CIEL/LES ROIS SANS CIEL|LES ROIS SANS CIEL]] ;
-- [[06 — CHRONIQUES DES CHASSEURS/09 — LA NUIT DES ROIS/LA NUIT DES ROIS|LA NUIT DES ROIS]] ;
-- [[06 — CHRONIQUES DES CHASSEURS/11 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]] ;
-- [[06 — CHRONIQUES DES CHASSEURS/15 — LA MER DES PENDUS/LA MER DES PENDUS|LA MER DES PENDUS]] ;
-- [[06 — CHRONIQUES DES CHASSEURS/16 — LES MASQUES DE CENDRE/LES MASQUES DE CENDRE|LES MASQUES DE CENDRE]] ;
-- [[06 — CHRONIQUES DES CHASSEURS/20 — LES FAMILLES DE MINUIT/LES FAMILLES DE MINUIT|LES FAMILLES DE MINUIT]].
+- [[06 — CHRONIQUES DES CHASSEURS/16 — LA NUIT DES ROIS/LA NUIT DES ROIS|LA NUIT DES ROIS]] ;
+- [[06 — CHRONIQUES DES CHASSEURS/24 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]] ;
+- [[06 — CHRONIQUES DES CHASSEURS/30 — LA MER DES PENDUS/LA MER DES PENDUS|LA MER DES PENDUS]] ;
+- [[06 — CHRONIQUES DES CHASSEURS/32 — LES MASQUES DE CENDRE/LES MASQUES DE CENDRE|LES MASQUES DE CENDRE]] ;
+- [[06 — CHRONIQUES DES CHASSEURS/37 — LES FAMILLES DE MINUIT/LES FAMILLES DE MINUIT|LES FAMILLES DE MINUIT]].
 
 ## Préhistoire
 
@@ -59,7 +59,7 @@ Règles :
 
 Les figures antérieures à 1315 sont des **précurseurs**, pas des Chasseurs professionnels.
 
-La purge racontée dans [[06 — CHRONIQUES DES CHASSEURS/11 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]] détruit l'ordre religieux chevaleresque. Ses survivants fondent [[La Veille]], premier ordre indépendant de Chasseurs.
+La purge racontée dans [[06 — CHRONIQUES DES CHASSEURS/24 — LES CENDRES DU SERMENT/LES CENDRES DU SERMENT|LES CENDRES DU SERMENT]] détruit l'ordre religieux chevaleresque. Ses survivants fondent [[La Veille]], premier ordre indépendant de Chasseurs.
 
 ## Branches surnaturelles
 
@@ -94,3 +94,8 @@ Les **fichiers `.md` internes n'ont plus de préfixe numérique** : `Pitch.md`, 
 - [[06 — CHRONIQUES DES CHASSEURS/Présence infernale obligatoire|Présence infernale obligatoire]]
 - [[Règles des espèces hybrides de monstres]]
 - [[CANON — Règles immuables]]
+
+
+## État actualisé — 14 décembre 2026
+
+La mention historique de **24 Chroniques** ci-dessus décrit l’état du projet au 23 septembre 2026. Elle est désormais dépassée : le coffre contient **41 emplacements numérotés 00–40**. Les Chroniques 18–40 ont été développées en quatre dossiers historiques de travail chacune. Voir [[06 — CHRONIQUES DES CHASSEURS/Chronologie des Chroniques]] et [[06 — CHRONIQUES DES CHASSEURS/NUMÉROTATION — 41 Chroniques en ordre chronologique]].

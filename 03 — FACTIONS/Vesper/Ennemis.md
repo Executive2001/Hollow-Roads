@@ -47,7 +47,7 @@ Exemples :
 
 ## Theon
 
-À terme, l'adversaire central devient [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Theon — Le Créateur|Theon — Le Créateur]].
+À terme, l'adversaire central devient [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Theon — Le Créateur|Theon — Le Créateur]].
 
 La Maison ne s'oppose pas à lui parce qu'il est « divin », mais parce que son plan apocalyptique place l'autorité créatrice au-dessus du consentement et de la survie de la Création.
 

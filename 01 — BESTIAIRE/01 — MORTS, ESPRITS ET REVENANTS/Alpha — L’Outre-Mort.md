@@ -15,6 +15,16 @@ section: BESTIAIRE
 
 # Alpha — L’Outre-Mort
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#03 — Morts, esprits et revenants|03 — Morts, esprits et revenants]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+L’Outre-Mort possède tous les pouvoirs des Fantômes, Revenants et Feux-follets, peut commander les morts-vivants et créer de nouvelles formes (capacité retenue selon l’interprétation de la réponse interrogative, à confirmer si nécessaire). Originellement neutre, son âme s’est corrompue hors du Paradis et de l’Enfer : il est désormais pure malveillance. Il est intuable par les moyens ordinaires et surnaturels déjà connus, et peut être emprisonné. La faux personnelle de Mort peut détruire l'Outre-Mort, exception confirmée à son statut d'entité autrement intuable. Le devenir de son âme après cette destruction reste à préciser ; la destruction de l'entité n'implique pas automatiquement l'annihilation de l'âme. Les Fantômes subissent une dégénérescence progressive inévitable ; leur condition n’est jamais une immortalité bénéfique. Les Revenants se décomposent, se conservent, se réparent ou se régénèrent selon leur sous-type et origine. Les Feux-follets sont des manifestations d’énergie spirituelle, parfois de fragments d’âme, sans personnalité propre de Fantôme. Une âme libérée rejoint la destination correspondant à sa nature : Paradis ou Enfer pour les humains, Purgatoire pour les monstres, sous réserve des exceptions canoniques ; certaines armes, magies ou entités peuvent réellement l’annihiler. Ne pas confondre libération, destruction de manifestation et annihilation de l’âme. Faucheuses : entités cosmiques, non morts-vivants.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Classification
 
 **Alpha de catégorie — Morts, esprits et revenants**
@@ -25,7 +35,7 @@ L'Outre-Mort est l'entité à partir de laquelle les phénomènes de persistance
 
 ## Distinction fondamentale
 
-- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] : Primordiale de la Fin, principe cosmique.
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] : Primordiale de la Fin, principe cosmique.
 - **L'Outre-Mort** : première existence ayant démontré que quelque chose pouvait persister après la fin biologique.
 
 ## Influence
@@ -43,7 +53,7 @@ Sa dangerosité ne doit pas être mesurée comme celle d'un simple prédateur. S
 
 ## Canon de travail
 
-Son origine exacte, son apparence et son lien éventuel avec [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] seront développés dans la cosmologie. Il n'est pas supposé être maléfique par nature.
+Son origine exacte, son apparence et son lien éventuel avec [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] seront développés dans la cosmologie. Il n'est pas supposé être maléfique par nature.
 
 
 <!-- REVISION-HORREUR-REALISME-V2 -->

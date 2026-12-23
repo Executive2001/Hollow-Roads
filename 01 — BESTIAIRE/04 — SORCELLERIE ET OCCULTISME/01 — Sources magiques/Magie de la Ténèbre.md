@@ -15,6 +15,10 @@ section: BESTIAIRE
 
 # Magie de la Ténèbre
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#12 — Sorcellerie et occultisme|12 — Sorcellerie et occultisme]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Nature
 
 La magie de la Ténèbre utilise un principe associé à [[Noctis — Ténèbre]]. Elle agit sur l'absence de lumière, le silence, la dissimulation et certaines limites de perception. Elle est distincte de toute magie du Vide.
@@ -37,7 +41,7 @@ La source peut être combinée avec plusieurs disciplines. Un même effet peut �
 
 ## Limites
 
-Elle ne permet pas d'effacer une personne de l'existence et ne donne pas l'autorité de [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]]. Noctis représente une présence dans les Ténèbres ; employer cette source ne revient pas à invoquer directement Noctis.
+Elle ne permet pas d'effacer une personne de l'existence et ne donne pas l'autorité de [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Le Vide|Le Vide]]. Noctis représente une présence dans les Ténèbres ; employer cette source ne revient pas à invoquer directement Noctis.
 
 <!-- REVISION-HORREUR-REALISME-V2 -->
 ## Dossier pratique de la source

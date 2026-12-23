@@ -8,6 +8,16 @@ tags: [hollow-roads, consolidation-2026-10-29]
 
 # CANON — Apocalypse et destin des Nahrites
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#16 — Quatre Cavaliers|16 — Quatre Cavaliers]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Quatre créations directes de Theon, individus uniques sans Alpha ni descendance, propres corps sans hôte. Ordre décroissant : Cavalier de Mort, Guerre, Peste, Famine. Chacun inférieur à Aurelian, Solvaris et Melekhar, supérieur aux autres Princes Archontes ; maîtrise absolue de son domaine dans les limites de sa nature (Mort distincte de la Primordiale). Libre arbitre et désobéissance possible mais profondément contraire à leur nature. Principalement Royaume infernal sauf Cavalier de Mort ; libre voyage entre Royaumes, interactions humaines avant Apocalypse sans pleine puissance. Montures évoluent avec l’époque : automobiles dans Hollow Roads, modèles et apparences individuels ouverts. Immortalité ; armes ordinaires inefficaces, résistance exceptionnelle armes divines, vulnérabilité limitée armes célestes/infernales, magies primordiales vulnérabilité ; emprisonnement possible, mort extrêmement difficile et âme envoyée au Vide. Theon pourrait recréer un Cavalier détruit mais ne le fera pas. Rupture du dernier Sceau : activation automatique simultanée mais séparée, missions déjà connues. Neutraliser les Cavaliers ralentit seulement l’Apocalypse : Melekhar en est la menace centrale. Aides ponctuelles possibles aux Vesper, jamais alliés au sens durable. Les Sceaux ne libèrent pas les Primordiaux.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Pacte nahrite
 
 La Foi nahrite est issue de l’imposture de [[Melekhar — Premier Infernal]], qui usurpe l’identité du Créateur. L’entrée volontaire dans le Pacte et la prière dans ce cadre lient l’âme à Melekhar, **indépendamment de la moralité** de la personne. Après le scellement de 632 EC, le Pacte continue à produire ses effets.
@@ -34,3 +44,11 @@ Les Démons **sous les ordres de Melekhar**, dans les Enfers et sur Terre, sont 
 - Les Cambions ont une origine et un libre arbitre propres : ne pas leur appliquer sans clarification les règles concernant les âmes humaines transformées en Démons.
 
 Voir [[Le Pacte des âmes nahrites]], [[CANON — Transformation des âmes, mémoire et réversibilité]], [[CANON — Sceaux de l’Apocalypse et libération générale]].
+
+<!-- CANON-ROUTES-2026-11-02 -->
+
+## Particularité des Valkaes nahrites (2 novembre 2026)
+
+La règle générale des **âmes humaines liées au Pacte** et de leur transformation ne doit pas être confondue avec la **corruption héréditaire des marques valkaes nahrites**. Celle-ci s'est mêlée génétiquement à leurs lignées, se manifeste par yeux rouges et énergie rouge, donne accès à un pouvoir démoniaque moyen par la prière et impose une obéissance aux hommes nahrites et aux Infernaux de Melekhar. Les Valkaes concernées seront également **transformées à la libération de Melekhar**, sans précision nouvelle quant à leur forme finale. Leur marque ne peut pas être guérie par Thaelys. Voir [[CANON — Valkaes nahrites, servitude et corruption de Melekhar]].
+
+Ne pas déduire d'une naissance en territoire nahrite que tout humain satisfait automatiquement aux **conditions volontaires du Pacte** ; conserver la distinction établie au-dessus. La **voie unique de réversibilité** des transformations démoniaques prévue dans Hollow Roads reste intacte.

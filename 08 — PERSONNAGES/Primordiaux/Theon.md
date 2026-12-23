@@ -10,7 +10,7 @@ section: PERSONNAGES
 
 ## Nature
 
-Primordial issu de l'éveil du [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]], associé à la création, l'ordre et la structuration.
+Primordial issu de l'éveil du [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Le Vide|Le Vide]], associé à la création, l'ordre et la structuration.
 
 ## Aurelian et la Marque
 
@@ -40,7 +40,7 @@ Theon intervient plus tard en stabilisant pour la première fois une âme persis
 
 ## Après-vie
 
-Theon structure la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]]. [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|La Mort]] et ses [[Faucheuses]] administrent le passage des défunts, sans posséder les âmes ni rendre toute résurrection impossible.
+Theon structure la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]]. [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|La Mort]] et ses [[Faucheuses]] administrent le passage des défunts, sans posséder les âmes ni rendre toute résurrection impossible.
 
 ## Limite morale
 

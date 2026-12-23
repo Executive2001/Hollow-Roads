@@ -15,6 +15,10 @@ section: BESTIAIRE
 
 # Magie céleste
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#12 — Sorcellerie et occultisme|12 — Sorcellerie et occultisme]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 ## Nature
 
 La magie céleste puise dans les structures, signatures et principes issus du Paradis et des Célestes. Elle peut être étudiée par un Mage humain sans faire de lui un Céleste et sans garantir l'approbation du Paradis.

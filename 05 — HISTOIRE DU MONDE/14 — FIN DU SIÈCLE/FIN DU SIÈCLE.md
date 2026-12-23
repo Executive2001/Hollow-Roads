@@ -80,7 +80,7 @@ L'horreur vient d'une époque où l'information voyage assez vite pour révéler
 
 ## Chronique associée
 
-[[06 — CHRONIQUES DES CHASSEURS/23 — LE DERNIER SCEAU/LE DERNIER SCEAU|LE DERNIER SCEAU]]
+[[06 — CHRONIQUES DES CHASSEURS/40 — LE DERNIER SCEAU/LE DERNIER SCEAU|LE DERNIER SCEAU]]
 
 ## Dossiers détaillés
 

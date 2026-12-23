@@ -1,12 +1,12 @@
 ---
 type: espece
-status: draft
+status: canon
 direction_horrifique: true
 couche_realiste: true
-developpement: draft
-revision_bestiaire: 2026-09-22
+developpement: partiel
+revision_bestiaire: 2026-11-02
 categorie: Monstres humanoïdes
-alpha: '[[Alpha — Le Premier Réceptacle]]'
+alpha: '[[Alpha — Le Premier Renard]]'
 tags:
 - hollow-roads
 - bestiaire
@@ -16,133 +16,87 @@ section: BESTIAIRE
 
 # Kitsunes
 
-## Définition
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#07 — Métamorphes et Kitsunes|07 — Métamorphes et Kitsunes]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
 
-Kitsunes est une espèce de Monstres humanoïdes. Humanoïdes biologiquement capables de devenir les réceptacles d’un **esprit-renard** avec lequel ils développent une symbiose durable.
+## Règles validées — révision générale
 
-## Alpha
+Une âme, un corps, deux personnalités (humaine et renarde), non deux entités. Personnalité humaine inconsciente quand la renarde domine ; elles ne communiquent pas. Apparence humaine de beauté surnaturelle, aura renarde superposée et iris lumineux selon type. Un seul type de pouvoir par Kitsune ordinaire ; Premier Renard (ancien titre Premier Réceptacle) possède tous les pouvoirs. Maîtrise absolue de ses personnalités non confirmée. Reproduction naturelle, aucun humain transformable, vieillissement extrêmement ralenti, alimentation humaine et régénération surnaturelle. Décapitation, destruction cœur/cerveau : mort ; argent, feu selon type : vulnérabilités ; faim mortelle, épuisement magique affaiblissant ; exorcisme de personnalité renarde impossible. Renard du Vide : Kitsune unique malveillant ayant survécu hors de son corps et recherchant un hôte humain pour semer le chaos ; aucun lien avec le Primordial du Vide. Exception de possession, pas une lignée ni une entité cosmique.
 
-[[Alpha — Le Premier Réceptacle]]
+Voir [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Renard du Vide]].
 
-## Morphologie
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
 
-Principalement humaine ; des signes spirituels peuvent apparaître lors de l'utilisation des pouvoirs, notamment yeux, marques, silhouettes de queues ou aura animale.
+> [!important] RETCON CANONIQUE — 2026-11-02
+> **Un Kitsune possède une seule âme et un seul corps, avec deux personnalités : humaine et renarde.** Le renard n'est **ni un esprit extérieur**, ni une seconde âme, ni un passager accueilli par l'hôte. Les deux personnalités sont **la même personne**. La personnalité renarde peut prendre le dessus si elle n'est pas maîtrisée. **Aucune séparation ou extraction du renard n'est possible.** La présente règle prime sur les anciennes formulations « réceptacle », « hôte », « symbiose avec un esprit-renard » et « exorcisme ».
 
-## Capacités fondamentales
+## Définition et Alpha
 
-- pouvoirs dépendant de l'esprit-renard hébergé.
-- communication spirituelle.
-- résistance à certaines possessions.
-- manifestations d'aura.
-- évolution des capacités avec la profondeur de la symbiose.
+Les [[Kitsunes]] sont une espèce de monstres humanoïdes dont l'âme unique présente **deux personnalités**, humaine et renarde, dans **un seul corps**. Voir [[Alpha — Le Premier Renard]] : ce nom traditionnel de l'Alpha demeure un **titre historique**, pas une description de l'accueil d'un être extérieur.
+
+## Identité et domination
+
+- Les deux personnalités ont des manières de réagir, désirs et instincts potentiellement différents, mais elles **appartiennent à la même personne**.
+- Lorsque la personnalité renarde prend le dessus, elle peut gouverner le comportement et les décisions. Ce n'est **pas une possession**.
+- La maîtrise consiste à apprendre à vivre avec cette dualité et à réguler son expression ; il n'est pas question de supprimer la moitié renarde.
+- La fréquence, les circonstances et les effets exacts de la prise de dessus varient selon les individus ; les règles de mémoire et de responsabilité spécifiques restent à préciser, **sans inventer une seconde personne**.
+
+## Morphologie et manifestations — canon révisé le 10 novembre 2026
+
+**L'apparence physique ordinaire d'un Kitsune est humaine**, avec une **beauté surnaturelle** propre à l'espèce. Aucun changement de forme n'est requis pour passer parmi les humains. Cette beauté ne constitue pas en soi un charme imposant un consentement ou une fascination irrésistible.
+
+**En forme surnaturelle, une aura représentant un renard se superpose au corps humain, et les iris s'illuminent de la couleur du type de renard.** L'aura est une manifestation de la nature du même individu, et non une seconde âme ou un animal autonome. Les descriptions anciennes de queues spirituelles sont secondaires par rapport à cette règle : elles n'imposent pas des appendices physiques ni des membres supplémentaires. Une illusion peut modifier la perception, sans changer nécessairement l'anatomie.
+
+**Type de renard et couleur :** correspondances non définies. Les six expressions magiques du bestiaire ne doivent pas être prises automatiquement pour six types de renards. La manifestation visible n'est pas systématiquement synonyme de domination de la personnalité renarde. Voir [[CANON — Apparence et manifestations Kitsunes]].
+
+## Capacités
+
+- Expressions surnaturelles dépendant de la manifestation individuelle de la nature Kitsune ; les anciennes variantes feu, tempête, protectrice, trompeuse, ancestrale et animale sont **à réinterpréter** dans ce cadre.
+- Sensibilité à ses propres réactions instinctives et possibilité d'apprentissage de la maîtrise.
+- Les résistances à certaines possessions mentionnées auparavant peuvent être conservées comme **piste de pouvoir à préciser** : elles ne prouvent pas la présence d'un second esprit.
+
+Les pouvoirs détaillés, coûts et portées sont à vérifier par variante. **Aucun Kitsune ne reçoit automatiquement tous les pouvoirs des autres variantes.**
+
+## Transmission et reproduction
+
+La **nature Kitsune est héréditaire** : la descendance exprime une identité biologique Kitsune dont **l'âme unique comporte les deux personnalités**. L'enfant ne reçoit **ni un esprit étranger du parent, ni une âme supplémentaire**. Le tempérament, les souvenirs personnels, la maîtrise et les manifestations surnaturelles ne sont pas des copies automatiques de ceux du parent.
+
+L'union Humain + Kitsune peut produire un enfant Kitsune selon [[Règles de reproduction]]. Les croisements humanoïdes compatibles restent gouvernés par [[Transmission héréditaire Kitsune]] et [[Matrice de compatibilité hybride]]. La façon exacte dont les variantes de puissance se transmettent reste à préciser : ne pas inventer de génétique détaillée.
 
 ## Faiblesses et limites
 
-- conflit entre hôte et esprit.
-- séparation forcée extrêmement dangereuse.
-- vulnérabilités propres à l'esprit.
-- pouvoirs moins prévisibles d'un individu à l'autre.
+- Perte de maîtrise de la personnalité renarde, avec domination comportementale possible.
+- Fatigue, blessures, besoins matériels, coûts et faiblesses des manifestations utilisées.
+- Confusions possibles avec des phénomènes de possession : un faux diagnostic peut conduire à des interventions dangereuses.
+- **Séparer, extraire ou exorciser la personnalité renarde est impossible** : elle fait partie de l'âme même. Un exorcisme visant une présence réellement extérieure ne constitue pas un traitement de cette dualité.
 
-## Reproduction
+## Société et cultures
 
-La nature Kitsune se transmet biologiquement comme **capacité à accueillir un esprit-renard**. L'esprit personnel du parent n'est pas hérité automatiquement. L'union Humain + Kitsune donne un enfant Kitsune possédant cette capacité de réceptacle.
+Les Kitsunes peuvent vivre parmi les humains, en familles ou traditions locales. Certains sanctuaires peuvent enseigner la maîtrise de cette **nature intérieure**, mais ils n'ont pas pour fonction canonique de négocier avec un occupant étranger. L'espèce ne possède pas d'alignement moral imposé. La vie ordinaire continue : logement, travail, besoins énergétiques, éducation, relations, discrétion et récupération.
 
-## Société
+## Apparence horrifique et enquête
 
-Traditions familiales de pacte, sanctuaires et lignées de réceptacles. Les cultures interprètent différemment les « queues », souvent comme mesure de synchronisation plutôt que simple âge.
+Deux façons de réagir peuvent se succéder dans le même visage ; un instinct renard peut prendre le dessus sous stress ou dans un conflit. Les témoins peuvent croire à « deux êtres », mais la vérité canonique est **une seule personne**. Examiner les indices matériels, distinguer les illusions des transformations biologiques et conserver l'hypothèse d'une **possession extérieure distincte** seulement si des preuves indépendantes l'établissent.
 
-## Rapport aux humains
+## Exemple de rencontre — proposition non canonique
 
-Les individus peuvent être hostiles, neutres ou intégrés à la société humaine. L'espèce ne possède pas d'alignement moral obligatoire.
+Un Kitsune menacé sent sa personnalité renarde prendre le dessus et éprouve une envie de poursuivre l'agresseur. Sa réaction change, une aura vulpine paraît, puis il reprend le contrôle. **Il n'a pas expulsé un esprit** : il a maîtrisé une autre expression de sa propre personnalité.
 
-## Notes pour les Chasseurs
+## Variantes — nomenclature héritée
 
-Identifier l'esprit avant de juger l'hôte. Détruire l'un peut condamner l'autre.
+Les six anciennes pages nommées « Réceptacles d’esprits… » sont **maintenues sous leur nom de fichier uniquement pour préserver les liens Obsidian existants**. Leur contenu les désigne désormais comme **expressions/variantes d'une même âme Kitsune**, non comme accueil d'esprits étrangers. Voir [[EXPRESSIONS — Variantes des Kitsunes]]. Les mécanismes encore `draft` ne sont pas élevés au canon par cette correction.
 
-## Statut du canon
+## Inconnues volontaires
 
-Les règles biologiques fondamentales sont une base de travail. Les origines historiques précises seront reliées aux époques de la chronologie globale.
+Origine historique exacte, répartition, longévité, degré de contrôle, mécanismes précis des variantes, relation avec les institutions hoshari et chronologie de l'Alpha. Ne pas attribuer automatiquement à ce personnage une histoire des XIe–XIIe siècles dans [[Les Routes de l’Orage]].
 
-## Formes et apparence détaillée
+<!-- MAJ-PACTE-RENARD-2026-11-10:START -->
+## Discrétion et survie lors de la Purge — précision canonique 2026-11-10
 
-### État de repos et présence discrète
+Leur apparence humaine leur permet de **se cacher très facilement parmi les humains**, et donc d'**éviter plus aisément la Purge du surnaturel** à la Renaissance que les espèces dont l'anatomie ne peut être dissimulée. Il reste des victimes et des risques de découverte (manifestations, témoignages, archives, révélations) ; cela n'annule pas la chute mondiale des populations surnaturelles. Les pourcentages de survie restent inconnus.
+<!-- MAJ-PACTE-RENARD-2026-11-10:END -->
 
-Le réceptacle possède une vie et une identité propres, même lorsqu'il dialogue intérieurement avec l'esprit. Une pause dans la conversation ou une attention déplacée peut refléter cette coexistence sans être un signe certain. L'esprit accueilli est un **esprit-renard**. Sa personnalité, son domaine et ses capacités peuvent varier fortement d'un individu à l'autre.
+## Renvois — révision générale du 23 décembre 2026
 
-### Apparence horrifique
-
-Le visage reste humain pendant qu'une seconde présence semble regarder au travers. Des marques deviennent visibles sous la peau ; une silhouette animale ou des queues d'aura occupent un volume que le corps ne remplit pas. Les mouvements de cette présence peuvent précéder ceux de l'hôte, donnant l'impression que deux volontés partagent le même espace.
-
-### Passage entre les états
-
-Le déploiement est spirituel : il ne constitue pas par défaut une métamorphose biologique. Une illusion peut changer la perception du corps sans créer des membres matériels. La synchronisation facilite la manifestation ; un conflit peut la rendre instable, sans que toute manifestation intense signifie une possession hostile.
-
-## Physiologie et contraintes quotidiennes
-
-L'entretien de la symbiose dépend de besoins et de limites propres à l'esprit. La capacité héréditaire à accueillir un esprit-renard ne transmet pas automatiquement l’esprit, la personnalité ou les souvenirs du parent au nouveau-né. Les familles peuvent enseigner le dialogue, mais un même nombre de queues ne fixe pas partout un âge ou un rang.
-
-## Signes de présence et enquête
-
-Recueillir ce que perçoivent séparément les témoins, l'hôte et les praticiens spirituels. Distinguer traces physiques et perceptions qui ne se reproduisent pas hors de la présence du réceptacle. Le type d'esprit explique les effets mieux qu'une liste universelle de pouvoirs.
-
-## Exemple de rencontre
-
-*Situation proposée pour le jeu, sans événement historique ajouté au canon.*
-
-Une personne immobile retient quelque chose que les témoins décrivent différemment. L'ombre animale se tourne vers une porte que l'hôte supplie de ne pas ouvrir. Comprendre le pacte permet de savoir si l'on assiste à une protection ou à une lutte interne.
-
-
-<!-- REVISION-HORREUR-REALISME-V2 -->
-## Dossier de terrain — horreur et réalisme
-
-> [!note]
-> Les précisions de cette section servent de **direction de conception**. Elles détaillent comment l'espèce fonctionne dans un monde réaliste sans ajouter automatiquement un événement historique au canon.
-
-### Place dans le monde ordinaire
-
-Ces espèces peuvent interagir directement avec la société humaine, parfois sous une apparence entièrement humaine, parfois par dissimulation partielle seulement. Administration, logement, travail, famille, argent, transport et soins restent des contraintes réelles dès lors qu'un individu vit parmi les humains.
-
-### Forme passive, discrète ou de repos
-
-Le Kitsune est un hôte vivant en symbiose avec un esprit. Sa forme passive est celle de l'hôte, généralement humaine, sans obligation de traits vulpins visibles. Les queues appartiennent à une représentation ou manifestation spirituelle plutôt qu'à une métamorphose biologique universelle.
-
-### Forme monstrueuse ou manifestation de chasse
-
-La manifestation doit refléter l'esprit hébergé : ombres multiples, chaleur sans source, silhouettes animales superposées, voix en double ou regard qui semble occupé par une présence supplémentaire. La peur vient du fait qu'il y a réellement deux volontés ou deux couches d'existence dans le même espace corporel.
-
-### Physiologie et limites matérielles
-
-Les pouvoirs dépendent de l'esprit : feu, tempête, animal, ancêtre, tromperie, protection, etc. Le corps de l'hôte impose fatigue, sommeil et blessures. Une projection spirituelle ne transforme pas automatiquement sa physiologie.
-
-### Habitat, ressources et logistique
-
-Un Kitsune peut vivre une vie civile complète. La relation avec l'esprit impose cependant des routines : lieux de calme, rites, objets symboliques, périodes de négociation ou récupération après une manifestation.
-
-### Traces exploitables par une enquête
-
-Les signes doivent correspondre au type d'esprit et se répéter autour du même hôte : anomalies thermiques, vents localisés, rêves partagés, traces symboliques, comportements animaux ou manifestations protectrices.
-
-### Erreurs d'identification à éviter
-
-Kitsune ≠ Métamorphe. Il n'existe pas pour copier des corps ; son identité vient de la symbiose avec un esprit.
-
-### Principes de mise en scène horrifique
-
-- révéler d'abord **un détail impossible**, puis seulement une partie de la forme complète ;
-- laisser le décor réagir à la masse, à la chaleur, aux griffes, à l'eau, au son ou au déplacement ;
-- conserver une possibilité de lecture du comportement : faim, garde, peur, territoire, curiosité, mission ;
-- ne jamais transformer l'apparence monstrueuse en preuve automatique de malveillance ;
-- faire exister une issue autre que le combat lorsque l'intelligence et la situation le permettent.
-
-### Questions à verrouiller plus tard
-
-- origine historique exacte ;
-- répartition géographique ;
-- âge maximal et rythme de vieillissement ;
-- limites chiffrées des capacités ;
-- fréquence réelle de l'espèce à l'époque de Hollow Roads ;
-- relations avec les Vesper et les autres factions.
-
-## Hybridation
-
-Les Kitsunes peuvent être à l'origine d'un hybride monstrueux avec une autre espèce humanoïde consciente compatible. La capacité biologique d'accueillir un esprit-renard est alors transmissible au descendant. Voir [[Transmission héréditaire Kitsune]] et [[Matrice de compatibilité hybride]].
+- [[01 — BESTIAIRE/02 — MONSTRES HUMANOÏDES/14 — Kitsunes/Renard du Vide]]

@@ -51,3 +51,9 @@ La fiche personnage décrit l'individu ; la fiche d'époque décrit les contrain
 ## Chronique jouable
 
 - [[LA GUERRE OCCULTE]] — 1942–1945
+
+## Dossier historique — Chronique 38
+
+Elias est Chasseur humain, âgé de 34 ans en 1942. Il enquête sur les complexes d’expérimentation d’un régime autoritaire de Rhovanie, aide à libérer des captifs et conserve des preuves. Les crimes du régime et la guerre restent des décisions humaines, même lorsque des agents de Draevor et de Varkhaz fournissent des moyens.
+
+- [[06 — CHRONIQUES DES CHASSEURS/38 — LA GUERRE OCCULTE/LA GUERRE OCCULTE|38 — LA GUERRE OCCULTE]]

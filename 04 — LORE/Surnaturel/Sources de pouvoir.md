@@ -84,7 +84,7 @@ Domaines récurrents :
 - réduction de présence ;
 - frontière entre visible et absent.
 
-Ne pas confondre avec [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]].
+Ne pas confondre avec [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Le Vide|Le Vide]].
 
 ## Spirituelle
 
@@ -94,7 +94,7 @@ Travaille les esprits, liens, empreintes, possessions et communications.
 
 Travaille le fait de la mort, les corps morts et certaines transitions.
 
-Elle ne donne jamais automatiquement autorité sur [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]].
+Elle ne donne jamais automatiquement autorité sur [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]].
 
 ## Naturelle
 

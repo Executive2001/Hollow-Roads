@@ -14,7 +14,7 @@ section: LORE
 
 ## Concepts à ne jamais confondre
 
-### [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|La Mort]]
+### [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|La Mort]]
 Primordiale de la Fin et du passage ; elle peut elle-même ressusciter certains morts.
 
 ### [[Faucheuses]]

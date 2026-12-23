@@ -13,6 +13,16 @@ section: HISTOIRE DU MONDE
 
 # ÈRE PRIMORDIALE
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les règles révisées s’appliquent aux descriptions générales ; les faits historiques, routes et choix du joueur déjà établis sont conservés.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Période
 
 Avant l'apparition de l'humanité et, pour les premiers événements, avant l'existence du temps matériel.
@@ -23,11 +33,11 @@ L'Ère primordiale établit toutes les tensions fondamentales de Hollow Roads.
 
 Le monde ne commence pas avec Theon.
 
-Il commence avec [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]], entité dormante de l'Absence. Lorsque le Vide prend conscience de sa propre existence, cette contradiction engendre deux êtres :
+Il commence avec [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Le Vide|Le Vide]], entité dormante de l'Absence. Lorsque le Vide prend conscience de sa propre existence, cette contradiction engendre deux êtres :
 - [[Theon — Le Créateur]], d'abord appelé **le Lumineux** ;
 - [[Noctis — Ténèbre]], appelée **la Ténèbre**.
 
-Pendant une durée traduite plus tard comme des milliards d'années, Theon crée et Noctis détruit. De cette alternance naît [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]].
+Pendant une durée traduite plus tard comme des milliards d'années, Theon crée et Noctis détruit. De cette alternance naît [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]].
 
 Theon construit ensuite le [[Royaume céleste]] et le [[Royaume démoniaque]] afin de stabiliser l'équilibre. Leur coexistence produit l'univers matériel.
 

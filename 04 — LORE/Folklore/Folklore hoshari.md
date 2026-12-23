@@ -26,7 +26,7 @@ Ce folklore traduit des stratégies de survie, des peurs et des souvenirs histor
 Des incidents de superposition ont été rapportés à Kiyora.
 ### « Un renard à plusieurs ombres abrite plusieurs esprits »
 **Évaluation :** faux comme règle générale.  
-Les Kitsunes sont des réceptacles d'esprit, mais le nombre d'ombres n'indique pas le nombre d'entités.
+Les Kitsunes possèdent une seule âme à deux personnalités, humaine et renarde. Le nombre d'ombres ne correspond pas à un nombre d'âmes ou d'entités étrangères.
 ### « Le reflet qui salue en premier doit être ignoré »
 **Évaluation :** prudemment utile.  
 Des phénomènes de seuil utilisent parfois les reflets, mais la règle est locale.

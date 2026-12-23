@@ -183,3 +183,13 @@ La Foi nahrite comporte un **Pacte caché** dont le destinataire réel est Melek
 À l’Apocalypse, Melekhar transforme **automatiquement les croyants nahrites encore vivants**, avec leurs propres corps comme hôtes de leur âme devenue démoniaque ; ces Démons sont directement soumis à sa volonté et totalement pervertis. La fraude n’autorise ni à attribuer une culpabilité morale collective aux croyants ordinaires ni à confondre une appartenance culturelle avec l’engagement volontaire au Pacte.
 
 Les rites du Sanctuaire maintiennent éventuellement des traditions ou protections **locales**, **jamais** l’ensemble des Sceaux cosmiques de l’Apocalypse. Voir [[CANON — Apocalypse et destin des Nahrites]] et [[CANON — Effacement d’Azar et Melekhar]].
+
+<!-- CANON-ROUTES-2026-11-02 -->
+
+## Révision de canon — condition des femmes et Valkaes (2 novembre 2026)
+
+L'ordre nahrite décrit dans le canon impose aux **femmes** une subordination sociale et reproductive radicale. Les anciennes Valkaes des **territoires conquis** ont été **exterminées**, puis des lignées nouvelles ont été élevées comme **esclaves** des hommes nahrites, privées de clans libres, maintenues en nombre limité et soumises au contrôle de leur descendance (ceinture de chasteté imposée, retrait seulement sur décision d'un dirigeant pour une naissance destinée au service).
+
+**Signe distinctif :** apparence sahremie, yeux rouges permanents, voile avec renforts d'armure et énergies rouges lors de l'usage des dons. La prière confère une puissance démoniaque moyenne ; la **corruption génétique des marques par Melekhar** impose une obéissance surnaturelle aux hommes nahrites et aux Infernaux de Melekhar. [[CANON — Valkaes nahrites, servitude et corruption de Melekhar]].
+
+Cet ajout **précise le caractère oppressif des institutions nahrites vis-à-vis des femmes**. Les paragraphes historiques précédents restent valides sur l'**imposture cachée** de Melekhar et l'absence de culpabilité infernale automatiquement consciente chez tous les fidèles. Le **Pacte de l'âme** et ses conditions ne sont pas remplacés par la marque génétique spécifique aux Valkaes.

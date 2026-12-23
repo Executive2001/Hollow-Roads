@@ -77,3 +77,8 @@ journaux de bord, cartes, archives castériennes, traditions tzalaries, récits 
 - [[Conséquences — GRANDES EXPLORATIONS]]
 - [[Sources et mémoire — GRANDES EXPLORATIONS]]
 - [[Horreur historique — GRANDES EXPLORATIONS]]
+
+<!-- MAJ-PURGE-SURNATUREL-2026-11-08 -->
+## Contexte nouveau à articuler — Renaissance
+
+Voir [[Purge du surnaturel — cadrage Renaissance]] et [[CANON — Purge du surnaturel]]. Ce nouvel événement historique canonique diminue massivement les populations surnaturelles et pousse les survivants dans la clandestinité. **On n'a pas encore établi s'il précède, suit ou chevauche les expéditions de 1492–1498 EC**, ni leurs rapports de causalité : ne pas réécrire automatiquement la chronique [[AU-DELÀ DE L’OCÉAN]].

@@ -10,9 +10,10 @@ protagoniste: Narel Avesh
 title: LA PREMIÈRE ALLIANCE
 section: CHRONIQUES DES CHASSEURS
 chronicle: LA PREMIÈRE ALLIANCE
+chronicle_number: "04"
 ---
 
-# LA PREMIÈRE ALLIANCE
+# 04 — LA PREMIÈRE ALLIANCE
 
 <!-- CANON-AVESH-2026-10-08:START -->
 ## Canonisation

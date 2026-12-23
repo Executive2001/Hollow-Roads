@@ -16,6 +16,16 @@ aliases:
 
 # Index du bestiaire
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#01 — Règles générales et Alphas|01 — Règles générales et Alphas]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#11 — Monstres non humanoïdes|11 — Monstres non humanoïdes]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+La classification générale comprend désormais une catégorie autonome des Faucheuses. Kraken et Léviathan sont désormais des Alphas d’espèce ; le Renard du Vide reste un Kitsune unique. Disparition de surface et extinction ne sont pas synonymes.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Grandes rubriques
 
 | Rubrique | Alpha / autorité | Nature |
@@ -29,6 +39,7 @@ aliases:
 | [[01 — BESTIAIRE/07 — CÉLESTES/CÉLESTES|CÉLESTES]] | aucun Alpha | ordres célestes et Néphilim |
 | [[ENTITÉS APOCALYPTIQUES]] | aucun Alpha | quatre Cavaliers uniques |
 | [[PRIMORDIAUX ET ENTITÉS COSMIQUES]] | aucun Alpha | principes cosmiques et êtres exceptionnels |
+| [[FAUCHEUSES]] | Mort ; aucun Alpha | psychopompes créées |
 
 ## Règles à retenir
 
@@ -82,3 +93,14 @@ Cette page sert de **navigation et de contrôle de cohérence**. Elle ne doit pa
 ### Priorité des sources
 
 En cas de contradiction : **Bible du canon → règles verrouillées du bestiaire → fiche d'espèce → fiche de sous-type → exemple de rencontre**. Une scène proposée n'annule jamais une règle supérieure.
+
+<!-- MAJ-VAMPIRES-NOV-2026 -->
+## Mise à jour vampirique
+
+- [[CANON — Vampires, catégories, lignées, clans et Alphas]] — règles fixées.
+- [[Organisation des Vampires — trois catégories et hiérarchie]] — proposition des six lignées et douze clans, fiches liées.
+- [[Vampires]] — biologie et classification d'espèce révisées.
+
+## Addendum — 23 décembre 2026
+
+La catégorie [[FAUCHEUSES]] est autonome. Les [[Primordiaux originaux]] et [[Primordiaux secondaires]] sont distincts. La création entre Primordiaux est non sexuelle ; les unions biologiques avec des humains et les règles de succession sont détaillées dans [[Unions exceptionnelles]].

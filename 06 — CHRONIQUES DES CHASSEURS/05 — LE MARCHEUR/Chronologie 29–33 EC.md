@@ -134,7 +134,7 @@ Le détail historique est fermé dans [[33 EC — Le tombeau]].
 - Au troisième matin, Theon lève totalement la limitation volontaire imposée à son accès à la puissance.
 - La résurrection restaure et transforme **le même corps** ; elle ne produit ni copie, ni nouvel Eliam, ni Revenant.
 - Mort n’est pas vaincue en duel : elle observe l’inversion d’une transition unique qu’elle ne savait pas prévoir avec certitude.
-- Eliam devient l’**être non primordial connu le plus puissant**, immédiatement sous l’ordre des quatre Primordiaux.
+- Eliam devient l’**être non primordial connu le plus puissant**, hors du classement des 33 Primordiaux.
 - Il reste non omniscient, non omnipotent et doit apprendre son nouvel état.
 - Cassian vérifie la continuité personnelle d’Eliam au lieu de conclure immédiatement à un miracle ; Dorian apporte une confirmation corporelle différente.
 - La reconnaissance certaine par Cassian de l’homme qu’il a vu mourir constitue **la fin historique de LE MARCHEUR**.

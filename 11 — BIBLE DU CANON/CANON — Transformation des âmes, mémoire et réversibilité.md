@@ -8,6 +8,16 @@ tags: [hollow-roads, consolidation-2026-10-29]
 
 # CANON — Transformation des âmes, mémoire et réversibilité
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#03 — Morts, esprits et revenants|03 — Morts, esprits et revenants]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#15 — Célestes et Néphilim|15 — Célestes et Néphilim]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Les arbitrages listés dans les références ci-dessus s’appliquent en priorité. Les autres règles historiques de cette note sont conservées.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Du mortel au Démon
 
 - Une âme humaine **devient un Démon par la torture et la perversion de son âme**. Ce n’est pas une simple possession et le processus ordinaire n’est pas instantané.

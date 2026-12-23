@@ -14,6 +14,16 @@ section: BESTIAIRE
 
 # Classification du bestiaire
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#01 — Règles générales et Alphas|01 — Règles générales et Alphas]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#11 — Monstres non humanoïdes|11 — Monstres non humanoïdes]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+La classification générale comprend désormais une catégorie autonome des Faucheuses. Kraken et Léviathan sont désormais des Alphas d’espèce ; le Renard du Vide reste un Kitsune unique. Disparition de surface et extinction ne sont pas synonymes.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Principe
 
 La classification suit la **nature réelle** d'un être. Les noms populaires, religieux ou folkloriques peuvent être erronés.
@@ -64,7 +74,7 @@ Les Primordiaux sont uniques et liés aux principes fondamentaux de l'existence.
 
 - [[Crocottes]] ≠ Hyènes-garous : la Crocotte est une bête quadrupède qui imite les voix.
 - [[Goules]] ≠ [[Wendigos]] : la Goule privilégie les cadavres ; le Wendigo chasse les vivants sous l'effet d'une faim surnaturelle.
-- [[Kitsunes]] ≠ Métamorphes : le Kitsune est un réceptacle d'esprit, pas un change-forme biologique.
+- [[Kitsunes]] ≠ Métamorphes : le Kitsune possède une seule âme à deux personnalités (humaine et renarde), pas une seconde âme ; il n’est pas un change-forme biologique.
 - Lamie ≠ Sirène : la Lamie est terrestre et ophidienne ; la Sirène est aquatique et vocale.
 - Wyrm ≠ Serpent géant : le Wyrm est draconide et possède une nature magique draconique ; le Serpent géant reste ophidien.
 
@@ -91,3 +101,7 @@ Une règle doit produire des **indices convergents**, pas une solution automatiq
 ### Lors d’un retcon
 
 Modifier d'abord la règle supérieure, puis toutes les fiches dépendantes. Ne jamais corriger un sous-type en laissant la fiche d'espèce affirmer le contraire.
+
+## Addendum — 23 décembre 2026
+
+La catégorie [[FAUCHEUSES]] est autonome. Les [[Primordiaux originaux]] et [[Primordiaux secondaires]] sont distincts. La création entre Primordiaux est non sexuelle ; les unions biologiques avec des humains et les règles de succession sont détaillées dans [[Unions exceptionnelles]].

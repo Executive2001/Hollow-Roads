@@ -14,6 +14,16 @@ chronicle: L’ÂGE DES MONSTRES
 
 # Continuité avec les autres Chroniques
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#12 — Sorcellerie et occultisme|12 — Sorcellerie et occultisme]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Narek Kalem deviendra le Premier Éveillé après l’éveil de son potentiel. Sa progression, les événements de la Chronique et les choix du joueur ne sont pas modifiés par cet ajout.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Héritage de LA CHUTE DU PROTECTEUR
 
 Le monde de Narek existe déjà après :

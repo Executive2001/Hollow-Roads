@@ -16,6 +16,16 @@ section: BESTIAIRE
 
 # Lamies
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#09 — Lamies, Sirènes et Girtablilus|09 — Lamies, Sirènes et Girtablilus]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Deux formes : humaine avec texture serpentine par endroits, monstrueuse avec partie inférieure serpentine. Exclusivement féminines, ovipares, pas de transformation humaine, vieillissement normal, alimentation humaine à forte préférence carnivore, pas de régénération surnaturelle. Venin, constriction, perception thermique ; hypnose réservée aux lignées puissantes. Décapitation, destruction cœur/cerveau : mort ; argent, feu, froid, déshydratation, vulnérabilité pendant mue ; faim mortelle.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Définition
 
 Lamies est une espèce de Monstres humanoïdes. Espèce humanoïde ophidienne terrestre, distincte des Sirènes malgré une apparence souvent séduisante dans les récits humains.

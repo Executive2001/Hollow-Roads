@@ -17,6 +17,16 @@ section: BESTIAIRE
 
 # Alpha — Le Premier Vampire
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#04 — Vampires|04 — Vampires]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Vivants, non morts-vivants. Trois catégories morphologiques : Sublimes (forme naturelle humaine, soleil sans effet), Altérés (difformité permanente, soleil affaiblissant), Bestiaux (monstrueux, soleil brûlant). L’apparence ne dicte ni intelligence ni moralité ; toutes peuvent subir une soif incontrôlable. Chaque lignée a une morphologie naturelle ; les clans ont leurs pouvoirs de prédilection et leurs Alphas, leurs pouvoirs peuvent être appris par d’autres clans. L’origine du Premier Vampire est la première génération d’Aren et Eshmara ; il possède tous les pouvoirs vampiriques, une forme sublime et une forme monstrueuse à ailes démoniaques, peau cadavérique et yeux entièrement rouges. Les Vampires le considèrent comme le Père et leur Dieu, sans changer sa nature d’Alpha. Son contrôle psychique reste à définir. Runa est Sublime. Transformation par ingestion de sang vampirique, jamais simple morsure ; lignée généralement héritée du créateur, mutations possibles. Vampire + humain ou Vampire + Vampire : enfant Vampire ; deux lignées différentes peuvent donner une lignée bâtarde instable. Éveil à environ 25 ans ou à la mort biologique antérieure si le corps permet l’éveil ; arrêt du vieillissement à cet âge ; immédiat chez le transformé. Privation de nourriture : perte de conscience jusqu’à réalimentation, sans mort de faim. Sang animal suffisant pour survivre ; Striges : énergie vitale. Décapitation, destruction du cœur ou du cerveau : mort définitive ; pieu au cœur : paralysie ; feu et argent : vulnérabilités ; ail, symboles religieux ordinaires et eau bénite : superstitions. Les noms et détails des lignées et clans restent à valider individuellement.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Classification
 
 **Alpha de l'espèce [[Vampires]].**
@@ -55,7 +65,7 @@ Un Alpha est une **origine**, pas un grade politique. Même si cet individu a di
 
 ### Apparence proposée
 
-La proposition visuelle doit partir de l'espèce [[Vampires]] et pousser ses traits fondateurs sans transformer l'Alpha en une autre nature. La forme prédatrice reste proche de l'humain. La mâchoire se tend, les gencives découvrent les canines, les muscles du cou et des tempes se dessinent et le regard se verrouille sur le pouls ou la blessure d'autrui. L'effet recherché est celui d'une personne encore capable de parler calmement alors que son corps traite déjà l'autre comme une ressource.
+L'apparence naturelle du Premier Vampire n'est pas encore fixée. Son statut supérieur ne doit pas imposer une morphologie humaine à tous les Vampires : les Sublimes, Altérés et Bestiaux ont chacun leurs lignées à apparence naturelle unique. La mâchoire se tend, les gencives découvrent les canines, les muscles du cou et des tempes se dessinent et le regard se verrouille sur le pouls ou la blessure d'autrui. L'effet recherché est celui d'une personne encore capable de parler calmement alors que son corps traite déjà l'autre comme une ressource.
 
 ### Puissance et retenue
 
@@ -78,3 +88,8 @@ Tant que la chronologie ne les fixe pas, ne pas inventer comme faits définitifs
 ## Origine fondatrice
 
 Le Premier Vampire appartient à la première génération issue d'Aren et Eshmara. Son métabolisme stabilise une dépendance au sang et à l'énergie vitale.
+
+<!-- MAJ-VAMPIRES-NOV-2026 -->
+## Hiérarchie vampirique canonique — précision
+
+Le Premier Vampire reste **l'Alpha de l'espèce**, supérieur aux **trois Alphas de catégorie** (Sublimes, Altérés, Bestiaux), eux-mêmes supérieurs aux **Alphas de chacun des clans**. Il n'est pas remplacé par un successeur élu et son statut fondateur n'est pas transmis automatiquement. Les Alphas de catégorie et les Alphas de clan doivent être distingués des chefs de maisons politiques contemporaines. Les identités et origines non décrites restent **ouvertes**. Voir [[CANON — Vampires, catégories, lignées, clans et Alphas]].

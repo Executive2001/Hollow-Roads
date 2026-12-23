@@ -11,9 +11,10 @@ title: L’ODYSSÉE DU TONNERRE
 ancien_titre_de_travail: LE DERNIER HÉROS
 section: CHRONIQUES DES CHASSEURS
 chronicle: L’ODYSSÉE DU TONNERRE
+chronicle_number: "03"
 ---
 
-# L’ODYSSÉE DU TONNERRE
+# 03 — L’ODYSSÉE DU TONNERRE
 
 > **Statut :** `canon`. Les éléments volontairement non tranchés concernent des questions extérieures au périmètre de cette Chronique : origine ultime des Murs, régime définitif d’Aethran plusieurs décennies plus tard, identité de la mère de la branche humaine ancienne de Kaelor, taxonomie exacte des Reflets du Désir et destin très lointain de certaines reliques.
 

@@ -11,6 +11,18 @@ section: BIBLE DU CANON
 
 # CANON — Religions
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#13 — Dieux païens et Demi-dieux|13 — Dieux païens et Demi-dieux]], [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#17 — Primordiaux et entités cosmiques|17 — Primordiaux et entités cosmiques]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
+## Règles validées — révision générale
+
+Aionor : tous pouvoirs des dieux, crée dieux et panthéons, Domaine propre servant de réunion et d’au-delà divin ; père non coercitif. Les dieux les plus puissants proviennent de lui ; naissance entre dieux du même panthéon ou différents possible. Foi humaine renforce sans être nécessaire à la survie. Dieux limités à leurs affinités ; Alphas de panthéon : tous pouvoirs du panthéon. Immortels face au vieillissement, destruction avatar insuffisante, destruction essence = mort de l’existence active ; le dieu mort rejoint le Domaine d’Aionor, sauf annihilation réelle de son âme si applicable. Reproduction : dieu+dieu = dieu ; dieu+humain = demi-dieu ; demi-dieu+humain = humain à trace divine ; deux demi-dieux = demi-dieu ; dieu+demi-dieu = dieu possible ; dieu+monstre = exceptionnel ; dieux de panthéons distincts peuvent transmettre les deux pouvoirs. Demi-dieux : vieillissement ralenti variable, immortalité possible chez puissants, pouvoirs du parent, régénération variable, accès magie, alimentation humaine, mort physique et apothéose possibles ; jamais naturellement supérieurs au parent divin. Argent sans effet particulier, armes ordinaires peu/pas efficaces, armes divines/célestes/infernales et magies primordiales vulnérabilités, emprisonnement possible, perte de foi diminue puissance. Après Purges, certains retournent au Domaine de leur panthéon, d’autres vivent parmi humains ; cultes anciens persistent à l’époque contemporaine.
+
+Quatre originaux : Theon > Noctis > Le Vide > Mort ; Le Vide est le plus ancien. Les 29 Primordiaux secondaires existants sont recensés dans [[Primordiaux secondaires]] : création commune ou entrechoquement, jamais sexuelle, nouveau principe inédit, puissance inférieure aux quatre originaux et liée à l’ascendance ; Transcendance est le secondaire le plus puissant. Les originaux savent utiliser leurs principes secondaires liés. La mort définitive est théorique ; elle supprime le principe sauf succession. Eliam, unique Théandrin connu, n’est pas un Primordial, ne vieillit plus après sa résurrection, peut égaler Theon sans le dépasser et lui succède s’il meurt. Il peut avoir des enfants, aucune descendance établie. Les quatre lignées et la succession héréditaire sont décrites dans [[Unions exceptionnelles]]. Aucun Noxéen, Vacuen, Thanéen ou Éclipsar connu avant Hollow Roads. Faucheuses : catégorie autonome, créées par Mort, jamais anciennes âmes humaines, contrôle absolu, non combattantes ; un Thanéen peut créer les siennes sans contrôler celles de Mort avant succession. Les âmes des Célestes, Infernaux, Cavaliers et Faucheuses détruits rejoignent le Royaume du Vide ; retour exceptionnel réveillant le Vide. Purgatoire pour les âmes des monstres. Le Renard du Vide est un Kitsune sans lien avec le Vide cosmique. Les règles relatives aux corps propres, trois formes fondamentales (quatre présentations visuelles de référence), emprisonnement et vol de pouvoirs restent inchangées ; avatars autonomes non définis.
+
+> [!note] Contenu antérieur conservé pour la révision individuelle ; les passages incompatibles avec les règles ci-dessus sont caducs. Les détails compatibles restent disponibles.
+
 ## Règle fondamentale
 
 Les religions du monde sont fictives et ne reprennent pas directement les noms des religions de notre monde.
@@ -141,3 +153,13 @@ Cette différence devient centrale dans [[LE MARCHEUR]].
 Après les événements d'Eliam, il devient le premier chef d'un **ordre guerrier protecteur** lié à cette deuxième grande religion monothéiste. Sa mission fondatrice est d'aider les communautés humaines à survivre aux monstres et menaces surnaturelles ordinaires, non de convertir par la force.
 
 Le nom, la structure détaillée et le développement ultérieur de cet ordre restent ouverts.
+
+<!-- CANON-ROUTES-2026-11-02 -->
+
+## Addendum de canon — Les Valkaes dans les trois traditions (2 novembre 2026)
+
+Les Valkaes dispersées parmi les humains adoptent les grands principes religieux des communautés où elles vivent. **Aveshisme et Éliamisme** ne leur confèrent **aucun pouvoir supplémentaire** ; leur foi reste sincère, mais les puissances associées ne leur accordent pas de nouvelles bénédictions. Ne pas confondre ce silence avec la mort de Theon ou d'Eliam, dont le départ incognito vers 41 EC demeure canonique.
+
+**Foi nahrite : correction institutionnelle explicite.** Dans les territoires nahrites, la doctrine dominante impose aux **femmes** une subordination reproductrice, et les autorités humaines ont **exterminé les anciennes Valkaes** puis élevé des lignées nouvelles **en esclavage**. La prière nahrite apporte aux Valkaes une puissance démoniaque moyenne, tandis que la corruption de Melekhar altère génétiquement leurs marques et les soumet surnaturellement aux hommes nahrites et aux Infernaux de Melekhar. Voir [[CANON — Valkaes nahrites, servitude et corruption de Melekhar]].
+
+**Compatibilité avec les règles antérieures :** la Foi nahrite reste issue d'une imposture ignorée des fidèles, non un culte infernal conscient ; ses institutions humaines peuvent toujours développer savoir, art, charité et écoles, **sans que cela efface la subordination canonique des femmes** dans cet ordre. Le Pacte des âmes et ses conditions restent définis par [[CANON — Apocalypse et destin des Nahrites]].

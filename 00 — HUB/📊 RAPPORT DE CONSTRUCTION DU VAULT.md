@@ -28,7 +28,7 @@ La phase actuelle consiste à développer les Chroniques une par une et à propa
 
 ## Chroniques
 
-`06 — CHRONIQUES DES CHASSEURS` contient **24 Chroniques** jusqu'en 1979.
+`06 — CHRONIQUES DES CHASSEURS` contient désormais **41 emplacements numérotés 00–40** jusqu’en 1979.
 
 La plus avancée est [[06 — CHRONIQUES DES CHASSEURS/00 — LA CHUTE DU PROTECTEUR/LA CHUTE DU PROTECTEUR|LA CHUTE DU PROTECTEUR]].
 
@@ -53,3 +53,8 @@ Avant la production complète de `07 — HOLLOW ROADS`, la priorité est d'enric
 - les lignées Vesper ;
 - les reliques ;
 - les secrets révélés pendant le jeu principal.
+
+
+## Actualisation du 14 décembre 2026
+
+Les Chroniques 18–40 disposent maintenant de quatre dossiers historiques de travail chacune. Les numéros, titres et périodes déjà inscrits sont conservés ; les nouveaux noms et détails restent à valider.

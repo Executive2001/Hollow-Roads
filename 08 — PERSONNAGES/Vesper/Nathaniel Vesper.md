@@ -51,3 +51,9 @@ La fiche personnage décrit l'individu ; la fiche d'époque décrit les contrain
 ## Chronique jouable
 
 - [[LA FRONTIÈRE DES DAMNÉS]] — 1873–1879
+
+## Dossier historique — Chronique 34
+
+Nathaniel est un Chasseur itinérant, âgé de 36 ans en 1873. Il enquête sur les disparitions d’un chantier ferroviaire et minier en Avarra. Il découvre les accidents dissimulés, le pacte du directeur avec un démon de Varkhaz et une coopération conditionnelle avec une communauté mobile de Coyotes-garous. Il constitue les Cartes de la Frontière.
+
+- [[06 — CHRONIQUES DES CHASSEURS/34 — LA FRONTIÈRE DES DAMNÉS/LA FRONTIÈRE DES DAMNÉS|34 — LA FRONTIÈRE DES DAMNÉS]]

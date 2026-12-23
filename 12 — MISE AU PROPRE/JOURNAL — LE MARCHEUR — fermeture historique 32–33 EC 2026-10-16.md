@@ -91,11 +91,11 @@ Restent NON ÉTABLIS ou de travail :
 - `05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Résurrection d’Eliam.md`
 - `05 — HISTOIRE DU MONDE/03 — ÂGE MESSIANIQUE/Cassian et Eliam.md`
 - `08 — PERSONNAGES/Historiques/Cassian Varel.md`
-- `08 — PERSONNAGES/Célestes/Eliam.md`
+- `08 — PERSONNAGES/Primordiaux/Eliam.md`
 - `08 — PERSONNAGES/Primordiaux/Theon.md`
 - `08 — PERSONNAGES/Primordiaux/Mort.md`
-- `01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/02 — Entités cosmiques/Eliam — Théandrin.md`
-- `01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort.md`
+- `01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/03 — Entités cosmiques/Eliam — Théandrin.md`
+- `01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort.md`
 - `04 — LORE/Surnaturel/Mort, résurrection et retour.md`
 - `04 — LORE/Artefacts/Journal de Cassian — trajectoire.md`
 - `04 — LORE/Textes anciens/Journal de Cassian — tradition textuelle.md`

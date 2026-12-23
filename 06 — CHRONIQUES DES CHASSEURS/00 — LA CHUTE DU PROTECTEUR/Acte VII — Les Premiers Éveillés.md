@@ -121,4 +121,4 @@ Parmi les descendants fondateurs :
 
 La diffusion progressive de l'âme persistante oblige Theon à formaliser la [[02 — MONDE/Cosmologie/Pesée des Choix|Pesée des Choix]].
 
-[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] ne juge pas : elle rend la séparation corps/âme irréversible.
+[[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] ne juge pas : elle rend la séparation corps/âme irréversible.

@@ -51,3 +51,9 @@ La fiche personnage décrit l'individu ; la fiche d'époque décrit les contrain
 ## Chronique jouable
 
 - [[LES CENDRES DES INNOCENTES]] — 1611–1616
+
+## Dossier historique — Chronique 28
+
+Eleanor est une Mage humaine et Chasseuse, âgée de 27 ans en 1611. Elle enquête sur des procès de sorcellerie où les aveux sont parfois obtenus sous contrainte. Sa magie humaine reste distincte de la marque de Kaelor et d’un canal direct de puissance céleste ou infernale. Les procès de 1611–1616 sont une persécution locale, non une datation de la Purge mondiale de la Renaissance.
+
+- [[06 — CHRONIQUES DES CHASSEURS/28 — LES CENDRES DES INNOCENTES/LES CENDRES DES INNOCENTES|28 — LES CENDRES DES INNOCENTES]]

@@ -11,9 +11,10 @@ tags:
 title: LA CHUTE DU PROTECTEUR
 section: CHRONIQUES DES CHASSEURS
 chronicle: LA CHUTE DU PROTECTEUR
+chronicle_number: "00"
 ---
 
-# LA CHUTE DU PROTECTEUR
+# 00 — LA CHUTE DU PROTECTEUR
 
 ## Identité
 

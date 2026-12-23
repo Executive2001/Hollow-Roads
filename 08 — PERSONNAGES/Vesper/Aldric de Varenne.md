@@ -1,53 +1,44 @@
 ---
 type: character
 status: draft
-tags:
-- hollow-roads
-- personnage
-- vesper
-title: Aldric de Varenne
-section: PERSONNAGES
+tags: [hollow-roads, personnage, vesper, draft]
+title: "Aldric de Varenne"
+section: CHRONIQUES
 ---
 
 # Aldric de Varenne
 
 ## Identité
+
 - **Nom :** Aldric de Varenne
 - **Nature :** Humain
-- **Période principale :** 1187–1193
-- **Âge :** 34 ans
-- **Origine / nationalité :** Varennien
+- **Période principale :** 1187–1193 EC
+- **Âge :** 34 ans en 1187 (donnée conservée)
+- **Origine :** Edria occidentale
 
 ## Rôle
-Guerrier d’un ordre religieux qui rompt avec l’obéissance aveugle et fonde la doctrine qui mènera aux Vesper.
 
-## Personnalité
-Discipliné, croyant mais critique, marqué par les atrocités commises au nom du sacré.
+Chevalier d’un ordre religieux spécialisé dans les menaces surnaturelles. Il enquête sur un artefact infernal circulant entre plusieurs camps pendant un siège dont les causes sont politiques et humaines.
 
-## Héritage / importance
-Transforme une tradition de chasse en doctrine indépendante.
+## Lignée et marque
 
-## Connaissances
-À distinguer de la vérité du canon. Cette section doit être complétée avec ce que le personnage sait réellement à chaque étape de son histoire.
+Descendant de la lignée de Kaelor et ancêtre de la branche médiévale des Vesper. La marque est présente dans son ascendance ; aucune activation n’est établie. Sa nature humaine ne lui donne pas automatiquement accès à la magie ni à une canalisation directe d’un Céleste ou d’un Infernal.
 
-## Relations
-À compléter par liens vers les autres personnages.
+## Doctrine
 
-## Capacités
-À détailler selon la nature, l’entraînement, la magie et l’époque.
+Aldric formule une distinction entre nature, comportement, intention et culpabilité. Il reconnaît qu’une créature consciente peut être alliée, neutre ou criminelle, et que l’ordre doit rendre compte de ses propres erreurs.
 
-## Faiblesses
-Inclure limites physiques, psychologiques, morales, politiques et surnaturelles.
+## Limites
 
-## Statut
-Les détails non explicitement verrouillés restent `draft`.
+- Physiologie humaine et blessures ordinaires.
+- Dépendance envers l’ordre et ses ressources.
+- Aucune autorité sur les créatures conscientes au seul motif de sa fonction.
+- Risque politique à contester les pratiques de son institution.
 
-## Dossier historique de référence
+## Héritage
 
-Le contexte historique de ce personnage est développé dans [[ÂGE DES ORDRES]].
+Son texte doctrinal survit et sera transmis à Maëlys de Varenne, sa descendante. Il inspire la future Veille, mais ne la fonde pas : l’ordre religieux survit après 1193 et la naissance des Chasseurs indépendants reste située en 1307–1315.
 
-La fiche personnage décrit l'individu ; la fiche d'époque décrit les contraintes politiques, sociales, technologiques et surnaturelles autour de lui.
+## Chronique historique
 
-## Chronique jouable
-
-- [[LE SERMENT DE FER]] — 1187–1193
+[[06 — CHRONIQUES DES CHASSEURS/22 — LE SERMENT DE FER/LE SERMENT DE FER|22 — LE SERMENT DE FER]]

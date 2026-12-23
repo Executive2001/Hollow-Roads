@@ -49,7 +49,7 @@ Elle n’est donc ni vaincue ni dépossédée lorsque Eliam revient. Ce qui atti
 
 ## Niveau cosmique
 
-La résurrection fait d’Eliam l’**être non primordial connu le plus puissant**, immédiatement sous l’ordre des quatre Primordiaux : Theon, Noctis, Mort et le Vide.
+La résurrection fait d’Eliam l’**être non primordial connu le plus puissant**, hors du classement des 33 Primordiaux.
 
 Il dépasse les Célestes, Infernaux, dieux païens, demi-dieux et autres entités non primordiales connues en puissance potentielle.
 

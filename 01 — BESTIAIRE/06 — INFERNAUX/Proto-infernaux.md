@@ -8,6 +8,10 @@ tags: [hollow-roads, infernaux, proto-infernaux]
 
 # Proto-infernaux
 
+<!-- REVISION-GENERALE-2026-12-23 -->
+> [!important] Canon prioritaire — 23 décembre 2026
+> Voir [[11 — BIBLE DU CANON/CANON — Révision générale du bestiaire 2026-12-23#14 — Infernaux et Cambions|14 — Infernaux et Cambions]]. Les décisions de cette révision priment sur les anciennes affirmations contradictoires. Les détails non arbitrés restent à vérifier lors de la passe individuelle.
+
 Faune surnaturelle native du [[Royaume démoniaque]] antérieure à la civilisation infernale consciente.
 
 Ils ne doivent pas être confondus avec des Démons doués d'une culture.

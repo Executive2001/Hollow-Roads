@@ -11,9 +11,10 @@ title: LE MARCHEUR
 section: CHRONIQUES DES CHASSEURS
 chronicle: LE MARCHEUR
 historical_status: closed
+chronicle_number: "05"
 ---
 
-# LE MARCHEUR
+# 05 — LE MARCHEUR
 
 ## Identité
 
@@ -60,7 +61,7 @@ La colonne vertébrale historique est détaillée dans [[Chronologie 29–33 EC]
 
 Eliam meurt réellement en 33 EC. L'expérience militaire de Cassian rend son témoignage particulièrement important ; un témoin médical compétent confirme également l’absence d’ambiguïté ordinaire sur la mort.
 
-La résurrection lève la limitation imposée à son potentiel. Eliam reste lui-même mais devient l'être non primordial connu le plus puissant, immédiatement sous l'ordre des quatre Primordiaux.
+La résurrection lève la limitation imposée à son potentiel. Eliam reste lui-même mais devient l'être non primordial connu le plus puissant, hors du classement des 33 Primordiaux.
 
 LE MARCHEUR se termine sur la reconnaissance certaine par Cassian de l’homme qu’il a vu mourir. Les conséquences cosmologiques complètes appartiennent principalement à [[APRÈS LE TOMBEAU]].
 

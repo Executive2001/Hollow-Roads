@@ -16,9 +16,9 @@ section: LORE
 ## Confusion fréquente
 
 De nombreux récits humains confondent :
-- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Mort|Mort]] ;
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Mort|Mort]] ;
 - [[Alpha — L’Outre-Mort|L’Outre-Mort]] ;
-- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux/Le Vide|Le Vide]] ;
+- [[01 — BESTIAIRE/09 — PRIMORDIAUX ET ENTITÉS COSMIQUES/01 — Primordiaux originaux/Le Vide|Le Vide]] ;
 - [[Cavalier de Mort]].
 
 Le canon les distingue clairement.

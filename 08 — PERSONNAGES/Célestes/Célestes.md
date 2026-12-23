@@ -21,7 +21,7 @@ Les doublons de classement sont acceptés via liens et tags : une même personne
 - [[08 — PERSONNAGES/Célestes/Aurelian|Aurelian]]
 - [[08 — PERSONNAGES/Célestes/Caladrya|Caladrya]]
 - [[08 — PERSONNAGES/Célestes/Cyrane|Cyrane]]
-- [[08 — PERSONNAGES/Célestes/Eliam|Eliam]]
+- [[08 — PERSONNAGES/Primordiaux/Eliam|Eliam]]
 - [[08 — PERSONNAGES/Célestes/Elyndra|Elyndra]]
 - [[08 — PERSONNAGES/Célestes/Ilyraen|Ilyraen]]
 - [[08 — PERSONNAGES/Célestes/Judraël|Judraël]]
